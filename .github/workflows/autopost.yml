@@ -15,6 +15,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -28,12 +29,15 @@ jobs:
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           MAX_POSTS_PER_RUN: "5"
           POST_ON_FIRST_RUN: "0"
+          POST_INTERVAL_MINUTES: "5"  # пауза между постами (±20 % случайно); "0" — без паузы
           WITH_IMAGES: "1"
           WITH_LINK: "0"          # "1" — добавлять ссылку «Читать полностью» на оригинал
         run: python rss_to_telegram.py
 
       - name: Сохранить список опубликованного
+        if: always()            # сохраняем даже при ошибке, чтобы не было повторов
         run: |
+          [ -f posted.json ] || exit 0
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
           git add posted.json
