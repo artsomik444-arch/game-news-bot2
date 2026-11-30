@@ -1,0 +1,40 @@
+name: Автопостинг RSS → Telegram
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # каждые 15 минут (GitHub может запускать с опозданием на 5–20 мин)
+  workflow_dispatch:          # кнопка «Run workflow» для ручного запуска
+
+permissions:
+  contents: write             # чтобы сохранять posted.json (список уже опубликованного)
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Публикация новых записей
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          MAX_POSTS_PER_RUN: "5"
+          POST_ON_FIRST_RUN: "0"
+          WITH_IMAGES: "1"
+          WITH_LINK: "0"          # "1" — добавлять ссылку «Читать полностью» на оригинал
+        run: python rss_to_telegram.py
+
+      - name: Сохранить список опубликованного
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "Обновлён список опубликованного" && git push)
