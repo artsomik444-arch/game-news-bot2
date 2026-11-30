@@ -32,13 +32,6 @@ jobs:
           POST_INTERVAL_MINUTES: "5"  # пауза между постами (±20 % случайно); "0" — без паузы
           WITH_IMAGES: "1"
           WITH_LINK: "0"          # "1" — добавлять ссылку «Читать полностью» на оригинал
-          # Пересказ нейросетью: включается сам, если добавлен секрет AI_API_KEY
-          AI_API_KEY: ${{ secrets.AI_API_KEY }}
-          AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
-          AI_MODEL: ${{ secrets.AI_MODEL }}
-          AI_API_FORMAT: "openai"   # "anthropic" — только если посредник так велит для Claude
-          AI_MIN_CHARS: "400"
-          AI_MAX_CHARS: "700"
         run: python rss_to_telegram.py
 
       - name: Сохранить список опубликованного
