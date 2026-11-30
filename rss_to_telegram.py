@@ -15,6 +15,13 @@
   WITH_LINK          1 — добавлять ссылку «Читать полностью» на оригинал (по умолч. 0 — без ссылки)
   DRY_RUN            1 — ничего не отправлять, только показать, что было бы опубликовано
 
+Пересказ нейросетью (включается, если задан AI_API_KEY):
+  AI_API_KEY         ключ API от посредника или сервиса нейросети
+  AI_BASE_URL        адрес API из инструкции посредника, например https://.../v1
+  AI_MODEL           название модели точно как в списке посредника
+  AI_API_FORMAT      openai (по умолч., подходит почти всегда) или anthropic
+  AI_MIN_CHARS / AI_MAX_CHARS  желаемая длина текста поста (по умолч. 300–600)
+
 Запуск:
   python rss_to_telegram.py            один проход (для GitHub Actions / cron)
   python rss_to_telegram.py --loop 15  проверять каждые 15 минут (для своего компьютера)
@@ -159,7 +166,8 @@ def build_post(e: dict, limit: int) -> str:
     room = limit - len(head) - len(tail) - 2
     summary = ""
     if e["summary"] and e["summary"] != e["title"] and room > 50:
-        summary = html.escape(cut(e["summary"], min(room, 600)))
+        max_text = max(700, int(os.environ.get("AI_MAX_CHARS", "600")) + 100)
+        summary = html.escape(cut(e["summary"], min(room, max_text)))
     return "\n\n".join(p for p in (head, summary) if p) + tail
 
 
@@ -180,6 +188,104 @@ def publish(token: str, chat: str, e: dict, with_images: bool, dry: bool):
         "chat_id": chat, "text": build_post(e, 4096), "parse_mode": "HTML",
         "disable_web_page_preview": "true",
     })
+
+
+# ---------------------------------------------------------------- нейросеть (пересказ)
+
+AI_PROMPT = """Ты редактор новостного Telegram-канала. Перескажи новость своими словами на русском языке.
+
+Правила:
+- Сохрани все факты, имена, названия, даты и цифры. Ничего не выдумывай и не добавляй от себя.
+- Пиши живо и понятно, другими словами, чем в исходнике, — текст должен быть уникальным.
+- Объём основного текста: {min_len}–{max_len} символов.
+- Без ссылок, хэштегов, эмодзи и без разметки (никаких **, #, кавычек-ёлочек вокруг заголовка).
+- Не упоминай, что это пересказ, и не обращайся к читателю с вопросами в конце.
+
+Ответ строго в формате:
+первая строка — короткий заголовок (до 100 символов),
+пустая строка,
+дальше текст новости."""
+
+
+class AIFatalError(RuntimeError):
+    """Ошибка, после которой нет смысла продолжать: неверный ключ, закончились деньги и т. п."""
+
+
+def ai_settings() -> dict:
+    return {
+        "key": os.environ.get("AI_API_KEY", "").strip(),
+        "url": os.environ.get("AI_BASE_URL", "").strip().rstrip("/"),
+        "model": os.environ.get("AI_MODEL", "").strip(),
+        "format": os.environ.get("AI_API_FORMAT", "openai").strip().lower(),
+        "min_len": int(os.environ.get("AI_MIN_CHARS", "300")),
+        "max_len": int(os.environ.get("AI_MAX_CHARS", "600")),
+    }
+
+
+def ai_request(cfg: dict, system: str, user: str) -> str:
+    if cfg["format"] == "anthropic":
+        url = cfg["url"] + "/messages"
+        headers = {"x-api-key": cfg["key"], "Authorization": f"Bearer {cfg['key']}",
+                   "anthropic-version": "2023-06-01"}
+        body = {"model": cfg["model"], "max_tokens": 1000, "system": system,
+                "messages": [{"role": "user", "content": user}]}
+    else:  # формат OpenAI — его понимают почти все посредники
+        url = cfg["url"] + "/chat/completions"
+        headers = {"Authorization": f"Bearer {cfg['key']}"}
+        body = {"model": cfg["model"], "max_tokens": 1000, "temperature": 0.7,
+                "messages": [{"role": "system", "content": system},
+                             {"role": "user", "content": user}]}
+    headers.update({"Content-Type": "application/json", "User-Agent": USER_AGENT})
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers)
+
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", "replace")[:300]
+            if e.code in (401, 402, 403):
+                raise AIFatalError(f"нейросеть отказала ({e.code}): {detail}. "
+                                   "Проверьте AI_API_KEY и баланс у посредника.") from None
+            if e.code == 404:
+                raise AIFatalError(f"адрес или модель не найдены (404): {detail}. "
+                                   "Проверьте AI_BASE_URL и AI_MODEL.") from None
+            if e.code in (429, 500, 502, 503, 529) and attempt < 2:
+                time.sleep(10 * (attempt + 1))
+                continue
+            raise RuntimeError(f"ошибка нейросети ({e.code}): {detail}") from None
+        except urllib.error.URLError as e:
+            if attempt < 2:
+                time.sleep(10)
+                continue
+            raise RuntimeError(f"нет связи с нейросетью: {e.reason}") from None
+
+    try:
+        if cfg["format"] == "anthropic":
+            return "".join(b.get("text", "") for b in data["content"]).strip()
+        return data["choices"][0]["message"]["content"].strip()
+    except (KeyError, IndexError, TypeError):
+        raise RuntimeError(f"непонятный ответ нейросети: {str(data)[:300]}") from None
+
+
+def clean_ai_text(s: str) -> str:
+    s = re.sub(r"[*_#`]+", "", s)
+    s = re.sub(r"(?im)^\s*(заголовок|текст|новость)\s*:\s*", "", s)
+    return s.strip().strip("«»\"").strip()
+
+
+def ai_rewrite(cfg: dict, e: dict) -> dict:
+    """Возвращает копию записи с переписанными заголовком и текстом."""
+    source = f"Заголовок: {e['title']}\n\nТекст: {cut(e['summary'], 4000) or '(текста нет, только заголовок)'}"
+    system = AI_PROMPT.format(min_len=cfg["min_len"], max_len=cfg["max_len"])
+    answer = ai_request(cfg, system, source)
+    lines = answer.strip().split("\n", 1)
+    title = clean_ai_text(lines[0])[:150]
+    body = clean_ai_text(lines[1]) if len(lines) > 1 else ""
+    if not title or len(body) < 50:
+        raise RuntimeError(f"нейросеть вернула слишком короткий ответ: {answer[:200]!r}")
+    return {**e, "title": title, "summary": body}
 
 
 # ---------------------------------------------------------------- основной проход
@@ -212,6 +318,16 @@ def run_once() -> int:
     first_post = env_flag("POST_ON_FIRST_RUN", "0")
     with_images = env_flag("WITH_IMAGES", "1")
     interval = float(os.environ.get("POST_INTERVAL_MINUTES", "5"))
+
+    ai_cfg = ai_settings()
+    use_ai = bool(ai_cfg["key"])
+    if use_ai:
+        missing = [n for n, k in (("AI_BASE_URL", "url"), ("AI_MODEL", "model")) if not ai_cfg[k]]
+        if missing:
+            sys.exit(f"Указан AI_API_KEY, но не заданы: {', '.join(missing)} (см. README).")
+        print(f"Пересказ нейросетью включён: модель {ai_cfg['model']}")
+    else:
+        print("Пересказ нейросетью выключен (нет AI_API_KEY) — публикую текст как есть")
 
     state = load_state()
     posted_total = 0
@@ -248,12 +364,27 @@ def run_once() -> int:
                 pause = interval * 60 * random.uniform(0.8, 1.2)
                 print(f"  пауза {pause / 60:.1f} мин перед следующим постом…")
                 time.sleep(pause)
+            post = e
+            if use_ai:
+                try:
+                    post = ai_rewrite(ai_cfg, e)
+                    print(f"  ✎ переписано нейросетью: {post['title'][:80]}")
+                except AIFatalError as err:
+                    if not dry:
+                        save_state(state)
+                    sys.exit(f"Нейросеть: {err}")
+                except RuntimeError as err:
+                    # не публикуем оригинал — попробуем эту новость снова в следующий запуск
+                    print(f"  ✗ не удалось переписать «{e['title'][:60]}»: {err}")
+                    continue
             try:
-                publish(token, chat, e, with_images, dry)
-                print(f"  ✓ {e['title'][:80]}")
+                publish(token, chat, post, with_images, dry)
+                print(f"  ✓ {post['title'][:80]}")
             except RuntimeError as err:
-                print(f"  ✗ {e['title'][:80]}: {err}")
+                print(f"  ✗ {post['title'][:80]}: {err}")
                 if "chat not found" in str(err).lower() or "not enough rights" in str(err).lower():
+                    if not dry:
+                        save_state(state)
                     sys.exit("Проверьте CHANNEL_ID и что бот добавлен в канал администратором.")
                 continue
             seen.append(e["id"])
