@@ -11,6 +11,7 @@
   POST_ON_FIRST_RUN  1 — опубликовать свежие записи при первом запуске,
                      0 — только запомнить их (по умолч. 0, чтобы не заспамить канал)
   WITH_IMAGES        1 — публиковать картинку из записи, если она есть (по умолч. 1)
+  POST_INTERVAL_MINUTES  пауза между постами в минутах, ±20 % случайно (по умолч. 5; 0 — без паузы)
   WITH_LINK          1 — добавлять ссылку «Читать полностью» на оригинал (по умолч. 0 — без ссылки)
   DRY_RUN            1 — ничего не отправлять, только показать, что было бы опубликовано
 
@@ -22,6 +23,7 @@
 import html
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -209,6 +211,7 @@ def run_once() -> int:
     max_posts = int(os.environ.get("MAX_POSTS_PER_RUN", "5"))
     first_post = env_flag("POST_ON_FIRST_RUN", "0")
     with_images = env_flag("WITH_IMAGES", "1")
+    interval = float(os.environ.get("POST_INTERVAL_MINUTES", "5"))
 
     state = load_state()
     posted_total = 0
@@ -240,6 +243,11 @@ def run_once() -> int:
             if posted_total >= max_posts:
                 print("  достигнут лимит постов за запуск, остальное — в следующий раз")
                 break
+            if posted_total > 0 and not dry and interval > 0:
+                # пауза между постами со случайным разбросом ±20 %, чтобы не выглядело как по таймеру
+                pause = interval * 60 * random.uniform(0.8, 1.2)
+                print(f"  пауза {pause / 60:.1f} мин перед следующим постом…")
+                time.sleep(pause)
             try:
                 publish(token, chat, e, with_images, dry)
                 print(f"  ✓ {e['title'][:80]}")
@@ -250,8 +258,9 @@ def run_once() -> int:
                 continue
             seen.append(e["id"])
             posted_total += 1
+            state[feed] = seen[-KEEP_IDS_PER_FEED:]
             if not dry:
-                time.sleep(3)  # не спешим, чтобы Telegram не ограничил бота
+                save_state(state)  # сохраняем сразу, чтобы при сбое не было повторов
 
         state[feed] = seen[-KEEP_IDS_PER_FEED:]
 
