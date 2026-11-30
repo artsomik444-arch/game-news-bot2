@@ -1,0 +1,9 @@
+# Адреса RSS-лент, по одному в строке.
+# Строки, начинающиеся с #, не учитываются.
+# Пример (замените на свою ленту):
+https://rss.stopgame.ru/rss_news.xml
+https://vgtimes.ru/rss.xml
+https://dtf.ru
+https://ixbt.games/export/news/rss.xml
+http://www.playground.ru/rss/news.xml
+https://www.pcgamer.com/feeds.xml

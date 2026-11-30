@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""
+Автопостинг из RSS/Atom в Telegram-канал.
+
+Работает без сторонних библиотек (только стандартный Python 3.9+).
+
+Настройки (переменные окружения):
+  BOT_TOKEN          токен бота от @BotFather            (обязательно)
+  CHANNEL_ID         @username канала или -100...         (обязательно)
+  MAX_POSTS_PER_RUN  сколько постов максимум за один запуск (по умолч. 5)
+  POST_ON_FIRST_RUN  1 — опубликовать свежие записи при первом запуске,
+                     0 — только запомнить их (по умолч. 0, чтобы не заспамить канал)
+  WITH_IMAGES        1 — публиковать картинку из записи, если она есть (по умолч. 1)
+  WITH_LINK          1 — добавлять ссылку «Читать полностью» на оригинал (по умолч. 0 — без ссылки)
+  DRY_RUN            1 — ничего не отправлять, только показать, что было бы опубликовано
+
+Запуск:
+  python rss_to_telegram.py            один проход (для GitHub Actions / cron)
+  python rss_to_telegram.py --loop 15  проверять каждые 15 минут (для своего компьютера)
+"""
+
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+FEEDS_FILE = BASE_DIR / "feeds.txt"
+STATE_FILE = BASE_DIR / "posted.json"
+KEEP_IDS_PER_FEED = 500
+USER_AGENT = "Mozilla/5.0 (compatible; tg-autopost/1.0)"
+
+NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "media": "http://search.yahoo.com/mrss/",
+    "content": "http://purl.org/rss/1.0/modules/content/",
+}
+
+
+def env_flag(name: str, default: str) -> bool:
+    return os.environ.get(name, default).strip().lower() in ("1", "true", "yes", "да")
+
+
+# ---------------------------------------------------------------- загрузка ленты
+
+def fetch(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read()
+
+
+def text_of(el) -> str:
+    return (el.text or "").strip() if el is not None else ""
+
+
+def strip_html(raw: str) -> str:
+    raw = re.sub(r"(?is)<(script|style).*?</\1>", "", raw)
+    raw = re.sub(r"(?i)<br\s*/?>|</p>", "\n", raw)
+    raw = re.sub(r"<[^>]+>", "", raw)
+    raw = html.unescape(raw)
+    raw = re.sub(r"[ \t\r\f\v]+", " ", raw)
+    raw = re.sub(r"\n\s*\n+", "\n\n", raw)
+    return raw.strip()
+
+
+def first_img_in_html(raw: str) -> str:
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', raw or "", re.I)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def find_image(item) -> str:
+    for tag in ("media:content", "media:thumbnail"):
+        for el in item.findall(tag, NS):
+            url = el.get("url", "")
+            if url and (el.get("medium") in (None, "image") or tag == "media:thumbnail"):
+                return url
+    for el in item.findall("enclosure") + item.findall("atom:link[@rel='enclosure']", NS):
+        if (el.get("type") or "").startswith("image/"):
+            return el.get("url") or el.get("href") or ""
+    return ""
+
+
+def parse_feed(data: bytes):
+    """Возвращает список записей от старых к новым: dict(id, title, link, summary, image)."""
+    root = ET.fromstring(data)
+    entries = []
+
+    items = root.findall("./channel/item") or root.findall(".//item")
+    if items:  # RSS 2.0
+        for it in items:
+            link = text_of(it.find("link"))
+            desc_raw = text_of(it.find("content:encoded", NS)) or text_of(it.find("description"))
+            entries.append({
+                "id": text_of(it.find("guid")) or link or text_of(it.find("title")),
+                "title": strip_html(text_of(it.find("title"))),
+                "link": link,
+                "summary": strip_html(desc_raw),
+                "image": find_image(it) or first_img_in_html(desc_raw),
+            })
+    else:  # Atom
+        for it in root.findall("atom:entry", NS):
+            link = ""
+            for l in it.findall("atom:link", NS):
+                if l.get("rel", "alternate") == "alternate":
+                    link = l.get("href", "")
+                    break
+            desc_raw = text_of(it.find("atom:summary", NS)) or text_of(it.find("atom:content", NS))
+            entries.append({
+                "id": text_of(it.find("atom:id", NS)) or link,
+                "title": strip_html(text_of(it.find("atom:title", NS))),
+                "link": link,
+                "summary": strip_html(desc_raw),
+                "image": find_image(it) or first_img_in_html(desc_raw),
+            })
+
+    entries.reverse()  # в лентах сверху самые новые — публикуем по порядку
+    return [e for e in entries if e["id"]]
+
+
+# ---------------------------------------------------------------- Telegram
+
+def tg_call(token: str, method: str, params: dict) -> dict:
+    url = f"https://api.telegram.org/bot{token}/{method}"
+    body = urllib.parse.urlencode(params).encode()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=body), timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            info = json.loads(e.read() or b"{}")
+            wait = info.get("parameters", {}).get("retry_after")
+            if e.code == 429 and wait and attempt < 2:
+                print(f"  Telegram просит подождать {wait} с…")
+                time.sleep(wait + 1)
+                continue
+            raise RuntimeError(f"{method}: {info.get('description', e)}") from None
+    raise RuntimeError(f"{method}: не удалось отправить")
+
+
+def cut(text: str, limit: int) -> str:
+    return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def build_post(e: dict, limit: int) -> str:
+    title = html.escape(e["title"])
+    link = html.escape(e["link"], quote=True)
+    with_link = env_flag("WITH_LINK", "0")
+    tail = f'\n\n<a href="{link}">Читать полностью →</a>' if link and with_link else ""
+    head = f"<b>{title}</b>" if title else ""
+    room = limit - len(head) - len(tail) - 2
+    summary = ""
+    if e["summary"] and e["summary"] != e["title"] and room > 50:
+        summary = html.escape(cut(e["summary"], min(room, 600)))
+    return "\n\n".join(p for p in (head, summary) if p) + tail
+
+
+def publish(token: str, chat: str, e: dict, with_images: bool, dry: bool):
+    if dry:
+        print("  [DRY_RUN] " + build_post(e, 4096).replace("\n", " ")[:200])
+        return
+    if with_images and e["image"]:
+        try:
+            tg_call(token, "sendPhoto", {
+                "chat_id": chat, "photo": e["image"],
+                "caption": build_post(e, 1024), "parse_mode": "HTML",
+            })
+            return
+        except RuntimeError as err:
+            print(f"  картинка не отправилась ({err}), публикую текстом")
+    tg_call(token, "sendMessage", {
+        "chat_id": chat, "text": build_post(e, 4096), "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    })
+
+
+# ---------------------------------------------------------------- основной проход
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return {}
+
+
+def save_state(state: dict):
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def read_feeds() -> list:
+    if not FEEDS_FILE.exists():
+        sys.exit(f"Нет файла {FEEDS_FILE.name}. Впишите в него адреса RSS-лент, по одному в строке.")
+    lines = [l.strip() for l in FEEDS_FILE.read_text(encoding="utf-8").splitlines()]
+    return [l for l in lines if l and not l.startswith("#")]
+
+
+def run_once() -> int:
+    dry = env_flag("DRY_RUN", "0")
+    token = os.environ.get("BOT_TOKEN", "").strip()
+    chat = os.environ.get("CHANNEL_ID", "").strip()
+    if not dry and (not token or not chat):
+        sys.exit("Задайте BOT_TOKEN и CHANNEL_ID (см. README).")
+
+    max_posts = int(os.environ.get("MAX_POSTS_PER_RUN", "5"))
+    first_post = env_flag("POST_ON_FIRST_RUN", "0")
+    with_images = env_flag("WITH_IMAGES", "1")
+
+    state = load_state()
+    posted_total = 0
+
+    for feed in read_feeds():
+        print(f"Лента: {feed}")
+        try:
+            entries = parse_feed(fetch(feed))
+        except Exception as err:  # одна сломанная лента не должна ронять остальные
+            print(f"  ошибка загрузки: {err}")
+            continue
+
+        seen = state.get(feed)
+        if seen is None:  # эту ленту видим впервые
+            keep_new = max_posts if first_post else 0
+            old = entries[:-keep_new] if keep_new else entries
+            seen = [e["id"] for e in old]
+            if not keep_new:
+                state[feed] = seen[-KEEP_IDS_PER_FEED:]
+                print(f"  первый запуск: запомнил {len(entries)} записей, "
+                      "публикую только новые со следующего раза")
+                continue
+        seen_set = set(seen)
+
+        new = [e for e in entries if e["id"] not in seen_set]
+        print(f"  новых записей: {len(new)}")
+
+        for e in new:
+            if posted_total >= max_posts:
+                print("  достигнут лимит постов за запуск, остальное — в следующий раз")
+                break
+            try:
+                publish(token, chat, e, with_images, dry)
+                print(f"  ✓ {e['title'][:80]}")
+            except RuntimeError as err:
+                print(f"  ✗ {e['title'][:80]}: {err}")
+                if "chat not found" in str(err).lower() or "not enough rights" in str(err).lower():
+                    sys.exit("Проверьте CHANNEL_ID и что бот добавлен в канал администратором.")
+                continue
+            seen.append(e["id"])
+            posted_total += 1
+            if not dry:
+                time.sleep(3)  # не спешим, чтобы Telegram не ограничил бота
+
+        state[feed] = seen[-KEEP_IDS_PER_FEED:]
+
+    if not dry:
+        save_state(state)
+    print(f"Готово, опубликовано: {posted_total}")
+    return posted_total
+
+
+def main():
+    if len(sys.argv) >= 2 and sys.argv[1] == "--loop":
+        minutes = float(sys.argv[2]) if len(sys.argv) > 2 else 15
+        print(f"Проверка лент каждые {minutes:g} мин. Остановить — Ctrl+C.")
+        while True:
+            try:
+                run_once()
+            except SystemExit:
+                raise
+            except Exception as err:
+                print(f"Ошибка: {err}")
+            time.sleep(minutes * 60)
+    else:
+        run_once()
+
+
+if __name__ == "__main__":
+    main()
