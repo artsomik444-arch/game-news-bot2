@@ -141,7 +141,9 @@
   "https://vgtimes.ru/movies-and-tv-series/176356-ulichnyy-boec-vyshel-na-prime-video-film-mozhno-kupit-ili-arendovat-dostupny-dva-bonusnyh-rolika.html",
   "https://vgtimes.ru/news/176360-vkontakte-vernulas-v-app-store-pod-imenem-vkusnyashka-prilozhenie-vypustil-storonniy-razrabotchik.html",
   "https://vgtimes.ru/gaming-news/176364-sotrudniki-quantic-dream-poluchat-6-mln-tolko-esli-star-wars-eclipse-okupitsya.html",
-  "https://vgtimes.ru/gaming-news/176371-santehnik-raskritikoval-truby-v-gta-6-i-predlozhil-rockstar-svoi-uslugi.html"
+  "https://vgtimes.ru/gaming-news/176371-santehnik-raskritikoval-truby-v-gta-6-i-predlozhil-rockstar-svoi-uslugi.html",
+  "https://vgtimes.ru/gaming-news/176365-v-stardew-valley-1.7-magazin-pera-prevratilsya-v-ruiny-fanaty-gadayut-rasshirit-li-obnovlenie-syuzhetnuyu-liniyu-joja.html",
+  "https://vgtimes.ru/gaming-news/176373-fanaty-uvideli-namek-na-l.a.-noire-2-v-titrah-gta-6-rockstar-australia-popala-v-spisok-blagodarnostey.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -257,7 +259,9 @@
   "ef55c64c4f534759a0bc259664dbf675",
   "d358beaa4fa596932c1fb4b9dd24c0e0",
   "518de7e58cffdae3348ff13def89b5d2",
-  "1d9db6bb1f4e4e30a6ac0f0905434a5d"
+  "1d9db6bb1f4e4e30a6ac0f0905434a5d",
+  "214e65dbebea4f266cfe64ffec3248f3",
+  "1988eb803fd25f66270d07258a9c0333"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -433,7 +437,17 @@
   "post-1895315",
   "post-1895318",
   "post-1895321",
-  "post-1895416"
+  "post-1895416",
+  "post-1895324",
+  "post-1895325",
+  "post-1895326",
+  "post-1895327",
+  "post-1895328",
+  "post-1895329",
+  "post-1895331",
+  "post-1895332",
+  "post-1895334",
+  "post-1895431"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -524,7 +538,7 @@
  ],
  "_meta": {
   "day": "2026-12-01",
-  "count": 5,
-  "next_after": 1796141401.4328072
+  "count": 6,
+  "next_after": 1796144348.7360485
  }
 }
