@@ -374,11 +374,6 @@ def run_once() -> int:
             if posted_total >= max_posts:
                 print("  достигнут лимит постов за запуск, остальное — в следующий раз")
                 break
-            if posted_total > 0 and not dry and interval > 0:
-                # пауза между постами со случайным разбросом ±20 %, чтобы не выглядело как по таймеру
-                pause = interval * 60 * random.uniform(0.8, 1.2)
-                print(f"  пауза {pause / 60:.1f} мин перед следующим постом…")
-                time.sleep(pause)
             post = e
             if use_ai:
                 try:
@@ -399,6 +394,12 @@ def run_once() -> int:
                                  "чтобы не тратить баланс. Причина — в строках выше.")
                     continue
                 ai_failures = 0
+            if posted_total > 0 and not dry and interval > 0:
+                # пауза между постами со случайным разбросом ±20 %, чтобы не выглядело как по таймеру;
+                # стоит после пересказа, чтобы неудачная попытка не съедала время
+                pause = interval * 60 * random.uniform(0.8, 1.2)
+                print(f"  пауза {pause / 60:.1f} мин перед следующим постом…")
+                time.sleep(pause)
             try:
                 publish(token, chat, post, with_images, dry)
                 print(f"  ✓ {post['title'][:80]}")
