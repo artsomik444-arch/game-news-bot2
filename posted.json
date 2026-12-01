@@ -148,7 +148,8 @@
   "https://vgtimes.ru/movies-and-tv-series/176376-deyv-batista-sygral-barmena-v-zvezdnyh-voynah-zvezdnyy-istrebitel-fanaty-uznali-ego-po-golosu.html",
   "https://vgtimes.ru/gaming-news/176426-metro-2039-ushla-na-zoloto-za-dva-mesyaca-do-reliza-igra-vyydet-4-fevralya-2027-goda.html",
   "https://vgtimes.ru/articles/151572-vo-chto-poigrat-v-etom-mesyatse.html",
-  "https://vgtimes.ru/movies-and-tv-series/176432-umer-britanskiy-akter-maykl-keyn.html"
+  "https://vgtimes.ru/movies-and-tv-series/176432-umer-britanskiy-akter-maykl-keyn.html",
+  "https://vgtimes.ru/news/176380-razrabotchiki-svyazali-uchastivshiesya-blokirovki-vpn-s-trebovaniyami-mincifry.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -463,7 +464,10 @@
   "post-1895336",
   "post-1895337",
   "post-1895338",
-  "post-1895340"
+  "post-1895340",
+  "post-1895342",
+  "post-1895346",
+  "post-1895347"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -551,11 +555,12 @@
   "awPqMBFQWXe8dEiz7czLcE",
   "VeN3SDHUHbivdD5y4LVNR3",
   "8JZmcbhKdZi9Di7rEi8P3X",
-  "vDXpsc8Q2Ldz5eNraqLgoJ"
+  "vDXpsc8Q2Ldz5eNraqLgoJ",
+  "TzEeqSsbpMy8VqHBaUaTkK"
  ],
  "_meta": {
   "day": "2026-12-01",
-  "count": 8,
-  "next_after": 1796146410.321428
+  "count": 9,
+  "next_after": 1796147414.2395277
  }
 }
