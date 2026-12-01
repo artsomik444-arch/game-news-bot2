@@ -29,14 +29,17 @@ jobs:
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           MAX_POSTS_PER_RUN: "5"
           POST_ON_FIRST_RUN: "0"
-          POST_INTERVAL_MINUTES: "5"  # пауза между постами (±20 % случайно); "0" — без паузы
+          POST_INTERVAL_MINUTES: "20" # промежуток между постами в минутах (±20 % случайно)
+          MAX_POSTS_PER_DAY: "40"     # не больше стольких постов в сутки
+          POST_HOURS: "8-23"          # публиковать с 8:00 до 23:00 по Москве; "0-24" — круглосуточно
+          MAX_AGE_HOURS: "6"          # новости старше 6 часов пропускаются, чтобы не постить вчерашнее
           WITH_IMAGES: "1"
           WITH_LINK: "0"          # "1" — добавлять ссылку «Читать полностью» на оригинал
           # Пересказ нейросетью: включается сам, если добавлен секрет AI_API_KEY
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
-          AI_API_FORMAT: "anthropic"   
+          AI_API_FORMAT: "openai"   # "anthropic" — только если посредник так велит для Claude
           AI_MIN_CHARS: "300"
           AI_MAX_CHARS: "600"
         run: python -u rss_to_telegram.py   # -u — чтобы лог было видно сразу, а не в конце
