@@ -146,7 +146,9 @@
   "https://vgtimes.ru/gaming-news/176373-fanaty-uvideli-namek-na-l.a.-noire-2-v-titrah-gta-6-rockstar-australia-popala-v-spisok-blagodarnostey.html",
   "https://vgtimes.ru/gaming-news/176375-probably-stolen-sobrala-186-tysyach-igrokov-v-steam-pikovyy-onlayn-na-fone-28-v-demo.html",
   "https://vgtimes.ru/movies-and-tv-series/176376-deyv-batista-sygral-barmena-v-zvezdnyh-voynah-zvezdnyy-istrebitel-fanaty-uznali-ego-po-golosu.html",
-  "https://vgtimes.ru/gaming-news/176426-metro-2039-ushla-na-zoloto-za-dva-mesyaca-do-reliza-igra-vyydet-4-fevralya-2027-goda.html"
+  "https://vgtimes.ru/gaming-news/176426-metro-2039-ushla-na-zoloto-za-dva-mesyaca-do-reliza-igra-vyydet-4-fevralya-2027-goda.html",
+  "https://vgtimes.ru/articles/151572-vo-chto-poigrat-v-etom-mesyatse.html",
+  "https://vgtimes.ru/movies-and-tv-series/176432-umer-britanskiy-akter-maykl-keyn.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -267,7 +269,10 @@
   "1988eb803fd25f66270d07258a9c0333",
   "1e68397549ec06bcdd9e13a35ce262ba",
   "6410040981a119f2dc2e147a54128abe",
-  "477af3b4cadb24603d1b4c038c5706bd"
+  "477af3b4cadb24603d1b4c038c5706bd",
+  "64301105837a4c505f529304930a9d90",
+  "aa4f000d67a78e63bb56dc2e84edec3e",
+  "5675d71f0a0c4b6800d2bcaf3d19d733"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -457,7 +462,8 @@
   "post-1895335",
   "post-1895336",
   "post-1895337",
-  "post-1895338"
+  "post-1895338",
+  "post-1895340"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -544,11 +550,12 @@
   "qcP42GU8Cp4suLkwMsp69V",
   "awPqMBFQWXe8dEiz7czLcE",
   "VeN3SDHUHbivdD5y4LVNR3",
-  "8JZmcbhKdZi9Di7rEi8P3X"
+  "8JZmcbhKdZi9Di7rEi8P3X",
+  "vDXpsc8Q2Ldz5eNraqLgoJ"
  ],
  "_meta": {
   "day": "2026-12-01",
-  "count": 7,
-  "next_after": 1796145434.807562
+  "count": 8,
+  "next_after": 1796146410.321428
  }
 }
