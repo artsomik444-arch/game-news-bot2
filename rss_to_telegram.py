@@ -11,7 +11,11 @@
   POST_ON_FIRST_RUN  1 — опубликовать свежие записи при первом запуске,
                      0 — только запомнить их (по умолч. 0, чтобы не заспамить канал)
   WITH_IMAGES        1 — публиковать картинку из записи, если она есть (по умолч. 1)
-  POST_INTERVAL_MINUTES  пауза между постами в минутах, ±20 % случайно (по умолч. 5; 0 — без паузы)
+  POST_INTERVAL_MINUTES  промежуток между постами в минутах, ±20 % случайно (по умолч. 20; 0 — без паузы)
+  MAX_POSTS_PER_DAY  не больше стольких постов в сутки (по умолч. 40)
+  POST_HOURS         часы публикации, например 8-23 = с 8:00 до 23:00 (по умолч. 8-23; 0-24 — круглосуточно)
+  MAX_AGE_HOURS      новости старше стольких часов пропускаются (по умолч. 6)
+  TZ_OFFSET_HOURS    часовой пояс для лимита и часов работы, смещение от UTC (по умолч. 3 — Москва)
   WITH_LINK          1 — добавлять ссылку «Читать полностью» на оригинал (по умолч. 0 — без ссылки)
   DRY_RUN            1 — ничего не отправлять, только показать, что было бы опубликовано
 
@@ -27,6 +31,7 @@
   python rss_to_telegram.py --loop 15  проверять каждые 15 минут (для своего компьютера)
 """
 
+import email.utils
 import html
 import json
 import os
@@ -38,6 +43,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -96,6 +102,22 @@ def find_image(item) -> str:
     return ""
 
 
+def parse_date(raw: str):
+    """Дата публикации записи в секундах (Unix time) или None, если её нет."""
+    raw = (raw or "").strip()
+    if not raw:
+        return None
+    try:
+        return email.utils.parsedate_to_datetime(raw).timestamp()  # RSS: «Tue, 01 Dec 2026 12:00:00 +0300»
+    except (TypeError, ValueError, IndexError):
+        pass
+    try:
+        d = datetime.fromisoformat(raw.replace("Z", "+00:00"))  # Atom: «2026-12-01T12:00:00Z»
+        return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).timestamp()
+    except ValueError:
+        return None
+
+
 def parse_feed(data: bytes):
     """Возвращает список записей от старых к новым: dict(id, title, link, summary, image)."""
     root = ET.fromstring(data)
@@ -112,6 +134,7 @@ def parse_feed(data: bytes):
                 "link": link,
                 "summary": strip_html(desc_raw),
                 "image": find_image(it) or first_img_in_html(desc_raw),
+                "date": parse_date(text_of(it.find("pubDate"))),
             })
     else:  # Atom
         for it in root.findall("atom:entry", NS):
@@ -127,6 +150,8 @@ def parse_feed(data: bytes):
                 "link": link,
                 "summary": strip_html(desc_raw),
                 "image": find_image(it) or first_img_in_html(desc_raw),
+                "date": parse_date(text_of(it.find("atom:published", NS))
+                                   or text_of(it.find("atom:updated", NS))),
             })
 
     entries.reverse()  # в лентах сверху самые новые — публикуем по порядку
@@ -220,22 +245,27 @@ def ai_settings() -> dict:
         "url": os.environ.get("AI_BASE_URL", "").strip().rstrip("/"),
         "model": os.environ.get("AI_MODEL", "").strip(),
         "format": os.environ.get("AI_API_FORMAT", "openai").strip().lower(),
+        "max_tokens": int(os.environ.get("AI_MAX_TOKENS", "3000")),
         "min_len": int(os.environ.get("AI_MIN_CHARS", "300")),
         "max_len": int(os.environ.get("AI_MAX_CHARS", "600")),
     }
 
 
-def ai_request(cfg: dict, system: str, user: str) -> str:
+class AIOutOfTokens(RuntimeError):
+    """Модель потратила весь лимит на размышления и не успела написать ответ."""
+
+
+def ai_request(cfg: dict, system: str, user: str, max_tokens: int = 3000) -> str:
     if cfg["format"] == "anthropic":
         url = cfg["url"] + "/messages"
         headers = {"x-api-key": cfg["key"], "Authorization": f"Bearer {cfg['key']}",
                    "anthropic-version": "2023-06-01"}
-        body = {"model": cfg["model"], "max_tokens": 1000, "system": system,
+        body = {"model": cfg["model"], "max_tokens": max_tokens, "system": system,
                 "messages": [{"role": "user", "content": user}]}
     else:  # формат OpenAI — его понимают почти все посредники
         url = cfg["url"] + "/chat/completions"
         headers = {"Authorization": f"Bearer {cfg['key']}"}
-        body = {"model": cfg["model"], "max_tokens": 3000, "temperature": 0.7,
+        body = {"model": cfg["model"], "max_tokens": max_tokens, "temperature": 0.7,
                 "messages": [{"role": "system", "content": system},
                              {"role": "user", "content": user}]}
     headers.update({"Content-Type": "application/json", "User-Agent": USER_AGENT})
@@ -275,10 +305,10 @@ def ai_request(cfg: dict, system: str, user: str) -> str:
     except (KeyError, IndexError, TypeError):
         raise RuntimeError(f"непонятный ответ нейросети: {str(data)[:300]}") from None
     if not text:
-        hint = (" — похоже, это «думающая» модель: она тратит весь лимит на размышления. "
-                "Выберите обычную модель (haiku или mini без reasoning/thinking)"
-                if reason in ("length", "max_tokens") else "")
-        raise RuntimeError(f"нейросеть вернула пустой ответ (finish_reason={reason}){hint}. "
+        if reason in ("length", "max_tokens"):
+            raise AIOutOfTokens(f"модель потратила весь лимит ({max_tokens} токенов) на размышления "
+                                "и не успела написать ответ")
+        raise RuntimeError(f"нейросеть вернула пустой ответ (finish_reason={reason}). "
                            f"Ответ сервера: {json.dumps(data, ensure_ascii=False)[:300]}")
     return text
 
@@ -293,7 +323,16 @@ def ai_rewrite(cfg: dict, e: dict) -> dict:
     """Возвращает копию записи с переписанными заголовком и текстом."""
     source = f"Заголовок: {e['title']}\n\nТекст: {cut(e['summary'], 4000) or '(текста нет, только заголовок)'}"
     system = AI_PROMPT.format(min_len=cfg["min_len"], max_len=cfg["max_len"])
-    answer = ai_request(cfg, system, source)
+    try:
+        answer = ai_request(cfg, system, source, cfg["max_tokens"])
+    except AIOutOfTokens:
+        # «думающая» модель не уложилась — один повтор с увеличенным лимитом
+        bigger = cfg["max_tokens"] * 3
+        print(f"  модель не успела ответить, повторяю с лимитом {bigger} токенов…")
+        try:
+            answer = ai_request(cfg, system, source, bigger)
+        except AIOutOfTokens as err:
+            raise RuntimeError(f"{err}. Попробуйте AI_API_FORMAT: \"anthropic\" или другую модель") from None
     lines = answer.strip().split("\n", 1)
     title = clean_ai_text(lines[0])[:150]
     body = clean_ai_text(lines[1]) if len(lines) > 1 else ""
@@ -331,7 +370,7 @@ def run_once() -> int:
     max_posts = int(os.environ.get("MAX_POSTS_PER_RUN", "5"))
     first_post = env_flag("POST_ON_FIRST_RUN", "0")
     with_images = env_flag("WITH_IMAGES", "1")
-    interval = float(os.environ.get("POST_INTERVAL_MINUTES", "5"))
+    interval = float(os.environ.get("POST_INTERVAL_MINUTES", "20"))
 
     ai_cfg = ai_settings()
     use_ai = bool(ai_cfg["key"])
@@ -343,10 +382,30 @@ def run_once() -> int:
     else:
         print("Пересказ нейросетью выключен (нет AI_API_KEY) — публикую текст как есть")
 
-    state = load_state()
-    posted_total = 0
-    ai_failures = 0
+    max_per_day = int(os.environ.get("MAX_POSTS_PER_DAY", "40"))
+    max_age = float(os.environ.get("MAX_AGE_HOURS", "6"))
+    tz = timezone(timedelta(hours=float(os.environ.get("TZ_OFFSET_HOURS", "3"))))  # 3 = Москва
+    hours = os.environ.get("POST_HOURS", "8-23").strip()
+    try:
+        h_from, h_to = (int(x) for x in hours.split("-"))
+    except ValueError:
+        sys.exit(f"POST_HOURS должен быть вида 8-23, а сейчас: {hours!r}")
 
+    state = load_state()
+    meta = state.setdefault("_meta", {})
+    now = time.time()
+    today = datetime.fromtimestamp(now, tz).strftime("%Y-%m-%d")
+    if meta.get("day") != today:
+        meta.update(day=today, count=0)
+    print(f"Сегодня опубликовано: {meta['count']} из {max_per_day}")
+
+    def mark_seen(feed: str, entry_id: str):
+        ids = state.setdefault(feed, [])
+        ids.append(entry_id)
+        state[feed] = ids[-KEEP_IDS_PER_FEED:]
+
+    # 1. собираем новые записи со всех лент
+    candidates = []
     for feed in read_feeds():
         print(f"Лента: {feed}")
         try:
@@ -355,68 +414,94 @@ def run_once() -> int:
             print(f"  ошибка загрузки: {err}")
             continue
 
-        seen = state.get(feed)
-        if seen is None:  # эту ленту видим впервые
+        if feed not in state:  # эту ленту видим впервые
             keep_new = max_posts if first_post else 0
             old = entries[:-keep_new] if keep_new else entries
-            seen = [e["id"] for e in old]
+            state[feed] = [e["id"] for e in old][-KEEP_IDS_PER_FEED:]
             if not keep_new:
-                state[feed] = seen[-KEEP_IDS_PER_FEED:]
                 print(f"  первый запуск: запомнил {len(entries)} записей, "
                       "публикую только новые со следующего раза")
                 continue
-        seen_set = set(seen)
-
+        seen_set = set(state[feed])
         new = [e for e in entries if e["id"] not in seen_set]
         print(f"  новых записей: {len(new)}")
-
         for e in new:
-            if posted_total >= max_posts:
-                print("  достигнут лимит постов за запуск, остальное — в следующий раз")
-                break
-            post = e
-            if use_ai:
-                try:
-                    post = ai_rewrite(ai_cfg, e)
-                    print(f"  ✎ переписано нейросетью: {post['title'][:80]}")
-                except AIFatalError as err:
-                    if not dry:
-                        save_state(state)
-                    sys.exit(f"Нейросеть: {err}")
-                except RuntimeError as err:
-                    # не публикуем оригинал — попробуем эту новость снова в следующий запуск
-                    print(f"  ✗ не удалось переписать «{e['title'][:60]}»: {err}")
-                    ai_failures += 1
-                    if ai_failures >= AI_MAX_FAILS_IN_ROW:
-                        if not dry:
-                            save_state(state)
-                        sys.exit(f"Нейросеть {ai_failures} раза подряд не справилась — бот остановлен, "
-                                 "чтобы не тратить баланс. Причина — в строках выше.")
-                    continue
-                ai_failures = 0
-            if posted_total > 0 and not dry and interval > 0:
-                # пауза между постами со случайным разбросом ±20 %, чтобы не выглядело как по таймеру;
-                # стоит после пересказа, чтобы неудачная попытка не съедала время
-                pause = interval * 60 * random.uniform(0.8, 1.2)
-                print(f"  пауза {pause / 60:.1f} мин перед следующим постом…")
-                time.sleep(pause)
-            try:
-                publish(token, chat, post, with_images, dry)
-                print(f"  ✓ {post['title'][:80]}")
-            except RuntimeError as err:
-                print(f"  ✗ {post['title'][:80]}: {err}")
-                if "chat not found" in str(err).lower() or "not enough rights" in str(err).lower():
-                    if not dry:
-                        save_state(state)
-                    sys.exit("Проверьте CHANNEL_ID и что бот добавлен в канал администратором.")
-                continue
-            seen.append(e["id"])
-            posted_total += 1
-            state[feed] = seen[-KEEP_IDS_PER_FEED:]
-            if not dry:
-                save_state(state)  # сохраняем сразу, чтобы при сбое не было повторов
+            e["feed"] = e.get("feed") or feed
+            if e["date"] is None:
+                e["date"] = now  # даты нет — считаем свежей
+            candidates.append(e)
 
-        state[feed] = seen[-KEEP_IDS_PER_FEED:]
+    # 2. устаревшие пропускаем навсегда, свежие публикуем начиная с самых новых
+    cutoff = now - max_age * 3600
+    stale = [e for e in candidates if e["date"] < cutoff]
+    for e in stale:
+        mark_seen(e["feed"], e["id"])
+    if stale:
+        print(f"Пропущено устаревших (старше {max_age:g} ч): {len(stale)}")
+    fresh = sorted((e for e in candidates if e["date"] >= cutoff), key=lambda e: e["date"], reverse=True)
+    print(f"Свежих новостей в очереди: {len(fresh)}")
+
+    # 3. публикация с учётом лимитов, часов работы и интервала
+    posted_total = 0
+    ai_failures = 0
+    for e in fresh:
+        if posted_total >= max_posts:
+            print("Достигнут лимит постов за запуск — остальное в следующий раз")
+            break
+        if meta["count"] >= max_per_day:
+            print(f"Дневной лимит {max_per_day} постов исчерпан — продолжу завтра")
+            break
+        hour = datetime.now(tz).hour
+        if not (h_from <= hour < h_to):
+            print(f"Сейчас {hour}:xx — вне часов работы ({h_from}:00–{h_to}:00), посты не публикую")
+            break
+        wait = meta.get("next_after", 0) - time.time()
+        if wait > 0 and not dry:
+            if wait > 15 * 60:  # дольше, чем до следующей проверки, — не ждём впустую
+                at = datetime.fromtimestamp(meta["next_after"], tz).strftime("%H:%M")
+                print(f"Следующий пост не раньше {at} (интервал {interval:g} мин)")
+                break
+            print(f"  пауза {wait / 60:.1f} мин перед следующим постом…")
+            time.sleep(wait)
+
+        post = e
+        if use_ai:
+            try:
+                post = ai_rewrite(ai_cfg, e)
+                print(f"  ✎ переписано нейросетью: {post['title'][:80]}")
+            except AIFatalError as err:
+                if not dry:
+                    save_state(state)
+                sys.exit(f"Нейросеть: {err}")
+            except RuntimeError as err:
+                # не публикуем оригинал — попробуем эту новость снова в следующий запуск
+                print(f"  ✗ не удалось переписать «{e['title'][:60]}»: {err}")
+                ai_failures += 1
+                if ai_failures >= AI_MAX_FAILS_IN_ROW:
+                    if not dry:
+                        save_state(state)
+                    sys.exit(f"Нейросеть {ai_failures} раза подряд не справилась — бот остановлен, "
+                             "чтобы не тратить баланс. Причина — в строках выше.")
+                continue
+            ai_failures = 0
+
+        try:
+            publish(token, chat, post, with_images, dry)
+            print(f"  ✓ {post['title'][:80]}")
+        except RuntimeError as err:
+            print(f"  ✗ {post['title'][:80]}: {err}")
+            if "chat not found" in str(err).lower() or "not enough rights" in str(err).lower():
+                if not dry:
+                    save_state(state)
+                sys.exit("Проверьте CHANNEL_ID и что бот добавлен в канал администратором.")
+            continue
+        mark_seen(e["feed"], e["id"])
+        posted_total += 1
+        meta["count"] += 1
+        # случайный разброс ±20 %, чтобы посты не выходили как по таймеру
+        meta["next_after"] = time.time() + interval * 60 * random.uniform(0.8, 1.2)
+        if not dry:
+            save_state(state)  # сохраняем сразу, чтобы при сбое не было повторов
 
     if not dry:
         save_state(state)
