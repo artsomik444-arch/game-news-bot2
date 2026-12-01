@@ -151,7 +151,9 @@
   "https://vgtimes.ru/movies-and-tv-series/176432-umer-britanskiy-akter-maykl-keyn.html",
   "https://vgtimes.ru/news/176380-razrabotchiki-svyazali-uchastivshiesya-blokirovki-vpn-s-trebovaniyami-mincifry.html",
   "https://vgtimes.ru/gaming-news/176381-hela-of-mice-magic-vyshla-kooperativnoe-priklyuchenie-o-myshke-s-volshebnym-ryukzakom-froggy.html",
-  "https://vgtimes.ru/gaming-news/176439-marvels-blade-vyydet-v-xbox-game-pass-v-den-reliza-esli-xbox-prodast-arkane-lyon.html"
+  "https://vgtimes.ru/gaming-news/176439-marvels-blade-vyydet-v-xbox-game-pass-v-den-reliza-esli-xbox-prodast-arkane-lyon.html",
+  "https://vgtimes.ru/gaming-news/176386-karta-gta-6-mozhet-rasshiritsya-posle-reliza-rockstar-ostavila-mesto-dlya-novyh-territoriy.html",
+  "https://vgtimes.ru/gaming-news/176385-v-demo-attack-on-titan-3-mozhno-sozdat-personazha-i-perenesti-ego-vneshnost-v-polnuyu-versiyu-igry.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -277,7 +279,8 @@
   "aa4f000d67a78e63bb56dc2e84edec3e",
   "5675d71f0a0c4b6800d2bcaf3d19d733",
   "1c0c1cc53df038d3633839b22122a9ac",
-  "22718c7dda14f6adb91ac2f3701b0120"
+  "22718c7dda14f6adb91ac2f3701b0120",
+  "184f111d2c57e6737906c1d2786031bf"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -475,7 +478,14 @@
   "post-1895348",
   "post-1895350",
   "post-1895351",
-  "post-1895352"
+  "post-1895352",
+  "post-1895353",
+  "post-1895354",
+  "post-1895357",
+  "post-1895358",
+  "post-1895359",
+  "post-1895360",
+  "post-1895361"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -565,11 +575,12 @@
   "8JZmcbhKdZi9Di7rEi8P3X",
   "vDXpsc8Q2Ldz5eNraqLgoJ",
   "TzEeqSsbpMy8VqHBaUaTkK",
-  "JwgXECTfkui6vY7jNagChX"
+  "JwgXECTfkui6vY7jNagChX",
+  "V4Z2CtcTCwbsjUeU8Q75bL"
  ],
  "_meta": {
   "day": "2026-12-01",
-  "count": 11,
-  "next_after": 1796150297.3408442
+  "count": 12,
+  "next_after": 1796153152.6522555
  }
 }
