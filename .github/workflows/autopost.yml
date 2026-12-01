@@ -1,60 +1,51 @@
 name: Автопостинг RSS → Telegram
 
 on:
-schedule:
-# Запуск каждые 20 минут с 08:07 до 22:47 по Москве (cron в UTC: 5–19 = 8–22 МСК)
-# 15 часов × 3 запуска = 45 попыток в день, лимит MAX_POSTS_PER_DAY обрежет до 40
-- cron: "7,27,47 5-19 * * *"
-workflow_dispatch: # кнопка «Run workflow» для ручного запуска
+  schedule:
+    # Запуск каждые 20 минут с 08:07 до 22:47 по Москве (cron в UTC: 5–19 = 8–22 МСК)
+    # 15 часов × 3 запуска = 45 попыток в день, лимит MAX_POSTS_PER_DAY обрежет до 40
+    - cron: "7,27,47 5-19 * * *"
+  workflow_dispatch:          # кнопка «Run workflow» для ручного запуска
 
 permissions:
-contents: write # чтобы сохранять posted.json (список уже опубликованного)
+  contents: write             # чтобы сохранять posted.json (список уже опубликованного)
 
 concurrency:
-group: autopost
-cancel-in-progress: false
+  group: autopost
+  cancel-in-progress: false
 
 jobs:
-post:
-runs-on: ubuntu-latest
-timeout-minutes: 15
-steps:
-- uses: actions/checkout@v4
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          POST_INTERVAL_MINUTES: "15"   # минимальный промежуток; меньше 20, чтобы не блокировать следующий запуск
+          MAX_POSTS_PER_DAY: "40"       # не больше 40 постов в сутки
+          POST_HOURS: "8-23"            # публиковать с 8:00 до 23:00 по Москве
+          MAX_AGE_HOURS: "6"            # новости старше 6 часов пропускаются
+          WITH_IMAGES: "1"
+          WITH_LINK: "0"                # "1" — добавлять ссылку «Читать полностью»
+          # Пересказ нейросетью: включается сам, если добавлен секрет AI_API_KEY
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
+          AI_API_FORMAT: "anthropic"
+          AI_MIN_CHARS: "300"
+          AI_MAX_CHARS: "600"
+        run: python -u rss_to_telegram.py
 
-  - uses: actions/setup-python@v5
-    with:
-      python-version: "3.12"
-
-  - name: Публикация новых записей
-    env:
-      BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-      CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-      MAX_POSTS_PER_RUN: "1"        # один пост за запуск — запуски идут каждые 20 минут
-      POST_ON_FIRST_RUN: "0"
-      POST_INTERVAL_MINUTES: "15"   # минимальный промежуток; меньше 20, чтобы не блокировать следующий запуск
-      MAX_POSTS_PER_DAY: "40"       # не больше 40 постов в сутки
-      POST_HOURS: "8-23"            # публиковать с 8:00 до 23:00 по Москве
-      MAX_AGE_HOURS: "6"            # новости старше 6 часов пропускаются
-      WITH_IMAGES: "1"
-      WITH_LINK: "0"                # "1" — добавлять ссылку «Читать полностью»
-      # Пересказ нейросетью: включается сам, если добавлен секрет AI_API_KEY
-      AI_API_KEY: ${{ secrets.AI_API_KEY }}
-      AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
-      AI_MODEL: ${{ secrets.AI_MODEL }}
-      AI_API_FORMAT: "anthropic"
-      AI_MIN_CHARS: "300"
-      AI_MAX_CHARS: "600"
-    run: python -u rss_to_telegram.py
-
-  - name: Сохранить список опубликованного
-    if: always()                    # сохраняем даже при ошибке, чтобы не было повторов
-    run: |
-      [ -f posted.json ] || exit 0
-      git config user.name "autopost-bot"
-      git config user.email "autopost-bot@users.noreply.github.com"
-      git add posted.json
-      git diff --cached --quiet && exit 0
-      git commit -m "Обновлён список опубликованного"
-      git pull --rebase || true
-      git push
+      - name: Сохранить список опубликованного
+        if: always()                    # сохраняем даже при ошибке, чтобы не было повторов
+        run: |
+          [ -f posted.json ] || exit 0
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Обновлён список опубликованного"
+          git pull --rebase || true
+          git push
