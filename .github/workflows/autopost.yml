@@ -2,9 +2,9 @@ name: Автопостинг RSS → Telegram
 
 on:
   schedule:
-    # Запуск каждые 20 минут с 08:07 до 22:47 по Москве (cron в UTC: 5–19 = 8–22 МСК)
-    # 15 часов × 3 запуска = 45 попыток в день, лимит MAX_POSTS_PER_DAY обрежет до 40
-    - cron: "7,27,47 5-19 * * *"
+    # Проверка каждые 5 минут с 08:00 до 22:55 по Москве (cron в UTC: 5–19 = 8–22 МСК).
+    # Пост выходит только если с прошлого прошло 18+ минут (см. шаг «Проверка паузы»).
+    - cron: "*/5 5-19 * * *"
   workflow_dispatch:          # кнопка «Run workflow» для ручного запуска
 
 permissions:
@@ -20,24 +20,41 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0      # нужна история, чтобы узнать время последнего поста
+
+      - name: Проверка паузы
+        id: gate
+        env:
+          MIN_GAP_MINUTES: "18"   # минимальная пауза между постами
+        run: |
+          last=$(git log -1 --format=%ct -- posted.json 2>/dev/null || true)
+          now=$(date +%s)
+          if [ -n "$last" ] && [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $((now - last)) -lt $((MIN_GAP_MINUTES * 60)) ]; then
+            echo "С прошлого поста прошло меньше ${MIN_GAP_MINUTES} мин — пропускаю запуск"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Публикация новых записей
+        if: steps.gate.outputs.skip != 'true'
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
-          MAX_POSTS_PER_RUN: "1"        # один пост за запуск — запуски идут каждые 20 минут
+          MAX_POSTS_PER_RUN: "1"        # один пост за запуск
           POST_ON_FIRST_RUN: "0"
-          POST_INTERVAL_MINUTES: "15"   # минимальный промежуток; меньше 20, чтобы не блокировать следующий запуск
+          POST_INTERVAL_MINUTES: "18"
           MAX_POSTS_PER_DAY: "40"       # не больше 40 постов в сутки
           POST_HOURS: "8-23"            # публиковать с 8:00 до 23:00 по Москве
-          MAX_AGE_HOURS: "6"            # новости старше 6 часов пропускаются
+          MAX_AGE_HOURS: "12"           # новости старше 12 часов пропускаются
           WITH_IMAGES: "1"
-          WITH_LINK: "0"                # "1" — добавлять ссылку «Читать полностью»
-          # Пересказ нейросетью: включается сам, если добавлен секрет AI_API_KEY
+          WITH_LINK: "0"
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
@@ -47,7 +64,7 @@ jobs:
         run: python -u rss_to_telegram.py
 
       - name: Сохранить список опубликованного
-        if: always()                    # сохраняем даже при ошибке, чтобы не было повторов
+        if: always() && steps.gate.outputs.skip != 'true'
         run: |
           [ -f posted.json ] || exit 0
           git config user.name "autopost-bot"
