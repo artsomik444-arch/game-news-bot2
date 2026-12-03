@@ -264,7 +264,11 @@
   "https://vgtimes.ru/gaming-news/176550-pokazano-18-minut-geympleya-metro-2039-nastroyka-oruzhiya-boi-s-mutantami-i-issledovanie-postapokalipticheskoy-moskvy.html",
   "https://vgtimes.ru/gaming-news/176548-v-gta-6-nashli-bag-kotoryy-pozvolyaet-klonirovat-sumki-i-nakopit-milliony-za-minuty.html",
   "https://vgtimes.ru/gaming-news/176556-polnyy-treyler-marvels-iron-man-pokazhut-3-dekabrya-v-1900-po-moskve.html",
-  "https://vgtimes.ru/gaming-news/176557-kultovaya-thief-vernulas-s-novoy-kampaniey-i-uluchshennoy-grafikoy-kritiki-vystavili-remasteru-88-ballov.html"
+  "https://vgtimes.ru/gaming-news/176557-kultovaya-thief-vernulas-s-novoy-kampaniey-i-uluchshennoy-grafikoy-kritiki-vystavili-remasteru-88-ballov.html",
+  "https://vgtimes.ru/gaming-news/176560-state-of-decay-3-vyydet-v-ranniy-dostup-na-pc-2-marta-2027-goda-cherez-steam-i-microsoft-store.html",
+  "https://vgtimes.ru/gaming-news/176565-horses-okupila-75-byudzheta-posle-bana-v-steam-i-epic-v-gog-vyshlo-yubileynoe-izdanie-igry.html",
+  "https://vgtimes.ru/gaming-news/176563-fortnite-zarabotala-na-linux-no-ne-na-steam-deck-epic-ostavila-reshenie-za-valve.html",
+  "https://vgtimes.ru/gaming-news/176596-gamestop-vystavila-na-prodazhu-arhiv-game-informer-iz-14-tysyach-predmetov-byvshiy-redaktor-vozrazhaet.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -461,7 +465,9 @@
   "cd658bf19ee5ef4abc444cde41eeb9b5",
   "44e6a02cc1cb5b424f640f93e4b7f2ff",
   "f51975d2e527208d2b2c4dc1a2e3b2e5",
-  "c991125ebb82a2dedf6dcb8cac596101"
+  "c991125ebb82a2dedf6dcb8cac596101",
+  "85078b7129c9b7e289c26ad2405bfc61",
+  "e2db41c363a1c33865bcf31cb8c3aac9"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -857,7 +863,20 @@
   "post-1895738",
   "post-1895739",
   "post-1895742",
-  "post-1895743"
+  "post-1895743",
+  "post-1895746",
+  "post-1895747",
+  "post-1895749",
+  "post-1895750",
+  "post-1895752",
+  "post-1895753",
+  "post-1895754",
+  "post-1895756",
+  "post-1895758",
+  "post-1895759",
+  "post-1895760",
+  "post-1895762",
+  "post-1895763"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -978,11 +997,13 @@
   "m9sfhcxD8hfJHUfs2cAiTZ",
   "xgmWB9Mvwjw9dxTeRNuWsG",
   "swPuUefnp8ekbDYtweJjTo",
-  "5VNfLuqkg2EVNfhGzkWPWW"
+  "5VNfLuqkg2EVNfhGzkWPWW",
+  "CxRkNfJBWYssaWeHVRbSK9",
+  "nktDSPpdCVVaEjs9vpg76j"
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 1,
-  "next_after": 1796275388.1907268
+  "count": 2,
+  "next_after": 1796276734.285167
  }
 }
