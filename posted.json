@@ -86,7 +86,9 @@
   "https://stopgame.ru/newsdata/73725/remeyk_relsovogo_shutera_pro_drakonov_panzer_dragoon_ii_zwei_vyydet_21_yanvarya_2027_go",
   "https://stopgame.ru/newsdata/73726/smilegate_izdast_satiricheskiy_aaa_boevik_ot_dena_hauzera",
   "https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube",
-  "https://stopgame.ru/newsdata/73728/vyruchka_steam_vpervye_upala_v_noyabre_analitiki_svyazyvayut_eto_s_uspehom_gta_vi"
+  "https://stopgame.ru/newsdata/73728/vyruchka_steam_vpervye_upala_v_noyabre_analitiki_svyazyvayut_eto_s_uspehom_gta_vi",
+  "https://stopgame.ru/newsdata/73729/18_minut_geympleya_metro_2039",
+  "https://stopgame.ru/newsdata/73730/itchio_provedet_sobstvennyy_festival_indi_igr_v_fevrale_2027_goda"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -277,7 +279,8 @@
   "https://vgtimes.ru/gaming-news/176567-lenovo-razdast-fallout-new-vegas-2-dekabrya-klyuchi-ogranicheny-dlya-uchastiya-ponadobyatsya-akkaunty-twitch-i-legion.html",
   "https://vgtimes.ru/gaming-news/176597-v-dota-2-vyshel-kooperativnyy-pve-rezhim-balagan-bezumiya-na-chetveryh.html",
   "https://vgtimes.ru/gaming-news/176571-xsemu-zapuskaet-gta-6-na-pk-bez-emulyacii-zheleza-xbox-igra-dohodit-do-otkrytogo-mira.html",
-  "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html"
+  "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html",
+  "https://vgtimes.ru/guides/176573-warhammer-40000-dawn-of-war-4-ne-zapuskaetsya-vyletaet-tormozit-chto-delat.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -898,7 +901,10 @@
   "post-1895771",
   "post-1895774",
   "post-1895776",
-  "post-1895777"
+  "post-1895777",
+  "post-1895785",
+  "post-1895788",
+  "post-1895873"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1022,11 +1028,12 @@
   "5VNfLuqkg2EVNfhGzkWPWW",
   "CxRkNfJBWYssaWeHVRbSK9",
   "nktDSPpdCVVaEjs9vpg76j",
-  "GZnQ7R7gD9DfuvBRFy9eW9"
+  "GZnQ7R7gD9DfuvBRFy9eW9",
+  "o9Za39t4z7CCofYeNbBsah"
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 5,
-  "next_after": 1796282473.7400172
+  "count": 6,
+  "next_after": 1796284027.9767869
  }
 }
