@@ -284,7 +284,8 @@
   "https://vgtimes.ru/gaming-news/176576-halyava-fallout-76-stala-vremenno-besplatnoy-na-pk-i-konsolyah.html",
   "https://vgtimes.ru/movies-and-tv-series/176578-sem-epizodov-the-one-piece-adaptiruyut-50-glav-mangi-reliz-4-fevralya-2027.html",
   "https://vgtimes.ru/gaming-news/176582-v-gta-6-gonki-prosche-vyigryvat-esli-pochti-vsyu-distanciyu-ehat-medlenno.html",
-  "https://vgtimes.ru/gaming-news/176583-dlya-gothic-3-vyshel-adanos-engine-dvizhok-na-zamenu-genome-s-podderzhkoy-trassirovki-luchey-i-dlss.html"
+  "https://vgtimes.ru/gaming-news/176583-dlya-gothic-3-vyshel-adanos-engine-dvizhok-na-zamenu-genome-s-podderzhkoy-trassirovki-luchey-i-dlss.html",
+  "https://vgtimes.ru/gaming-news/176585-gta-san-andreas-teper-dostupna-v-brauzere-bez-ustanovki-na-pk-i-smartfon.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -923,7 +924,10 @@
   "post-1895897",
   "post-1895804",
   "post-1895909",
-  "post-1895919"
+  "post-1895919",
+  "post-1895812",
+  "post-1895813",
+  "post-1895922"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1051,11 +1055,12 @@
   "o9Za39t4z7CCofYeNbBsah",
   "ctcxCz5AZyYev2pLUFd2FP",
   "suTh8ZFtg4bsLum5naSqfB",
-  "wfr5As9a99wrYH3RxCtHS8"
+  "wfr5As9a99wrYH3RxCtHS8",
+  "o26xEkqTkauX5cwsJtFHym"
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 10,
-  "next_after": 1796291192.4177668
+  "count": 11,
+  "next_after": 1796292776.9329321
  }
 }
