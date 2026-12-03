@@ -83,7 +83,9 @@
   "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
   "https://stopgame.ru/newsdata/73723/byvshie_razrabotchiki_id_software_nazvali_massovye_uvolneniya_v_studii_shokom_sokraschat_bylo_nekogo",
   "https://stopgame.ru/newsdata/73724/remaster_thief_the_dark_project_poluchil_hvalebnye_otzyvy_ot_pervyh_zhurnalistov",
-  "https://stopgame.ru/newsdata/73725/remeyk_relsovogo_shutera_pro_drakonov_panzer_dragoon_ii_zwei_vyydet_21_yanvarya_2027_go"
+  "https://stopgame.ru/newsdata/73725/remeyk_relsovogo_shutera_pro_drakonov_panzer_dragoon_ii_zwei_vyydet_21_yanvarya_2027_go",
+  "https://stopgame.ru/newsdata/73726/smilegate_izdast_satiricheskiy_aaa_boevik_ot_dena_hauzera",
+  "https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -475,7 +477,10 @@
   "9be7133c9870dd6dcbf8c435ea1764f2",
   "de6906acaf6cb9bbf4474dad3c15c113",
   "10c04c1d2989cfdf8e8b149bb334d219",
-  "a17acb6927d2f75f395bfbe660603338"
+  "a17acb6927d2f75f395bfbe660603338",
+  "50547ec9ee3194b1aa30f77add68a62a",
+  "302bb08c3bf232a93a04006d05d5554c",
+  "60630c39a741e7c27daa74efccc2c089"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -886,7 +891,10 @@
   "post-1895762",
   "post-1895763",
   "post-1895764",
-  "post-1895771"
+  "post-1895771",
+  "post-1895774",
+  "post-1895776",
+  "post-1895777"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1009,11 +1017,12 @@
   "swPuUefnp8ekbDYtweJjTo",
   "5VNfLuqkg2EVNfhGzkWPWW",
   "CxRkNfJBWYssaWeHVRbSK9",
-  "nktDSPpdCVVaEjs9vpg76j"
+  "nktDSPpdCVVaEjs9vpg76j",
+  "GZnQ7R7gD9DfuvBRFy9eW9"
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 3,
-  "next_after": 1796278558.0884054
+  "count": 4,
+  "next_after": 1796280345.9273126
  }
 }
