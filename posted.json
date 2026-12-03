@@ -85,7 +85,8 @@
   "https://stopgame.ru/newsdata/73724/remaster_thief_the_dark_project_poluchil_hvalebnye_otzyvy_ot_pervyh_zhurnalistov",
   "https://stopgame.ru/newsdata/73725/remeyk_relsovogo_shutera_pro_drakonov_panzer_dragoon_ii_zwei_vyydet_21_yanvarya_2027_go",
   "https://stopgame.ru/newsdata/73726/smilegate_izdast_satiricheskiy_aaa_boevik_ot_dena_hauzera",
-  "https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube"
+  "https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube",
+  "https://stopgame.ru/newsdata/73728/vyruchka_steam_vpervye_upala_v_noyabre_analitiki_svyazyvayut_eto_s_uspehom_gta_vi"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -274,7 +275,9 @@
   "https://vgtimes.ru/gaming-news/176563-fortnite-zarabotala-na-linux-no-ne-na-steam-deck-epic-ostavila-reshenie-za-valve.html",
   "https://vgtimes.ru/gaming-news/176596-gamestop-vystavila-na-prodazhu-arhiv-game-informer-iz-14-tysyach-predmetov-byvshiy-redaktor-vozrazhaet.html",
   "https://vgtimes.ru/gaming-news/176567-lenovo-razdast-fallout-new-vegas-2-dekabrya-klyuchi-ogranicheny-dlya-uchastiya-ponadobyatsya-akkaunty-twitch-i-legion.html",
-  "https://vgtimes.ru/gaming-news/176597-v-dota-2-vyshel-kooperativnyy-pve-rezhim-balagan-bezumiya-na-chetveryh.html"
+  "https://vgtimes.ru/gaming-news/176597-v-dota-2-vyshel-kooperativnyy-pve-rezhim-balagan-bezumiya-na-chetveryh.html",
+  "https://vgtimes.ru/gaming-news/176571-xsemu-zapuskaet-gta-6-na-pk-bez-emulyacii-zheleza-xbox-igra-dohodit-do-otkrytogo-mira.html",
+  "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -480,7 +483,8 @@
   "a17acb6927d2f75f395bfbe660603338",
   "50547ec9ee3194b1aa30f77add68a62a",
   "302bb08c3bf232a93a04006d05d5554c",
-  "60630c39a741e7c27daa74efccc2c089"
+  "60630c39a741e7c27daa74efccc2c089",
+  "c6354f3d69fd92995a9d8b925f6a4f87"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1022,7 +1026,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 4,
-  "next_after": 1796280345.9273126
+  "count": 5,
+  "next_after": 1796282473.7400172
  }
 }
