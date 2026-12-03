@@ -285,7 +285,9 @@
   "https://vgtimes.ru/movies-and-tv-series/176578-sem-epizodov-the-one-piece-adaptiruyut-50-glav-mangi-reliz-4-fevralya-2027.html",
   "https://vgtimes.ru/gaming-news/176582-v-gta-6-gonki-prosche-vyigryvat-esli-pochti-vsyu-distanciyu-ehat-medlenno.html",
   "https://vgtimes.ru/gaming-news/176583-dlya-gothic-3-vyshel-adanos-engine-dvizhok-na-zamenu-genome-s-podderzhkoy-trassirovki-luchey-i-dlss.html",
-  "https://vgtimes.ru/gaming-news/176585-gta-san-andreas-teper-dostupna-v-brauzere-bez-ustanovki-na-pk-i-smartfon.html"
+  "https://vgtimes.ru/gaming-news/176585-gta-san-andreas-teper-dostupna-v-brauzere-bez-ustanovki-na-pk-i-smartfon.html",
+  "https://vgtimes.ru/gaming-news/176587-75-sotrudnikov-rockstar-progolosovali-protiv-profsoyuza-iz-za-premiy-za-zapusk-gta-6.html",
+  "https://vgtimes.ru/gaming-news/176631-v-gta-6-ne-stali-dobavlyat-memy-67-k-relizu-oni-mogli-ustaret.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -927,7 +929,9 @@
   "post-1895919",
   "post-1895812",
   "post-1895813",
-  "post-1895922"
+  "post-1895922",
+  "post-1895814",
+  "post-1895815"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1060,7 +1064,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 11,
-  "next_after": 1796292776.9329321
+  "count": 12,
+  "next_after": 1796293951.3747914
  }
 }
