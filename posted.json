@@ -280,7 +280,8 @@
   "https://vgtimes.ru/gaming-news/176597-v-dota-2-vyshel-kooperativnyy-pve-rezhim-balagan-bezumiya-na-chetveryh.html",
   "https://vgtimes.ru/gaming-news/176571-xsemu-zapuskaet-gta-6-na-pk-bez-emulyacii-zheleza-xbox-igra-dohodit-do-otkrytogo-mira.html",
   "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html",
-  "https://vgtimes.ru/guides/176573-warhammer-40000-dawn-of-war-4-ne-zapuskaetsya-vyletaet-tormozit-chto-delat.html"
+  "https://vgtimes.ru/guides/176573-warhammer-40000-dawn-of-war-4-ne-zapuskaetsya-vyletaet-tormozit-chto-delat.html",
+  "https://vgtimes.ru/gaming-news/176576-halyava-fallout-76-stala-vremenno-besplatnoy-na-pk-i-konsolyah.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -487,7 +488,8 @@
   "50547ec9ee3194b1aa30f77add68a62a",
   "302bb08c3bf232a93a04006d05d5554c",
   "60630c39a741e7c27daa74efccc2c089",
-  "c6354f3d69fd92995a9d8b925f6a4f87"
+  "c6354f3d69fd92995a9d8b925f6a4f87",
+  "674f87456680f6feca6839928524bfe2"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -904,7 +906,9 @@
   "post-1895777",
   "post-1895785",
   "post-1895788",
-  "post-1895873"
+  "post-1895873",
+  "post-1895794",
+  "post-1895882"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1033,7 +1037,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 6,
-  "next_after": 1796284027.9767869
+  "count": 7,
+  "next_after": 1796286006.9062483
  }
 }
