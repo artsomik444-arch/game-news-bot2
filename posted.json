@@ -281,7 +281,9 @@
   "https://vgtimes.ru/gaming-news/176571-xsemu-zapuskaet-gta-6-na-pk-bez-emulyacii-zheleza-xbox-igra-dohodit-do-otkrytogo-mira.html",
   "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html",
   "https://vgtimes.ru/guides/176573-warhammer-40000-dawn-of-war-4-ne-zapuskaetsya-vyletaet-tormozit-chto-delat.html",
-  "https://vgtimes.ru/gaming-news/176576-halyava-fallout-76-stala-vremenno-besplatnoy-na-pk-i-konsolyah.html"
+  "https://vgtimes.ru/gaming-news/176576-halyava-fallout-76-stala-vremenno-besplatnoy-na-pk-i-konsolyah.html",
+  "https://vgtimes.ru/movies-and-tv-series/176578-sem-epizodov-the-one-piece-adaptiruyut-50-glav-mangi-reliz-4-fevralya-2027.html",
+  "https://vgtimes.ru/gaming-news/176582-v-gta-6-gonki-prosche-vyigryvat-esli-pochti-vsyu-distanciyu-ehat-medlenno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -492,7 +494,8 @@
   "674f87456680f6feca6839928524bfe2",
   "dabd7bb928cbd712493f72c96271d03d",
   "956273002a6ec61e34a76756ac80dbbd",
-  "58bcb4182f1cc60934a0ef163941cb2f"
+  "58bcb4182f1cc60934a0ef163941cb2f",
+  "da00c06367a59dcd1673fb113f37bbd0"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -915,7 +918,9 @@
   "post-1895797",
   "post-1895798",
   "post-1895800",
-  "post-1895897"
+  "post-1895897",
+  "post-1895804",
+  "post-1895909"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1046,7 +1051,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 8,
-  "next_after": 1796287700.0717144
+  "count": 9,
+  "next_after": 1796289735.9297051
  }
 }
