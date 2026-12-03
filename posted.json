@@ -291,7 +291,8 @@
   "https://vgtimes.ru/movies-and-tv-series/176590-doktor-strendzh-predupredil-o-gibeli-multivselennoy-vskore-ego-zahvatil-doktor-dum.html",
   "https://vgtimes.ru/top-and-the-best/57310-luchshie-igry-pro-vtoruyu-mirovuyu-na-ps4-ps5-xbox.html",
   "https://vgtimes.ru/gaming-news/176594-akter-gta-6-pyat-let-skryval-svoyu-rol-ot-semi-i-snyal-reakciyu-syna-na-etu-novost.html",
-  "https://vgtimes.ru/gaming-news/176662-hogwarts-legacy-na-android-vydala-60-fps-cherez-peanuts-native-emulyatory-pokazali-1-fps.html"
+  "https://vgtimes.ru/gaming-news/176662-hogwarts-legacy-na-android-vydala-60-fps-cherez-peanuts-native-emulyatory-pokazali-1-fps.html",
+  "https://vgtimes.ru/tech-and-hardware/176669-claude-ai-pomog-razognat-rtx-3050-na-18-obnaruzhen-skrytyy-limit-moschnosti.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -510,7 +511,9 @@
   "93342410c254ec328b03da5a0e358049",
   "2d74a13a2d54d691bf8c03a5ca61f042",
   "b89fd22defb459aac2fa3e549a6837fb",
-  "e71f44aec2554cb77522e339dea6638b"
+  "e71f44aec2554cb77522e339dea6638b",
+  "a2c9d0a1273c2933c0b349e3ef878208",
+  "8802969f81e0c57eb02b22c67de0a1f3"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1092,7 +1095,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 23,
-  "next_after": 1796312744.9408667
+  "count": 24,
+  "next_after": 1796314703.664951
  }
 }
