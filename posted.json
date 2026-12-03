@@ -508,7 +508,8 @@
   "66ac6c37e3f79f8542937eb008567175",
   "93342410c254ec328b03da5a0e358049",
   "2d74a13a2d54d691bf8c03a5ca61f042",
-  "b89fd22defb459aac2fa3e549a6837fb"
+  "b89fd22defb459aac2fa3e549a6837fb",
+  "e71f44aec2554cb77522e339dea6638b"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1088,7 +1089,7 @@
  ],
  "_meta": {
   "day": "2026-12-03",
-  "count": 20,
-  "next_after": 1796307446.7577195
+  "count": 21,
+  "next_after": 1796309348.5944128
  }
 }
