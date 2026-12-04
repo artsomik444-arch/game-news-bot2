@@ -339,7 +339,8 @@
   "https://vgtimes.ru/gaming-news/176699-vyshla-neoficialnaya-mobilnaya-versiya-cyberpunk-2077-dlya-android.html",
   "https://vgtimes.ru/gaming-news/176701-v-steam-stali-vremenno-besplatnymi-2-igry-est-simulyator-golfa.html",
   "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
-  "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html"
+  "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html",
+  "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -615,7 +616,9 @@
   "980b689a0a15d3f10141af8c207cdd7e",
   "685cb7ac7d7fdfb1aa462b768e6268a9",
   "b581a61f32a670dc9793a34bb667071f",
-  "ebae98852e250240ee408621207236bf"
+  "ebae98852e250240ee408621207236bf",
+  "5085b16391d2ed102e227e47f33a53cd",
+  "73ef82119d25baf444ed64a9f9f69ff7"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1219,7 +1222,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 8,
-  "next_after": 1796372428.539346
+  "count": 9,
+  "next_after": 1796374258.2647426
  }
 }
