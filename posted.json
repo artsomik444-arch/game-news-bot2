@@ -343,7 +343,8 @@
   "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
   "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html",
   "https://vgtimes.ru/video/176709-helldivers-2-poluchit-varbond-po-dyune-s-tematicheskoy-broney-i-oruzhiem-15-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/176753-iz-the-adventures-of-elliot-udalili-denuvo-spustya-polgoda-posle-vyhoda-igru-uzhe-uspeli-vzlomat.html"
+  "https://vgtimes.ru/gaming-news/176753-iz-the-adventures-of-elliot-udalili-denuvo-spustya-polgoda-posle-vyhoda-igru-uzhe-uspeli-vzlomat.html",
+  "https://vgtimes.ru/gaming-news/176711-alien-trilogy-definitive-edition-vyydet-s-sohraneniyami-i-pereklyucheniem-grafiki-v-2027-godu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -623,7 +624,8 @@
   "5085b16391d2ed102e227e47f33a53cd",
   "73ef82119d25baf444ed64a9f9f69ff7",
   "1094f759a0a485078a9e622fa93729a6",
-  "16268ee1a4428feec42c27407a05e7cf"
+  "16268ee1a4428feec42c27407a05e7cf",
+  "cd1e354fbccef4e44ba102dda1334d63"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1094,7 +1096,8 @@
   "post-1896250",
   "post-1896260",
   "post-1896275",
-  "post-1896286"
+  "post-1896286",
+  "post-1896298"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1246,11 +1249,25 @@
   "GfJhn9fXv96cuAwvBDAEDW",
   "c8UjEGYhg8bqFZQMjtDZsX",
   "qwswPhMGbqGWAd2onzZxCc",
-  "ukVYHVXikghnSurjiWMvyn"
+  "ukVYHVXikghnSurjiWMvyn",
+  "ygW2FiAMqqoSLvarx3brHf",
+  "PFbav3Y4rCkjz3QKK5Pzqc",
+  "yvaHsYbSAHBeTJotx4VvoX",
+  "jRhFAYjjf5rLHkhgsvLbLP",
+  "btQaJbSQcFEQUDLrgabSJ8",
+  "KsJ9o9wBVZLHkk2DabGZsj",
+  "vmRxqCCXmGKjgerNkUiEGK",
+  "69z59Mx8ePf6JKfu8Sq9Qn",
+  "4SRaMBugy8LP8C9SocqTUB",
+  "wdjha3xKigM3RXgAs4SGHA",
+  "8HjhwK4Uo94vZjxuPsJNMA",
+  "b62A3PuE3gWsN2kKcYyJqK",
+  "k76wK4BRZR5pwdUaEsJMdB",
+  "SjEVLf2miEFZqJKhA4fcqR"
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 12,
-  "next_after": 1796378268.9513543
+  "count": 13,
+  "next_after": 1796379570.500188
  }
 }
