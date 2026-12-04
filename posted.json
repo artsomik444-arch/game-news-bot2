@@ -103,7 +103,8 @@
   "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
   "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya",
   "https://stopgame.ru/newsdata/73744/activision_predstavila_methodical_games_avtorov_sleduyuschey_halo",
-  "https://stopgame.ru/newsdata/73745/control_resonant_i_re_requiem_probralis_vo_vtoroy_raund_nominacii_golos_igrokov_na_tga_2026"
+  "https://stopgame.ru/newsdata/73745/control_resonant_i_re_requiem_probralis_vo_vtoroy_raund_nominacii_golos_igrokov_na_tga_2026",
+  "https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -345,7 +346,9 @@
   "https://vgtimes.ru/video/176709-helldivers-2-poluchit-varbond-po-dyune-s-tematicheskoy-broney-i-oruzhiem-15-dekabrya.html",
   "https://vgtimes.ru/gaming-news/176753-iz-the-adventures-of-elliot-udalili-denuvo-spustya-polgoda-posle-vyhoda-igru-uzhe-uspeli-vzlomat.html",
   "https://vgtimes.ru/gaming-news/176711-alien-trilogy-definitive-edition-vyydet-s-sohraneniyami-i-pereklyucheniem-grafiki-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/176713-thief-reign-of-ash-obedinit-stels-poshagovuyu-taktiku-i-kartochnuyu-kolodu-reliz-letom-2027.html"
+  "https://vgtimes.ru/gaming-news/176713-thief-reign-of-ash-obedinit-stels-poshagovuyu-taktiku-i-kartochnuyu-kolodu-reliz-letom-2027.html",
+  "https://vgtimes.ru/gaming-news/176715-v-ready-or-not-dobavili-missii-s-soprovozhdeniem-vip-i-formu-nacgvardii-ssha.html",
+  "https://vgtimes.ru/gaming-news/176765-sozdatel-minecraft-pokazal-prototip-novoy-pesochnicy-s-celoy-planetoy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1103,7 +1106,21 @@
   "post-1896142",
   "post-1896143",
   "post-1896144",
-  "post-1896146"
+  "post-1896146",
+  "post-1896152",
+  "post-1896153",
+  "post-1896154",
+  "post-1896155",
+  "post-1896156",
+  "post-1896157",
+  "post-1896158",
+  "post-1896160",
+  "post-1896162",
+  "post-1896163",
+  "post-1896164",
+  "post-1896165",
+  "post-1896166",
+  "post-1896167"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1278,11 +1295,13 @@
   "GQQ6wBUqcUzYD8AcRyGHyf",
   "DXg4AYG9VYsTve3bBxkLp",
   "Btuuwf42G6KhTPKwVSS8Jf",
-  "jKqAfPXUTaAYG2Mm9gE4h3"
+  "jKqAfPXUTaAYG2Mm9gE4h3",
+  "8VGkbM38HyhRxfG5xoqtXb",
+  "eXYiFrFJau6idUCCmtnH8Q"
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 14,
-  "next_after": 1796381290.043996
+  "count": 15,
+  "next_after": 1796384562.552359
  }
 }
