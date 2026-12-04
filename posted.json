@@ -99,7 +99,9 @@
   "https://stopgame.ru/newsdata/73738/muzykalnyy_biznes_i_italyanskaya_mafiya_v_novom_trailere_stranger_than_heaven",
   "https://stopgame.ru/newsdata/73739/trogatelnoe_priklyuchenie_sea_of_solitude_the_director_s_cut_posetit_pk_i_konsoli_vesnoy_2027_go",
   "https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
-  "https://stopgame.ru/newsdata/73741/stroitelnyy_simulyator_construction_simulator_evolution_startuet_v_rannem_dostupe_19_yanvarya_2027_go"
+  "https://stopgame.ru/newsdata/73741/stroitelnyy_simulyator_construction_simulator_evolution_startuet_v_rannem_dostupe_19_yanvarya_2027_go",
+  "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
+  "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -324,7 +326,9 @@
   "https://vgtimes.ru/gaming-news/176670-v-cronos-lazarus-boi-stali-agressivnee-a-v-arsenale-poyavilos-bolshe-oruzhiya.html",
   "https://vgtimes.ru/gaming-news/176668-gta-6-popala-v-knigu-rekordov-ginnessa.html",
   "https://vgtimes.ru/gaming-news/176675-vyshel-pervyy-treyler-marvels-iron-man-s-kadrami-geympleya-v-nem-pokazali-kak-zheleznyy-chelovek-srazhaetsya-s-vragami.html",
-  "https://vgtimes.ru/movies-and-tv-series/176677-vtoroy-sezon-rycarya-semi-korolevstv-vyydet-v-fevrale-2027-goda-data-ukazana-na-sayte-rezhissera.html"
+  "https://vgtimes.ru/movies-and-tv-series/176677-vtoroy-sezon-rycarya-semi-korolevstv-vyydet-v-fevrale-2027-goda-data-ukazana-na-sayte-rezhissera.html",
+  "https://vgtimes.ru/gaming-news/176685-ot-784-rubley-death-stranding-2-marvels-spider-man-remastered-ghost-of-tsushima-i-drugie-igry-otdayut-so-skidkami.html",
+  "https://vgtimes.ru/gaming-news/176682-anonsirovana-prazdnichnaya-razdacha-v-epic-games-store.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -581,7 +585,12 @@
   "8e1a91af4fe7e1f88a358974ba1f1706",
   "679220452c6e63c772f73f384963d7c2",
   "bea46a26d69b4a086af12b5ab7d5d3d8",
-  "eec361ccbee4bec5f5b5189ff033a40b"
+  "eec361ccbee4bec5f5b5189ff033a40b",
+  "5e30d0a25a4eadde9413af84517966fc",
+  "306bc5896275126adecd021f0857ddf2",
+  "da85a3a4a4ce7c12cc6e3495cfdb1d08",
+  "ed164386862478628e59fcceebefc7c9",
+  "c6207da474e5b124aef3429a125aa58b"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1032,7 +1041,12 @@
   "post-1896040",
   "post-1896066",
   "post-1896087",
-  "post-1896092"
+  "post-1896092",
+  "post-1896033",
+  "post-1896034",
+  "post-1896037",
+  "post-1896038",
+  "post-1896039"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1167,7 +1181,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 0,
-  "next_after": 1796327545.7840552
+  "count": 1,
+  "next_after": 1796361443.184198
  }
 }
