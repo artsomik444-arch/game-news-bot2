@@ -341,7 +341,8 @@
   "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
   "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html",
   "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
-  "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html"
+  "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html",
+  "https://vgtimes.ru/video/176709-helldivers-2-poluchit-varbond-po-dyune-s-tematicheskoy-broney-i-oruzhiem-15-dekabrya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -620,7 +621,8 @@
   "ebae98852e250240ee408621207236bf",
   "5085b16391d2ed102e227e47f33a53cd",
   "73ef82119d25baf444ed64a9f9f69ff7",
-  "1094f759a0a485078a9e622fa93729a6"
+  "1094f759a0a485078a9e622fa93729a6",
+  "16268ee1a4428feec42c27407a05e7cf"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1090,7 +1092,8 @@
   "post-1896242",
   "post-1896250",
   "post-1896260",
-  "post-1896275"
+  "post-1896275",
+  "post-1896286"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1224,11 +1227,24 @@
   "yfg5hc7mWtmYF9MRnBBhxM",
   "GfY47HzrgV26tniVvYSPSg",
   "G6NyrH6WK2FDbrkzNCWK7b",
-  "YDMMrVHHGSNBngJG8mYkXG"
+  "YDMMrVHHGSNBngJG8mYkXG",
+  "UdaNrNbKPFFD2TbBgaBp6c",
+  "x48hMjehfK3vEGkGD6Bi9g",
+  "jVCSmSCZ6w7ak4fXVtYbBf",
+  "x36EcNpKBiykRMi3BRmCjP",
+  "HWxpWZVKW9vFzmGD5FnHVQ",
+  "K5jiMLGWgLtyvvutEqftKH",
+  "mJV4xAicmVLKLrUHmZCtCa",
+  "qTT2U49FBM7Jhf4UHsfbXT",
+  "VWLwXocJebaXgBgtS239VG",
+  "mdjiff3cRQXDwuHMdpr6s5",
+  "6xfQwDhoUXtmP9gQkhm2Se",
+  "DStvTGystAVLeH5NADSXz",
+  "uWQrTENvRUfhDxzFB593rT"
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 10,
-  "next_after": 1796376020.0716274
+  "count": 11,
+  "next_after": 1796377350.607394
  }
 }
