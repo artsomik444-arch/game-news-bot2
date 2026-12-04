@@ -1128,7 +1128,9 @@
   "post-1896172",
   "post-1896173",
   "post-1896174",
-  "post-1896338"
+  "post-1896338",
+  "post-1896179",
+  "post-1896349"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1309,7 +1311,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 17,
-  "next_after": 1796386649.5888352
+  "count": 18,
+  "next_after": 1796388386.902786
  }
 }
