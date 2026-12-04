@@ -340,7 +340,8 @@
   "https://vgtimes.ru/gaming-news/176701-v-steam-stali-vremenno-besplatnymi-2-igry-est-simulyator-golfa.html",
   "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
   "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html",
-  "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html"
+  "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
+  "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -618,7 +619,8 @@
   "b581a61f32a670dc9793a34bb667071f",
   "ebae98852e250240ee408621207236bf",
   "5085b16391d2ed102e227e47f33a53cd",
-  "73ef82119d25baf444ed64a9f9f69ff7"
+  "73ef82119d25baf444ed64a9f9f69ff7",
+  "1094f759a0a485078a9e622fa93729a6"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1087,7 +1089,8 @@
   "post-1896079",
   "post-1896242",
   "post-1896250",
-  "post-1896260"
+  "post-1896260",
+  "post-1896275"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1218,11 +1221,14 @@
   "wfr5As9a99wrYH3RxCtHS8",
   "o26xEkqTkauX5cwsJtFHym",
   "qX4JAg6RhH6JaMsgNvTAuN",
-  "yfg5hc7mWtmYF9MRnBBhxM"
+  "yfg5hc7mWtmYF9MRnBBhxM",
+  "GfY47HzrgV26tniVvYSPSg",
+  "G6NyrH6WK2FDbrkzNCWK7b",
+  "YDMMrVHHGSNBngJG8mYkXG"
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 9,
-  "next_after": 1796374258.2647426
+  "count": 10,
+  "next_after": 1796376020.0716274
  }
 }
