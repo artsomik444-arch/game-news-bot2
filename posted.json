@@ -104,7 +104,8 @@
   "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya",
   "https://stopgame.ru/newsdata/73744/activision_predstavila_methodical_games_avtorov_sleduyuschey_halo",
   "https://stopgame.ru/newsdata/73745/control_resonant_i_re_requiem_probralis_vo_vtoroy_raund_nominacii_golos_igrokov_na_tga_2026",
-  "https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake"
+  "https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake",
+  "https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -650,12 +651,12 @@
   "fbdb9082c324f4cd6aa75eb6f971bc68",
   "e46520b5ac15f5f51f5eec6183e1ecfc",
   "23ac63b2074a54f8257b1c7374c82871",
-  "cd2fe4a2749ebd4b4d8cb7bbe40aad9a"
+  "cd2fe4a2749ebd4b4d8cb7bbe40aad9a",
+  "c2fd54a35e043c4421563d8cb6a7a6e6",
+  "9b00e287383d12510f15c9d85105e95c",
+  "1566bbe97078b8aa73ef29c20578891f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1894747",
-  "post-1894749",
-  "post-1894752",
   "post-1894753",
   "post-1894756",
   "post-1894758",
@@ -1152,7 +1153,10 @@
   "post-1896188",
   "post-1896403",
   "post-1896424",
-  "post-1896427"
+  "post-1896427",
+  "post-1896238",
+  "post-1896239",
+  "post-1896241"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1339,7 +1343,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 29,
-  "next_after": 1796408504.497039
+  "count": 30,
+  "next_after": 1796410038.7375586
  }
 }
