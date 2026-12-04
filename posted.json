@@ -335,7 +335,11 @@
   "https://vgtimes.ru/gaming-news/176690-methodical-games-s-veteranami-call-of-duty-i-titanfall-vozglavit-razrabotku-novoy-halo.html",
   "https://vgtimes.ru/gaming-news/176692-na-the-game-awards-2026-startoval-vtoroy-raund-golosovaniya-players-voice.html",
   "https://vgtimes.ru/gaming-news/176695-rayman-legends-retold-vyshla-spustya-13-let-v-remeyke-poyavilis-novye-urovni-i-syuzhetnye-epizody-a-v-komplekte-remaster-origins.html",
-  "https://vgtimes.ru/gaming-news/176732-blizzard-zapretila-ekipirovat-predmety-iz-sack-of-ill-trinkets-v-diablo-iv.html"
+  "https://vgtimes.ru/gaming-news/176732-blizzard-zapretila-ekipirovat-predmety-iz-sack-of-ill-trinkets-v-diablo-iv.html",
+  "https://vgtimes.ru/gaming-news/176699-vyshla-neoficialnaya-mobilnaya-versiya-cyberpunk-2077-dlya-android.html",
+  "https://vgtimes.ru/gaming-news/176701-v-steam-stali-vremenno-besplatnymi-2-igry-est-simulyator-golfa.html",
+  "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
+  "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -610,7 +614,8 @@
   "b925c25cf2e1b413d21fbd4d2fcc3360",
   "980b689a0a15d3f10141af8c207cdd7e",
   "685cb7ac7d7fdfb1aa462b768e6268a9",
-  "b581a61f32a670dc9793a34bb667071f"
+  "b581a61f32a670dc9793a34bb667071f",
+  "ebae98852e250240ee408621207236bf"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1078,7 +1083,8 @@
   "post-1896078",
   "post-1896079",
   "post-1896242",
-  "post-1896250"
+  "post-1896250",
+  "post-1896260"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1213,7 +1219,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 7,
-  "next_after": 1796370599.4934816
+  "count": 8,
+  "next_after": 1796372428.539346
  }
 }
