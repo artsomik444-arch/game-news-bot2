@@ -328,7 +328,8 @@
   "https://vgtimes.ru/gaming-news/176675-vyshel-pervyy-treyler-marvels-iron-man-s-kadrami-geympleya-v-nem-pokazali-kak-zheleznyy-chelovek-srazhaetsya-s-vragami.html",
   "https://vgtimes.ru/movies-and-tv-series/176677-vtoroy-sezon-rycarya-semi-korolevstv-vyydet-v-fevrale-2027-goda-data-ukazana-na-sayte-rezhissera.html",
   "https://vgtimes.ru/gaming-news/176685-ot-784-rubley-death-stranding-2-marvels-spider-man-remastered-ghost-of-tsushima-i-drugie-igry-otdayut-so-skidkami.html",
-  "https://vgtimes.ru/gaming-news/176682-anonsirovana-prazdnichnaya-razdacha-v-epic-games-store.html"
+  "https://vgtimes.ru/gaming-news/176682-anonsirovana-prazdnichnaya-razdacha-v-epic-games-store.html",
+  "https://vgtimes.ru/gaming-news/176688-na-android-i-ios-besplatno-otdayut-golovolomku-hidden-around-the-world.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -590,7 +591,12 @@
   "306bc5896275126adecd021f0857ddf2",
   "da85a3a4a4ce7c12cc6e3495cfdb1d08",
   "ed164386862478628e59fcceebefc7c9",
-  "c6207da474e5b124aef3429a125aa58b"
+  "c6207da474e5b124aef3429a125aa58b",
+  "4f2b43eb0de32918fc4168347923028c",
+  "b913a6466d334ea932a252cd44cb8c8a",
+  "3c969433a26ccfe8c62f9f45f40a8fe5",
+  "74f30702a55fe9511223c18a5c2a98fd",
+  "a57455643b314ada7f59a386c2e51bf0"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1046,7 +1052,9 @@
   "post-1896034",
   "post-1896037",
   "post-1896038",
-  "post-1896039"
+  "post-1896039",
+  "post-1896043",
+  "post-1896051"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1181,7 +1189,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 1,
-  "next_after": 1796361443.184198
+  "count": 2,
+  "next_after": 1796363468.5620248
  }
 }
