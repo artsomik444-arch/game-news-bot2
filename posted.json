@@ -329,7 +329,8 @@
   "https://vgtimes.ru/movies-and-tv-series/176677-vtoroy-sezon-rycarya-semi-korolevstv-vyydet-v-fevrale-2027-goda-data-ukazana-na-sayte-rezhissera.html",
   "https://vgtimes.ru/gaming-news/176685-ot-784-rubley-death-stranding-2-marvels-spider-man-remastered-ghost-of-tsushima-i-drugie-igry-otdayut-so-skidkami.html",
   "https://vgtimes.ru/gaming-news/176682-anonsirovana-prazdnichnaya-razdacha-v-epic-games-store.html",
-  "https://vgtimes.ru/gaming-news/176688-na-android-i-ios-besplatno-otdayut-golovolomku-hidden-around-the-world.html"
+  "https://vgtimes.ru/gaming-news/176688-na-android-i-ios-besplatno-otdayut-golovolomku-hidden-around-the-world.html",
+  "https://vgtimes.ru/gaming-news/176690-methodical-games-s-veteranami-call-of-duty-i-titanfall-vozglavit-razrabotku-novoy-halo.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -599,7 +600,9 @@
   "a57455643b314ada7f59a386c2e51bf0",
   "402ee66a55d7d78d03c60b589c5b2a3a",
   "6d96112d2cd9f51f421ab88fcb336a44",
-  "8a3185a5dd109091376802f619d77e6d"
+  "8a3185a5dd109091376802f619d77e6d",
+  "23919eef730693e6dd7c923e0b3059ec",
+  "b925c25cf2e1b413d21fbd4d2fcc3360"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1894740",
@@ -1059,7 +1062,9 @@
   "post-1896043",
   "post-1896051",
   "post-1896056",
-  "post-1896225"
+  "post-1896225",
+  "post-1896067",
+  "post-1896231"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1194,7 +1199,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 3,
-  "next_after": 1796364452.3123891
+  "count": 4,
+  "next_after": 1796365348.3914444
  }
 }
