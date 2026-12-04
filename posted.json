@@ -101,7 +101,9 @@
   "https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
   "https://stopgame.ru/newsdata/73741/stroitelnyy_simulyator_construction_simulator_evolution_startuet_v_rannem_dostupe_19_yanvarya_2027_go",
   "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
-  "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya"
+  "https://stopgame.ru/newsdata/73743/remaster_broken_sword_ii_the_smoking_mirror_vyydet_21_yanvarya",
+  "https://stopgame.ru/newsdata/73744/activision_predstavila_methodical_games_avtorov_sleduyuschey_halo",
+  "https://stopgame.ru/newsdata/73745/control_resonant_i_re_requiem_probralis_vo_vtoroy_raund_nominacii_golos_igrokov_na_tga_2026"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -331,7 +333,9 @@
   "https://vgtimes.ru/gaming-news/176682-anonsirovana-prazdnichnaya-razdacha-v-epic-games-store.html",
   "https://vgtimes.ru/gaming-news/176688-na-android-i-ios-besplatno-otdayut-golovolomku-hidden-around-the-world.html",
   "https://vgtimes.ru/gaming-news/176690-methodical-games-s-veteranami-call-of-duty-i-titanfall-vozglavit-razrabotku-novoy-halo.html",
-  "https://vgtimes.ru/gaming-news/176692-na-the-game-awards-2026-startoval-vtoroy-raund-golosovaniya-players-voice.html"
+  "https://vgtimes.ru/gaming-news/176692-na-the-game-awards-2026-startoval-vtoroy-raund-golosovaniya-players-voice.html",
+  "https://vgtimes.ru/gaming-news/176695-rayman-legends-retold-vyshla-spustya-13-let-v-remeyke-poyavilis-novye-urovni-i-syuzhetnye-epizody-a-v-komplekte-remaster-origins.html",
+  "https://vgtimes.ru/gaming-news/176732-blizzard-zapretila-ekipirovat-predmety-iz-sack-of-ill-trinkets-v-diablo-iv.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1207,7 +1211,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 5,
-  "next_after": 1796366763.3932211
+  "count": 6,
+  "next_after": 1796368708.0801084
  }
 }
