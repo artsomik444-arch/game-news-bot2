@@ -357,7 +357,8 @@
   "https://vgtimes.ru/gaming-news/176785-mod-witcher-online-dobavil-sovmestnoe-prohozhdenie-syuzhetnyh-kvestov-i-pvp-arenu-v-tussente.html",
   "https://vgtimes.ru/tech-and-hardware/176786-best-buy-obvinili-v-podmene-ssd-na-4-tb-na-1-tb-vo-vremya-remonta-noutbuka.html",
   "https://vgtimes.ru/gaming-news/176800-fallout-perestala-oschuschatsya-rpg-iz-za-uproscheniya-mehanik-kris-avellon.html",
-  "https://vgtimes.ru/tech-and-hardware/176810-anthropic-vykupila-izlishki-gpu-u-ii-podrazdeleniya-spacex-sdelka-proshla-s-bolshoy-skidkoy.html"
+  "https://vgtimes.ru/tech-and-hardware/176810-anthropic-vykupila-izlishki-gpu-u-ii-podrazdeleniya-spacex-sdelka-proshla-s-bolshoy-skidkoy.html",
+  "https://vgtimes.ru/gaming-news/176825-sobytiya-silk-silver-v-crusader-kings-iii-perepishut-ii-teksty-ne-proshli-proverku-kachestva.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -655,10 +656,11 @@
   "c2fd54a35e043c4421563d8cb6a7a6e6",
   "9b00e287383d12510f15c9d85105e95c",
   "1566bbe97078b8aa73ef29c20578891f",
-  "d7569fd7a33b19f79f4be8d54800080b"
+  "d7569fd7a33b19f79f4be8d54800080b",
+  "52326e6c5eb5c5db82553098bd7aff40",
+  "47ceb86b120fe2f7bca81a1c69d9362c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1894764",
   "post-1894766",
   "post-1894767",
   "post-1894780",
@@ -1157,7 +1159,8 @@
   "post-1896244",
   "post-1896245",
   "post-1896246",
-  "post-1896440"
+  "post-1896440",
+  "post-1896248"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1344,7 +1347,7 @@
  ],
  "_meta": {
   "day": "2026-12-04",
-  "count": 31,
-  "next_after": 1796411946.5486324
+  "count": 32,
+  "next_after": 1796413545.3841584
  }
 }
