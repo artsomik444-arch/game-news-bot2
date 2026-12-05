@@ -414,7 +414,8 @@
   "https://vgtimes.ru/gaming-news/176844-modder-perenes-originalnuyu-diablo-v-diablo-ii-resurrected-i-dobavil-pereklyuchenie-grafiki-pryamo-vo-vremya-boya.html",
   "https://vgtimes.ru/cosplay/176881-kospley-na-asku-iz-anime-evangelion-ot-peachmilky-6-foto.html",
   "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html",
-  "https://vgtimes.ru/gaming-news/176896-modder-vosstanovil-vyrezannoe-polzanie-v-gta-6-ono-rabotaet-no-bez-strelby.html"
+  "https://vgtimes.ru/gaming-news/176896-modder-vosstanovil-vyrezannoe-polzanie-v-gta-6-ono-rabotaet-no-bez-strelby.html",
+  "https://vgtimes.ru/gaming-news/176846-zapechatannuyu-kopiyu-gta-dlya-ps1-prodali-za-25-tysyach-na-fone-azhiotazha-vokrug-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -765,10 +766,11 @@
   "d3b2cc6283a1560d2b9f5fc5c7f09acf",
   "fd19328788121ef7d570479f23098458",
   "3d5d022acb399378101070a306bdf004",
-  "122d2a3fa39809bcc50ed57fa1c5ecdb"
+  "122d2a3fa39809bcc50ed57fa1c5ecdb",
+  "57b297e5f1375d980a234d21f6222829",
+  "200e2cf55c1f429c3068d31154ed8ef6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895258",
   "post-1895260",
   "post-1895261",
   "post-1895263",
@@ -1267,7 +1269,8 @@
   "post-1896536",
   "post-1896539",
   "post-1896541",
-  "post-1896740"
+  "post-1896740",
+  "post-1896548"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1466,11 +1469,12 @@
   "2ARmuRAnhqyTcrwZXrNA4V",
   "UnDshrM7ypM7kot9gxcfEc",
   "rWiLeLqHQntR3AsT9ZxCEP",
-  "zGPjhWBVBCRzS3n3BDhwn9"
+  "zGPjhWBVBCRzS3n3BDhwn9",
+  "eRGLtKm73YbfuYPh2ZQ45h"
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 32,
-  "next_after": 1796496604.2534294
+  "count": 33,
+  "next_after": 1796497972.4019055
  }
 }
