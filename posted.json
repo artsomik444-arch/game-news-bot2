@@ -412,7 +412,8 @@
   "https://vgtimes.ru/gaming-news/176874-v-fortnite-infinite-pobediteli-smogut-pereyti-v-drugoy-match-i-sohranit-snaryazhenie.html",
   "https://vgtimes.ru/tech-and-hardware/176878-best-buy-otkazala-v-vozvrate-deneg-za-rtx-5080-s-nakleykoy-rtx-5060-hotya-obeschala-vernut-dengi.html",
   "https://vgtimes.ru/gaming-news/176844-modder-perenes-originalnuyu-diablo-v-diablo-ii-resurrected-i-dobavil-pereklyuchenie-grafiki-pryamo-vo-vremya-boya.html",
-  "https://vgtimes.ru/cosplay/176881-kospley-na-asku-iz-anime-evangelion-ot-peachmilky-6-foto.html"
+  "https://vgtimes.ru/cosplay/176881-kospley-na-asku-iz-anime-evangelion-ot-peachmilky-6-foto.html",
+  "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -760,7 +761,8 @@
   "fcf0ea293a243a117d1d03b659d096c4",
   "3af2884deeefa0dd7649f769c5892381",
   "d13688e9a2da1a9b1811db54e3ddd1bb",
-  "d3b2cc6283a1560d2b9f5fc5c7f09acf"
+  "d3b2cc6283a1560d2b9f5fc5c7f09acf",
+  "fd19328788121ef7d570479f23098458"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895243",
@@ -1464,7 +1466,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 26,
-  "next_after": 1796487812.2579734
+  "count": 27,
+  "next_after": 1796489561.3207939
  }
 }
