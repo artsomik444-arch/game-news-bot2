@@ -405,7 +405,10 @@
   "https://vgtimes.ru/gaming-news/176834-pesnya-carly-rae-jepsen-iz-gta-6-voshla-v-britanskiy-top-40-a-chislo-ee-proslushivaniy-v-ssha-vyroslo-na-1100.html",
   "https://vgtimes.ru/gaming-news/176835-v-steam-mozhno-besplatno-skachat-postapokalipticheskiy-survayval-ekshen-days-after.html",
   "https://vgtimes.ru/gaming-news/176856-v-warhammer-40000-speed-freeks-startovali-besplatnye-vyhodnye.html",
-  "https://vgtimes.ru/movies-and-tv-series/176838-maylz-morales-okazalsya-na-zemle-42-i-dolzhen-spasti-semyu-ot-pauchego-obschestva-v-finale-trilogii.html"
+  "https://vgtimes.ru/movies-and-tv-series/176838-maylz-morales-okazalsya-na-zemle-42-i-dolzhen-spasti-semyu-ot-pauchego-obschestva-v-finale-trilogii.html",
+  "https://vgtimes.ru/gaming-news/176841-gothic-ii-s-dopolneniem-noch-vorona-vyshla-na-android.html",
+  "https://vgtimes.ru/gaming-news/176842-v-wuthering-waves-22-dekabrya-dobavyat-russkiy-yazyk-novyy-region-i-letayuschuyu-mashinu-s-pushkami.html",
+  "https://vgtimes.ru/gaming-news/176862-iz-za-slabyh-prodazh-mortal-kombat-1-netherrealm-reshila-perezapustit-seriyu-insaydery.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -749,9 +752,6 @@
   "73d0351e059ae493d0592edec22d8a88"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895180",
-  "post-1895182",
-  "post-1895183",
   "post-1895186",
   "post-1895194",
   "post-1895201",
@@ -1248,7 +1248,10 @@
   "post-1896482",
   "post-1896484",
   "post-1896586",
-  "post-1896604"
+  "post-1896604",
+  "post-1896491",
+  "post-1896493",
+  "post-1896494"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1448,7 +1451,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 12,
-  "next_after": 1796467604.7892663
+  "count": 13,
+  "next_after": 1796469359.9101713
  }
 }
