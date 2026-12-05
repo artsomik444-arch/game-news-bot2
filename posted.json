@@ -386,7 +386,8 @@
   "https://vgtimes.ru/gaming-news/176807-v-marvels-wolverine-dobavili-rezhim-s-permanentnoy-smertyu-posle-gibeli-igru-pridetsya-nachat-zanovo.html",
   "https://vgtimes.ru/gaming-news/176805-gta-vi-online-voydet-v-sostav-osnovnoy-igry-no-ego-mozhno-budet-kupit-otdelno-za-3999.html",
   "https://vgtimes.ru/gaming-news/176802-69-igrokov-pokupayut-igry-dlya-steam-v-storonnih-magazinah-chasche-vsego-chtoby-sekonomit.html",
-  "https://vgtimes.ru/gaming-news/176811-poster-s-kartoy-gta-6-stoit-1-no-dostavka-v-shveciyu-20.html"
+  "https://vgtimes.ru/gaming-news/176811-poster-s-kartoy-gta-6-stoit-1-no-dostavka-v-shveciyu-20.html",
+  "https://vgtimes.ru/video/176814-v-tizere-overwatch-zagadochnyy-robot-poyavilsya-u-hadsona-igroki-sporyat-kto-eto.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -710,17 +711,10 @@
   "8cdbb5dded29b79086519bbe850c454e",
   "923bbf4cd956ae67e33fb0fd8a98437a",
   "9c9f90333bb7ca0c7a73c32089ab61fb",
-  "9e0bf4ed3ba4e9d19dcbb1e6779f1605"
+  "9e0bf4ed3ba4e9d19dcbb1e6779f1605",
+  "ac9ade1adfda7ca890ab50da25759144"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895016",
-  "post-1895017",
-  "post-1895020",
-  "post-1895023",
-  "post-1895035",
-  "post-1895038",
-  "post-1895057",
-  "post-1895059",
   "post-1895060",
   "post-1895062",
   "post-1895063",
@@ -1212,7 +1206,15 @@
   "post-1896398",
   "post-1896400",
   "post-1896401",
-  "post-1896409"
+  "post-1896409",
+  "post-1896411",
+  "post-1896413",
+  "post-1896414",
+  "post-1896415",
+  "post-1896419",
+  "post-1896420",
+  "post-1896421",
+  "post-1896531"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1402,11 +1404,13 @@
   "8yG8dvXp9MyzPLX7ZERiPa",
   "i9WwFSkGh7S2Tb76gaHV98",
   "eck3QCZDs4QLZYDgQEiZBo",
-  "DjCK85GjBbF8MfxRuXoAec"
+  "DjCK85GjBbF8MfxRuXoAec",
+  "UMHW2NtNCP3pFz9subxDzb",
+  "vU4SEryri3ZcbCG3YysMYe"
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 1,
-  "next_after": 1796447797.0854747
+  "count": 2,
+  "next_after": 1796449901.9157002
  }
 }
