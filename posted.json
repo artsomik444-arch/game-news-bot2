@@ -116,7 +116,8 @@
   "https://stopgame.ru/newsdata/73755/boss_ci_games_personazhi_lords_of_the_fallen_ii_razgovarivayut_kak_realnye_lyudi",
   "https://stopgame.ru/newsdata/73756/soosnovatel_playdead_obvinil_yuristov_studii_v_popytkah_zaputat_sud",
   "https://stopgame.ru/newsdata/73757/dlya_lego_playstation_vypustyat_ustroystvo_pozvolyayuschee_zapuskat_igry",
-  "https://stopgame.ru/newsdata/73758/marvels_wolverine_poluchila_apdeyt_s_novymi_ispytaniyami_sposobnostyami_i_nastroykami"
+  "https://stopgame.ru/newsdata/73758/marvels_wolverine_poluchila_apdeyt_s_novymi_ispytaniyami_sposobnostyami_i_nastroykami",
+  "https://stopgame.ru/newsdata/73759/shrayer_trailer_marvels_iron_man_snyali_s_pokaza_na_tga_iz_za_utechki"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -396,7 +397,10 @@
   "https://vgtimes.ru/video/176819-v-treylere-remeyka-heroes-of-might-and-magic-iii-pokazali-armiyu-zamka-grifony-i-arhangely-v-boyu.html",
   "https://vgtimes.ru/gaming-news/176821-v-steam-startoval-otkrytyy-pleytest-ekshena-breaking-beaver.html",
   "https://vgtimes.ru/tech-and-hardware/176847-hakery-podmenili-26-ssylok-na-sayte-g.skill-i-rasprostranyali-vredonosnoe-po.html",
-  "https://vgtimes.ru/news/176849-umer-avtor-oboev-windows-xp-bezmyatezhnost-snimok-uvideli-milliony.html"
+  "https://vgtimes.ru/news/176849-umer-avtor-oboev-windows-xp-bezmyatezhnost-snimok-uvideli-milliony.html",
+  "https://vgtimes.ru/gaming-news/176831-v-varshave-podderzhali-ideyu-nazvat-ulicu-v-chest-geralta-iz-rivii-okonchatelnoe-reshenie-za-gorodskim-sovetom.html",
+  "https://vgtimes.ru/gaming-news/176829-treyler-marvels-iron-man-nabral-14-mln-prosmotrov-do-the-game-awards-ea-ubrala-igru-iz-shou.html",
+  "https://vgtimes.ru/video/176854-carica-stanet-poslednim-dostupnym-igrokam-arhontom-genshin-impact-ee-debyut-sostoitsya-v-versii-7.3.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -732,12 +736,10 @@
   "fec8e384c4d8fd5d2663201bc70ec966",
   "c06ee7ecd3816ff99c956a4b051a6db7",
   "b9953eb1c012dac9ce7bddbb3efa1972",
-  "21a36c1e057d25daef33c0100b164f00"
+  "21a36c1e057d25daef33c0100b164f00",
+  "60a7ef974195ea789eef3a231aeb949b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895147",
-  "post-1895148",
-  "post-1895149",
   "post-1895150",
   "post-1895152",
   "post-1895162",
@@ -1234,7 +1236,10 @@
   "post-1896446",
   "post-1896559",
   "post-1896448",
-  "post-1896454"
+  "post-1896454",
+  "post-1896457",
+  "post-1896462",
+  "post-1896466"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1433,7 +1438,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 8,
-  "next_after": 1796460674.0652494
+  "count": 9,
+  "next_after": 1796462424.6487737
  }
 }
