@@ -413,7 +413,8 @@
   "https://vgtimes.ru/tech-and-hardware/176878-best-buy-otkazala-v-vozvrate-deneg-za-rtx-5080-s-nakleykoy-rtx-5060-hotya-obeschala-vernut-dengi.html",
   "https://vgtimes.ru/gaming-news/176844-modder-perenes-originalnuyu-diablo-v-diablo-ii-resurrected-i-dobavil-pereklyuchenie-grafiki-pryamo-vo-vremya-boya.html",
   "https://vgtimes.ru/cosplay/176881-kospley-na-asku-iz-anime-evangelion-ot-peachmilky-6-foto.html",
-  "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html"
+  "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html",
+  "https://vgtimes.ru/gaming-news/176896-modder-vosstanovil-vyrezannoe-polzanie-v-gta-6-ono-rabotaet-no-bez-strelby.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -765,7 +766,6 @@
   "fd19328788121ef7d570479f23098458"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895254",
   "post-1895255",
   "post-1895257",
   "post-1895258",
@@ -1264,7 +1264,8 @@
   "post-1896721",
   "post-1896725",
   "post-1896535",
-  "post-1896536"
+  "post-1896536",
+  "post-1896539"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1467,7 +1468,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 30,
-  "next_after": 1796493602.6247015
+  "count": 31,
+  "next_after": 1796494614.1605604
  }
 }
