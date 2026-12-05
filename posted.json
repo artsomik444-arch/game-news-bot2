@@ -115,7 +115,8 @@
   "https://stopgame.ru/newsdata/73754/9_dekabrya_v_disney_dreamlight_valley_poyavitsya_osobnyak_iz_odin_doma",
   "https://stopgame.ru/newsdata/73755/boss_ci_games_personazhi_lords_of_the_fallen_ii_razgovarivayut_kak_realnye_lyudi",
   "https://stopgame.ru/newsdata/73756/soosnovatel_playdead_obvinil_yuristov_studii_v_popytkah_zaputat_sud",
-  "https://stopgame.ru/newsdata/73757/dlya_lego_playstation_vypustyat_ustroystvo_pozvolyayuschee_zapuskat_igry"
+  "https://stopgame.ru/newsdata/73757/dlya_lego_playstation_vypustyat_ustroystvo_pozvolyayuschee_zapuskat_igry",
+  "https://stopgame.ru/newsdata/73758/marvels_wolverine_poluchila_apdeyt_s_novymi_ispytaniyami_sposobnostyami_i_nastroykami"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -393,7 +394,8 @@
   "https://vgtimes.ru/gaming-news/176815-brickstation-pozvolyaet-zapuskat-igry-na-lego-playstation-kampaniya-na-kickstarter-sobrala-nuzhnuyu-summu.html",
   "https://vgtimes.ru/gaming-news/176818-strimersha-vernula-gta-6-iz-za-svoih-ubezhdeniy-v-seti-vysmeyali-ee-neumenie-upravlyat.html",
   "https://vgtimes.ru/video/176819-v-treylere-remeyka-heroes-of-might-and-magic-iii-pokazali-armiyu-zamka-grifony-i-arhangely-v-boyu.html",
-  "https://vgtimes.ru/gaming-news/176821-v-steam-startoval-otkrytyy-pleytest-ekshena-breaking-beaver.html"
+  "https://vgtimes.ru/gaming-news/176821-v-steam-startoval-otkrytyy-pleytest-ekshena-breaking-beaver.html",
+  "https://vgtimes.ru/tech-and-hardware/176847-hakery-podmenili-26-ssylok-na-sayte-g.skill-i-rasprostranyali-vredonosnoe-po.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -727,10 +729,10 @@
   "7b10de524f8c84d823bdc49583d5b0a3",
   "bd2b1372d044872943eedb83dd2eef5f",
   "fec8e384c4d8fd5d2663201bc70ec966",
-  "c06ee7ecd3816ff99c956a4b051a6db7"
+  "c06ee7ecd3816ff99c956a4b051a6db7",
+  "b9953eb1c012dac9ce7bddbb3efa1972"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895069",
   "post-1895070",
   "post-1895071",
   "post-1895073",
@@ -1229,7 +1231,8 @@
   "post-1896431",
   "post-1896432",
   "post-1896434",
-  "post-1896543"
+  "post-1896543",
+  "post-1896438"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1421,11 +1424,14 @@
   "eck3QCZDs4QLZYDgQEiZBo",
   "DjCK85GjBbF8MfxRuXoAec",
   "UMHW2NtNCP3pFz9subxDzb",
-  "vU4SEryri3ZcbCG3YysMYe"
+  "vU4SEryri3ZcbCG3YysMYe",
+  "gKvwic9j2Pk8VB8DBBnBwm",
+  "tT9UzG5X9tQkdHBGCYdVpe",
+  "9PfMxwDwwpJ3YriAo68d89"
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 4,
-  "next_after": 1796453432.0184653
+  "count": 5,
+  "next_after": 1796454966.6958494
  }
 }
