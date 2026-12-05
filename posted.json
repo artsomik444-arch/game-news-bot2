@@ -113,7 +113,8 @@
   "https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
   "https://stopgame.ru/newsdata/73753/sony_vypustila_chetvertoe_obnovlenie_proshivki_ps5_za_poltora_mesyaca_na_fone_popytok_vzlomat_konsol",
   "https://stopgame.ru/newsdata/73754/9_dekabrya_v_disney_dreamlight_valley_poyavitsya_osobnyak_iz_odin_doma",
-  "https://stopgame.ru/newsdata/73755/boss_ci_games_personazhi_lords_of_the_fallen_ii_razgovarivayut_kak_realnye_lyudi"
+  "https://stopgame.ru/newsdata/73755/boss_ci_games_personazhi_lords_of_the_fallen_ii_razgovarivayut_kak_realnye_lyudi",
+  "https://stopgame.ru/newsdata/73756/soosnovatel_playdead_obvinil_yuristov_studii_v_popytkah_zaputat_sud"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -387,7 +388,10 @@
   "https://vgtimes.ru/gaming-news/176805-gta-vi-online-voydet-v-sostav-osnovnoy-igry-no-ego-mozhno-budet-kupit-otdelno-za-3999.html",
   "https://vgtimes.ru/gaming-news/176802-69-igrokov-pokupayut-igry-dlya-steam-v-storonnih-magazinah-chasche-vsego-chtoby-sekonomit.html",
   "https://vgtimes.ru/gaming-news/176811-poster-s-kartoy-gta-6-stoit-1-no-dostavka-v-shveciyu-20.html",
-  "https://vgtimes.ru/video/176814-v-tizere-overwatch-zagadochnyy-robot-poyavilsya-u-hadsona-igroki-sporyat-kto-eto.html"
+  "https://vgtimes.ru/video/176814-v-tizere-overwatch-zagadochnyy-robot-poyavilsya-u-hadsona-igroki-sporyat-kto-eto.html",
+  "https://vgtimes.ru/gaming-news/176815-brickstation-pozvolyaet-zapuskat-igry-na-lego-playstation-kampaniya-na-kickstarter-sobrala-nuzhnuyu-summu.html",
+  "https://vgtimes.ru/gaming-news/176818-strimersha-vernula-gta-6-iz-za-svoih-ubezhdeniy-v-seti-vysmeyali-ee-neumenie-upravlyat.html",
+  "https://vgtimes.ru/video/176819-v-treylere-remeyka-heroes-of-might-and-magic-iii-pokazali-armiyu-zamka-grifony-i-arhangely-v-boyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -712,10 +716,14 @@
   "923bbf4cd956ae67e33fb0fd8a98437a",
   "9c9f90333bb7ca0c7a73c32089ab61fb",
   "9e0bf4ed3ba4e9d19dcbb1e6779f1605",
-  "ac9ade1adfda7ca890ab50da25759144"
+  "ac9ade1adfda7ca890ab50da25759144",
+  "9fef62c694b6e785e2589f0962cdce1c",
+  "97f67115902e357035d1a656b93a81aa",
+  "e9113e71f5a04ec134b598e6d3a5f45a",
+  "82bc202dc0ddd0d48d87edbcde96a3bc",
+  "86e5229d5e915f8b447d39672ad13d79"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895060",
   "post-1895062",
   "post-1895063",
   "post-1895067",
@@ -1214,7 +1222,8 @@
   "post-1896419",
   "post-1896420",
   "post-1896421",
-  "post-1896531"
+  "post-1896531",
+  "post-1896426"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1410,7 +1419,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 2,
-  "next_after": 1796449901.9157002
+  "count": 3,
+  "next_after": 1796451735.2635157
  }
 }
