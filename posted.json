@@ -409,7 +409,8 @@
   "https://vgtimes.ru/gaming-news/176841-gothic-ii-s-dopolneniem-noch-vorona-vyshla-na-android.html",
   "https://vgtimes.ru/gaming-news/176842-v-wuthering-waves-22-dekabrya-dobavyat-russkiy-yazyk-novyy-region-i-letayuschuyu-mashinu-s-pushkami.html",
   "https://vgtimes.ru/gaming-news/176862-iz-za-slabyh-prodazh-mortal-kombat-1-netherrealm-reshila-perezapustit-seriyu-insaydery.html",
-  "https://vgtimes.ru/gaming-news/176874-v-fortnite-infinite-pobediteli-smogut-pereyti-v-drugoy-match-i-sohranit-snaryazhenie.html"
+  "https://vgtimes.ru/gaming-news/176874-v-fortnite-infinite-pobediteli-smogut-pereyti-v-drugoy-match-i-sohranit-snaryazhenie.html",
+  "https://vgtimes.ru/tech-and-hardware/176878-best-buy-otkazala-v-vozvrate-deneg-za-rtx-5080-s-nakleykoy-rtx-5060-hotya-obeschala-vernut-dengi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -753,11 +754,10 @@
   "73d0351e059ae493d0592edec22d8a88",
   "2e5b00f8784168bf0b35466d9f86853e",
   "52572189ff4611fa40560bf41e5ab495",
-  "7f74bf09dd277778458d013282c90c2a"
+  "7f74bf09dd277778458d013282c90c2a",
+  "fcf0ea293a243a117d1d03b659d096c4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895215",
-  "post-1895218",
   "post-1895220",
   "post-1895225",
   "post-1895226",
@@ -1255,7 +1255,9 @@
   "post-1896643",
   "post-1896517",
   "post-1896667",
-  "post-1896666"
+  "post-1896666",
+  "post-1896521",
+  "post-1896523"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1457,7 +1459,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 22,
-  "next_after": 1796482886.8757594
+  "count": 23,
+  "next_after": 1796483933.9707038
  }
 }
