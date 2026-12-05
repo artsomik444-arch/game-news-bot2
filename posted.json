@@ -404,7 +404,8 @@
   "https://vgtimes.ru/video/176854-carica-stanet-poslednim-dostupnym-igrokam-arhontom-genshin-impact-ee-debyut-sostoitsya-v-versii-7.3.html",
   "https://vgtimes.ru/gaming-news/176834-pesnya-carly-rae-jepsen-iz-gta-6-voshla-v-britanskiy-top-40-a-chislo-ee-proslushivaniy-v-ssha-vyroslo-na-1100.html",
   "https://vgtimes.ru/gaming-news/176835-v-steam-mozhno-besplatno-skachat-postapokalipticheskiy-survayval-ekshen-days-after.html",
-  "https://vgtimes.ru/gaming-news/176856-v-warhammer-40000-speed-freeks-startovali-besplatnye-vyhodnye.html"
+  "https://vgtimes.ru/gaming-news/176856-v-warhammer-40000-speed-freeks-startovali-besplatnye-vyhodnye.html",
+  "https://vgtimes.ru/movies-and-tv-series/176838-maylz-morales-okazalsya-na-zemle-42-i-dolzhen-spasti-semyu-ot-pauchego-obschestva-v-finale-trilogii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -743,16 +744,11 @@
   "21a36c1e057d25daef33c0100b164f00",
   "60a7ef974195ea789eef3a231aeb949b",
   "eacdd302b88c8c1ad8dabe7313cb59ba",
-  "a071dad4169837eae7b566418b0fd59b"
+  "a071dad4169837eae7b566418b0fd59b",
+  "dfa43cee67c31f083678a680c0f609d7",
+  "73d0351e059ae493d0592edec22d8a88"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895152",
-  "post-1895162",
-  "post-1895163",
-  "post-1895164",
-  "post-1895165",
-  "post-1895171",
-  "post-1895172",
   "post-1895177",
   "post-1895180",
   "post-1895182",
@@ -1245,7 +1241,14 @@
   "post-1896457",
   "post-1896462",
   "post-1896466",
-  "post-1896469"
+  "post-1896469",
+  "post-1896474",
+  "post-1896477",
+  "post-1896479",
+  "post-1896481",
+  "post-1896482",
+  "post-1896484",
+  "post-1896586"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1444,7 +1447,7 @@
  ],
  "_meta": {
   "day": "2026-12-05",
-  "count": 10,
-  "next_after": 1796464350.0772688
+  "count": 11,
+  "next_after": 1796465971.9972248
  }
 }
