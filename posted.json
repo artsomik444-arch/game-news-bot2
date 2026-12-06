@@ -844,7 +844,9 @@
   "09931dbb2d0855a3a3f27d7562ebbfca",
   "bd02eefa387befb2bf8aa4da6be4c63f",
   "29f8f5e92f7808866b13f9df2c18aca4",
-  "0014bfcbcdc194881d3b5ffb96716c51"
+  "0014bfcbcdc194881d3b5ffb96716c51",
+  "5aa09d3d39c7c9f05cf6c1a8290f94d5",
+  "959a0c207f46b5f5d263bc2f2461f075"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895427",
@@ -1555,11 +1557,12 @@
   "SGdk8mw5w9TxuNFLkQB5KJ",
   "Erbwv2wDVZGrH9Cx3vui6d",
   "XBCTT7TbEu7CeDcEFarWZg",
-  "S4LFtrtra99bXKFok3SWfg"
+  "S4LFtrtra99bXKFok3SWfg",
+  "BPDszWzLBt336XGVgFWgJZ"
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 18,
-  "next_after": 1796560520.8302443
+  "count": 19,
+  "next_after": 1796561588.910929
  }
 }
