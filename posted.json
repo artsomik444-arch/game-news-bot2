@@ -121,7 +121,8 @@
   "https://stopgame.ru/newsdata/73760/big_walk_gta_vi_control_resonant_i_drugie_igry_goda_po_versii_the_new_york_times",
   "https://stopgame.ru/newsdata/73761/devolver_digital_anonsirovala_robobash_onlayn_pesochnicu_s_robotami_v_alternativnom_londone_1999_goda",
   "https://stopgame.ru/newsdata/73762/studiya_sozdatelya_pubg_brendana_grina_obyavila_o_bankrotstve",
-  "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer"
+  "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer",
+  "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -813,13 +814,10 @@
   "640db03a6df5b50b9c47f588feca1a07",
   "8fe4a8eeefa48e9a15f15e89cd729ce2",
   "cad98a4dc368bbe864afdfcbf4161790",
-  "4b8bf50a6e745e93b3c6faab89c4dd48"
+  "4b8bf50a6e745e93b3c6faab89c4dd48",
+  "1a92ddc725c4e1c69693a1e9d2299e2e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895371",
-  "post-1895374",
-  "post-1895375",
-  "post-1895376",
   "post-1895377",
   "post-1895378",
   "post-1895379",
@@ -1315,7 +1313,11 @@
   "post-1896730",
   "post-1896732",
   "post-1896733",
-  "post-1896845"
+  "post-1896845",
+  "post-1896736",
+  "post-1896737",
+  "post-1896738",
+  "post-1896851"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1526,7 +1528,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 3,
-  "next_after": 1796537984.3261383
+  "count": 4,
+  "next_after": 1796539816.3283365
  }
 }
