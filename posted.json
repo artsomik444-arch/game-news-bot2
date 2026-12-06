@@ -453,7 +453,8 @@
   "https://vgtimes.ru/video/176905-v-rassvete-vought-rassleduyut-ubiystvo-v-1950-h-prikvel-pacanov-vyydet-3-marta-2027-goda.html",
   "https://vgtimes.ru/gaming-news/176907-moddery-dobavili-sneg-v-gta-6-zasnezhennye-derevya-i-sledy-shin-v-leonide.html",
   "https://vgtimes.ru/gaming-news/176939-entuziast-vypustil-android-port-world-of-demons.html",
-  "https://vgtimes.ru/gaming-news/176941-v-kooperative-rdr2together-do-chetyreh-igrokov-proydut-syuzhet-red-dead-redemption-2.html"
+  "https://vgtimes.ru/gaming-news/176941-v-kooperative-rdr2together-do-chetyreh-igrokov-proydut-syuzhet-red-dead-redemption-2.html",
+  "https://vgtimes.ru/gaming-news/176948-warhammer-40000-dawn-of-war-4-dostigla-pikovogo-onlayna-v-71-163-igroka-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -859,7 +860,8 @@
   "254ecef7e55f88ec4d6ea0d7d5db34f6",
   "f7eb4673f133dcc852f9b717dc121dd9",
   "a1430e33e0a94fad4b08ebbb4c57ae46",
-  "38792b21d8ded0cd9eecae3993655429"
+  "38792b21d8ded0cd9eecae3993655429",
+  "97426ed36044c269a8b00c66e0019985"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895444",
@@ -1576,7 +1578,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 27,
-  "next_after": 1796572679.4187157
+  "count": 28,
+  "next_after": 1796573801.8063018
  }
 }
