@@ -458,7 +458,8 @@
   "https://vgtimes.ru/video/176952-v-fortnite-poyavilsya-vremennyy-rezhim-korolevskoy-bitvy-ot-pervogo-lica-bez-stroitelstva.html",
   "https://vgtimes.ru/gaming-news/176957-v-gta-6-mozhno-zachistit-lager-banditov-bez-strelby-vzryv-c4-privlechet-policiyu.html",
   "https://vgtimes.ru/gaming-news/176960-v-gta-6-rockstar-prishlos-menyat-podhod-k-animacii-iz-za-raznoobraziya-teloslozheniya-personazhey.html",
-  "https://vgtimes.ru/gaming-news/176909-smertelno-bolnoy-fanat-sygral-v-the-elder-scrolls-vi-do-reliza-bethesda-priglasila-ego-v-ofis.html"
+  "https://vgtimes.ru/gaming-news/176909-smertelno-bolnoy-fanat-sygral-v-the-elder-scrolls-vi-do-reliza-bethesda-priglasila-ego-v-ofis.html",
+  "https://vgtimes.ru/gaming-news/176911-spustya-dve-nedeli-posle-reliza-chetvertuyu-glavu-gta-6-zavershili-tolko-96-igrokov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -869,14 +870,12 @@
   "809f31f7e240ba2cfb1c802fd5869893",
   "1d7cf2ea567c34497b306f35041683d4",
   "eb678f49f071337404abd0bccbd764c9",
-  "968763835849b4db98a83812d3eabe8a"
+  "968763835849b4db98a83812d3eabe8a",
+  "e2b305649c05820b52bff8748a250216",
+  "19987c0333def1cb652964229f2b6cfa",
+  "dfc91fa8cf79450567fb857c097a72a8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895460",
-  "post-1895461",
-  "post-1895464",
-  "post-1895466",
-  "post-1895467",
   "post-1895470",
   "post-1895471",
   "post-1895473",
@@ -1371,7 +1370,12 @@
   "post-1896850",
   "post-1896853",
   "post-1896854",
-  "post-1896858"
+  "post-1896858",
+  "post-1896863",
+  "post-1896864",
+  "post-1896865",
+  "post-1896866",
+  "post-1897078"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1587,7 +1591,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 35,
-  "next_after": 1796584737.0697825
+  "count": 36,
+  "next_after": 1796586586.4864662
  }
 }
