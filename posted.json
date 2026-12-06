@@ -433,7 +433,9 @@
   "https://vgtimes.ru/gaming-news/176873-mod-dlya-gta-6-daet-plavnye-60-fps-na-ps5-pereklyuchenie-rezhimov-bez-perezapuska.html",
   "https://vgtimes.ru/gaming-news/176876-v-gta-6-operacii-buckme-s-pometkoy-unknown-mogut-byt-svyazany-s-pokupkoy-kradenogo-i-uslugami-skupschikov.html",
   "https://vgtimes.ru/gaming-news/176879-v-gta-6-mozhno-pozvonit-samomu-sebe-akter-zapisal-15-tysyach-replik-dlya-brayana.html",
-  "https://vgtimes.ru/gaming-news/176884-v-gta-6-nelzya-snyat-nomer-v-gostinice-igroki-nazyvayut-eto-shagom-nazad-po-sravneniyu-s-rdr-2.html"
+  "https://vgtimes.ru/gaming-news/176884-v-gta-6-nelzya-snyat-nomer-v-gostinice-igroki-nazyvayut-eto-shagom-nazad-po-sravneniyu-s-rdr-2.html",
+  "https://vgtimes.ru/tech-and-hardware/176889-intel-podtverdila-apparatnuyu-oshibku-hyper-threading-v-core-ispravleniya-ne-budet-status-no-fix.html",
+  "https://vgtimes.ru/gaming-news/176892-v-utechke-raskryli-detali-project-flx-ot-riot-games-matchi-3-na-3-i-geroi-so-sposobnostyami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -807,10 +809,10 @@
   "9a220e836ed2db1f6e8c54c52ba99408",
   "36c088ec8bc6713777df3481d0ea6014",
   "640db03a6df5b50b9c47f588feca1a07",
-  "8fe4a8eeefa48e9a15f15e89cd729ce2"
+  "8fe4a8eeefa48e9a15f15e89cd729ce2",
+  "cad98a4dc368bbe864afdfcbf4161790"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895497",
   "post-1895365",
   "post-1895366",
   "post-1895367",
@@ -1309,7 +1311,8 @@
   "post-1896705",
   "post-1896706",
   "post-1896707",
-  "post-1896708"
+  "post-1896708",
+  "post-1896712"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1517,7 +1520,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 0,
-  "next_after": 1796500200.7135391
+  "count": 1,
+  "next_after": 1796534548.6425023
  }
 }
