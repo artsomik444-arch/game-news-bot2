@@ -124,7 +124,8 @@
   "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer",
   "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
   "https://stopgame.ru/newsdata/73765/anonsirovana_forager_kingdoms_gradostroitelnaya_strategiya_vo_vselennoy_forager",
-  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73"
+  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73",
+  "https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -825,10 +826,12 @@
   "cc05b4e3660aaf65f828e80df8c749d5",
   "a370fd3ea01109f24e0f4c59f9d70549",
   "661a3e4eae3db529e1cba04a9a899f7e",
-  "7971d1bd9900dd80cdb5bc0717b868ca"
+  "7971d1bd9900dd80cdb5bc0717b868ca",
+  "71d3149c786379de3117b8206e84a565",
+  "db04a0916ffc47275c95cbfceece5635",
+  "6cbaa926bc5c9d255b8f0ab93349fcfc"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895393",
   "post-1895396",
   "post-1895397",
   "post-1895398",
@@ -1327,7 +1330,8 @@
   "post-1896759",
   "post-1896760",
   "post-1896764",
-  "post-1896766"
+  "post-1896766",
+  "post-1896873"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1538,7 +1542,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 6,
-  "next_after": 1796543414.6962543
+  "count": 7,
+  "next_after": 1796544914.8310022
  }
 }
