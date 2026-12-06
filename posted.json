@@ -457,7 +457,8 @@
   "https://vgtimes.ru/gaming-news/176948-warhammer-40000-dawn-of-war-4-dostigla-pikovogo-onlayna-v-71-163-igroka-v-steam.html",
   "https://vgtimes.ru/video/176952-v-fortnite-poyavilsya-vremennyy-rezhim-korolevskoy-bitvy-ot-pervogo-lica-bez-stroitelstva.html",
   "https://vgtimes.ru/gaming-news/176957-v-gta-6-mozhno-zachistit-lager-banditov-bez-strelby-vzryv-c4-privlechet-policiyu.html",
-  "https://vgtimes.ru/gaming-news/176960-v-gta-6-rockstar-prishlos-menyat-podhod-k-animacii-iz-za-raznoobraziya-teloslozheniya-personazhey.html"
+  "https://vgtimes.ru/gaming-news/176960-v-gta-6-rockstar-prishlos-menyat-podhod-k-animacii-iz-za-raznoobraziya-teloslozheniya-personazhey.html",
+  "https://vgtimes.ru/gaming-news/176909-smertelno-bolnoy-fanat-sygral-v-the-elder-scrolls-vi-do-reliza-bethesda-priglasila-ego-v-ofis.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -864,12 +865,11 @@
   "f7eb4673f133dcc852f9b717dc121dd9",
   "a1430e33e0a94fad4b08ebbb4c57ae46",
   "38792b21d8ded0cd9eecae3993655429",
-  "97426ed36044c269a8b00c66e0019985"
+  "97426ed36044c269a8b00c66e0019985",
+  "809f31f7e240ba2cfb1c802fd5869893",
+  "1d7cf2ea567c34497b306f35041683d4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895448",
-  "post-1895450",
-  "post-1895452",
   "post-1895454",
   "post-1895455",
   "post-1895458",
@@ -1366,7 +1366,10 @@
   "post-1897005",
   "post-1897015",
   "post-1897027",
-  "post-1897030"
+  "post-1897030",
+  "post-1896848",
+  "post-1896849",
+  "post-1896850"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1577,11 +1580,12 @@
   "XBCTT7TbEu7CeDcEFarWZg",
   "S4LFtrtra99bXKFok3SWfg",
   "BPDszWzLBt336XGVgFWgJZ",
-  "vSa8jiRqLHwMMbQoGbyBJ6"
+  "vSa8jiRqLHwMMbQoGbyBJ6",
+  "hQ3hYLLp6uVXr2cuqcC4wE"
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 33,
-  "next_after": 1796581266.58681
+  "count": 34,
+  "next_after": 1796582939.3372827
  }
 }
