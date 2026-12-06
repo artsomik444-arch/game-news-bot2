@@ -123,7 +123,8 @@
   "https://stopgame.ru/newsdata/73762/studiya_sozdatelya_pubg_brendana_grina_obyavila_o_bankrotstve",
   "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer",
   "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
-  "https://stopgame.ru/newsdata/73765/anonsirovana_forager_kingdoms_gradostroitelnaya_strategiya_vo_vselennoy_forager"
+  "https://stopgame.ru/newsdata/73765/anonsirovana_forager_kingdoms_gradostroitelnaya_strategiya_vo_vselennoy_forager",
+  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -441,7 +442,8 @@
   "https://vgtimes.ru/gaming-news/176892-v-utechke-raskryli-detali-project-flx-ot-riot-games-matchi-3-na-3-i-geroi-so-sposobnostyami.html",
   "https://vgtimes.ru/gaming-news/176895-v-gta-6-mozhno-smenit-odezhdu-chtoby-sbrosit-rozysk-posle-ogrableniya.html",
   "https://vgtimes.ru/gaming-news/176897-remeyk-resident-evil-code-veronica-pokazhut-na-the-game-awards-2026-data-anonsa-10-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/176900-star-wars-eclipse-uvyazla-v-proizvodstvennom-adu-dlya-zaversheniya-igry-nuzhny-esche-115-sotrudnikov.html"
+  "https://vgtimes.ru/gaming-news/176900-star-wars-eclipse-uvyazla-v-proizvodstvennom-adu-dlya-zaversheniya-igry-nuzhny-esche-115-sotrudnikov.html",
+  "https://vgtimes.ru/gaming-news/176901-strimer-vel-efir-iz-bolnicy-posle-amputacii-no-medsestra-poprosila-otklyuchit-translyaciyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -822,11 +824,10 @@
   "734e2376de7a41b9a1b06676302d4451",
   "cc05b4e3660aaf65f828e80df8c749d5",
   "a370fd3ea01109f24e0f4c59f9d70549",
-  "661a3e4eae3db529e1cba04a9a899f7e"
+  "661a3e4eae3db529e1cba04a9a899f7e",
+  "7971d1bd9900dd80cdb5bc0717b868ca"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895390",
-  "post-1895392",
   "post-1895393",
   "post-1895396",
   "post-1895397",
@@ -1324,7 +1325,9 @@
   "post-1896756",
   "post-1896757",
   "post-1896759",
-  "post-1896760"
+  "post-1896760",
+  "post-1896764",
+  "post-1896766"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1535,7 +1538,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 5,
-  "next_after": 1796541658.4332047
+  "count": 6,
+  "next_after": 1796543414.6962543
  }
 }
