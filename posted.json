@@ -449,7 +449,8 @@
   "https://vgtimes.ru/gaming-news/176901-strimer-vel-efir-iz-bolnicy-posle-amputacii-no-medsestra-poprosila-otklyuchit-translyaciyu.html",
   "https://vgtimes.ru/gaming-news/176917-persona-4-revival-vyydet-na-switch-2-na-tri-mesyaca-pozzhe-iz-za-optimizacii.html",
   "https://vgtimes.ru/gaming-news/176919-xbox-series-s-v-rossii-podorozhala-do-75-tysyach-rubley-vtroe-dorozhe-startovoy-ceny-iz-za-gta-6.html",
-  "https://vgtimes.ru/gaming-news/176926-fanatskiy-iris-engine-zapuskaet-beyond-good-evil-na-sovremennyh-pk-s-podderzhkoy-sverhshirokih-ekranov.html"
+  "https://vgtimes.ru/gaming-news/176926-fanatskiy-iris-engine-zapuskaet-beyond-good-evil-na-sovremennyh-pk-s-podderzhkoy-sverhshirokih-ekranov.html",
+  "https://vgtimes.ru/video/176905-v-rassvete-vought-rassleduyut-ubiystvo-v-1950-h-prikvel-pacanov-vyydet-3-marta-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -840,10 +841,10 @@
   "84e2a8c3f9c76697981c1dde182a669c",
   "5a099bbd99df572e519eed30a0c1d0e7",
   "efa0cac4731c2365b2ecf0cfa5359621",
-  "09931dbb2d0855a3a3f27d7562ebbfca"
+  "09931dbb2d0855a3a3f27d7562ebbfca",
+  "bd02eefa387befb2bf8aa4da6be4c63f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895419",
   "post-1895420",
   "post-1895422",
   "post-1895425",
@@ -1342,7 +1343,8 @@
   "post-1896801",
   "post-1896803",
   "post-1896917",
-  "post-1896912"
+  "post-1896912",
+  "post-1896933"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1555,7 +1557,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 15,
-  "next_after": 1796555746.4257019
+  "count": 16,
+  "next_after": 1796557604.742619
  }
 }
