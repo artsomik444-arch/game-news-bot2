@@ -447,7 +447,8 @@
   "https://vgtimes.ru/gaming-news/176897-remeyk-resident-evil-code-veronica-pokazhut-na-the-game-awards-2026-data-anonsa-10-dekabrya.html",
   "https://vgtimes.ru/gaming-news/176900-star-wars-eclipse-uvyazla-v-proizvodstvennom-adu-dlya-zaversheniya-igry-nuzhny-esche-115-sotrudnikov.html",
   "https://vgtimes.ru/gaming-news/176901-strimer-vel-efir-iz-bolnicy-posle-amputacii-no-medsestra-poprosila-otklyuchit-translyaciyu.html",
-  "https://vgtimes.ru/gaming-news/176917-persona-4-revival-vyydet-na-switch-2-na-tri-mesyaca-pozzhe-iz-za-optimizacii.html"
+  "https://vgtimes.ru/gaming-news/176917-persona-4-revival-vyydet-na-switch-2-na-tri-mesyaca-pozzhe-iz-za-optimizacii.html",
+  "https://vgtimes.ru/gaming-news/176919-xbox-series-s-v-rossii-podorozhala-do-75-tysyach-rubley-vtroe-dorozhe-startovoy-ceny-iz-za-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -839,7 +840,6 @@
   "5a099bbd99df572e519eed30a0c1d0e7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895405",
   "post-1895409",
   "post-1895412",
   "post-1895414",
@@ -1338,7 +1338,8 @@
   "post-1896779",
   "post-1896780",
   "post-1896781",
-  "post-1896784"
+  "post-1896784",
+  "post-1896797"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1546,11 +1547,12 @@
   "3JsmoiMWb7mhUXbAe7oEsg",
   "SGdk8mw5w9TxuNFLkQB5KJ",
   "Erbwv2wDVZGrH9Cx3vui6d",
-  "XBCTT7TbEu7CeDcEFarWZg"
+  "XBCTT7TbEu7CeDcEFarWZg",
+  "S4LFtrtra99bXKFok3SWfg"
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 10,
-  "next_after": 1796548922.074238
+  "count": 11,
+  "next_after": 1796550473.6962843
  }
 }
