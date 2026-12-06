@@ -122,7 +122,8 @@
   "https://stopgame.ru/newsdata/73761/devolver_digital_anonsirovala_robobash_onlayn_pesochnicu_s_robotami_v_alternativnom_londone_1999_goda",
   "https://stopgame.ru/newsdata/73762/studiya_sozdatelya_pubg_brendana_grina_obyavila_o_bankrotstve",
   "https://stopgame.ru/newsdata/73763/pleytest_voyny_mirov_sibir_startuet_14_dekabrya_smotrite_novyy_trailer",
-  "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov"
+  "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
+  "https://stopgame.ru/newsdata/73765/anonsirovana_forager_kingdoms_gradostroitelnaya_strategiya_vo_vselennoy_forager"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -438,7 +439,9 @@
   "https://vgtimes.ru/gaming-news/176884-v-gta-6-nelzya-snyat-nomer-v-gostinice-igroki-nazyvayut-eto-shagom-nazad-po-sravneniyu-s-rdr-2.html",
   "https://vgtimes.ru/tech-and-hardware/176889-intel-podtverdila-apparatnuyu-oshibku-hyper-threading-v-core-ispravleniya-ne-budet-status-no-fix.html",
   "https://vgtimes.ru/gaming-news/176892-v-utechke-raskryli-detali-project-flx-ot-riot-games-matchi-3-na-3-i-geroi-so-sposobnostyami.html",
-  "https://vgtimes.ru/gaming-news/176895-v-gta-6-mozhno-smenit-odezhdu-chtoby-sbrosit-rozysk-posle-ogrableniya.html"
+  "https://vgtimes.ru/gaming-news/176895-v-gta-6-mozhno-smenit-odezhdu-chtoby-sbrosit-rozysk-posle-ogrableniya.html",
+  "https://vgtimes.ru/gaming-news/176897-remeyk-resident-evil-code-veronica-pokazhut-na-the-game-awards-2026-data-anonsa-10-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/176900-star-wars-eclipse-uvyazla-v-proizvodstvennom-adu-dlya-zaversheniya-igry-nuzhny-esche-115-sotrudnikov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -815,16 +818,13 @@
   "8fe4a8eeefa48e9a15f15e89cd729ce2",
   "cad98a4dc368bbe864afdfcbf4161790",
   "4b8bf50a6e745e93b3c6faab89c4dd48",
-  "1a92ddc725c4e1c69693a1e9d2299e2e"
+  "1a92ddc725c4e1c69693a1e9d2299e2e",
+  "734e2376de7a41b9a1b06676302d4451",
+  "cc05b4e3660aaf65f828e80df8c749d5",
+  "a370fd3ea01109f24e0f4c59f9d70549",
+  "661a3e4eae3db529e1cba04a9a899f7e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895377",
-  "post-1895378",
-  "post-1895379",
-  "post-1895380",
-  "post-1895381",
-  "post-1895387",
-  "post-1895389",
   "post-1895390",
   "post-1895392",
   "post-1895393",
@@ -1317,7 +1317,14 @@
   "post-1896736",
   "post-1896737",
   "post-1896738",
-  "post-1896851"
+  "post-1896851",
+  "post-1896749",
+  "post-1896752",
+  "post-1896755",
+  "post-1896756",
+  "post-1896757",
+  "post-1896759",
+  "post-1896760"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1528,7 +1535,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 4,
-  "next_after": 1796539816.3283365
+  "count": 5,
+  "next_after": 1796541658.4332047
  }
 }
