@@ -450,7 +450,8 @@
   "https://vgtimes.ru/gaming-news/176917-persona-4-revival-vyydet-na-switch-2-na-tri-mesyaca-pozzhe-iz-za-optimizacii.html",
   "https://vgtimes.ru/gaming-news/176919-xbox-series-s-v-rossii-podorozhala-do-75-tysyach-rubley-vtroe-dorozhe-startovoy-ceny-iz-za-gta-6.html",
   "https://vgtimes.ru/gaming-news/176926-fanatskiy-iris-engine-zapuskaet-beyond-good-evil-na-sovremennyh-pk-s-podderzhkoy-sverhshirokih-ekranov.html",
-  "https://vgtimes.ru/video/176905-v-rassvete-vought-rassleduyut-ubiystvo-v-1950-h-prikvel-pacanov-vyydet-3-marta-2027-goda.html"
+  "https://vgtimes.ru/video/176905-v-rassvete-vought-rassleduyut-ubiystvo-v-1950-h-prikvel-pacanov-vyydet-3-marta-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/176907-moddery-dobavili-sneg-v-gta-6-zasnezhennye-derevya-i-sledy-shin-v-leonide.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -850,10 +851,10 @@
   "c50c3a4b29c452d37b84e6321066d282",
   "2ea5e6f40435adf262c28069e614e559",
   "f0351cf3e7d5e0f6756d3f8fed4348c6",
-  "d74752f8099fede652c47aca2bfb6b2a"
+  "d74752f8099fede652c47aca2bfb6b2a",
+  "2e1114b85b2a2153f0354b1c6f2bdc97"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895434",
   "post-1895437",
   "post-1895442",
   "post-1895443",
@@ -1352,7 +1353,8 @@
   "post-1896944",
   "post-1896825",
   "post-1896826",
-  "post-1896971"
+  "post-1896971",
+  "post-1896977"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1566,7 +1568,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 21,
-  "next_after": 1796564826.1395428
+  "count": 22,
+  "next_after": 1796566057.8228981
  }
 }
