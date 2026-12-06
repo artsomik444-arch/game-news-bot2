@@ -125,7 +125,9 @@
   "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
   "https://stopgame.ru/newsdata/73765/anonsirovana_forager_kingdoms_gradostroitelnaya_strategiya_vo_vselennoy_forager",
   "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73",
-  "https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go"
+  "https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go",
+  "https://stopgame.ru/newsdata/73768/mononoke_inn_simulyator_vosstanovleniya_gostinicy_s_duhami_ekaev",
+  "https://stopgame.ru/newsdata/73769/anons_velvet_borrowed_light_smesi_guitar_hero_platformera_i_simulyatora_svidaniy"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -829,13 +831,13 @@
   "7971d1bd9900dd80cdb5bc0717b868ca",
   "71d3149c786379de3117b8206e84a565",
   "db04a0916ffc47275c95cbfceece5635",
-  "6cbaa926bc5c9d255b8f0ab93349fcfc"
+  "6cbaa926bc5c9d255b8f0ab93349fcfc",
+  "c57500a2b81e92fdb7ed3e77b6c1cf0f",
+  "c9a014620ebaf2886d7fd880bf3321d0",
+  "84e2a8c3f9c76697981c1dde182a669c",
+  "5a099bbd99df572e519eed30a0c1d0e7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895398",
-  "post-1895399",
-  "post-1895400",
-  "post-1895402",
   "post-1895405",
   "post-1895409",
   "post-1895412",
@@ -1331,7 +1333,11 @@
   "post-1896766",
   "post-1896873",
   "post-1896778",
-  "post-1896874"
+  "post-1896874",
+  "post-1896779",
+  "post-1896780",
+  "post-1896781",
+  "post-1896784"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1542,7 +1548,7 @@
  ],
  "_meta": {
   "day": "2026-12-06",
-  "count": 8,
-  "next_after": 1796546033.0204508
+  "count": 9,
+  "next_after": 1796547119.0047092
  }
 }
