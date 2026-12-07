@@ -489,7 +489,9 @@
   "https://vgtimes.ru/movies-and-tv-series/176995-genri-kavill-sygraet-konnora-maklauda-v-perezapuske-gorca-reliz-ozhidaetsya-v-2028-godu.html",
   "https://vgtimes.ru/news/176998-sozdatel-krupnogo-piratskogo-anime-servisa-hianime-poluchil-10-let-tyurmy.html",
   "https://vgtimes.ru/articles/176665-kakaya-igra-stanet-samoy-ozhidaemoy-posle-gta-6.html",
-  "https://vgtimes.ru/guides/175322-kak-poluchit-trofey-evropeyskaya-legenda-v-ea-sports-fc-25.html"
+  "https://vgtimes.ru/guides/175322-kak-poluchit-trofey-evropeyskaya-legenda-v-ea-sports-fc-25.html",
+  "https://vgtimes.ru/gaming-news/176969-v-neoficialnom-porte-valkyria-chronicles-2-dlya-pk-poyavilsya-kooperativnyy-rezhim.html",
+  "https://vgtimes.ru/news/177016-odno-nazhatie-vosproizvesti-i-ustroystvo-vzlomano-v-telegram-ispravili-uyazvimost-svyazannuyu-s-golosovymi-soobscheniyami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -930,7 +932,6 @@
   "3647306c87787ab456c5314104788731"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895579",
   "post-1895582",
   "post-1895583",
   "post-1895585",
@@ -1429,7 +1430,8 @@
   "post-1897100",
   "post-1897101",
   "post-1897239",
-  "post-1897254"
+  "post-1897254",
+  "post-1897116"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1654,7 +1656,7 @@
  ],
  "_meta": {
   "day": "2026-12-07",
-  "count": 17,
-  "next_after": 1796647897.0073428
+  "count": 18,
+  "next_after": 1796649759.6413689
  }
 }
