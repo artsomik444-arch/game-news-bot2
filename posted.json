@@ -479,7 +479,9 @@
   "https://vgtimes.ru/gaming-news/176946-castlevania-grimoire-of-souls-vernulas-na-android-posle-zakrytiya-originalnoy-versii-i-apple-arcade.html",
   "https://vgtimes.ru/gaming-news/176947-v-spyro-a-realm-beyond-vpervye-pochti-za-20-let-poyavyatsya-svobodnyy-polet-i-dalnoboynye-ognennye-ataki.html",
   "https://vgtimes.ru/gaming-news/176950-u-crimson-desert-poyavitsya-sikvel-i-dlc-pearl-abyss-planiruet-prevratit-igru-v-seriyu.html",
-  "https://vgtimes.ru/gaming-news/176973-sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii.html"
+  "https://vgtimes.ru/gaming-news/176973-sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii.html",
+  "https://vgtimes.ru/gaming-news/176961-darius-ne-dotyanul-43-sekundy-do-vyigrysha-v-166-tysyach-v-gta-6-mrbeast-dobavil-finalnoe-uslovie.html",
+  "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -905,9 +907,6 @@
   "f707d24603ebcafe00037af301d882e2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895546",
-  "post-1895547",
-  "post-1895548",
   "post-1895553",
   "post-1895559",
   "post-1895561",
@@ -1404,7 +1403,10 @@
   "post-1897028",
   "post-1897029",
   "post-1897036",
-  "post-1897042"
+  "post-1897042",
+  "post-1897044",
+  "post-1897049",
+  "post-1897050"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1626,7 +1628,7 @@
  ],
  "_meta": {
   "day": "2026-12-07",
-  "count": 2,
-  "next_after": 1796622606.5297794
+  "count": 3,
+  "next_after": 1796624256.0174153
  }
 }
