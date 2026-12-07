@@ -483,7 +483,9 @@
   "https://vgtimes.ru/gaming-news/176961-darius-ne-dotyanul-43-sekundy-do-vyigrysha-v-166-tysyach-v-gta-6-mrbeast-dobavil-finalnoe-uslovie.html",
   "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html",
   "https://vgtimes.ru/gaming-news/176963-pikovyy-onlayn-dota-2-dostig-1119-mln-luchshiy-rezultat-s-2016-goda.html",
-  "https://vgtimes.ru/gaming-news/176978-v-virtual-apocalypse-mozhno-sbrasyvat-asteroidy-i-topit-goroda.html"
+  "https://vgtimes.ru/gaming-news/176978-v-virtual-apocalypse-mozhno-sbrasyvat-asteroidy-i-topit-goroda.html",
+  "https://vgtimes.ru/gaming-news/176966-neoficialnyy-pk-port-gta-6-dostig-60-fps-s-dlss-no-vyletaet-kazhdye-1530-minut.html",
+  "https://vgtimes.ru/guides/176967-kak-ustanovit-dlss-5-cherez-dlss-5-swapper-poshagovaya-instrukciya-otkat-i-chastye-oshibki.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -913,10 +915,12 @@
   "7d2b7d10611f363e25aefc66f921638d",
   "4b50f224063bce9407859d614e6a948f",
   "1f5ec9fa3ed0e39e6f28d4c7e1a5f1ad",
-  "752a08548663a3ac27bf75c8bd33c5df"
+  "752a08548663a3ac27bf75c8bd33c5df",
+  "6f6d7041a704883c412fb30ecd1c4d31",
+  "50e3dbe9b302561ddb9968e5fe3de51a",
+  "e0d2f45e6df6984d59ed2bd44de4ddec"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895561",
   "post-1895603",
   "post-1895562",
   "post-1895651",
@@ -1415,7 +1419,8 @@
   "post-1897049",
   "post-1897050",
   "post-1897060",
-  "post-1897073"
+  "post-1897073",
+  "post-1897175"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1634,11 +1639,12 @@
   "cbNjdjCnc4LqXjEszj5beG",
   "t7MgNPKvuyPBNy8Y7QkF3Y",
   "HegrXezmsxJf9rbUJniJg",
-  "wXdmpxkXwdC9uQiYNdDsqN"
+  "wXdmpxkXwdC9uQiYNdDsqN",
+  "BfFyFNk5xk8uRLDbeSUAtU"
  ],
  "_meta": {
   "day": "2026-12-07",
-  "count": 6,
-  "next_after": 1796629593.5914366
+  "count": 7,
+  "next_after": 1796631567.7759976
  }
 }
