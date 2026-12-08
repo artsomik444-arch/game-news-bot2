@@ -560,8 +560,6 @@
   "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "19632f0e7e28cd52abdc3f5a4476b2cb",
-  "4552b3ef78c846f5edfe9374582caeb6",
   "363a545f4617a7eff9646ac3316d2625",
   "2a4dcff26636d742acd5c60e980218c3",
   "02375f7b585f51e94714b2d36bc88934",
@@ -1059,10 +1057,11 @@
   "a6e532c4401cecbde525bcfa44f58d51",
   "f66414f09fb410ad3261a43669665cc8",
   "7725d00515075d03236abaa205c8d371",
-  "e27232e01f77eda5e7e6f809a3fbccbb"
+  "e27232e01f77eda5e7e6f809a3fbccbb",
+  "50a316973ef678c31729e4128355f6d3",
+  "cc374bd39cfb110da532754bd9361a6b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895828",
   "post-1895829",
   "post-1895830",
   "post-1895831",
@@ -1561,7 +1560,8 @@
   "post-1897428",
   "post-1897429",
   "post-1897628",
-  "post-1897650"
+  "post-1897650",
+  "post-1897714"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1804,7 +1804,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 33,
-  "next_after": 1796754015.8781526
+  "count": 34,
+  "next_after": 1796755797.0545464
  }
 }
