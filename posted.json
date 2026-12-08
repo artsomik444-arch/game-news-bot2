@@ -524,7 +524,12 @@
   "https://vgtimes.ru/gaming-news/177073-sekiro-elden-ring-ace-combat-8-i-tekken-8-mozhno-kupit-so-skidkami-ceny-nachinayutsya-ot-605-rubley.html",
   "https://vgtimes.ru/movies-and-tv-series/177072-simpsony-v-kino-2-vysmeyut-marvel-sikvel-vyydet-spustya-20-let-3-sentyabrya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177130-v-death-stranding-vyshel-mod-dlya-prohozhdeniya-vdvoem.html",
-  "https://vgtimes.ru/gaming-news/177128-v-gta-6-iskazhennyy-golos-prizyvaet-otpravitsya-za-boloto-igroki-posledovali-sovetu-no-nichego-ne-nashli.html"
+  "https://vgtimes.ru/gaming-news/177128-v-gta-6-iskazhennyy-golos-prizyvaet-otpravitsya-za-boloto-igroki-posledovali-sovetu-no-nichego-ne-nashli.html",
+  "https://vgtimes.ru/video/177077-gta-3-stala-stabilno-derzhat-30-fps-lish-za-mesyac-do-konca-razrabotki.html",
+  "https://vgtimes.ru/movies-and-tv-series/177078-klan-soprano-vyshel-v-4k-na-hbo-max-obnovili-vse-86-epizodov.html",
+  "https://vgtimes.ru/gaming-news/177067-v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove.html",
+  "https://vgtimes.ru/gaming-news/177080-blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go.html",
+  "https://vgtimes.ru/gaming-news/177082-v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1010,21 +1015,14 @@
   "585135d0b1c3985585c3a84ccc9bf207",
   "40cc194c9ce4da129048324e05bde1f2",
   "1666d77dd912cfc5d1cfc28ded436a3e",
-  "7cf48fb3d4a37074f7b339d14f19a53c"
+  "7cf48fb3d4a37074f7b339d14f19a53c",
+  "d89d9745ce81a685e4a01ba616c32fdb",
+  "d4a2945b4c533ed48c730f9fcb731767",
+  "9e7821817a99fb265bd5fd6daee44a47",
+  "57cbe0199169fb04589d1c7255376c3e",
+  "d0bc9c390f9b4db2935cc677648997c4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895736",
-  "post-1895737",
-  "post-1895738",
-  "post-1895739",
-  "post-1895742",
-  "post-1895743",
-  "post-1895746",
-  "post-1895747",
-  "post-1895749",
-  "post-1895750",
-  "post-1895752",
-  "post-1895753",
   "post-1895754",
   "post-1895756",
   "post-1895758",
@@ -1512,7 +1510,19 @@
   "post-1897330",
   "post-1897332",
   "post-1897334",
-  "post-1897443"
+  "post-1897443",
+  "post-1897339",
+  "post-1897340",
+  "post-1897341",
+  "post-1897342",
+  "post-1897343",
+  "post-1897344",
+  "post-1897348",
+  "post-1897349",
+  "post-1897351",
+  "post-1897355",
+  "post-1897356",
+  "post-1897458"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1746,7 +1756,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 4,
-  "next_after": 1796711335.3258445
+  "count": 5,
+  "next_after": 1796712387.6935349
  }
 }
