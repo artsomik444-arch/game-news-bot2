@@ -556,7 +556,6 @@
   "https://vgtimes.ru/gaming-news/177170-nozh-boar-carver-stal-kultovym-oruzhiem-v-cyberpunk-2077.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1180c45cd86fc89a2eccbfeff304ccc2",
   "24c5c2333b50cefc10f81850fd8d4cad",
   "3dec037a5ad0123dc02ac5d26baf9bdb",
   "77a92f605c3fa36404630ddef95dd799",
@@ -1054,11 +1053,11 @@
   "d094bd0748e37b0dbdb4e27892a5d35c",
   "01ee8842bce657fa280a0ee70a6cd458",
   "bb005fb75bd730d523e9e2fc2bb1846d",
-  "438d78fe5b765a6d7b18fae14019fce9"
+  "438d78fe5b765a6d7b18fae14019fce9",
+  "214ef19d63967b2e83b31acb4ec312c7",
+  "74cdfdc8d8cdf5ac8fa0b2c5c70e1056"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895944",
-  "post-1895822",
   "post-1895825",
   "post-1895826",
   "post-1895959",
@@ -1556,7 +1555,9 @@
   "post-1897418",
   "post-1897420",
   "post-1897421",
-  "post-1897579"
+  "post-1897579",
+  "post-1897427",
+  "post-1897589"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1793,11 +1794,12 @@
   "XUL4xNmXZeM4jSaMxZGRCe",
   "mi8a926WhYCnq5jjow3Ke9",
   "qDkpm9GUmVZ8xdCpQmMR3g",
-  "aYrKGKyJkPs6aA8zKbZ7xH"
+  "aYrKGKyJkPs6aA8zKbZ7xH",
+  "AAXqgLDiqsp8torktFTQ8Y"
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 22,
-  "next_after": 1796735173.2796884
+  "count": 23,
+  "next_after": 1796736372.7991488
  }
 }
