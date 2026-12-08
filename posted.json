@@ -549,7 +549,8 @@
   "https://vgtimes.ru/gaming-news/177112-v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost.html",
   "https://vgtimes.ru/gaming-news/177161-path-of-exile-2-dobavit-duelyanta-i-ten-reliz-1.0-vyydet-12-dekabrya.html",
   "https://vgtimes.ru/tech-and-hardware/177114-modder-sozdal-portativnuyu-playstation-2-i-potratil-tysyachi-chasov-na-ee-ispytaniya.html",
-  "https://vgtimes.ru/quizzes/936-test-kakaya-frakciya-warhammer-40000-vam-podhodit.html"
+  "https://vgtimes.ru/quizzes/936-test-kakaya-frakciya-warhammer-40000-vam-podhodit.html",
+  "https://vgtimes.ru/gaming-news/177115-uchastniki-war-thunder-publikovali-sekretnye-voennye-dokumenty-forum-zakroyut-v-2027-godu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1049,8 +1050,6 @@
   "f46a789f11767e1edead54302b871491"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895813",
-  "post-1895922",
   "post-1895814",
   "post-1895815",
   "post-1895939",
@@ -1548,7 +1547,9 @@
   "post-1897529",
   "post-1897539",
   "post-1897409",
-  "post-1897541"
+  "post-1897541",
+  "post-1897415",
+  "post-1897556"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1787,7 +1788,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 17,
-  "next_after": 1796728607.6759512
+  "count": 18,
+  "next_after": 1796730342.5218346
  }
 }
