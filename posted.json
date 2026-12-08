@@ -535,7 +535,9 @@
   "https://vgtimes.ru/gaming-news/177136-igrok-perenes-sohranenie-gta-vi-s-ps5-na-pk-bez-vzloma-konsoli-igra-esche-ne-vyshla-na-kompyuter.html",
   "https://vgtimes.ru/gaming-news/177089-ea-ubrala-preduprezhdenie-ob-ii-so-stranicy-marvels-iron-man-posle-kritiki-igrokov.html",
   "https://vgtimes.ru/gaming-news/177091-v-gta-6-mozhno-osushit-vodohranilische-za-57-dney-i-nayti-na-dne-razbituyu-mashinu-s-pistoletom.html",
-  "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html"
+  "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html",
+  "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
+  "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1029,12 +1031,6 @@
   "d0bc9c390f9b4db2935cc677648997c4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895774",
-  "post-1895776",
-  "post-1895777",
-  "post-1895785",
-  "post-1895788",
-  "post-1895873",
   "post-1895794",
   "post-1895882",
   "post-1895797",
@@ -1528,7 +1524,13 @@
   "post-1897367",
   "post-1897368",
   "post-1897370",
-  "post-1897476"
+  "post-1897476",
+  "post-1897377",
+  "post-1897380",
+  "post-1897382",
+  "post-1897385",
+  "post-1897386",
+  "post-1897490"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1764,7 +1766,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 8,
-  "next_after": 1796715959.2426817
+  "count": 9,
+  "next_after": 1796717957.0077188
  }
 }
