@@ -557,11 +557,10 @@
   "https://vgtimes.ru/gaming-news/177177-cvetochnaya-lavka-pekarnya-ili-geym-shop-pokazan-treyler-tiny-shop-make-it-cozy-v-kotorom-raskryli-datu-vyhoda.html",
   "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html",
   "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html",
-  "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html"
+  "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html",
+  "https://vgtimes.ru/gaming-news/177233-gta-6-ustanovila-rekord-prodazh-sredi-igr-xbox-na-starte-i-teper-dostupna-na-televizorah-samsung.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "02375f7b585f51e94714b2d36bc88934",
-  "75ca17f58b07468dbfcd8c8e85a260b6",
   "170fa62d5fe43a9d0adcb421035de5bc",
   "635479816c662036dfc0c94902ca87eb",
   "4f42f6d28a0ff89b781c51fb60df09c1",
@@ -1059,7 +1058,9 @@
   "50a316973ef678c31729e4128355f6d3",
   "cc374bd39cfb110da532754bd9361a6b",
   "066e922ee80297750a492bb778a50e96",
-  "973f5517745e692986163599e2ad9c16"
+  "973f5517745e692986163599e2ad9c16",
+  "7e6d18fef9310cc3b1d6034308b868f2",
+  "558f556633fb5cc206d1558469341ed4"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895830",
@@ -1804,7 +1805,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 35,
-  "next_after": 1796757364.00357
+  "count": 36,
+  "next_after": 1796759318.810914
  }
 }
