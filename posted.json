@@ -537,7 +537,9 @@
   "https://vgtimes.ru/gaming-news/177091-v-gta-6-mozhno-osushit-vodohranilische-za-57-dney-i-nayti-na-dne-razbituyu-mashinu-s-pistoletom.html",
   "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html",
   "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
-  "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html"
+  "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html",
+  "https://vgtimes.ru/video/177099-overwatch-nameknula-na-kollaboraciyu-s-fallout-v-treylere-6-sezona-poyavilsya-vault-boy.html",
+  "https://vgtimes.ru/gaming-news/177100-registraciya-v-xbox-cherez-apple-i-google-teper-zanimaet-144-sekundy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1028,10 +1030,11 @@
   "d4a2945b4c533ed48c730f9fcb731767",
   "9e7821817a99fb265bd5fd6daee44a47",
   "57cbe0199169fb04589d1c7255376c3e",
-  "d0bc9c390f9b4db2935cc677648997c4"
+  "d0bc9c390f9b4db2935cc677648997c4",
+  "3048e550e14cb983d4ca15d27471c0ae",
+  "0d78f125deb5399081ff2825ce6ed909"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895794",
   "post-1895882",
   "post-1895797",
   "post-1895798",
@@ -1530,7 +1533,8 @@
   "post-1897382",
   "post-1897385",
   "post-1897386",
-  "post-1897490"
+  "post-1897490",
+  "post-1897392"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1766,7 +1770,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 9,
-  "next_after": 1796717957.0077188
+  "count": 10,
+  "next_after": 1796719829.4895732
  }
 }
