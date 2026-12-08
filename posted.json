@@ -509,7 +509,12 @@
   "https://vgtimes.ru/gaming-news/177065-fanat-prevratit-halo-spartan-assault-i-spartan-strike-v-shutery-ot-pervogo-lica.html",
   "https://vgtimes.ru/news/177083-v-final-golosa-igrokov-na-tga-2026-vyshli-gta-6-pragmata-re-requiem-ocarina-of-time-i-wuthering-waves.html",
   "https://vgtimes.ru/gaming-news/177086-osnovnoy-syuzhet-fable-zaymet-1520-chasov-esche-stolko-zhe-na-pobochnyy-kontent.html",
-  "https://vgtimes.ru/gaming-news/177046-vyshel-neoficialnyy-mobilnyy-port-kultovoy-gonki-nfs-most-wanted-dlya-android-i-ios.html"
+  "https://vgtimes.ru/gaming-news/177046-vyshel-neoficialnyy-mobilnyy-port-kultovoy-gonki-nfs-most-wanted-dlya-android-i-ios.html",
+  "https://vgtimes.ru/gaming-news/177049-a.o.t.-3-slili-na-torrenty-za-tri-dnya-do-reliza-igra-uzhe-v-seti.html",
+  "https://vgtimes.ru/gaming-news/177057-neoficialnyy-pk-port-gta-vi-zapustili-na-portativnoy-legion-go-s-40-fps-tolko-s-generaciey-kadrov.html",
+  "https://vgtimes.ru/tech-and-hardware/177051-iphone-18-pro-i-ps5-podorozhayut-v-rossii-s-1-yanvarya-2027-goda-iz-za-nds-v-22.html",
+  "https://vgtimes.ru/gaming-news/177050-nastolnaya-igra-po-cyberpunk-2077-predlozhit-kampaniyu-na-42-chasa-vyydet-v-2027-godu.html",
+  "https://vgtimes.ru/video/177062-gta-6-prodalas-tirazhom-okolo-585-mln-kopiy-i-zarabotala-5-mlrd-ocenka-gamediscoverco.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -985,11 +990,11 @@
   "2eddcea1565f76b822696d2445bf8556",
   "33987fac6806977bb7864182b1a0f877",
   "699a84cadc5fa17cee0e68eb761543dd",
-  "c0d9008205c3fbb5b8be4b899fa97ce8"
+  "c0d9008205c3fbb5b8be4b899fa97ce8",
+  "1b6e848cd05bf585aebb5f41a3fa1c81",
+  "5f7896f62d0a515dddb52f642616cfeb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895723",
-  "post-1895724",
   "post-1895726",
   "post-1895727",
   "post-1895728",
@@ -1487,7 +1492,9 @@
   "post-1897317",
   "post-1897319",
   "post-1897320",
-  "post-1897321"
+  "post-1897321",
+  "post-1897324",
+  "post-1897326"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1714,11 +1721,12 @@
   "sDLT7cKi7yMh3ewKKKqrs5",
   "ZeY8tTXZcA4Knr7rQWi3VQ",
   "2AsAFAD8qYnTHAM2Ptg79N",
-  "WqDLYW6dry57MgyYPLJmFM"
+  "WqDLYW6dry57MgyYPLJmFM",
+  "odEKNZZY2smCErEsnJckm"
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 0,
-  "next_after": 1796673013.3770123
+  "count": 1,
+  "next_after": 1796707277.8217113
  }
 }
