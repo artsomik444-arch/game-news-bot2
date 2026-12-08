@@ -559,10 +559,6 @@
   "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ffd542edbb269c91161dbd12b9ca6535",
-  "f463bd80034e587fb34d8064f25d2dba",
-  "6e83ae25f09fecb8c86e4b1a2569a65a",
-  "2b125461c166bd47e73ca948499cd041",
   "cc8749b9b7fefb1aeb9df55bbf6e442d",
   "9fc7da5e48acaa79c363c2e1bf5a1970",
   "7d11f5930dff0c64fa397bb64487715d",
@@ -1058,7 +1054,11 @@
   "3188f00a80e15c59ae6d2672f77576a8",
   "54a96cdf1d2979927a2e7539e01fd2aa",
   "257404140ad6101be2a6861e15ea6c24",
-  "d46af4689837c00004f40d3f9874548b"
+  "d46af4689837c00004f40d3f9874548b",
+  "e00d2710dd7921984a4e1fa2de165585",
+  "e6c0649dc90a35ca1898631f6568762d",
+  "524178ac90590b9f680aa78bd0a8b9d8",
+  "89315d1584e2760a9a0e5377802e5620"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895828",
@@ -1802,7 +1802,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 28,
-  "next_after": 1796745009.2207792
+  "count": 29,
+  "next_after": 1796746553.9087834
  }
 }
