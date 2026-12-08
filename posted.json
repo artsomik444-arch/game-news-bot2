@@ -520,7 +520,9 @@
   "https://vgtimes.ru/gaming-news/177070-vyshel-syuzhetnyy-treyler-stranger-than-heaven-o-chetvertom-i-pyatom-aktah-atami-1951-i-sindzyuku-1965.html",
   "https://vgtimes.ru/movies-and-tv-series/177071-yura-borisov-nominirovan-na-zolotoy-globus-za-iskusstvennyy-intellekt-sopernik-kruza-i-goslinga.html",
   "https://vgtimes.ru/gaming-news/177069-poddelnyy-ustanovschik-gta-vi-ustanavlival-vredonosnoe-po-i-daval-hakeram-udalennyy-dostup.html",
-  "https://vgtimes.ru/gaming-news/177073-sekiro-elden-ring-ace-combat-8-i-tekken-8-mozhno-kupit-so-skidkami-ceny-nachinayutsya-ot-605-rubley.html"
+  "https://vgtimes.ru/gaming-news/177073-sekiro-elden-ring-ace-combat-8-i-tekken-8-mozhno-kupit-so-skidkami-ceny-nachinayutsya-ot-605-rubley.html",
+  "https://vgtimes.ru/movies-and-tv-series/177072-simpsony-v-kino-2-vysmeyut-marvel-sikvel-vyydet-spustya-20-let-3-sentyabrya-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/177130-v-death-stranding-vyshel-mod-dlya-prohozhdeniya-vdvoem.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1000,7 +1002,11 @@
   "1b6e848cd05bf585aebb5f41a3fa1c81",
   "5f7896f62d0a515dddb52f642616cfeb",
   "69b9d4604d3238e1efa4b60cd6bdbb36",
-  "704cb72f503db37fd177215edc6917d4"
+  "704cb72f503db37fd177215edc6917d4",
+  "7fcf31ddfd428817daed541fddd22202",
+  "98a093e53bc35f4074c239ee8fe320ea",
+  "585135d0b1c3985585c3a84ccc9bf207",
+  "40cc194c9ce4da129048324e05bde1f2"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895736",
@@ -1731,11 +1737,12 @@
   "2AsAFAD8qYnTHAM2Ptg79N",
   "WqDLYW6dry57MgyYPLJmFM",
   "odEKNZZY2smCErEsnJckm",
-  "LpVUG4A54YhEfLDkCMXV2E"
+  "LpVUG4A54YhEfLDkCMXV2E",
+  "da2k8p3Q6oAU4eL9VSmUS7"
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 2,
-  "next_after": 1796708874.1248653
+  "count": 3,
+  "next_after": 1796710234.778617
  }
 }
