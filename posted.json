@@ -551,7 +551,9 @@
   "https://vgtimes.ru/tech-and-hardware/177114-modder-sozdal-portativnuyu-playstation-2-i-potratil-tysyachi-chasov-na-ee-ispytaniya.html",
   "https://vgtimes.ru/quizzes/936-test-kakaya-frakciya-warhammer-40000-vam-podhodit.html",
   "https://vgtimes.ru/gaming-news/177115-uchastniki-war-thunder-publikovali-sekretnye-voennye-dokumenty-forum-zakroyut-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/177117-v-epic-games-besplatno-razdayut-kosmicheskiy-shuter-julai-i-tankovyy-ekshen-zi-do-14-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/177117-v-epic-games-besplatno-razdayut-kosmicheskiy-shuter-julai-i-tankovyy-ekshen-zi-do-14-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/177120-rayman-legends-retold-ispravila-250-bagov.html",
+  "https://vgtimes.ru/gaming-news/177170-nozh-boar-carver-stal-kultovym-oruzhiem-v-cyberpunk-2077.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1050,12 +1052,11 @@
   "702070b80821cd69b95aac71a8cc2cad",
   "f46a789f11767e1edead54302b871491",
   "d094bd0748e37b0dbdb4e27892a5d35c",
-  "01ee8842bce657fa280a0ee70a6cd458"
+  "01ee8842bce657fa280a0ee70a6cd458",
+  "bb005fb75bd730d523e9e2fc2bb1846d",
+  "438d78fe5b765a6d7b18fae14019fce9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895814",
-  "post-1895815",
-  "post-1895939",
   "post-1895818",
   "post-1895944",
   "post-1895822",
@@ -1552,7 +1553,10 @@
   "post-1897409",
   "post-1897541",
   "post-1897415",
-  "post-1897556"
+  "post-1897556",
+  "post-1897418",
+  "post-1897420",
+  "post-1897421"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1793,7 +1797,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 20,
-  "next_after": 1796732666.9674602
+  "count": 21,
+  "next_after": 1796733948.4186494
  }
 }
