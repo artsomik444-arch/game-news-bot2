@@ -142,7 +142,8 @@
   "https://stopgame.ru/newsdata/73780/priklyuchencheskiy_3d_platformer_duskfade_poluchil_besplatnoe_dlc",
   "https://stopgame.ru/newsdata/73781/soavtor_halo_gotov_pomoch_v_razrabotke_novoy_chasti_serii",
   "https://stopgame.ru/newsdata/73782/simulyator_zhizni_everbloom_poluchit_versii_dlya_playstation_5_i_xbox_series",
-  "https://stopgame.ru/newsdata/73783/vyshla_the_regreening_komfortnaya_igra_pro_iscelenie_prirody"
+  "https://stopgame.ru/newsdata/73783/vyshla_the_regreening_komfortnaya_igra_pro_iscelenie_prirody",
+  "https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -522,7 +523,8 @@
   "https://vgtimes.ru/gaming-news/177069-poddelnyy-ustanovschik-gta-vi-ustanavlival-vredonosnoe-po-i-daval-hakeram-udalennyy-dostup.html",
   "https://vgtimes.ru/gaming-news/177073-sekiro-elden-ring-ace-combat-8-i-tekken-8-mozhno-kupit-so-skidkami-ceny-nachinayutsya-ot-605-rubley.html",
   "https://vgtimes.ru/movies-and-tv-series/177072-simpsony-v-kino-2-vysmeyut-marvel-sikvel-vyydet-spustya-20-let-3-sentyabrya-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/177130-v-death-stranding-vyshel-mod-dlya-prohozhdeniya-vdvoem.html"
+  "https://vgtimes.ru/gaming-news/177130-v-death-stranding-vyshel-mod-dlya-prohozhdeniya-vdvoem.html",
+  "https://vgtimes.ru/gaming-news/177128-v-gta-6-iskazhennyy-golos-prizyvaet-otpravitsya-za-boloto-igroki-posledovali-sovetu-no-nichego-ne-nashli.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1006,7 +1008,9 @@
   "7fcf31ddfd428817daed541fddd22202",
   "98a093e53bc35f4074c239ee8fe320ea",
   "585135d0b1c3985585c3a84ccc9bf207",
-  "40cc194c9ce4da129048324e05bde1f2"
+  "40cc194c9ce4da129048324e05bde1f2",
+  "1666d77dd912cfc5d1cfc28ded436a3e",
+  "7cf48fb3d4a37074f7b339d14f19a53c"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895736",
@@ -1742,7 +1746,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 3,
-  "next_after": 1796710234.778617
+  "count": 4,
+  "next_after": 1796711335.3258445
  }
 }
