@@ -514,7 +514,13 @@
   "https://vgtimes.ru/gaming-news/177057-neoficialnyy-pk-port-gta-vi-zapustili-na-portativnoy-legion-go-s-40-fps-tolko-s-generaciey-kadrov.html",
   "https://vgtimes.ru/tech-and-hardware/177051-iphone-18-pro-i-ps5-podorozhayut-v-rossii-s-1-yanvarya-2027-goda-iz-za-nds-v-22.html",
   "https://vgtimes.ru/gaming-news/177050-nastolnaya-igra-po-cyberpunk-2077-predlozhit-kampaniyu-na-42-chasa-vyydet-v-2027-godu.html",
-  "https://vgtimes.ru/video/177062-gta-6-prodalas-tirazhom-okolo-585-mln-kopiy-i-zarabotala-5-mlrd-ocenka-gamediscoverco.html"
+  "https://vgtimes.ru/video/177062-gta-6-prodalas-tirazhom-okolo-585-mln-kopiy-i-zarabotala-5-mlrd-ocenka-gamediscoverco.html",
+  "https://vgtimes.ru/gaming-news/177063-marvels-iron-man-poluchit-russkie-subtitry-no-bez-russkoy-ozvuchki-reliz-v-2027-godu.html",
+  "https://vgtimes.ru/cheats/177064-kody-dlya-sailor-piece-roblox.html",
+  "https://vgtimes.ru/gaming-news/177070-vyshel-syuzhetnyy-treyler-stranger-than-heaven-o-chetvertom-i-pyatom-aktah-atami-1951-i-sindzyuku-1965.html",
+  "https://vgtimes.ru/movies-and-tv-series/177071-yura-borisov-nominirovan-na-zolotoy-globus-za-iskusstvennyy-intellekt-sopernik-kruza-i-goslinga.html",
+  "https://vgtimes.ru/gaming-news/177069-poddelnyy-ustanovschik-gta-vi-ustanavlival-vredonosnoe-po-i-daval-hakeram-udalennyy-dostup.html",
+  "https://vgtimes.ru/gaming-news/177073-sekiro-elden-ring-ace-combat-8-i-tekken-8-mozhno-kupit-so-skidkami-ceny-nachinayutsya-ot-605-rubley.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -992,15 +998,11 @@
   "699a84cadc5fa17cee0e68eb761543dd",
   "c0d9008205c3fbb5b8be4b899fa97ce8",
   "1b6e848cd05bf585aebb5f41a3fa1c81",
-  "5f7896f62d0a515dddb52f642616cfeb"
+  "5f7896f62d0a515dddb52f642616cfeb",
+  "69b9d4604d3238e1efa4b60cd6bdbb36",
+  "704cb72f503db37fd177215edc6917d4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895726",
-  "post-1895727",
-  "post-1895728",
-  "post-1895730",
-  "post-1895731",
-  "post-1895734",
   "post-1895736",
   "post-1895737",
   "post-1895738",
@@ -1494,7 +1496,13 @@
   "post-1897320",
   "post-1897321",
   "post-1897324",
-  "post-1897326"
+  "post-1897326",
+  "post-1897327",
+  "post-1897328",
+  "post-1897330",
+  "post-1897332",
+  "post-1897334",
+  "post-1897443"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1722,11 +1730,12 @@
   "ZeY8tTXZcA4Knr7rQWi3VQ",
   "2AsAFAD8qYnTHAM2Ptg79N",
   "WqDLYW6dry57MgyYPLJmFM",
-  "odEKNZZY2smCErEsnJckm"
+  "odEKNZZY2smCErEsnJckm",
+  "LpVUG4A54YhEfLDkCMXV2E"
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 1,
-  "next_after": 1796707277.8217113
+  "count": 2,
+  "next_after": 1796708874.1248653
  }
 }
