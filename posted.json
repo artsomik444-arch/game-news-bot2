@@ -546,7 +546,8 @@
   "https://vgtimes.ru/news/177101-vyshla-russkaya-ozvuchka-pervoy-devil-may-cry-ot-chpok-street.html",
   "https://vgtimes.ru/movies-and-tv-series/177107-kameo-urodlivogo-sonika-v-filme-dobavili-bez-razresheniya-sega-i-paramount.html",
   "https://vgtimes.ru/gaming-news/177109-za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek.html",
-  "https://vgtimes.ru/gaming-news/177112-v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost.html"
+  "https://vgtimes.ru/gaming-news/177112-v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost.html",
+  "https://vgtimes.ru/gaming-news/177161-path-of-exile-2-dobavit-duelyanta-i-ten-reliz-1.0-vyydet-12-dekabrya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1783,7 +1784,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 15,
-  "next_after": 1796726640.4696546
+  "count": 16,
+  "next_after": 1796727630.5691526
  }
 }
