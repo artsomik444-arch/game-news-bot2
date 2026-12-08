@@ -554,10 +554,10 @@
   "https://vgtimes.ru/gaming-news/177117-v-epic-games-besplatno-razdayut-kosmicheskiy-shuter-julai-i-tankovyy-ekshen-zi-do-14-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177120-rayman-legends-retold-ispravila-250-bagov.html",
   "https://vgtimes.ru/gaming-news/177170-nozh-boar-carver-stal-kultovym-oruzhiem-v-cyberpunk-2077.html",
-  "https://vgtimes.ru/gaming-news/177177-cvetochnaya-lavka-pekarnya-ili-geym-shop-pokazan-treyler-tiny-shop-make-it-cozy-v-kotorom-raskryli-datu-vyhoda.html"
+  "https://vgtimes.ru/gaming-news/177177-cvetochnaya-lavka-pekarnya-ili-geym-shop-pokazan-treyler-tiny-shop-make-it-cozy-v-kotorom-raskryli-datu-vyhoda.html",
+  "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fcee2587c8e61b6421c41c1fbf6f9188",
   "aad0a34797710770c36b5c3817cf2086",
   "ffd542edbb269c91161dbd12b9ca6535",
   "f463bd80034e587fb34d8064f25d2dba",
@@ -1056,11 +1056,10 @@
   "74cdfdc8d8cdf5ac8fa0b2c5c70e1056",
   "9108bc8b3437f12b2ebf2c13397f6aaf",
   "3188f00a80e15c59ae6d2672f77576a8",
-  "54a96cdf1d2979927a2e7539e01fd2aa"
+  "54a96cdf1d2979927a2e7539e01fd2aa",
+  "257404140ad6101be2a6861e15ea6c24"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895825",
-  "post-1895826",
   "post-1895959",
   "post-1895827",
   "post-1895828",
@@ -1558,7 +1557,9 @@
   "post-1897421",
   "post-1897579",
   "post-1897427",
-  "post-1897589"
+  "post-1897589",
+  "post-1897428",
+  "post-1897429"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1800,7 +1801,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 24,
-  "next_after": 1796737795.3237584
+  "count": 25,
+  "next_after": 1796739684.069045
  }
 }
