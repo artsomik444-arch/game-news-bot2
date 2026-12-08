@@ -556,12 +556,10 @@
   "https://vgtimes.ru/gaming-news/177170-nozh-boar-carver-stal-kultovym-oruzhiem-v-cyberpunk-2077.html",
   "https://vgtimes.ru/gaming-news/177177-cvetochnaya-lavka-pekarnya-ili-geym-shop-pokazan-treyler-tiny-shop-make-it-cozy-v-kotorom-raskryli-datu-vyhoda.html",
   "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html",
-  "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html"
+  "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html",
+  "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cc8749b9b7fefb1aeb9df55bbf6e442d",
-  "9fc7da5e48acaa79c363c2e1bf5a1970",
-  "7d11f5930dff0c64fa397bb64487715d",
   "329ebd5a91ddb39bb0a41bb8fc3ed2a3",
   "cfbdc8a0c77c4eb1daface18b7722ffb",
   "e2f0ad7722b0b05dedc2f03fec83322f",
@@ -1058,7 +1056,10 @@
   "e00d2710dd7921984a4e1fa2de165585",
   "e6c0649dc90a35ca1898631f6568762d",
   "524178ac90590b9f680aa78bd0a8b9d8",
-  "89315d1584e2760a9a0e5377802e5620"
+  "89315d1584e2760a9a0e5377802e5620",
+  "cbe1f615259e94fca9ba46fd10567850",
+  "d02b1c323bc65a92ccfe6711ba641bc8",
+  "d39eb98b6b92483bb13128b4bb149e86"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895828",
@@ -1802,7 +1803,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 29,
-  "next_after": 1796746553.9087834
+  "count": 30,
+  "next_after": 1796748398.9444344
  }
 }
