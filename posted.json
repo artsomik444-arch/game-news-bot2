@@ -555,10 +555,10 @@
   "https://vgtimes.ru/gaming-news/177120-rayman-legends-retold-ispravila-250-bagov.html",
   "https://vgtimes.ru/gaming-news/177170-nozh-boar-carver-stal-kultovym-oruzhiem-v-cyberpunk-2077.html",
   "https://vgtimes.ru/gaming-news/177177-cvetochnaya-lavka-pekarnya-ili-geym-shop-pokazan-treyler-tiny-shop-make-it-cozy-v-kotorom-raskryli-datu-vyhoda.html",
-  "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html"
+  "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html",
+  "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "aad0a34797710770c36b5c3817cf2086",
   "ffd542edbb269c91161dbd12b9ca6535",
   "f463bd80034e587fb34d8064f25d2dba",
   "6e83ae25f09fecb8c86e4b1a2569a65a",
@@ -1057,7 +1057,8 @@
   "9108bc8b3437f12b2ebf2c13397f6aaf",
   "3188f00a80e15c59ae6d2672f77576a8",
   "54a96cdf1d2979927a2e7539e01fd2aa",
-  "257404140ad6101be2a6861e15ea6c24"
+  "257404140ad6101be2a6861e15ea6c24",
+  "d46af4689837c00004f40d3f9874548b"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895827",
@@ -1801,7 +1802,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 26,
-  "next_after": 1796741186.6067023
+  "count": 27,
+  "next_after": 1796743190.3281214
  }
 }
