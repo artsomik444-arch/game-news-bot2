@@ -144,7 +144,8 @@
   "https://stopgame.ru/newsdata/73782/simulyator_zhizni_everbloom_poluchit_versii_dlya_playstation_5_i_xbox_series",
   "https://stopgame.ru/newsdata/73783/vyshla_the_regreening_komfortnaya_igra_pro_iscelenie_prirody",
   "https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
-  "https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru"
+  "https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
+  "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -531,7 +532,10 @@
   "https://vgtimes.ru/gaming-news/177067-v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove.html",
   "https://vgtimes.ru/gaming-news/177080-blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go.html",
   "https://vgtimes.ru/gaming-news/177082-v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka.html",
-  "https://vgtimes.ru/gaming-news/177136-igrok-perenes-sohranenie-gta-vi-s-ps5-na-pk-bez-vzloma-konsoli-igra-esche-ne-vyshla-na-kompyuter.html"
+  "https://vgtimes.ru/gaming-news/177136-igrok-perenes-sohranenie-gta-vi-s-ps5-na-pk-bez-vzloma-konsoli-igra-esche-ne-vyshla-na-kompyuter.html",
+  "https://vgtimes.ru/gaming-news/177089-ea-ubrala-preduprezhdenie-ob-ii-so-stranicy-marvels-iron-man-posle-kritiki-igrokov.html",
+  "https://vgtimes.ru/gaming-news/177091-v-gta-6-mozhno-osushit-vodohranilische-za-57-dney-i-nayti-na-dne-razbituyu-mashinu-s-pistoletom.html",
+  "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1025,12 +1029,6 @@
   "d0bc9c390f9b4db2935cc677648997c4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895759",
-  "post-1895760",
-  "post-1895762",
-  "post-1895763",
-  "post-1895764",
-  "post-1895771",
   "post-1895774",
   "post-1895776",
   "post-1895777",
@@ -1524,7 +1522,13 @@
   "post-1897458",
   "post-1897357",
   "post-1897359",
-  "post-1897464"
+  "post-1897464",
+  "post-1897364",
+  "post-1897365",
+  "post-1897367",
+  "post-1897368",
+  "post-1897370",
+  "post-1897476"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1754,11 +1758,13 @@
   "WqDLYW6dry57MgyYPLJmFM",
   "odEKNZZY2smCErEsnJckm",
   "LpVUG4A54YhEfLDkCMXV2E",
-  "da2k8p3Q6oAU4eL9VSmUS7"
+  "da2k8p3Q6oAU4eL9VSmUS7",
+  "qhh788U4RfdNE4tNtUbvsZ",
+  "p38f6URkJXYqbmwytZBpKH"
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 7,
-  "next_after": 1796715002.9919472
+  "count": 8,
+  "next_after": 1796715959.2426817
  }
 }
