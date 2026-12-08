@@ -545,7 +545,8 @@
   "https://vgtimes.ru/gaming-news/177105-v-persona-4-revival-pokazali-komandu-syschikov-geroi-raskroyut-tayny-i-probudyat-persony.html",
   "https://vgtimes.ru/news/177101-vyshla-russkaya-ozvuchka-pervoy-devil-may-cry-ot-chpok-street.html",
   "https://vgtimes.ru/movies-and-tv-series/177107-kameo-urodlivogo-sonika-v-filme-dobavili-bez-razresheniya-sega-i-paramount.html",
-  "https://vgtimes.ru/gaming-news/177109-za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek.html"
+  "https://vgtimes.ru/gaming-news/177109-za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek.html",
+  "https://vgtimes.ru/gaming-news/177112-v-portal-2-otklyuchili-podbor-sluchaynyh-naparnikov-na-fone-opaseniy-vzloma-cherez-uyazvimost.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1045,7 +1046,6 @@
   "f46a789f11767e1edead54302b871491"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895909",
   "post-1895919",
   "post-1895812",
   "post-1895813",
@@ -1544,7 +1544,8 @@
   "post-1897520",
   "post-1897405",
   "post-1897526",
-  "post-1897529"
+  "post-1897529",
+  "post-1897539"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1780,7 +1781,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 13,
-  "next_after": 1796723970.1455815
+  "count": 14,
+  "next_after": 1796724939.9749331
  }
 }
