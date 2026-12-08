@@ -146,7 +146,8 @@
   "https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
   "https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
   "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
-  "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
+  "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
+  "https://stopgame.ru/newsdata/73788/gta_vi_vozglavila_noyabrskiy_chart_zagruzok_ps_store"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -561,8 +562,6 @@
   "https://vgtimes.ru/gaming-news/177233-gta-6-ustanovila-rekord-prodazh-sredi-igr-xbox-na-starte-i-teper-dostupna-na-televizorah-samsung.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "635479816c662036dfc0c94902ca87eb",
-  "4f42f6d28a0ff89b781c51fb60df09c1",
   "a1445da1023c5874d88d2b32608b8443",
   "8b4dd71b45b1b063c364b8a906770753",
   "57d2685cd095921b8d24c0e85a7d77fc",
@@ -1060,7 +1059,9 @@
   "973f5517745e692986163599e2ad9c16",
   "7e6d18fef9310cc3b1d6034308b868f2",
   "558f556633fb5cc206d1558469341ed4",
-  "22b6507f8270a6b233f27c6ca8dc5032"
+  "22b6507f8270a6b233f27c6ca8dc5032",
+  "ccc2c26dbae410034d3c29531e9d0179",
+  "30990c671617c9bdfefc12ae6fb1839c"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1895830",
@@ -1804,8 +1805,8 @@
   "b8fVJz56dXMZKNoTU63y6b"
  ],
  "_meta": {
-  "day": "2026-12-08",
-  "count": 36,
+  "day": "2026-12-09",
+  "count": 0,
   "next_after": 1796759318.810914
  }
 }
