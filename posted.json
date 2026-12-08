@@ -145,7 +145,8 @@
   "https://stopgame.ru/newsdata/73783/vyshla_the_regreening_komfortnaya_igra_pro_iscelenie_prirody",
   "https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
   "https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
-  "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr"
+  "https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
+  "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -539,7 +540,9 @@
   "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
   "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html",
   "https://vgtimes.ru/video/177099-overwatch-nameknula-na-kollaboraciyu-s-fallout-v-treylere-6-sezona-poyavilsya-vault-boy.html",
-  "https://vgtimes.ru/gaming-news/177100-registraciya-v-xbox-cherez-apple-i-google-teper-zanimaet-144-sekundy.html"
+  "https://vgtimes.ru/gaming-news/177100-registraciya-v-xbox-cherez-apple-i-google-teper-zanimaet-144-sekundy.html",
+  "https://vgtimes.ru/gaming-news/177103-v-marathon-dobavyat-pervyy-postoyannyy-pve-rezhim-obnovlenie-simbioz-vyydet-8-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/177105-v-persona-4-revival-pokazali-komandu-syschikov-geroi-raskroyut-tayny-i-probudyat-persony.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "1180c45cd86fc89a2eccbfeff304ccc2",
@@ -1032,12 +1035,11 @@
   "57cbe0199169fb04589d1c7255376c3e",
   "d0bc9c390f9b4db2935cc677648997c4",
   "3048e550e14cb983d4ca15d27471c0ae",
-  "0d78f125deb5399081ff2825ce6ed909"
+  "0d78f125deb5399081ff2825ce6ed909",
+  "9d3aeefee82b35f7fba27d9f6f954f81",
+  "b32abaea716bd75cf3bd2264f5ebeae6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1895882",
-  "post-1895797",
-  "post-1895798",
   "post-1895800",
   "post-1895897",
   "post-1895804",
@@ -1534,7 +1536,10 @@
   "post-1897385",
   "post-1897386",
   "post-1897490",
-  "post-1897392"
+  "post-1897392",
+  "post-1897400",
+  "post-1897401",
+  "post-1897520"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1770,7 +1775,7 @@
  ],
  "_meta": {
   "day": "2026-12-08",
-  "count": 10,
-  "next_after": 1796719829.4895732
+  "count": 11,
+  "next_after": 1796721742.070458
  }
 }
