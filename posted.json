@@ -171,7 +171,8 @@
   "https://stopgame.ru/newsdata/73809/helldivers_ii_apdeyt_s_napadeniem_avtomatonov_i_kollaboraciya_s_dyunoy",
   "https://stopgame.ru/newsdata/73810/anons_nickelodeon_cozy_adventures_simulyatora_lagerya_s_geroyami_multikov_nickelodeon",
   "https://stopgame.ru/newsdata/73811/alpinistskoe_priklyuchenie_cairn_vesnoy_vyydet_na_xbox_series",
-  "https://stopgame.ru/newsdata/73812/bafta_ne_budet_zapreschat_igram_s_ispolzovaniem_ii_pretendovat_na_nagrady"
+  "https://stopgame.ru/newsdata/73812/bafta_ne_budet_zapreschat_igram_s_ispolzovaniem_ii_pretendovat_na_nagrady",
+  "https://stopgame.ru/newsdata/73813/razrabotchiki_rayman_legends_retold_spryatali_v_igre_poslanie_protiv_ii"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -605,11 +606,11 @@
   "https://vgtimes.ru/gaming-news/177221-reyting-metroid-ravenous-raskryl-detali-syuzheta-samus-poterpit-krushenie-posle-napadeniya-ubiyc.html",
   "https://vgtimes.ru/movies-and-tv-series/177220-anime-po-ghost-of-tsushima-legends-pokazhet-vtorzhenie-mongolov-i-poyavlenie-prizraka.html",
   "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html",
-  "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html"
+  "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html",
+  "https://vgtimes.ru/movies-and-tv-series/177232-lyudi-iks-i-mstiteli-vpervye-vstretilis-v-treylere-mstiteley-dumsdey.html",
+  "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fc6b6273d87cbd998ca47ea8c9dd35d0",
-  "df226c4a30fd56775c4eb4d7621411f0",
   "fd55a18c0df54845e2fede3b9767e77a",
   "6d812470659361e55b65252f5b56ae0d",
   "f000300d8c6bcb8c2005a625c16178e1",
@@ -1107,12 +1108,11 @@
   "992a7af53861259d4b634504b440f93d",
   "0d24ce5701bad2304cd08ee4f21ee7cb",
   "e7a6b820289cd69cc631808a87350358",
-  "83b30ac5c0fd5cfc4ed0fa6006383fe7"
+  "83b30ac5c0fd5cfc4ed0fa6006383fe7",
+  "0c09f6cd54b731a89e46b1d7ae838c60",
+  "9c391206e20cfbdcce6b5a94b30d49ae"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896187",
-  "post-1896188",
-  "post-1896403",
   "post-1896424",
   "post-1896427",
   "post-1896238",
@@ -1609,7 +1609,10 @@
   "post-1897716",
   "post-1897718",
   "post-1897719",
-  "post-1897838"
+  "post-1897838",
+  "post-1897720",
+  "post-1897721",
+  "post-1897724"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1858,11 +1861,13 @@
   "7NS5tT8mvaYqxbzkBT7cQk",
   "5tXhu9b9BsiR7W8ayFKCcc",
   "EB5QQ6rfKexQfbjoTpuK7A",
-  "pUCE7wTLBriKhGwaDysEzA"
+  "pUCE7wTLBriKhGwaDysEzA",
+  "iEyMhdJxW9L3YnMTrqk8Y5",
+  "8ZJw5iWDcMTzJXpKsbDgzU"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 4,
-  "next_after": 1796798759.8320215
+  "count": 5,
+  "next_after": 1796800613.777754
  }
 }
