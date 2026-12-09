@@ -637,8 +637,6 @@
   "https://vgtimes.ru/video/177349-fanatskiy-port-paper-mario-na-pc-podderzhivaet-do-144-kadrov-v-sekundu-i-razreshenie-4k.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "268be2aa7dce96fc9f834a5bc8ddce34",
-  "81583877d67ce9789800b56b97775f5c",
   "badc77ffbf4c82a8ebc412728e40e3cb",
   "d044a96f5079b352e2d61558c98a63bd",
   "963dbe62e2f928a0cfa2b0fc7ca97fc6",
@@ -1136,7 +1134,9 @@
   "d627e9f0a00b61a658c1c6be3d5511d2",
   "c524d9db543c117f238f0d979438b800",
   "13feed24fd1dcdc773523bbaf7565190",
-  "7e723e5dcb496c854de4ad5e3537be09"
+  "7e723e5dcb496c854de4ad5e3537be09",
+  "6094b6a6e2e9db76220b586a9d085d88",
+  "3cc6ccc4c9f6d0d556a83a504571f91d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896301",
@@ -1902,7 +1902,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 31,
-  "next_after": 1796844880.875419
+  "count": 32,
+  "next_after": 1796846011.8699963
  }
 }
