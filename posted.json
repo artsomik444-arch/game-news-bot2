@@ -611,10 +611,11 @@
   "https://vgtimes.ru/movies-and-tv-series/177232-lyudi-iks-i-mstiteli-vpervye-vstretilis-v-treylere-mstiteley-dumsdey.html",
   "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html",
   "https://vgtimes.ru/articles/177097-moy-igrovoy-2026-god.html",
-  "https://vgtimes.ru/gaming-news/177237-v-runescape-dragonwilds-dobavili-navyk-molitva-i-nabor-dlya-stroitelstva-elfiyskih-gorodov.html"
+  "https://vgtimes.ru/gaming-news/177237-v-runescape-dragonwilds-dobavili-navyk-molitva-i-nabor-dlya-stroitelstva-elfiyskih-gorodov.html",
+  "https://vgtimes.ru/gaming-news/177240-v-steam-mozhno-besplatno-skachat-simulyator-arheologa-digsite-archeology-in-egypt.html",
+  "https://vgtimes.ru/gaming-news/177239-v-stellaris-victoria-3-i-afterworld-raskryli-kak-ispolzuyut-ii-v-razrabotke.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f000300d8c6bcb8c2005a625c16178e1",
   "02c6b7c370e2f083afda3b72f410797a",
   "dbb06f240df10014f0bc41ab9c2ffddc",
   "f4800f0557b3f29219eecece07729d7c",
@@ -1113,10 +1114,10 @@
   "0c09f6cd54b731a89e46b1d7ae838c60",
   "9c391206e20cfbdcce6b5a94b30d49ae",
   "34e4ca294d2e123d5fefedd22991d19a",
-  "254f67101c9580c8567edd53bcecae6e"
+  "254f67101c9580c8567edd53bcecae6e",
+  "49b3f59d3114bdc7c8c51a09681a2c1d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896440",
   "post-1896248",
   "post-1896252",
   "post-1896254",
@@ -1615,7 +1616,8 @@
   "post-1897741",
   "post-1897742",
   "post-1897743",
-  "post-1897867"
+  "post-1897867",
+  "post-1897746"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1871,7 +1873,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 7,
-  "next_after": 1796804439.1103625
+  "count": 8,
+  "next_after": 1796805901.2265728
  }
 }
