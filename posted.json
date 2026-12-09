@@ -630,12 +630,10 @@
   "https://vgtimes.ru/gaming-news/177301-v-seti-poyavilsya-sinopsis-syuzheta-injustice-3-podrobnosti-raskryli-pered-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177264-gta-6-chasche-drugih-igr-popala-v-long-list-bafta-2027-12-raz.html",
   "https://vgtimes.ru/video-game-previews/177298-ashen-swarm-preview.html",
-  "https://vgtimes.ru/movies-and-tv-series/177311-sonik-i-shedou-otpravyatsya-v-puteshestvie-vo-vremeni-chtoby-ostanovit-robotnika-i-metal-sonika-vyshel-treyler.html"
+  "https://vgtimes.ru/movies-and-tv-series/177311-sonik-i-shedou-otpravyatsya-v-puteshestvie-vo-vremeni-chtoby-ostanovit-robotnika-i-metal-sonika-vyshel-treyler.html",
+  "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "68623186495c15acdce8e4230f2926e8",
-  "cb3a008721047cf99372e368b338fc06",
-  "a968a7bf1d44c1de904ed684e07aee0a",
   "a405c4b2086177f4f0f20af3494210da",
   "f0e37ae51cc25d560513b66b90be95ac",
   "1143a3d9e7c410bdbf05a40d0eaedfd7",
@@ -1132,7 +1130,10 @@
   "49b3f59d3114bdc7c8c51a09681a2c1d",
   "1a189acf2b492422e5c8f5eafcdb1753",
   "96787f3d4d6090194fd089205ce3f42c",
-  "fbe30aad82533fea5450efeac7a72041"
+  "fbe30aad82533fea5450efeac7a72041",
+  "5f2f67a3194d8d6c6d12a93efcd2e6b9",
+  "25d3d5939d6fb1f0aa2ff91d06ec1df9",
+  "4c47bf5cf403c439f765ebf869ebc532"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896289",
@@ -1897,7 +1898,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 22,
-  "next_after": 1796827635.5853403
+  "count": 23,
+  "next_after": 1796829410.8828115
  }
 }
