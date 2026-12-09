@@ -637,9 +637,6 @@
   "https://vgtimes.ru/video/177349-fanatskiy-port-paper-mario-na-pc-podderzhivaet-do-144-kadrov-v-sekundu-i-razreshenie-4k.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f45f9e7f1094fbe72c4872fdcf9e447b",
-  "8997be79e57ff3b94285e07b222cd756",
-  "6309f679d57b573cae8d3bb1c3926fa0",
   "268be2aa7dce96fc9f834a5bc8ddce34",
   "81583877d67ce9789800b56b97775f5c",
   "badc77ffbf4c82a8ebc412728e40e3cb",
@@ -1136,10 +1133,12 @@
   "52db858480f585e70db9590240d4c1ce",
   "58136dbf4ec7e7aac5035e85f7ccd782",
   "07519a99b0ea29443c1643a4eb8ed239",
-  "d627e9f0a00b61a658c1c6be3d5511d2"
+  "d627e9f0a00b61a658c1c6be3d5511d2",
+  "c524d9db543c117f238f0d979438b800",
+  "13feed24fd1dcdc773523bbaf7565190",
+  "7e723e5dcb496c854de4ad5e3537be09"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896295",
   "post-1896301",
   "post-1896308",
   "post-1896313",
@@ -1638,7 +1637,8 @@
   "post-1897966",
   "post-1897987",
   "post-1898016",
-  "post-1898046"
+  "post-1898046",
+  "post-1898082"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1901,7 +1901,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 29,
-  "next_after": 1796842202.1251254
+  "count": 30,
+  "next_after": 1796843759.2474058
  }
 }
