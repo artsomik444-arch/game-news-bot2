@@ -626,7 +626,8 @@
   "https://vgtimes.ru/news/177261-iranskoe-izdanie-gamefa-bez-soglasiya-glavreda-povysilo-ocenku-gta-6-s-8-do-10-ballov.html",
   "https://vgtimes.ru/gaming-news/177297-bystraya-ezda-v-gta-6-mozhet-uronit-fps-do-30-dazhe-na-pk-s-rtx-5090-i-ryzen-9800x3d.html",
   "https://vgtimes.ru/gaming-news/177263-v-gta-6-ispravili-bag-iz-za-kotorogo-lyusiya-mogla-ostatsya-bez-odezhdy.html",
-  "https://vgtimes.ru/gaming-news/177301-v-seti-poyavilsya-sinopsis-syuzheta-injustice-3-podrobnosti-raskryli-pered-the-game-awards.html"
+  "https://vgtimes.ru/gaming-news/177301-v-seti-poyavilsya-sinopsis-syuzheta-injustice-3-podrobnosti-raskryli-pered-the-game-awards.html",
+  "https://vgtimes.ru/gaming-news/177264-gta-6-chasche-drugih-igr-popala-v-long-list-bafta-2027-12-raz.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "68623186495c15acdce8e4230f2926e8",
@@ -1131,7 +1132,6 @@
   "fbe30aad82533fea5450efeac7a72041"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896279",
   "post-1896284",
   "post-1896289",
   "post-1896294",
@@ -1630,7 +1630,8 @@
   "post-1897917",
   "post-1897768",
   "post-1897771",
-  "post-1897772"
+  "post-1897772",
+  "post-1897966"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1892,7 +1893,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 17,
-  "next_after": 1796819617.7354493
+  "count": 18,
+  "next_after": 1796820659.2860599
  }
 }
