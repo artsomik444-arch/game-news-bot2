@@ -160,7 +160,8 @@
   "https://stopgame.ru/newsdata/73798/esche_odin_proval_veteranov_blizzard_studiya_bonfire_zakryvaetsya_posle_reliza_arkheron",
   "https://stopgame.ru/newsdata/73799/v_set_popali_screenshots_iz_otmenennoy_versii_remeyka_star_wars_knights_of_the_old_republic",
   "https://stopgame.ru/newsdata/73800/starfinder_afterlight_obrela_datu_zapuska_v_rannem_dostupe_21_yanvarya",
-  "https://stopgame.ru/newsdata/73801/tirazh_horror_metroidvanii_silver_pines_perevalil_za_200_tysyach_kopiy"
+  "https://stopgame.ru/newsdata/73801/tirazh_horror_metroidvanii_silver_pines_perevalil_za_200_tysyach_kopiy",
+  "https://stopgame.ru/newsdata/73802/warhammer_40_000_dawn_of_war_iv_stala_liderom_ezhenedelnogo_charta_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -575,12 +576,11 @@
   "https://vgtimes.ru/gaming-news/177233-gta-6-ustanovila-rekord-prodazh-sredi-igr-xbox-na-starte-i-teper-dostupna-na-televizorah-samsung.html",
   "https://vgtimes.ru/gaming-news/177184-neoficialnye-porty-mogut-uskorit-vyhod-gta-6-na-pc.html",
   "https://vgtimes.ru/gaming-news/177183-gothic-ii-s-nochyu-vorona-i-russkoy-lokalizaciey-vyshla-na-iphone-i-ipad.html",
-  "https://vgtimes.ru/gaming-news/177187-mod-dlya-elden-ring-dobavil-trassirovku-luchey-dlya-osvescheniya-i-otrazheniy-dlya-igry-nuzhno-otklyuchit-antichit.html"
+  "https://vgtimes.ru/gaming-news/177187-mod-dlya-elden-ring-dobavil-trassirovku-luchey-dlya-osvescheniya-i-otrazheniy-dlya-igry-nuzhno-otklyuchit-antichit.html",
+  "https://vgtimes.ru/gaming-news/177189-sony-s-1-dekabrya-2027-goda-perestanet-prinimat-zayavki-na-vypusk-igr-na-diskah.html",
+  "https://vgtimes.ru/gaming-news/177191-v-spatula-smackdown-po-tft-na-roblox-mozhno-bit-sopernikov-gigantskoy-lopatkoy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f13cd6ff2f8b3d9c39783f2d0049ef22",
-  "749eb3302d212e9fa503799c3e132a15",
-  "03c9e76a5a18a322ead8372725292ef5",
   "3c0e782f078702ad72eba19e503ba425",
   "14dc36bea05d8b974f45fd8fb13bcbdd",
   "4431c4562a09680910d465566eabe72e",
@@ -1077,15 +1077,12 @@
   "170acb3446337ff68e5f9baaf742fa51",
   "746f7bc01b8460058a0b761167b477f0",
   "d9d2fb7216087f1a9a61341cb08412ef",
-  "d9905f62804cdbbc86c9384c691cac2e"
+  "d9905f62804cdbbc86c9384c691cac2e",
+  "107888b9c11e92ae0692f6b10e160a0a",
+  "b1713c0f136a8410a4672c6e1231f0b4",
+  "7efb7eb90f73b5f08e333d8109e63b68"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896051",
-  "post-1896056",
-  "post-1896225",
-  "post-1896067",
-  "post-1896231",
-  "post-1896074",
   "post-1896075",
   "post-1896078",
   "post-1896079",
@@ -1579,7 +1576,13 @@
   "post-1897633",
   "post-1897634",
   "post-1897635",
-  "post-1897636"
+  "post-1897636",
+  "post-1897639",
+  "post-1897641",
+  "post-1897642",
+  "post-1897643",
+  "post-1897646",
+  "post-1897648"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1824,7 +1827,8 @@
   "KG7M29oamsejhhtxLjq59M",
   "tMpa87TwE4KnuYinPqGPME",
   "oySidwJkr4zwU4nawDrEcT",
-  "UrXn7zQ9b2m44JroMyHC3Z"
+  "UrXn7zQ9b2m44JroMyHC3Z",
+  "7NS5tT8mvaYqxbzkBT7cQk"
  ],
  "_meta": {
   "day": "2026-12-09",
