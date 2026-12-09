@@ -172,7 +172,8 @@
   "https://stopgame.ru/newsdata/73810/anons_nickelodeon_cozy_adventures_simulyatora_lagerya_s_geroyami_multikov_nickelodeon",
   "https://stopgame.ru/newsdata/73811/alpinistskoe_priklyuchenie_cairn_vesnoy_vyydet_na_xbox_series",
   "https://stopgame.ru/newsdata/73812/bafta_ne_budet_zapreschat_igram_s_ispolzovaniem_ii_pretendovat_na_nagrady",
-  "https://stopgame.ru/newsdata/73813/razrabotchiki_rayman_legends_retold_spryatali_v_igre_poslanie_protiv_ii"
+  "https://stopgame.ru/newsdata/73813/razrabotchiki_rayman_legends_retold_spryatali_v_igre_poslanie_protiv_ii",
+  "https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -611,7 +612,6 @@
   "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fd55a18c0df54845e2fede3b9767e77a",
   "6d812470659361e55b65252f5b56ae0d",
   "f000300d8c6bcb8c2005a625c16178e1",
   "02c6b7c370e2f083afda3b72f410797a",
@@ -1110,12 +1110,10 @@
   "e7a6b820289cd69cc631808a87350358",
   "83b30ac5c0fd5cfc4ed0fa6006383fe7",
   "0c09f6cd54b731a89e46b1d7ae838c60",
-  "9c391206e20cfbdcce6b5a94b30d49ae"
+  "9c391206e20cfbdcce6b5a94b30d49ae",
+  "34e4ca294d2e123d5fefedd22991d19a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896424",
-  "post-1896427",
-  "post-1896238",
   "post-1896239",
   "post-1896241",
   "post-1896243",
@@ -1612,7 +1610,10 @@
   "post-1897838",
   "post-1897720",
   "post-1897721",
-  "post-1897724"
+  "post-1897724",
+  "post-1897729",
+  "post-1897730",
+  "post-1897733"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1867,7 +1868,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 5,
-  "next_after": 1796800613.777754
+  "count": 6,
+  "next_after": 1796802658.8701062
  }
 }
