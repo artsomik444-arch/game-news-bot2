@@ -609,10 +609,11 @@
   "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html",
   "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html",
   "https://vgtimes.ru/movies-and-tv-series/177232-lyudi-iks-i-mstiteli-vpervye-vstretilis-v-treylere-mstiteley-dumsdey.html",
-  "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html"
+  "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html",
+  "https://vgtimes.ru/articles/177097-moy-igrovoy-2026-god.html",
+  "https://vgtimes.ru/gaming-news/177237-v-runescape-dragonwilds-dobavili-navyk-molitva-i-nabor-dlya-stroitelstva-elfiyskih-gorodov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6d812470659361e55b65252f5b56ae0d",
   "f000300d8c6bcb8c2005a625c16178e1",
   "02c6b7c370e2f083afda3b72f410797a",
   "dbb06f240df10014f0bc41ab9c2ffddc",
@@ -1111,15 +1112,10 @@
   "83b30ac5c0fd5cfc4ed0fa6006383fe7",
   "0c09f6cd54b731a89e46b1d7ae838c60",
   "9c391206e20cfbdcce6b5a94b30d49ae",
-  "34e4ca294d2e123d5fefedd22991d19a"
+  "34e4ca294d2e123d5fefedd22991d19a",
+  "254f67101c9580c8567edd53bcecae6e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896239",
-  "post-1896241",
-  "post-1896243",
-  "post-1896244",
-  "post-1896245",
-  "post-1896246",
   "post-1896440",
   "post-1896248",
   "post-1896252",
@@ -1613,7 +1609,13 @@
   "post-1897724",
   "post-1897729",
   "post-1897730",
-  "post-1897733"
+  "post-1897733",
+  "post-1897739",
+  "post-1897740",
+  "post-1897741",
+  "post-1897742",
+  "post-1897743",
+  "post-1897867"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1864,11 +1866,12 @@
   "EB5QQ6rfKexQfbjoTpuK7A",
   "pUCE7wTLBriKhGwaDysEzA",
   "iEyMhdJxW9L3YnMTrqk8Y5",
-  "8ZJw5iWDcMTzJXpKsbDgzU"
+  "8ZJw5iWDcMTzJXpKsbDgzU",
+  "U6Mb7Xun6irYMqMD3Ruibi"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 6,
-  "next_after": 1796802658.8701062
+  "count": 7,
+  "next_after": 1796804439.1103625
  }
 }
