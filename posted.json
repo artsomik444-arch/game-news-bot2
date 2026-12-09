@@ -621,7 +621,8 @@
   "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177253-v-steam-srazu-pyat-igr-stali-navsegda-besplatnymi-sredi-nih-rogalik-pro-oboronu-kuznicy-i-srednevekovyy-detektiv.html",
   "https://vgtimes.ru/gaming-news/177257-pokmon-pokopia-i-esche-dve-igry-dlya-switch-2-zapustili-na-originalnoy-switch-v-zagruzhennyh-oblastyah-chastota-kadrov-padaet-nizhe-30.html",
-  "https://vgtimes.ru/tech-and-hardware/177293-vosstanovlennaya-ps5-pro-za-900-okazalas-zablokirovannoy-sony-otmetila-ee-kak-ukradennuyu.html"
+  "https://vgtimes.ru/tech-and-hardware/177293-vosstanovlennaya-ps5-pro-za-900-okazalas-zablokirovannoy-sony-otmetila-ee-kak-ukradennuyu.html",
+  "https://vgtimes.ru/gaming-news/177258-lusiya-iz-gta-6-i-leon-kennedi-voshli-v-top-10-pornhub-za-2026-god.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "f4800f0557b3f29219eecece07729d7c",
@@ -1126,8 +1127,6 @@
   "96787f3d4d6090194fd089205ce3f42c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896271",
-  "post-1896274",
   "post-1896276",
   "post-1896277",
   "post-1896278",
@@ -1625,7 +1624,9 @@
   "post-1897762",
   "post-1897763",
   "post-1897764",
-  "post-1897766"
+  "post-1897766",
+  "post-1897767",
+  "post-1897917"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1878,11 +1879,12 @@
   "iEyMhdJxW9L3YnMTrqk8Y5",
   "8ZJw5iWDcMTzJXpKsbDgzU",
   "U6Mb7Xun6irYMqMD3Ruibi",
-  "Gh28rhhdLDxEcTnXtSLAWF"
+  "Gh28rhhdLDxEcTnXtSLAWF",
+  "GCYQden37SVH6j8AjQivWD"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 12,
-  "next_after": 1796811726.8888452
+  "count": 13,
+  "next_after": 1796813284.8237486
  }
 }
