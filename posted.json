@@ -161,7 +161,9 @@
   "https://stopgame.ru/newsdata/73799/v_set_popali_screenshots_iz_otmenennoy_versii_remeyka_star_wars_knights_of_the_old_republic",
   "https://stopgame.ru/newsdata/73800/starfinder_afterlight_obrela_datu_zapuska_v_rannem_dostupe_21_yanvarya",
   "https://stopgame.ru/newsdata/73801/tirazh_horror_metroidvanii_silver_pines_perevalil_za_200_tysyach_kopiy",
-  "https://stopgame.ru/newsdata/73802/warhammer_40_000_dawn_of_war_iv_stala_liderom_ezhenedelnogo_charta_steam"
+  "https://stopgame.ru/newsdata/73802/warhammer_40_000_dawn_of_war_iv_stala_liderom_ezhenedelnogo_charta_steam",
+  "https://stopgame.ru/newsdata/73803/anonsirovan_sikvel_rimskogo_gradostroya_imperium_romanum",
+  "https://stopgame.ru/newsdata/73804/owlcat_vypustila_poslednee_dopolnenie_dlya_warhammer_40_000_rogue_trader"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -578,12 +580,13 @@
   "https://vgtimes.ru/gaming-news/177183-gothic-ii-s-nochyu-vorona-i-russkoy-lokalizaciey-vyshla-na-iphone-i-ipad.html",
   "https://vgtimes.ru/gaming-news/177187-mod-dlya-elden-ring-dobavil-trassirovku-luchey-dlya-osvescheniya-i-otrazheniy-dlya-igry-nuzhno-otklyuchit-antichit.html",
   "https://vgtimes.ru/gaming-news/177189-sony-s-1-dekabrya-2027-goda-perestanet-prinimat-zayavki-na-vypusk-igr-na-diskah.html",
-  "https://vgtimes.ru/gaming-news/177191-v-spatula-smackdown-po-tft-na-roblox-mozhno-bit-sopernikov-gigantskoy-lopatkoy.html"
+  "https://vgtimes.ru/gaming-news/177191-v-spatula-smackdown-po-tft-na-roblox-mozhno-bit-sopernikov-gigantskoy-lopatkoy.html",
+  "https://vgtimes.ru/movies-and-tv-series/177194-pobeditel-realiti-shou-po-motivam-fallout-poluchit-million-dollarov.html",
+  "https://vgtimes.ru/gaming-news/177195-gta-5-zapustili-na-android-s-pomoschyu-xendroid-na-snapdragon-8-elite-igra-vydaet-30-kadrov-v-sekundu.html",
+  "https://vgtimes.ru/gaming-news/177196-gorgonu-peredelali-v-remeyke-homm-3-posle-kritiki-fanatov-oblik-stal-blizhe-k-originalu.html",
+  "https://vgtimes.ru/gaming-news/177197-v-gta-6-ne-budet-pohodov-v-tualet-i-oplaty-u-kassira-razrabotchiki-nazvali-eto-skuchnym.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3c0e782f078702ad72eba19e503ba425",
-  "14dc36bea05d8b974f45fd8fb13bcbdd",
-  "4431c4562a09680910d465566eabe72e",
   "62f43b27fc5957324d4ef4ea2e6a63b6",
   "87f4edbec4d3d280a4c957827a97f358",
   "1c16e66e8e380fdfe73a4e3c5db07ba1",
@@ -1080,15 +1083,12 @@
   "d9905f62804cdbbc86c9384c691cac2e",
   "107888b9c11e92ae0692f6b10e160a0a",
   "b1713c0f136a8410a4672c6e1231f0b4",
-  "7efb7eb90f73b5f08e333d8109e63b68"
+  "7efb7eb90f73b5f08e333d8109e63b68",
+  "6be0946569d1fac8dc37f33b63622a44",
+  "78cf3a15d47a7cd7f1804edccb75ce69",
+  "e321e619189e444ba2770e235edbb7c8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896075",
-  "post-1896078",
-  "post-1896079",
-  "post-1896242",
-  "post-1896250",
-  "post-1896260",
   "post-1896275",
   "post-1896286",
   "post-1896298",
@@ -1582,7 +1582,13 @@
   "post-1897642",
   "post-1897643",
   "post-1897646",
-  "post-1897648"
+  "post-1897648",
+  "post-1897654",
+  "post-1897655",
+  "post-1897656",
+  "post-1897660",
+  "post-1897661",
+  "post-1897662"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
