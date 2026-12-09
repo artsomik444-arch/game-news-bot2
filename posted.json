@@ -634,9 +634,6 @@
   "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1143a3d9e7c410bdbf05a40d0eaedfd7",
-  "c1287fcd91ebc527d8d975cf6f442de8",
-  "63996a1dbf738ae211f84baa19e0913b",
   "805d9d61f98a262f8a087abedc13dd29",
   "9342c2978893f6640ab230aa99073d5a",
   "3a0f2e3dcb8e8b9e2029c7afaf8b90d5",
@@ -1133,7 +1130,10 @@
   "25d3d5939d6fb1f0aa2ff91d06ec1df9",
   "4c47bf5cf403c439f765ebf869ebc532",
   "1f5c4f707afdb1365cf1cc6cae25f262",
-  "0f6f3228a350eaefbe14fb12329d64d1"
+  "0f6f3228a350eaefbe14fb12329d64d1",
+  "07e8924deb039550ef58e42cc01337a5",
+  "d189d81b388fe071dab422336d263f9e",
+  "7dea6c20bc271c3f9ba186a618636d5d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896294",
@@ -1898,7 +1898,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 24,
-  "next_after": 1796831520.0301175
+  "count": 25,
+  "next_after": 1796833058.8566818
  }
 }
