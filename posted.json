@@ -165,7 +165,8 @@
   "https://stopgame.ru/newsdata/73803/anonsirovan_sikvel_rimskogo_gradostroya_imperium_romanum",
   "https://stopgame.ru/newsdata/73804/owlcat_vypustila_poslednee_dopolnenie_dlya_warhammer_40_000_rogue_trader",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
-  "https://stopgame.ru/newsdata/73806/amazon_predstavila_sorevnovatelnoe_realiti_shou_fallout_shelter_the_experiment"
+  "https://stopgame.ru/newsdata/73806/amazon_predstavila_sorevnovatelnoe_realiti_shou_fallout_shelter_the_experiment",
+  "https://stopgame.ru/newsdata/73807/rpg_pro_upravlenie_rok_gruppoy_rockbeasts_vyydet_na_scenu_27_yanvarya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -587,11 +588,12 @@
   "https://vgtimes.ru/gaming-news/177195-gta-5-zapustili-na-android-s-pomoschyu-xendroid-na-snapdragon-8-elite-igra-vydaet-30-kadrov-v-sekundu.html",
   "https://vgtimes.ru/gaming-news/177196-gorgonu-peredelali-v-remeyke-homm-3-posle-kritiki-fanatov-oblik-stal-blizhe-k-originalu.html",
   "https://vgtimes.ru/gaming-news/177197-v-gta-6-ne-budet-pohodov-v-tualet-i-oplaty-u-kassira-razrabotchiki-nazvali-eto-skuchnym.html",
-  "https://vgtimes.ru/gaming-news/177202-build-ot-roblox-sozdaet-igry-po-tekstovomu-zaprosu-zapusk-v-ssha-8-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/177202-build-ot-roblox-sozdaet-igry-po-tekstovomu-zaprosu-zapusk-v-ssha-8-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/177203-reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih.html",
+  "https://vgtimes.ru/gaming-news/177206-pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera.html",
+  "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "87f4edbec4d3d280a4c957827a97f358",
-  "1c16e66e8e380fdfe73a4e3c5db07ba1",
   "4a939093dcd75c8f3db8665301560e8d",
   "fb59aec6bee0dc5972d402323e13fa41",
   "b30149ccfa750544da103d409c72c5b7",
@@ -1089,25 +1091,11 @@
   "6be0946569d1fac8dc37f33b63622a44",
   "78cf3a15d47a7cd7f1804edccb75ce69",
   "e321e619189e444ba2770e235edbb7c8",
-  "c691447ae8b6bd3811ff4f812bc9539c"
+  "c691447ae8b6bd3811ff4f812bc9539c",
+  "a638a6a7dbb0f9ba8da8739991b4f301",
+  "25e6435fed0c44ebfde6a090e80c5849"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896275",
-  "post-1896286",
-  "post-1896298",
-  "post-1896142",
-  "post-1896143",
-  "post-1896144",
-  "post-1896146",
-  "post-1896152",
-  "post-1896153",
-  "post-1896154",
-  "post-1896155",
-  "post-1896156",
-  "post-1896157",
-  "post-1896158",
-  "post-1896160",
-  "post-1896162",
   "post-1896163",
   "post-1896164",
   "post-1896165",
@@ -1591,7 +1579,23 @@
   "post-1897656",
   "post-1897660",
   "post-1897661",
-  "post-1897662"
+  "post-1897662",
+  "post-1897663",
+  "post-1897665",
+  "post-1897666",
+  "post-1897667",
+  "post-1897672",
+  "post-1897674",
+  "post-1897675",
+  "post-1897677",
+  "post-1897678",
+  "post-1897679",
+  "post-1897681",
+  "post-1897684",
+  "post-1897685",
+  "post-1897688",
+  "post-1897689",
+  "post-1897817"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1838,11 +1842,13 @@
   "oySidwJkr4zwU4nawDrEcT",
   "UrXn7zQ9b2m44JroMyHC3Z",
   "7NS5tT8mvaYqxbzkBT7cQk",
-  "5tXhu9b9BsiR7W8ayFKCcc"
+  "5tXhu9b9BsiR7W8ayFKCcc",
+  "EB5QQ6rfKexQfbjoTpuK7A",
+  "pUCE7wTLBriKhGwaDysEzA"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 0,
-  "next_after": 1796759318.810914
+  "count": 1,
+  "next_after": 1796793738.7991748
  }
 }
