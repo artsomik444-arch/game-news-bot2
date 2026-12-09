@@ -618,7 +618,10 @@
   "https://vgtimes.ru/movies-and-tv-series/177245-pokazan-pervyy-poster-filma-sonik-4-v-kino-s-dzhimom-kerri.html",
   "https://vgtimes.ru/gaming-news/177246-v-pukey-goddess-shot-trick-nuzhno-perepit-demonicu-v-pyanoy-russkoy-ruletke-i-ne-otklyuchitsya.html",
   "https://vgtimes.ru/movies-and-tv-series/177249-treyler-cheloveka-pauka-za-predelami-vselennyh-pobil-rekord-moany-2-2725-mln-prosmotrov-za-sutki-bolshe-chem-u-lyubogo-multfilma-v-istorii.html",
-  "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html"
+  "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html",
+  "https://vgtimes.ru/gaming-news/177253-v-steam-srazu-pyat-igr-stali-navsegda-besplatnymi-sredi-nih-rogalik-pro-oboronu-kuznicy-i-srednevekovyy-detektiv.html",
+  "https://vgtimes.ru/gaming-news/177257-pokmon-pokopia-i-esche-dve-igry-dlya-switch-2-zapustili-na-originalnoy-switch-v-zagruzhennyh-oblastyah-chastota-kadrov-padaet-nizhe-30.html",
+  "https://vgtimes.ru/tech-and-hardware/177293-vosstanovlennaya-ps5-pro-za-900-okazalas-zablokirovannoy-sony-otmetila-ee-kak-ukradennuyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "f4800f0557b3f29219eecece07729d7c",
@@ -1123,8 +1126,6 @@
   "96787f3d4d6090194fd089205ce3f42c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896268",
-  "post-1896269",
   "post-1896271",
   "post-1896274",
   "post-1896276",
@@ -1622,7 +1623,9 @@
   "post-1897757",
   "post-1897889",
   "post-1897762",
-  "post-1897763"
+  "post-1897763",
+  "post-1897764",
+  "post-1897766"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1874,11 +1877,12 @@
   "pUCE7wTLBriKhGwaDysEzA",
   "iEyMhdJxW9L3YnMTrqk8Y5",
   "8ZJw5iWDcMTzJXpKsbDgzU",
-  "U6Mb7Xun6irYMqMD3Ruibi"
+  "U6Mb7Xun6irYMqMD3Ruibi",
+  "Gh28rhhdLDxEcTnXtSLAWF"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 11,
-  "next_after": 1796809612.1235883
+  "count": 12,
+  "next_after": 1796811726.8888452
  }
 }
