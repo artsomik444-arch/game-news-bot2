@@ -624,7 +624,9 @@
   "https://vgtimes.ru/tech-and-hardware/177293-vosstanovlennaya-ps5-pro-za-900-okazalas-zablokirovannoy-sony-otmetila-ee-kak-ukradennuyu.html",
   "https://vgtimes.ru/gaming-news/177258-lusiya-iz-gta-6-i-leon-kennedi-voshli-v-top-10-pornhub-za-2026-god.html",
   "https://vgtimes.ru/news/177261-iranskoe-izdanie-gamefa-bez-soglasiya-glavreda-povysilo-ocenku-gta-6-s-8-do-10-ballov.html",
-  "https://vgtimes.ru/gaming-news/177297-bystraya-ezda-v-gta-6-mozhet-uronit-fps-do-30-dazhe-na-pk-s-rtx-5090-i-ryzen-9800x3d.html"
+  "https://vgtimes.ru/gaming-news/177297-bystraya-ezda-v-gta-6-mozhet-uronit-fps-do-30-dazhe-na-pk-s-rtx-5090-i-ryzen-9800x3d.html",
+  "https://vgtimes.ru/gaming-news/177263-v-gta-6-ispravili-bag-iz-za-kotorogo-lyusiya-mogla-ostatsya-bez-odezhdy.html",
+  "https://vgtimes.ru/gaming-news/177301-v-seti-poyavilsya-sinopsis-syuzheta-injustice-3-podrobnosti-raskryli-pered-the-game-awards.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "f4800f0557b3f29219eecece07729d7c",
@@ -1129,8 +1131,6 @@
   "96787f3d4d6090194fd089205ce3f42c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896277",
-  "post-1896278",
   "post-1896279",
   "post-1896284",
   "post-1896289",
@@ -1628,7 +1628,9 @@
   "post-1897766",
   "post-1897767",
   "post-1897917",
-  "post-1897768"
+  "post-1897768",
+  "post-1897771",
+  "post-1897772"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1885,11 +1887,12 @@
   "GCYQden37SVH6j8AjQivWD",
   "5QhQajs2ZrHRK3gfpiJkyd",
   "bMWHt7GvrTAqVa3Q5FReSB",
-  "nXEqY62TyCXT9LF4HmwK8Z"
+  "nXEqY62TyCXT9LF4HmwK8Z",
+  "9yBn5yJ2mxEEVLzSpBhhrG"
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 15,
-  "next_after": 1796816956.5677202
+  "count": 16,
+  "next_after": 1796818543.5547447
  }
 }
