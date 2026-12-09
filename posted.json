@@ -629,7 +629,6 @@
   "https://vgtimes.ru/gaming-news/177301-v-seti-poyavilsya-sinopsis-syuzheta-injustice-3-podrobnosti-raskryli-pered-the-game-awards.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f4800f0557b3f29219eecece07729d7c",
   "68623186495c15acdce8e4230f2926e8",
   "cb3a008721047cf99372e368b338fc06",
   "a968a7bf1d44c1de904ed684e07aee0a",
@@ -1128,7 +1127,8 @@
   "254f67101c9580c8567edd53bcecae6e",
   "49b3f59d3114bdc7c8c51a09681a2c1d",
   "1a189acf2b492422e5c8f5eafcdb1753",
-  "96787f3d4d6090194fd089205ce3f42c"
+  "96787f3d4d6090194fd089205ce3f42c",
+  "fbe30aad82533fea5450efeac7a72041"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896279",
@@ -1892,7 +1892,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 16,
-  "next_after": 1796818543.5547447
+  "count": 17,
+  "next_after": 1796819617.7354493
  }
 }
