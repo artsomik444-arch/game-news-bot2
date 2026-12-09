@@ -631,13 +631,10 @@
   "https://vgtimes.ru/gaming-news/177264-gta-6-chasche-drugih-igr-popala-v-long-list-bafta-2027-12-raz.html",
   "https://vgtimes.ru/video-game-previews/177298-ashen-swarm-preview.html",
   "https://vgtimes.ru/movies-and-tv-series/177311-sonik-i-shedou-otpravyatsya-v-puteshestvie-vo-vremeni-chtoby-ostanovit-robotnika-i-metal-sonika-vyshel-treyler.html",
-  "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html"
+  "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html",
+  "https://vgtimes.ru/gaming-news/177329-entuziasty-zapustili-ios-27-v-okne-windows-rabotaet-safari-no-net-app-store.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "805d9d61f98a262f8a087abedc13dd29",
-  "9342c2978893f6640ab230aa99073d5a",
-  "3a0f2e3dcb8e8b9e2029c7afaf8b90d5",
-  "1687f56cf17ef88f5e25227915ae6f4a",
   "2f239707080c9a6783abc65985b4a24e",
   "8f7f684c22482cf75abbdac40134a0c9",
   "dba466217c91aebf130e8af41e6a3ced",
@@ -1133,7 +1130,11 @@
   "0f6f3228a350eaefbe14fb12329d64d1",
   "07e8924deb039550ef58e42cc01337a5",
   "d189d81b388fe071dab422336d263f9e",
-  "7dea6c20bc271c3f9ba186a618636d5d"
+  "7dea6c20bc271c3f9ba186a618636d5d",
+  "674f71a5a26a0a59dbc4387e314f6b80",
+  "8e6bc2ad99e4d659321eeb31c54cdbb9",
+  "9a04d1662ad0422bcb7a5a695b2a0300",
+  "52db858480f585e70db9590240d4c1ce"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896294",
@@ -1898,7 +1899,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 25,
-  "next_after": 1796833058.8566818
+  "count": 26,
+  "next_after": 1796834907.5564818
  }
 }
