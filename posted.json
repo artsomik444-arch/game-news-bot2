@@ -616,11 +616,11 @@
   "https://vgtimes.ru/gaming-news/177239-v-stellaris-victoria-3-i-afterworld-raskryli-kak-ispolzuyut-ii-v-razrabotke.html",
   "https://vgtimes.ru/gaming-news/177244-avtor-neoficialnogo-pk-porta-gta-6-perepisal-ego-na-c-i-rasschityvaet-povysit-chastotu-kadrov.html",
   "https://vgtimes.ru/movies-and-tv-series/177245-pokazan-pervyy-poster-filma-sonik-4-v-kino-s-dzhimom-kerri.html",
-  "https://vgtimes.ru/gaming-news/177246-v-pukey-goddess-shot-trick-nuzhno-perepit-demonicu-v-pyanoy-russkoy-ruletke-i-ne-otklyuchitsya.html"
+  "https://vgtimes.ru/gaming-news/177246-v-pukey-goddess-shot-trick-nuzhno-perepit-demonicu-v-pyanoy-russkoy-ruletke-i-ne-otklyuchitsya.html",
+  "https://vgtimes.ru/movies-and-tv-series/177249-treyler-cheloveka-pauka-za-predelami-vselennyh-pobil-rekord-moany-2-2725-mln-prosmotrov-za-sutki-bolshe-chem-u-lyubogo-multfilma-v-istorii.html",
+  "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "02c6b7c370e2f083afda3b72f410797a",
-  "dbb06f240df10014f0bc41ab9c2ffddc",
   "f4800f0557b3f29219eecece07729d7c",
   "68623186495c15acdce8e4230f2926e8",
   "cb3a008721047cf99372e368b338fc06",
@@ -1118,11 +1118,11 @@
   "9c391206e20cfbdcce6b5a94b30d49ae",
   "34e4ca294d2e123d5fefedd22991d19a",
   "254f67101c9580c8567edd53bcecae6e",
-  "49b3f59d3114bdc7c8c51a09681a2c1d"
+  "49b3f59d3114bdc7c8c51a09681a2c1d",
+  "1a189acf2b492422e5c8f5eafcdb1753",
+  "96787f3d4d6090194fd089205ce3f42c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896266",
-  "post-1896267",
   "post-1896268",
   "post-1896269",
   "post-1896271",
@@ -1620,7 +1620,9 @@
   "post-1897753",
   "post-1897756",
   "post-1897757",
-  "post-1897889"
+  "post-1897889",
+  "post-1897762",
+  "post-1897763"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1876,7 +1878,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 10,
-  "next_after": 1796808175.1511822
+  "count": 11,
+  "next_after": 1796809612.1235883
  }
 }
