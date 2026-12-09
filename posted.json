@@ -614,7 +614,9 @@
   "https://vgtimes.ru/gaming-news/177237-v-runescape-dragonwilds-dobavili-navyk-molitva-i-nabor-dlya-stroitelstva-elfiyskih-gorodov.html",
   "https://vgtimes.ru/gaming-news/177240-v-steam-mozhno-besplatno-skachat-simulyator-arheologa-digsite-archeology-in-egypt.html",
   "https://vgtimes.ru/gaming-news/177239-v-stellaris-victoria-3-i-afterworld-raskryli-kak-ispolzuyut-ii-v-razrabotke.html",
-  "https://vgtimes.ru/gaming-news/177244-avtor-neoficialnogo-pk-porta-gta-6-perepisal-ego-na-c-i-rasschityvaet-povysit-chastotu-kadrov.html"
+  "https://vgtimes.ru/gaming-news/177244-avtor-neoficialnogo-pk-porta-gta-6-perepisal-ego-na-c-i-rasschityvaet-povysit-chastotu-kadrov.html",
+  "https://vgtimes.ru/movies-and-tv-series/177245-pokazan-pervyy-poster-filma-sonik-4-v-kino-s-dzhimom-kerri.html",
+  "https://vgtimes.ru/gaming-news/177246-v-pukey-goddess-shot-trick-nuzhno-perepit-demonicu-v-pyanoy-russkoy-ruletke-i-ne-otklyuchitsya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "02c6b7c370e2f083afda3b72f410797a",
@@ -1119,12 +1121,6 @@
   "49b3f59d3114bdc7c8c51a09681a2c1d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896252",
-  "post-1896254",
-  "post-1896258",
-  "post-1896259",
-  "post-1896262",
-  "post-1896263",
   "post-1896266",
   "post-1896267",
   "post-1896268",
@@ -1618,7 +1614,13 @@
   "post-1897743",
   "post-1897867",
   "post-1897746",
-  "post-1897877"
+  "post-1897877",
+  "post-1897750",
+  "post-1897751",
+  "post-1897753",
+  "post-1897756",
+  "post-1897757",
+  "post-1897889"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1874,7 +1876,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 9,
-  "next_after": 1796806893.9383101
+  "count": 10,
+  "next_after": 1796808175.1511822
  }
 }
