@@ -632,12 +632,10 @@
   "https://vgtimes.ru/video-game-previews/177298-ashen-swarm-preview.html",
   "https://vgtimes.ru/movies-and-tv-series/177311-sonik-i-shedou-otpravyatsya-v-puteshestvie-vo-vremeni-chtoby-ostanovit-robotnika-i-metal-sonika-vyshel-treyler.html",
   "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html",
-  "https://vgtimes.ru/gaming-news/177329-entuziasty-zapustili-ios-27-v-okne-windows-rabotaet-safari-no-net-app-store.html"
+  "https://vgtimes.ru/gaming-news/177329-entuziasty-zapustili-ios-27-v-okne-windows-rabotaet-safari-no-net-app-store.html",
+  "https://vgtimes.ru/gaming-news/177343-vizualnyy-bag-v-gta-6-ostavlyaet-sinyaki-na-lice-lusii-posle-salona-krasoty.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2f239707080c9a6783abc65985b4a24e",
-  "8f7f684c22482cf75abbdac40134a0c9",
-  "dba466217c91aebf130e8af41e6a3ced",
   "f45f9e7f1094fbe72c4872fdcf9e447b",
   "8997be79e57ff3b94285e07b222cd756",
   "6309f679d57b573cae8d3bb1c3926fa0",
@@ -1134,7 +1132,10 @@
   "674f71a5a26a0a59dbc4387e314f6b80",
   "8e6bc2ad99e4d659321eeb31c54cdbb9",
   "9a04d1662ad0422bcb7a5a695b2a0300",
-  "52db858480f585e70db9590240d4c1ce"
+  "52db858480f585e70db9590240d4c1ce",
+  "58136dbf4ec7e7aac5035e85f7ccd782",
+  "07519a99b0ea29443c1643a4eb8ed239",
+  "d627e9f0a00b61a658c1c6be3d5511d2"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896295",
@@ -1899,7 +1900,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 27,
-  "next_after": 1796836675.3196137
+  "count": 28,
+  "next_after": 1796840326.1157992
  }
 }
