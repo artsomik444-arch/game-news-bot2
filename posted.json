@@ -166,7 +166,10 @@
   "https://stopgame.ru/newsdata/73804/owlcat_vypustila_poslednee_dopolnenie_dlya_warhammer_40_000_rogue_trader",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
   "https://stopgame.ru/newsdata/73806/amazon_predstavila_sorevnovatelnoe_realiti_shou_fallout_shelter_the_experiment",
-  "https://stopgame.ru/newsdata/73807/rpg_pro_upravlenie_rok_gruppoy_rockbeasts_vyydet_na_scenu_27_yanvarya_2027_go"
+  "https://stopgame.ru/newsdata/73807/rpg_pro_upravlenie_rok_gruppoy_rockbeasts_vyydet_na_scenu_27_yanvarya_2027_go",
+  "https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
+  "https://stopgame.ru/newsdata/73809/helldivers_ii_apdeyt_s_napadeniem_avtomatonov_i_kollaboraciya_s_dyunoy",
+  "https://stopgame.ru/newsdata/73810/anons_nickelodeon_cozy_adventures_simulyatora_lagerya_s_geroyami_multikov_nickelodeon"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -591,11 +594,13 @@
   "https://vgtimes.ru/gaming-news/177202-build-ot-roblox-sozdaet-igry-po-tekstovomu-zaprosu-zapusk-v-ssha-8-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177203-reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih.html",
   "https://vgtimes.ru/gaming-news/177206-pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera.html",
-  "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html"
+  "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html",
+  "https://vgtimes.ru/gaming-news/177214-wolfenstein-2-doom-i-metro-exodus-poluchili-skidki-igry-mozhno-kupit-ot-39-rubley.html",
+  "https://vgtimes.ru/gaming-news/177208-v-steam-srazu-tri-igry-stali-navsegda-besplatnymi.html",
+  "https://vgtimes.ru/movies-and-tv-series/177217-obamy-i-dzhina-prins-baytvud-vypustyat-serial-po-south-of-midnight-o-heyzel-i-magicheskom-yuge.html",
+  "https://vgtimes.ru/gaming-news/177266-v-gta-6-na-vzlomannoy-ps5-nashli-76-nastroek-grafiki-vklyuchaya-vybor-videokarty-i-monitora-vozmozhnyy-priznak-pk-versii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4a939093dcd75c8f3db8665301560e8d",
-  "fb59aec6bee0dc5972d402323e13fa41",
   "b30149ccfa750544da103d409c72c5b7",
   "73858101f6dbc366499bf6a54416e0dc",
   "430d521dc7968de2bddeac9ba778088c",
@@ -1093,15 +1098,11 @@
   "e321e619189e444ba2770e235edbb7c8",
   "c691447ae8b6bd3811ff4f812bc9539c",
   "a638a6a7dbb0f9ba8da8739991b4f301",
-  "25e6435fed0c44ebfde6a090e80c5849"
+  "25e6435fed0c44ebfde6a090e80c5849",
+  "2be991042f6414ee717200f310890db3",
+  "9ff3994e8ab5516f47a5a7c0ffd79446"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896163",
-  "post-1896164",
-  "post-1896165",
-  "post-1896166",
-  "post-1896167",
-  "post-1896169",
   "post-1896170",
   "post-1896171",
   "post-1896172",
@@ -1595,7 +1596,13 @@
   "post-1897685",
   "post-1897688",
   "post-1897689",
-  "post-1897817"
+  "post-1897817",
+  "post-1897690",
+  "post-1897691",
+  "post-1897693",
+  "post-1897694",
+  "post-1897696",
+  "post-1897698"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1848,7 +1855,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 1,
-  "next_after": 1796793738.7991748
+  "count": 2,
+  "next_after": 1796795262.0749729
  }
 }
