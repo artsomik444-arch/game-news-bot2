@@ -604,11 +604,10 @@
   "https://vgtimes.ru/gaming-news/177223-playstation-wrap-up-2026-pokazyvaet-tvoi-igry-zhanry-i-dostizheniya-statistika-dostupna-do-8-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177221-reyting-metroid-ravenous-raskryl-detali-syuzheta-samus-poterpit-krushenie-posle-napadeniya-ubiyc.html",
   "https://vgtimes.ru/movies-and-tv-series/177220-anime-po-ghost-of-tsushima-legends-pokazhet-vtorzhenie-mongolov-i-poyavlenie-prizraka.html",
-  "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html"
+  "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html",
+  "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e0ebb726da4b63ef9569444e01edb89d",
-  "ccc2a832f046ad3b1a0072151e2fb047",
   "fc6b6273d87cbd998ca47ea8c9dd35d0",
   "df226c4a30fd56775c4eb4d7621411f0",
   "fd55a18c0df54845e2fede3b9767e77a",
@@ -1106,17 +1105,11 @@
   "20f4fbab0e6ab57c159011141cfe0dcf",
   "204eff51f7e8fafc8b207750fdbf5aaf",
   "992a7af53861259d4b634504b440f93d",
-  "0d24ce5701bad2304cd08ee4f21ee7cb"
+  "0d24ce5701bad2304cd08ee4f21ee7cb",
+  "e7a6b820289cd69cc631808a87350358",
+  "83b30ac5c0fd5cfc4ed0fa6006383fe7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896172",
-  "post-1896173",
-  "post-1896174",
-  "post-1896338",
-  "post-1896179",
-  "post-1896349",
-  "post-1896185",
-  "post-1896186",
   "post-1896187",
   "post-1896188",
   "post-1896403",
@@ -1608,7 +1601,15 @@
   "post-1897696",
   "post-1897698",
   "post-1897703",
-  "post-1897831"
+  "post-1897831",
+  "post-1897706",
+  "post-1897707",
+  "post-1897711",
+  "post-1897713",
+  "post-1897716",
+  "post-1897718",
+  "post-1897719",
+  "post-1897838"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1861,7 +1862,7 @@
  ],
  "_meta": {
   "day": "2026-12-09",
-  "count": 3,
-  "next_after": 1796796968.0930402
+  "count": 4,
+  "next_after": 1796798759.8320215
  }
 }
