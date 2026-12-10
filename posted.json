@@ -192,7 +192,8 @@
   "https://stopgame.ru/newsdata/73830/narisovannaya_ot_ruki_metroidvaniya_xplorite_startuet_18_marta_2027_go",
   "https://stopgame.ru/newsdata/73831/golovolomka_pro_sochinenie_skazok_storyteller_special_edition_propishetsya_na_konsolyah_v_yanvare_2027_go",
   "https://stopgame.ru/newsdata/73832/katalog_ps_v_dekabre_astro_bot_mass_effect_legendary_edition_the_alters",
-  "https://stopgame.ru/newsdata/73833/rouglayt_platformer_gunny_ascend_vyydet_11_fevralya_2027_go_v_igre_poyavitsya_raz_iz_psychonauts"
+  "https://stopgame.ru/newsdata/73833/rouglayt_platformer_gunny_ascend_vyydet_11_fevralya_2027_go_v_igre_poyavitsya_raz_iz_psychonauts",
+  "https://stopgame.ru/newsdata/73834/anons_salt_and_sacrilege_tretey_chasti_serii_2d_soulslaykov_ot_sozdateley_salt_and_sanctuary"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -672,10 +673,10 @@
   "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
   "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html",
   "https://vgtimes.ru/gaming-news/177344-poezdka-na-poezde-v-gta-6-ot-pervogo-lica-vyglyadit-kak-video-iz-realnogo-puteshestviya-po-yugu-ssha.html",
-  "https://vgtimes.ru/gaming-news/177347-tvin-piks-igra-v-stile-ps1-s-krasnymi-komnatami-i-odobreniem-marka-frosta.html"
+  "https://vgtimes.ru/gaming-news/177347-tvin-piks-igra-v-stile-ps1-s-krasnymi-komnatami-i-odobreniem-marka-frosta.html",
+  "https://vgtimes.ru/gaming-news/177348-call-of-juarez-gunslinger-razdayut-besplatno-v-steam-do-11-dekabrya-igra-ostanetsya-navsegda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "214e65dbebea4f266cfe64ffec3248f3",
   "1988eb803fd25f66270d07258a9c0333",
   "1e68397549ec06bcdd9e13a35ce262ba",
   "6410040981a119f2dc2e147a54128abe",
@@ -1174,12 +1175,10 @@
   "9d23104e8211a5e87cab0a6f17f1e5bb",
   "bde5c7cbd1c75184bee7e52962b79168",
   "e646109faedbfe58f5ba60d34a1d6f17",
-  "57bf52595f4b3598303a16f567be1961"
+  "57bf52595f4b3598303a16f567be1961",
+  "ed91b1d03d6bd1f21d4ebafb4fe24730"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896479",
-  "post-1896481",
-  "post-1896482",
   "post-1896484",
   "post-1896586",
   "post-1896604",
@@ -1676,7 +1675,10 @@
   "post-1898077",
   "post-1898078",
   "post-1898079",
-  "post-1898191"
+  "post-1898191",
+  "post-1898081",
+  "post-1898084",
+  "post-1898197"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1951,7 +1953,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 4,
-  "next_after": 1796885437.091583
+  "count": 5,
+  "next_after": 1796887212.083637
  }
 }
