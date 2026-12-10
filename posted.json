@@ -694,10 +694,10 @@
   "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html",
   "https://vgtimes.ru/gaming-news/177368-gta-6-poluchila-devyat-nominaciy-na-the-game-awards-vklyuchaya-igru-goda.html",
   "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html",
-  "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html"
+  "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html",
+  "https://vgtimes.ru/video/177374-trevis-skott-snimaet-klip-s-aktrisoy-sygravshey-lyusiyu-v-gta-6-foto-so-semok.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f62a3ffde26f57f69ef161dfe061c1e1",
   "6d272d05ca05b9eaad1771ea3636f224",
   "d3f5bfb6ead9be624696553140f5c288",
   "f1ebd396eed1663dfd7315ce477afdf0",
@@ -1196,10 +1196,10 @@
   "8c3c0b54544a4961d4811f54357d0fab",
   "cb808a7b4580aec1cb0a9360cabe187a",
   "0fbc751d37e058faf0e70034108d8e07",
-  "8dc314a14ab2cfa66af01691af0f6b19"
+  "8dc314a14ab2cfa66af01691af0f6b19",
+  "8eab172033ce664c98b25b9d0b1d962c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896725",
   "post-1896535",
   "post-1896536",
   "post-1896539",
@@ -1698,7 +1698,8 @@
   "post-1898142",
   "post-1898143",
   "post-1898145",
-  "post-1898273"
+  "post-1898273",
+  "post-1898276"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1972,11 +1973,12 @@
   "WZ7XX9NucsGvDMbujaHFBn",
   "d8ToJTBXBk9AFpNz4K8CYW",
   "923Hg7swBsAG4s3JytsKxa",
-  "9WSpKVrsmdorpcnUjT3FLf"
+  "9WSpKVrsmdorpcnUjT3FLf",
+  "HAutjyZNdL979zZ54CCpZ5"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 16,
-  "next_after": 1796907016.314501
+  "count": 17,
+  "next_after": 1796908977.4087853
  }
 }
