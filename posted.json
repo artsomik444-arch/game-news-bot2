@@ -702,9 +702,6 @@
   "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "11aa27ce514c176f655e340863de067a",
-  "5f6535afbb4cd91773b2290fdb5ebe13",
-  "5d989dfc0d91da0340f3634c83e97fda",
   "efa3ca528684e1ef0f7fa528039e8a56",
   "146808c795cb4454aa9689b8272f5935",
   "887f83a283e924587ff2de0271485ef7",
@@ -1201,10 +1198,12 @@
   "921815ea8762c0512948659ca415a65f",
   "1cd7d9b1f146fe10022d55f4095eb7e9",
   "9ad548b055c053da1598fb187097cd56",
-  "847d6b39fadf3ab58f67e090eb381f8f"
+  "847d6b39fadf3ab58f67e090eb381f8f",
+  "b6eaea0292f643b6fee8bc256c7f2669",
+  "bb981e1ea90ca6fa096c817819f1d189",
+  "c94280858bc6af518537a0707339ddd8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896565",
   "post-1896567",
   "post-1896570",
   "post-1896571",
@@ -1703,7 +1702,8 @@
   "post-1898163",
   "post-1898165",
   "post-1898310",
-  "post-1898332"
+  "post-1898332",
+  "post-1898336"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1984,7 +1984,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 25,
-  "next_after": 1796919914.262423
+  "count": 26,
+  "next_after": 1796921236.1505258
  }
 }
