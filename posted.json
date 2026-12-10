@@ -696,7 +696,8 @@
   "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html",
   "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html",
   "https://vgtimes.ru/video/177374-trevis-skott-snimaet-klip-s-aktrisoy-sygravshey-lyusiyu-v-gta-6-foto-so-semok.html",
-  "https://vgtimes.ru/gaming-news/177422-gta-6-protiv-cyberpunk-2077-v-seti-sravnili-fiziku-dvuh-otkrytyh-mirov.html"
+  "https://vgtimes.ru/gaming-news/177422-gta-6-protiv-cyberpunk-2077-v-seti-sravnili-fiziku-dvuh-otkrytyh-mirov.html",
+  "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "6d272d05ca05b9eaad1771ea3636f224",
@@ -1201,16 +1202,6 @@
   "8eab172033ce664c98b25b9d0b1d962c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896536",
-  "post-1896539",
-  "post-1896541",
-  "post-1896740",
-  "post-1896548",
-  "post-1896549",
-  "post-1896550",
-  "post-1896750",
-  "post-1896551",
-  "post-1896553",
   "post-1896555",
   "post-1896562",
   "post-1896564",
@@ -1700,7 +1691,17 @@
   "post-1898145",
   "post-1898273",
   "post-1898276",
-  "post-1898289"
+  "post-1898289",
+  "post-1898154",
+  "post-1898155",
+  "post-1898156",
+  "post-1898157",
+  "post-1898158",
+  "post-1898159",
+  "post-1898160",
+  "post-1898161",
+  "post-1898162",
+  "post-1898163"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1975,11 +1976,12 @@
   "d8ToJTBXBk9AFpNz4K8CYW",
   "923Hg7swBsAG4s3JytsKxa",
   "9WSpKVrsmdorpcnUjT3FLf",
-  "HAutjyZNdL979zZ54CCpZ5"
+  "HAutjyZNdL979zZ54CCpZ5",
+  "j927exFvhGHaS57unjh9Hj"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 19,
-  "next_after": 1796911618.5542424
+  "count": 20,
+  "next_after": 1796912640.986667
  }
 }
