@@ -700,7 +700,8 @@
   "https://vgtimes.ru/gaming-news/177422-gta-6-protiv-cyberpunk-2077-v-seti-sravnili-fiziku-dvuh-otkrytyh-mirov.html",
   "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html",
   "https://vgtimes.ru/top-and-the-best/117868-chto-podarit-geymeru-na-novyy-god.html",
-  "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html"
+  "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html",
+  "https://vgtimes.ru/gaming-news/177450-pesnya-iz-gta-6-podhodit-dlya-obucheniya-reanimacii-ee-temp-119-udarov-v-minutu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "146808c795cb4454aa9689b8272f5935",
@@ -1205,8 +1206,6 @@
   "4b3557033ad607451b99e732cb2e9c20"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896585",
-  "post-1896593",
   "post-1896598",
   "post-1896600",
   "post-1896602",
@@ -1704,7 +1703,9 @@
   "post-1898168",
   "post-1898169",
   "post-1898171",
-  "post-1898346"
+  "post-1898346",
+  "post-1898173",
+  "post-1898174"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1986,7 +1987,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 28,
-  "next_after": 1796924182.2116847
+  "count": 29,
+  "next_after": 1796925376.6615686
  }
 }
