@@ -190,7 +190,9 @@
   "https://stopgame.ru/newsdata/73828/unrivaled_under_the_sun_rpg_bitemap_v_stile_anime_i_filmov_o_boevyh_iskusstvah",
   "https://stopgame.ru/newsdata/73829/gta_vi_zelda_ocarina_of_time_i_007_first_light_igry_goda_po_versii_rolling_stone",
   "https://stopgame.ru/newsdata/73830/narisovannaya_ot_ruki_metroidvaniya_xplorite_startuet_18_marta_2027_go",
-  "https://stopgame.ru/newsdata/73831/golovolomka_pro_sochinenie_skazok_storyteller_special_edition_propishetsya_na_konsolyah_v_yanvare_2027_go"
+  "https://stopgame.ru/newsdata/73831/golovolomka_pro_sochinenie_skazok_storyteller_special_edition_propishetsya_na_konsolyah_v_yanvare_2027_go",
+  "https://stopgame.ru/newsdata/73832/katalog_ps_v_dekabre_astro_bot_mass_effect_legendary_edition_the_alters",
+  "https://stopgame.ru/newsdata/73833/rouglayt_platformer_gunny_ascend_vyydet_11_fevralya_2027_go_v_igre_poyavitsya_raz_iz_psychonauts"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -668,10 +670,11 @@
   "https://vgtimes.ru/gaming-news/177326-gta-6-mozhet-stat-tehnologicheskim-proryvom-blagodarya-talantu-a-ne-tolko-dengam.html",
   "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html",
   "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
-  "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html"
+  "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html",
+  "https://vgtimes.ru/gaming-news/177344-poezdka-na-poezde-v-gta-6-ot-pervogo-lica-vyglyadit-kak-video-iz-realnogo-puteshestviya-po-yugu-ssha.html",
+  "https://vgtimes.ru/gaming-news/177347-tvin-piks-igra-v-stile-ps1-s-krasnymi-komnatami-i-odobreniem-marka-frosta.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1d9db6bb1f4e4e30a6ac0f0905434a5d",
   "214e65dbebea4f266cfe64ffec3248f3",
   "1988eb803fd25f66270d07258a9c0333",
   "1e68397549ec06bcdd9e13a35ce262ba",
@@ -1170,18 +1173,10 @@
   "21d21cf68d6be4d9a16c426aebb3e26e",
   "9d23104e8211a5e87cab0a6f17f1e5bb",
   "bde5c7cbd1c75184bee7e52962b79168",
-  "e646109faedbfe58f5ba60d34a1d6f17"
+  "e646109faedbfe58f5ba60d34a1d6f17",
+  "57bf52595f4b3598303a16f567be1961"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896559",
-  "post-1896448",
-  "post-1896454",
-  "post-1896457",
-  "post-1896462",
-  "post-1896466",
-  "post-1896469",
-  "post-1896474",
-  "post-1896477",
   "post-1896479",
   "post-1896481",
   "post-1896482",
@@ -1672,7 +1667,16 @@
   "post-1898060",
   "post-1898061",
   "post-1898062",
-  "post-1898063"
+  "post-1898063",
+  "post-1898066",
+  "post-1898067",
+  "post-1898070",
+  "post-1898071",
+  "post-1898072",
+  "post-1898077",
+  "post-1898078",
+  "post-1898079",
+  "post-1898191"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1947,7 +1951,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 3,
-  "next_after": 1796883682.3282564
+  "count": 4,
+  "next_after": 1796885437.091583
  }
 }
