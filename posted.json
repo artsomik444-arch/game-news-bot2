@@ -654,11 +654,11 @@
   "https://vgtimes.ru/movies-and-tv-series/177309-daungreyd-ili-stalo-luchshe-v-seti-sravnili-pushka-iz-seriala-garri-potter-s-versiey-iz-filma-2001-goda.html",
   "https://vgtimes.ru/gaming-news/177308-valve-prigrozila-ubrat-overgrowth-iz-steam-esli-igru-budut-prodavat-deshevle-na-sayte-razrabotchika.html",
   "https://vgtimes.ru/gaming-news/177312-albom-vice-city-dreamin-s-muzykoy-iz-gta-6-vyydet-v-marte-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/177315-v-steam-vyshlo-zolotoe-izdanie-dalnoboyschikov-3-s-dopolneniem-bolshie-gonki-i-tremya-novymi-gorodami.html"
+  "https://vgtimes.ru/gaming-news/177315-v-steam-vyshlo-zolotoe-izdanie-dalnoboyschikov-3-s-dopolneniem-bolshie-gonki-i-tremya-novymi-gorodami.html",
+  "https://vgtimes.ru/gaming-news/177319-prodavcam-gta-6-v-irake-grozit-shtraf-v-20-tysyach-dollarov-za-kazhdoe-narushenie.html",
+  "https://vgtimes.ru/gaming-news/177320-spyro-a-realm-beyond-mozhet-vyyti-4-aprelya-2027-goda-data-ne-podtverzhdena.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4191a878c1b45e23b6d0bc4da9f16db3",
-  "e5e94cc3c99cec2f2057f434c8305da2",
   "5c4127b964e197dcf8357f992a21e21d",
   "9f49116d306c9494de5cc10cef5ef841",
   "39e938055e6b85db8a1bceaabde65adc",
@@ -1156,12 +1156,11 @@
   "60a8992a2d25786cca5d27245b80d262",
   "4ec67249adaa60e0711beeb3ea7f9426",
   "10a6a5684cd1d9811078e0a4c7032f6e",
-  "2a4223c637233b53736b563da185cbea"
+  "2a4223c637233b53736b563da185cbea",
+  "19f0068660360b581c0b7b65a6e9383a",
+  "047943c973c9403b57d3f1308c9404c0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896384",
-  "post-1896385",
-  "post-1896391",
   "post-1896394",
   "post-1896398",
   "post-1896400",
@@ -1658,7 +1657,10 @@
   "post-1898010",
   "post-1898012",
   "post-1898014",
-  "post-1898015"
+  "post-1898015",
+  "post-1898021",
+  "post-1898026",
+  "post-1898027"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1922,7 +1924,8 @@
   "njYqSeyviKSL3TAmnidaZR",
   "rmkVFcd8Fs2LLDTGaYNn2e",
   "9dT6UsbP4w3AWQnP7orxYn",
-  "p8mFhR5FGQGGRetqnXDLuk"
+  "p8mFhR5FGQGGRetqnXDLuk",
+  "G2uj4KaCD6CGK3WyhXS7kh"
  ],
  "_meta": {
   "day": "2026-12-10",
