@@ -697,7 +697,6 @@
   "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "529172842f7ced1aa431ae3c0c81dc0b",
   "f62a3ffde26f57f69ef161dfe061c1e1",
   "6d272d05ca05b9eaad1771ea3636f224",
   "d3f5bfb6ead9be624696553140f5c288",
@@ -1196,10 +1195,10 @@
   "3bb80918e937d7e8d56a7d8d62ee43e8",
   "8c3c0b54544a4961d4811f54357d0fab",
   "cb808a7b4580aec1cb0a9360cabe187a",
-  "0fbc751d37e058faf0e70034108d8e07"
+  "0fbc751d37e058faf0e70034108d8e07",
+  "8dc314a14ab2cfa66af01691af0f6b19"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896721",
   "post-1896725",
   "post-1896535",
   "post-1896536",
@@ -1698,7 +1697,8 @@
   "post-1898139",
   "post-1898142",
   "post-1898143",
-  "post-1898145"
+  "post-1898145",
+  "post-1898273"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1976,7 +1976,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 15,
-  "next_after": 1796905297.7042289
+  "count": 16,
+  "next_after": 1796907016.314501
  }
 }
