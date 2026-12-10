@@ -197,7 +197,8 @@
   "https://stopgame.ru/newsdata/73835/vyshla_a_wasteland_full_of_cats_milaya_advenchura_po_motivam_fallout",
   "https://stopgame.ru/newsdata/73836/avtory_monument_valley_predstavili_hoot_advenchuru_o_malenkoy_sove_vo_francuzskoy_glubinke",
   "https://stopgame.ru/newsdata/73837/machinarium_2_vyydet_v_2027_godu",
-  "https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru"
+  "https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru",
+  "https://stopgame.ru/newsdata/73839/goticheskiy_rogalik_ot_solo_razrabotchika_midnight_horde_startuet_v_rannem_dostupe_15_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -693,9 +694,6 @@
   "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "22718c7dda14f6adb91ac2f3701b0120",
-  "184f111d2c57e6737906c1d2786031bf",
-  "3fe69ef334ec17750521c138b71cacb2",
   "5a7c98dff4d95da532ed48fa5cfc2c66",
   "9eea7ba05d2d6076b2f941076f9aecb9",
   "03dfd4f8f9c09480471a9bca41b55dc0",
@@ -1192,12 +1190,12 @@
   "c55f11a62db9f0d31c550af9b840ea16",
   "c81bf6b9da6d88037fa3f827676aeaf1",
   "9c46f570200b3c2c4a72c11cba081638",
-  "abc8f3913d54c972e375188dd2186b69"
+  "abc8f3913d54c972e375188dd2186b69",
+  "794555c11c88bb2a7f71f7331c95143f",
+  "c05bad7f655ee58ef3ccf6353a8f0ec3",
+  "33b09851fb8c371cfd40ff0a2c6ec751"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896524",
-  "post-1896525",
-  "post-1896526",
   "post-1896527",
   "post-1896528",
   "post-1896695",
@@ -1694,7 +1692,10 @@
   "post-1898111",
   "post-1898112",
   "post-1898114",
-  "post-1898118"
+  "post-1898118",
+  "post-1898120",
+  "post-1898127",
+  "post-1898128"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1967,11 +1968,12 @@
   "uiZXqUcpEhj4EwSa5boESj",
   "WZ7XX9NucsGvDMbujaHFBn",
   "d8ToJTBXBk9AFpNz4K8CYW",
-  "923Hg7swBsAG4s3JytsKxa"
+  "923Hg7swBsAG4s3JytsKxa",
+  "9WSpKVrsmdorpcnUjT3FLf"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 10,
-  "next_after": 1796896236.509788
+  "count": 11,
+  "next_after": 1796898003.7999377
  }
 }
