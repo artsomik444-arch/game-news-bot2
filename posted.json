@@ -202,7 +202,6 @@
   "https://stopgame.ru/newsdata/73849/tencent_investiruet_esche_pochti_500_mln_dollarov_v_ubisoft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
   "https://vgtimes.ru/cheats/176189-kody-attack-on-titan-revolution-roblox.html",
   "https://vgtimes.ru/cheats/176190-kody-pixel-blade-roblox.html",
   "https://vgtimes.ru/cheats/176191-kody-vampire-life-roblox.html",
@@ -701,12 +700,10 @@
   "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html",
   "https://vgtimes.ru/top-and-the-best/117868-chto-podarit-geymeru-na-novyy-god.html",
   "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html",
-  "https://vgtimes.ru/gaming-news/177450-pesnya-iz-gta-6-podhodit-dlya-obucheniya-reanimacii-ee-temp-119-udarov-v-minutu.html"
+  "https://vgtimes.ru/gaming-news/177450-pesnya-iz-gta-6-podhodit-dlya-obucheniya-reanimacii-ee-temp-119-udarov-v-minutu.html",
+  "https://vgtimes.ru/gaming-news/177457-moddery-zapustili-minecraft-na-smartfone-vnutri-gta-vi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "146808c795cb4454aa9689b8272f5935",
-  "887f83a283e924587ff2de0271485ef7",
-  "74d7fdb6b8903afcf2e6ebea15c9053b",
   "ec20316fc54f2cd6719fddda6b712f98",
   "8816eacbc3ceee57da3a03d130d23643",
   "1953574bfc1443234d250c734ea466c6",
@@ -1203,10 +1200,12 @@
   "b6eaea0292f643b6fee8bc256c7f2669",
   "bb981e1ea90ca6fa096c817819f1d189",
   "c94280858bc6af518537a0707339ddd8",
-  "4b3557033ad607451b99e732cb2e9c20"
+  "4b3557033ad607451b99e732cb2e9c20",
+  "1866b3ee9a9ddb80bda9c3956a7c92ea",
+  "1c594a0ace2f388c1f004cbd0b193b58",
+  "aa1726c5092600c47bbbaa07df022d93"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896610",
   "post-1896611",
   "post-1896613",
   "post-1896615",
@@ -1705,7 +1704,8 @@
   "post-1898182",
   "post-1898184",
   "post-1898185",
-  "post-1898366"
+  "post-1898366",
+  "post-1898189"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1987,7 +1987,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 30,
-  "next_after": 1796926749.0279503
+  "count": 31,
+  "next_after": 1796928064.4442043
  }
 }
