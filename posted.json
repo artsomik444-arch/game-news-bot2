@@ -693,11 +693,10 @@
   "https://vgtimes.ru/movies-and-tv-series/177366-finalnyy-sezon-hodyachih-mertvecov-deril-dikson-vyydet-21-fevralya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html",
   "https://vgtimes.ru/gaming-news/177368-gta-6-poluchila-devyat-nominaciy-na-the-game-awards-vklyuchaya-igru-goda.html",
-  "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html"
+  "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html",
+  "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8b6d4f74958291b508d09caab1fe3e8e",
-  "999c38476352efc27b3e260ecfcc3cb3",
   "bc7d0678487ecf9f900da869333bca23",
   "02b98de80c4a68efd675f06171d58745",
   "6d12a95008dfd1edd339b18be186a937",
@@ -1195,10 +1194,11 @@
   "292fe43d6d53458b103c634d35c680ed",
   "500bda08c9dc58b45c7bf7c06943631d",
   "e2c8eeb9759b131046543e6c60321b4c",
-  "d276f069709f4d8d1b53d56308955284"
+  "d276f069709f4d8d1b53d56308955284",
+  "7c1a05dcde2b4f6d8767ff0412e3da2c",
+  "3bb80918e937d7e8d56a7d8d62ee43e8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896695",
   "post-1896702",
   "post-1896533",
   "post-1896721",
@@ -1697,7 +1697,8 @@
   "post-1898127",
   "post-1898128",
   "post-1898137",
-  "post-1898139"
+  "post-1898139",
+  "post-1898142"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1975,7 +1976,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 13,
-  "next_after": 1796901668.0299706
+  "count": 14,
+  "next_after": 1796903554.4538555
  }
 }
