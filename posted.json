@@ -687,11 +687,12 @@
   "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html",
   "https://vgtimes.ru/gaming-news/177364-fallout-3-i-new-vegas-zapustili-na-android-blagodarya-neoficialnomu-portu-dlya-arm64.html",
   "https://vgtimes.ru/gaming-news/177358-na-tga-2026-mogut-pokazat-treyler-judas-s-datoy-vyhoda-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/177391-veterany-guild-wars-2-kritikuyut-zal-monumentov-za-nagrady-dlya-gw3-nuzhno-zanovo-grindit-pvp-i-wvw.html"
+  "https://vgtimes.ru/gaming-news/177391-veterany-guild-wars-2-kritikuyut-zal-monumentov-za-nagrady-dlya-gw3-nuzhno-zanovo-grindit-pvp-i-wvw.html",
+  "https://vgtimes.ru/gaming-news/177365-v-gta-6-nashli-glitch-s-gonkoy-top-fun-igroki-nevidimy-dlya-policii-i-grabyat-banki.html",
+  "https://vgtimes.ru/movies-and-tv-series/177366-finalnyy-sezon-hodyachih-mertvecov-deril-dikson-vyydet-21-fevralya-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5675d71f0a0c4b6800d2bcaf3d19d733",
-  "1c0c1cc53df038d3633839b22122a9ac",
   "22718c7dda14f6adb91ac2f3701b0120",
   "184f111d2c57e6737906c1d2786031bf",
   "3fe69ef334ec17750521c138b71cacb2",
@@ -1189,7 +1190,9 @@
   "36c8a0bee5189035b3009711eda16be8",
   "5820875beaf94d26686e5bb1c7bb9280",
   "c55f11a62db9f0d31c550af9b840ea16",
-  "c81bf6b9da6d88037fa3f827676aeaf1"
+  "c81bf6b9da6d88037fa3f827676aeaf1",
+  "9c46f570200b3c2c4a72c11cba081638",
+  "abc8f3913d54c972e375188dd2186b69"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896524",
@@ -1968,7 +1971,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 9,
-  "next_after": 1796893726.3284447
+  "count": 10,
+  "next_after": 1796896236.509788
  }
 }
