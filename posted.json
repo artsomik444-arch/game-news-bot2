@@ -684,10 +684,12 @@
   "https://vgtimes.ru/gaming-news/177356-sluh-gta-6-online-vyydet-ne-ranshe-leta-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177361-take-two-dobilas-vremennoy-blokirovki-portwatch-vi-sayta-kotoryy-otslezhival-razrabotku-neoficialnyh-pk-portov-gta-6.html",
   "https://vgtimes.ru/movies-and-tv-series/177353-raketa-na-rastitelnom-toplive-svela-inzhenera-i-astrobotanika-v-multfilme-ne-odni.html",
-  "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html"
+  "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html",
+  "https://vgtimes.ru/gaming-news/177364-fallout-3-i-new-vegas-zapustili-na-android-blagodarya-neoficialnomu-portu-dlya-arm64.html",
+  "https://vgtimes.ru/gaming-news/177358-na-tga-2026-mogut-pokazat-treyler-judas-s-datoy-vyhoda-v-2027-godu.html",
+  "https://vgtimes.ru/gaming-news/177391-veterany-guild-wars-2-kritikuyut-zal-monumentov-za-nagrady-dlya-gw3-nuzhno-zanovo-grindit-pvp-i-wvw.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "aa4f000d67a78e63bb56dc2e84edec3e",
   "5675d71f0a0c4b6800d2bcaf3d19d733",
   "1c0c1cc53df038d3633839b22122a9ac",
   "22718c7dda14f6adb91ac2f3701b0120",
@@ -1186,12 +1188,10 @@
   "f68b2fbbe600d617159565fd9bd324e5",
   "36c8a0bee5189035b3009711eda16be8",
   "5820875beaf94d26686e5bb1c7bb9280",
-  "c55f11a62db9f0d31c550af9b840ea16"
+  "c55f11a62db9f0d31c550af9b840ea16",
+  "c81bf6b9da6d88037fa3f827676aeaf1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896666",
-  "post-1896521",
-  "post-1896523",
   "post-1896524",
   "post-1896525",
   "post-1896526",
@@ -1688,7 +1688,10 @@
   "post-1898108",
   "post-1898109",
   "post-1898110",
-  "post-1898111"
+  "post-1898111",
+  "post-1898112",
+  "post-1898114",
+  "post-1898118"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1965,7 +1968,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 8,
-  "next_after": 1796892518.755892
+  "count": 9,
+  "next_after": 1796893726.3284447
  }
 }
