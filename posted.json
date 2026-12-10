@@ -202,7 +202,6 @@
   "https://stopgame.ru/newsdata/73849/tencent_investiruet_esche_pochti_500_mln_dollarov_v_ubisoft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176189-kody-attack-on-titan-revolution-roblox.html",
   "https://vgtimes.ru/cheats/176190-kody-pixel-blade-roblox.html",
   "https://vgtimes.ru/cheats/176191-kody-vampire-life-roblox.html",
   "https://vgtimes.ru/cheats/176192-kody-blue-lock-farm-roblox.html",
@@ -701,10 +700,10 @@
   "https://vgtimes.ru/top-and-the-best/117868-chto-podarit-geymeru-na-novyy-god.html",
   "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html",
   "https://vgtimes.ru/gaming-news/177450-pesnya-iz-gta-6-podhodit-dlya-obucheniya-reanimacii-ee-temp-119-udarov-v-minutu.html",
-  "https://vgtimes.ru/gaming-news/177457-moddery-zapustili-minecraft-na-smartfone-vnutri-gta-vi.html"
+  "https://vgtimes.ru/gaming-news/177457-moddery-zapustili-minecraft-na-smartfone-vnutri-gta-vi.html",
+  "https://vgtimes.ru/tech-and-hardware/177468-haker-vzlomal-proshivku-ps5-14.40-cherez-nedelyu-posle-reliza-haker-perepisal-kstuff.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7931eb93b75c481f0ec688dc541b1f0d",
   "5a3ce9f0a88e5c2df505da1c9ad91390",
   "0bb12670daae42a27569e71d2923071b",
   "2628f431d2fcbaf592e33e358dbce090",
@@ -1203,7 +1202,8 @@
   "f88c412f01435d73f706ddea34df7eff",
   "c3cda190a3a4e2ab309498e767ca44ec",
   "a7631611a42309e13b0cd7d8f401cbae",
-  "c96db22be930cbc989b5f72a454ed0c1"
+  "c96db22be930cbc989b5f72a454ed0c1",
+  "8dcf6d3af7ffde63fecc56c7c4c99f3a"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896625",
@@ -1987,7 +1987,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 34,
-  "next_after": 1796932117.2265375
+  "count": 35,
+  "next_after": 1796933577.0142019
  }
 }
