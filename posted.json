@@ -187,7 +187,9 @@
   "https://stopgame.ru/newsdata/73824/v_steam_vyshlo_zolotoe_izdanie_dalnoboyschikov_3",
   "https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino",
   "https://stopgame.ru/newsdata/73827/onlayn_marathon_rezko_podskochil_s_relizom_globalnogo_obnovleniya_simbioz",
-  "https://stopgame.ru/newsdata/73828/unrivaled_under_the_sun_rpg_bitemap_v_stile_anime_i_filmov_o_boevyh_iskusstvah"
+  "https://stopgame.ru/newsdata/73828/unrivaled_under_the_sun_rpg_bitemap_v_stile_anime_i_filmov_o_boevyh_iskusstvah",
+  "https://stopgame.ru/newsdata/73829/gta_vi_zelda_ocarina_of_time_i_007_first_light_igry_goda_po_versii_rolling_stone",
+  "https://stopgame.ru/newsdata/73830/narisovannaya_ot_ruki_metroidvaniya_xplorite_startuet_18_marta_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -663,12 +665,10 @@
   "https://vgtimes.ru/movies-and-tv-series/177330-messi-chekanit-zolotoy-snitch-nogami-v-rolike-hbo-o-garri-pottere.html",
   "https://vgtimes.ru/cosplay/177331-kospley-na-serafiyu-iz-gothic-1-remake-ot-ksana-syn-3-foto.html",
   "https://vgtimes.ru/gaming-news/177326-gta-6-mozhet-stat-tehnologicheskim-proryvom-blagodarya-talantu-a-ne-tolko-dengam.html",
-  "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html"
+  "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html",
+  "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9f49116d306c9494de5cc10cef5ef841",
-  "39e938055e6b85db8a1bceaabde65adc",
-  "b35f2c2df8902f1be7e1d9db779b9a30",
   "37f1162b0dfecc20f37cbcaa49a07967",
   "e98df500b94c7aa5113c11927b0c2e11",
   "ef55c64c4f534759a0bc259664dbf675",
@@ -1165,11 +1165,12 @@
   "2a4223c637233b53736b563da185cbea",
   "19f0068660360b581c0b7b65a6e9383a",
   "047943c973c9403b57d3f1308c9404c0",
-  "202ded8eb64827fc4b5e26006d5af97e"
+  "202ded8eb64827fc4b5e26006d5af97e",
+  "f67ab4359e147d80de0f3d2da937067b",
+  "dda37e59411d3cd99ab8b9029e005473",
+  "1ab74f45afad24136641cc26ded1232d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896531",
-  "post-1896426",
   "post-1896431",
   "post-1896432",
   "post-1896434",
@@ -1667,7 +1668,9 @@
   "post-1898048",
   "post-1898049",
   "post-1898050",
-  "post-1898170"
+  "post-1898170",
+  "post-1898053",
+  "post-1898056"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1935,11 +1938,13 @@
   "G2uj4KaCD6CGK3WyhXS7kh",
   "FLAdMvu87bPCnqg4PEWGQm",
   "6UQeXQhu2VU3YLRxQvDxmX",
-  "fJ353osimL9tSviPp5N3aV"
+  "fJ353osimL9tSviPp5N3aV",
+  "S6VMMQWUpSmYnFZ6smPPwW",
+  "uiZXqUcpEhj4EwSa5boESj"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 1,
-  "next_after": 1796880028.7925951
+  "count": 2,
+  "next_after": 1796881551.901496
  }
 }
