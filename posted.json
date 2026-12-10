@@ -196,7 +196,8 @@
   "https://stopgame.ru/newsdata/73834/anons_salt_and_sacrilege_tretey_chasti_serii_2d_soulslaykov_ot_sozdateley_salt_and_sanctuary",
   "https://stopgame.ru/newsdata/73835/vyshla_a_wasteland_full_of_cats_milaya_advenchura_po_motivam_fallout",
   "https://stopgame.ru/newsdata/73836/avtory_monument_valley_predstavili_hoot_advenchuru_o_malenkoy_sove_vo_francuzskoy_glubinke",
-  "https://stopgame.ru/newsdata/73837/machinarium_2_vyydet_v_2027_godu"
+  "https://stopgame.ru/newsdata/73837/machinarium_2_vyydet_v_2027_godu",
+  "https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -680,10 +681,12 @@
   "https://vgtimes.ru/gaming-news/177348-call-of-juarez-gunslinger-razdayut-besplatno-v-steam-do-11-dekabrya-igra-ostanetsya-navsegda.html",
   "https://vgtimes.ru/gaming-news/177352-konteynerovoz-platypus-iv-v-gta-6-porodil-teoriyu-o-remastere-gta-4-k-yubileyu.html",
   "https://vgtimes.ru/gaming-news/177354-gta-6-stala-luchshey-novoy-igroy-noyabrya-po-versii-igrokov-playstation.html",
-  "https://vgtimes.ru/gaming-news/177356-sluh-gta-6-online-vyydet-ne-ranshe-leta-2027-goda.html"
+  "https://vgtimes.ru/gaming-news/177356-sluh-gta-6-online-vyydet-ne-ranshe-leta-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/177361-take-two-dobilas-vremennoy-blokirovki-portwatch-vi-sayta-kotoryy-otslezhival-razrabotku-neoficialnyh-pk-portov-gta-6.html",
+  "https://vgtimes.ru/movies-and-tv-series/177353-raketa-na-rastitelnom-toplive-svela-inzhenera-i-astrobotanika-v-multfilme-ne-odni.html",
+  "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "64301105837a4c505f529304930a9d90",
   "aa4f000d67a78e63bb56dc2e84edec3e",
   "5675d71f0a0c4b6800d2bcaf3d19d733",
   "1c0c1cc53df038d3633839b22122a9ac",
@@ -1182,14 +1185,10 @@
   "706cf6d01a552049abe9856481cf13c0",
   "f68b2fbbe600d617159565fd9bd324e5",
   "36c8a0bee5189035b3009711eda16be8",
-  "5820875beaf94d26686e5bb1c7bb9280"
+  "5820875beaf94d26686e5bb1c7bb9280",
+  "c55f11a62db9f0d31c550af9b840ea16"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896640",
-  "post-1896514",
-  "post-1896643",
-  "post-1896517",
-  "post-1896667",
   "post-1896666",
   "post-1896521",
   "post-1896523",
@@ -1684,7 +1683,12 @@
   "post-1898095",
   "post-1898096",
   "post-1898097",
-  "post-1898216"
+  "post-1898216",
+  "post-1898101",
+  "post-1898108",
+  "post-1898109",
+  "post-1898110",
+  "post-1898111"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1956,11 +1960,12 @@
   "S6VMMQWUpSmYnFZ6smPPwW",
   "uiZXqUcpEhj4EwSa5boESj",
   "WZ7XX9NucsGvDMbujaHFBn",
-  "d8ToJTBXBk9AFpNz4K8CYW"
+  "d8ToJTBXBk9AFpNz4K8CYW",
+  "923Hg7swBsAG4s3JytsKxa"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 7,
-  "next_after": 1796890693.9198716
+  "count": 8,
+  "next_after": 1796892518.755892
  }
 }
