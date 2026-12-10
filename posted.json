@@ -704,8 +704,6 @@
   "https://vgtimes.ru/gaming-news/177457-moddery-zapustili-minecraft-na-smartfone-vnutri-gta-vi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ec20316fc54f2cd6719fddda6b712f98",
-  "8816eacbc3ceee57da3a03d130d23643",
   "1953574bfc1443234d250c734ea466c6",
   "470db4c430b477909711f5a6d0bc3a5f",
   "7931eb93b75c481f0ec688dc541b1f0d",
@@ -1203,10 +1201,11 @@
   "4b3557033ad607451b99e732cb2e9c20",
   "1866b3ee9a9ddb80bda9c3956a7c92ea",
   "1c594a0ace2f388c1f004cbd0b193b58",
-  "aa1726c5092600c47bbbaa07df022d93"
+  "aa1726c5092600c47bbbaa07df022d93",
+  "f88c412f01435d73f706ddea34df7eff",
+  "c3cda190a3a4e2ab309498e767ca44ec"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896615",
   "post-1896619",
   "post-1896625",
   "post-1896627",
@@ -1705,7 +1704,8 @@
   "post-1898366",
   "post-1898189",
   "post-1898190",
-  "post-1898372"
+  "post-1898372",
+  "post-1898390"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1987,7 +1987,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 32,
-  "next_after": 1796929280.2597187
+  "count": 33,
+  "next_after": 1796930159.187606
  }
 }
