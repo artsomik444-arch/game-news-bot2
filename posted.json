@@ -198,7 +198,8 @@
   "https://stopgame.ru/newsdata/73836/avtory_monument_valley_predstavili_hoot_advenchuru_o_malenkoy_sove_vo_francuzskoy_glubinke",
   "https://stopgame.ru/newsdata/73837/machinarium_2_vyydet_v_2027_godu",
   "https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru",
-  "https://stopgame.ru/newsdata/73839/goticheskiy_rogalik_ot_solo_razrabotchika_midnight_horde_startuet_v_rannem_dostupe_15_fevralya_2027_go"
+  "https://stopgame.ru/newsdata/73839/goticheskiy_rogalik_ot_solo_razrabotchika_midnight_horde_startuet_v_rannem_dostupe_15_fevralya_2027_go",
+  "https://stopgame.ru/newsdata/73849/tencent_investiruet_esche_pochti_500_mln_dollarov_v_ubisoft"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -702,7 +703,6 @@
   "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "efa3ca528684e1ef0f7fa528039e8a56",
   "146808c795cb4454aa9689b8272f5935",
   "887f83a283e924587ff2de0271485ef7",
   "74d7fdb6b8903afcf2e6ebea15c9053b",
@@ -1201,12 +1201,10 @@
   "847d6b39fadf3ab58f67e090eb381f8f",
   "b6eaea0292f643b6fee8bc256c7f2669",
   "bb981e1ea90ca6fa096c817819f1d189",
-  "c94280858bc6af518537a0707339ddd8"
+  "c94280858bc6af518537a0707339ddd8",
+  "4b3557033ad607451b99e732cb2e9c20"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896567",
-  "post-1896570",
-  "post-1896571",
   "post-1896579",
   "post-1896580",
   "post-1896585",
@@ -1703,7 +1701,10 @@
   "post-1898165",
   "post-1898310",
   "post-1898332",
-  "post-1898336"
+  "post-1898336",
+  "post-1898167",
+  "post-1898168",
+  "post-1898169"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1984,7 +1985,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 26,
-  "next_after": 1796921236.1505258
+  "count": 27,
+  "next_after": 1796922953.71899
  }
 }
