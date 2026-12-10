@@ -185,7 +185,8 @@
   "https://stopgame.ru/newsdata/73822/nikakih_perenosov_stranger_than_heaven_ushla_na_zoloto",
   "https://stopgame.ru/newsdata/73823/avtory_batman_arkham_shadow_iz_studii_camouflaj_vnov_stali_nezavisimymi",
   "https://stopgame.ru/newsdata/73824/v_steam_vyshlo_zolotoe_izdanie_dalnoboyschikov_3",
-  "https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino"
+  "https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino",
+  "https://stopgame.ru/newsdata/73827/onlayn_marathon_rezko_podskochil_s_relizom_globalnogo_obnovleniya_simbioz"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176188-kody-fishing-master-roblox.html",
@@ -652,11 +653,10 @@
   "https://vgtimes.ru/gaming-news/177305-cyberpunk-2077-v-patche-2.51-oslabili-strelbu-iz-dvuh-stvolov-igroki-vozmuscheny.html",
   "https://vgtimes.ru/movies-and-tv-series/177309-daungreyd-ili-stalo-luchshe-v-seti-sravnili-pushka-iz-seriala-garri-potter-s-versiey-iz-filma-2001-goda.html",
   "https://vgtimes.ru/gaming-news/177308-valve-prigrozila-ubrat-overgrowth-iz-steam-esli-igru-budut-prodavat-deshevle-na-sayte-razrabotchika.html",
-  "https://vgtimes.ru/gaming-news/177312-albom-vice-city-dreamin-s-muzykoy-iz-gta-6-vyydet-v-marte-2027-goda.html"
+  "https://vgtimes.ru/gaming-news/177312-albom-vice-city-dreamin-s-muzykoy-iz-gta-6-vyydet-v-marte-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/177315-v-steam-vyshlo-zolotoe-izdanie-dalnoboyschikov-3-s-dopolneniem-bolshie-gonki-i-tremya-novymi-gorodami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b509fba843832b2877a15ad810df9a94",
-  "6406bc18de31c52750d8e0264329b448",
   "4191a878c1b45e23b6d0bc4da9f16db3",
   "e5e94cc3c99cec2f2057f434c8305da2",
   "5c4127b964e197dcf8357f992a21e21d",
@@ -1154,11 +1154,11 @@
   "4b8008f36f301c283285c2f0bb83cee5",
   "8dd8b49b0d96d81a531e3a57a675ece4",
   "60a8992a2d25786cca5d27245b80d262",
-  "4ec67249adaa60e0711beeb3ea7f9426"
+  "4ec67249adaa60e0711beeb3ea7f9426",
+  "10a6a5684cd1d9811078e0a4c7032f6e",
+  "2a4223c637233b53736b563da185cbea"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896380",
-  "post-1896381",
   "post-1896384",
   "post-1896385",
   "post-1896391",
@@ -1656,7 +1656,9 @@
   "post-1898006",
   "post-1898008",
   "post-1898010",
-  "post-1898012"
+  "post-1898012",
+  "post-1898014",
+  "post-1898015"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1919,7 +1921,8 @@
   "c7xBUfgVu2LNF76GWvc6NF",
   "njYqSeyviKSL3TAmnidaZR",
   "rmkVFcd8Fs2LLDTGaYNn2e",
-  "9dT6UsbP4w3AWQnP7orxYn"
+  "9dT6UsbP4w3AWQnP7orxYn",
+  "p8mFhR5FGQGGRetqnXDLuk"
  ],
  "_meta": {
   "day": "2026-12-10",
