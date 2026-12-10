@@ -700,9 +700,6 @@
   "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6d272d05ca05b9eaad1771ea3636f224",
-  "d3f5bfb6ead9be624696553140f5c288",
-  "f1ebd396eed1663dfd7315ce477afdf0",
   "4ffb6c5c0d3226c8992f3c4ed9aaafd8",
   "c9b0b59abf1992bca5be4f5a6202f8c1",
   "c4e0d9b133f239da4c69b1ca39d730b0",
@@ -1199,7 +1196,10 @@
   "cb808a7b4580aec1cb0a9360cabe187a",
   "0fbc751d37e058faf0e70034108d8e07",
   "8dc314a14ab2cfa66af01691af0f6b19",
-  "8eab172033ce664c98b25b9d0b1d962c"
+  "8eab172033ce664c98b25b9d0b1d962c",
+  "8204f91456a3264cd59ab9824f46fa33",
+  "023b778f64bd0fdcdf7780bdcd0bb8db",
+  "fdb99b8674f8cac304986989f5262de8"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896555",
@@ -1981,7 +1981,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 20,
-  "next_after": 1796912640.986667
+  "count": 21,
+  "next_after": 1796914270.4897525
  }
 }
