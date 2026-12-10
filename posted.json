@@ -700,9 +700,6 @@
   "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4ffb6c5c0d3226c8992f3c4ed9aaafd8",
-  "c9b0b59abf1992bca5be4f5a6202f8c1",
-  "c4e0d9b133f239da4c69b1ca39d730b0",
   "50ce52b861b78f4cfd7a2b5bfda0716b",
   "9de2a678805a096ab055a22b947e567a",
   "6f66d0ea5f67a464d29d533d9fde8cae",
@@ -1199,11 +1196,12 @@
   "8eab172033ce664c98b25b9d0b1d962c",
   "8204f91456a3264cd59ab9824f46fa33",
   "023b778f64bd0fdcdf7780bdcd0bb8db",
-  "fdb99b8674f8cac304986989f5262de8"
+  "fdb99b8674f8cac304986989f5262de8",
+  "ce75b108185740d087c227d5ff48cae6",
+  "0e4a7e17d353a2a5d4a6f2a0491e51b3",
+  "921815ea8762c0512948659ca415a65f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896555",
-  "post-1896562",
   "post-1896564",
   "post-1896565",
   "post-1896567",
@@ -1701,7 +1699,9 @@
   "post-1898160",
   "post-1898161",
   "post-1898162",
-  "post-1898163"
+  "post-1898163",
+  "post-1898165",
+  "post-1898310"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1977,11 +1977,12 @@
   "923Hg7swBsAG4s3JytsKxa",
   "9WSpKVrsmdorpcnUjT3FLf",
   "HAutjyZNdL979zZ54CCpZ5",
-  "j927exFvhGHaS57unjh9Hj"
+  "j927exFvhGHaS57unjh9Hj",
+  "eZGLCQPQx5joDRSt7wyiEQ"
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 21,
-  "next_after": 1796914270.4897525
+  "count": 22,
+  "next_after": 1796915819.5960565
  }
 }
