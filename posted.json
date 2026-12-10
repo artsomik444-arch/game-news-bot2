@@ -696,9 +696,6 @@
   "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9eea7ba05d2d6076b2f941076f9aecb9",
-  "03dfd4f8f9c09480471a9bca41b55dc0",
-  "e7a5259ee5dc563d07dc2ff2cfcef86a",
   "8b6d4f74958291b508d09caab1fe3e8e",
   "999c38476352efc27b3e260ecfcc3cb3",
   "bc7d0678487ecf9f900da869333bca23",
@@ -1195,11 +1192,12 @@
   "794555c11c88bb2a7f71f7331c95143f",
   "c05bad7f655ee58ef3ccf6353a8f0ec3",
   "33b09851fb8c371cfd40ff0a2c6ec751",
-  "292fe43d6d53458b103c634d35c680ed"
+  "292fe43d6d53458b103c634d35c680ed",
+  "500bda08c9dc58b45c7bf7c06943631d",
+  "e2c8eeb9759b131046543e6c60321b4c",
+  "d276f069709f4d8d1b53d56308955284"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896527",
-  "post-1896528",
   "post-1896695",
   "post-1896702",
   "post-1896533",
@@ -1697,7 +1695,9 @@
   "post-1898118",
   "post-1898120",
   "post-1898127",
-  "post-1898128"
+  "post-1898128",
+  "post-1898137",
+  "post-1898139"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1975,7 +1975,7 @@
  ],
  "_meta": {
   "day": "2026-12-10",
-  "count": 12,
-  "next_after": 1796899821.3867848
+  "count": 13,
+  "next_after": 1796901668.0299706
  }
 }
