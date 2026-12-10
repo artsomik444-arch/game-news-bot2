@@ -644,8 +644,6 @@
   "https://vgtimes.ru/news/177299-telegram-sboit-po-vsemu-miru-polzovateli-ne-mogut-zagruzit-media-i-otkryt-chaty.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "064f29c9b22493ee9da192de9603121c",
-  "fe0675dad620866ed65173d59e42d8e2",
   "ea569694a95a95aba55f15d83f9fc584",
   "742bbd676dee597c900a9882f7fe336d",
   "583b8247017f4e2c787d08da97a94073",
@@ -1143,15 +1141,11 @@
   "98bc3adde40585328db0bc5e00c4bb9a",
   "dff127724df30a31d590f0698f3254e0",
   "d7cadea49c11d983d4bff7f654c398ad",
-  "91365f6b164c6c36f8ce4919ce99e56e"
+  "91365f6b164c6c36f8ce4919ce99e56e",
+  "cd2af24b9eaa41d6dfbd0e4130fb6297",
+  "4b8008f36f301c283285c2f0bb83cee5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896313",
-  "post-1896315",
-  "post-1896318",
-  "post-1896319",
-  "post-1896321",
-  "post-1896322",
   "post-1896324",
   "post-1896325",
   "post-1896328",
@@ -1645,7 +1639,13 @@
   "post-1898046",
   "post-1898082",
   "post-1897936",
-  "post-1897939"
+  "post-1897939",
+  "post-1897951",
+  "post-1897952",
+  "post-1897954",
+  "post-1897956",
+  "post-1897957",
+  "post-1897959"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
