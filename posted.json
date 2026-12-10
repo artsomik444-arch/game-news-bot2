@@ -704,9 +704,6 @@
   "https://vgtimes.ru/tech-and-hardware/177468-haker-vzlomal-proshivku-ps5-14.40-cherez-nedelyu-posle-reliza-haker-perepisal-kstuff.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0bb12670daae42a27569e71d2923071b",
-  "2628f431d2fcbaf592e33e358dbce090",
-  "da2323674a0f4185adbad19d44ef4dda",
   "0e87638174235b3ebe49b042ad12622c",
   "f6b1f9dd8e7a7ecf3bfd40184044f254",
   "13c9f9b584304e9540cbecd02a1293f6",
@@ -1203,17 +1200,12 @@
   "a7631611a42309e13b0cd7d8f401cbae",
   "c96db22be930cbc989b5f72a454ed0c1",
   "8dcf6d3af7ffde63fecc56c7c4c99f3a",
-  "bd4877e8cb1f2d0109a14d1acb568096"
+  "bd4877e8cb1f2d0109a14d1acb568096",
+  "45daf76d5abc5294463c1cf2938ba208",
+  "7150f0eeec00f2e81977466752f29c79",
+  "5068695c375429ea586539d65522ab3a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896625",
-  "post-1896627",
-  "post-1896630",
-  "post-1896631",
-  "post-1896633",
-  "post-1896645",
-  "post-1896651",
-  "post-1896653",
   "post-1896658",
   "post-1896661",
   "post-1896662",
@@ -1705,7 +1697,15 @@
   "post-1898190",
   "post-1898372",
   "post-1898390",
-  "post-1898398"
+  "post-1898398",
+  "post-1898215",
+  "post-1898217",
+  "post-1898218",
+  "post-1898220",
+  "post-1898221",
+  "post-1898222",
+  "post-1898223",
+  "post-1898225"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
