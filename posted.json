@@ -221,7 +221,9 @@
   "https://stopgame.ru/newsdata/73860/dead_rising_wreckoning_startuet_v_2028_godu",
   "https://stopgame.ru/newsdata/73861/clutch_vyydet_8_marta_2027_goda",
   "https://stopgame.ru/newsdata/73862/ranshe_v_etom_mire_bylo_mnogo_bogov_magii_i_chudes_syuzhetnyy_trailer_god_of_war_laufey",
-  "https://stopgame.ru/newsdata/73863/anonsirovan_remeyk_the_simpsons_hit_and_run_igra_vyydet_letom_2027_goda"
+  "https://stopgame.ru/newsdata/73863/anonsirovan_remeyk_the_simpsons_hit_and_run_igra_vyydet_letom_2027_goda",
+  "https://stopgame.ru/newsdata/73864/sloniha_nanosit_otvetnyy_udar_anonsirovana_it_takes_another_two",
+  "https://stopgame.ru/newsdata/73865/exodus_obzavelas_demoversiey"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176211-kody-kukirin-life-roblox.html",
@@ -726,8 +728,6 @@
   "https://vgtimes.ru/gaming-news/177585-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-sredi-nih-est-rogalik-s-reytingom-95.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "dabd7bb928cbd712493f72c96271d03d",
-  "956273002a6ec61e34a76756ac80dbbd",
   "58bcb4182f1cc60934a0ef163941cb2f",
   "da00c06367a59dcd1673fb113f37bbd0",
   "e71e5b08538775c29e87b31d3415c563",
@@ -1225,10 +1225,11 @@
   "b69bd838ed201389f4fdaa652cb25282",
   "18032c97b767f4227b19e8310187f27d",
   "86376de2fc648fd9cd75bae7689618c7",
-  "a71fdb35f4b049c4f7f88c5a45acb83a"
+  "a71fdb35f4b049c4f7f88c5a45acb83a",
+  "92e86b22b2d63d4111e46d7b17859969",
+  "3bd46b79941512e1d5e6391f8e61df92"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896752",
   "post-1896755",
   "post-1896756",
   "post-1896757",
@@ -1727,7 +1728,8 @@
   "post-1898618",
   "post-1898642",
   "post-1898662",
-  "post-1898682"
+  "post-1898682",
+  "post-1898703"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2041,11 +2043,13 @@
   "aFTYpyCcZZzedVLgFBZzcj",
   "tRFkb73AnKZu6R5Zx82NDR",
   "q4f3jNxiuX6bP7koxrcebg",
-  "JpdAozuVxG4EyCgsUo9Asb"
+  "JpdAozuVxG4EyCgsUo9Asb",
+  "XeethYNBYHxLLbne7DoEA6",
+  "FxoVNBvWNuJvzv7ZSxVrTT"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 22,
-  "next_after": 1797002139.2526627
+  "count": 23,
+  "next_after": 1797003953.7450776
  }
 }
