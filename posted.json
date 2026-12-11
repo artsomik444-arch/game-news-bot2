@@ -233,11 +233,10 @@
   "https://stopgame.ru/newsdata/73871/crystal_dynamics_gotovit_igru_pro_legolasa_iz_vlastelina_kolec",
   "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
   "https://stopgame.ru/newsdata/73873/saber_interactive_pokazala_remeyk_star_wars_knights_of_the_old_republic",
-  "https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv"
+  "https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv",
+  "https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176221-novyy-fanatskiy-port-gta-6-dlya-pk-vydal-vdvoe-bolshe-fps-chem-konsoli-i-eto-na-rtx-2070.html",
-  "https://vgtimes.ru/gaming-news/176218-winx-club-moonlight-quest-vyshla-s-otkrytym-mirom-i-32-kooperativnymi-ispytaniyami.html",
   "https://vgtimes.ru/gaming-news/176223-remeyki-rayman-2-i-rayman-3-poka-ne-v-planah-ubisoft-reshit-chto-delat-dalshe-po-reakcii-na-legends-retold.html",
   "https://vgtimes.ru/gaming-news/176219-v-lords-of-the-fallen-ii-nelzya-budet-sluchayno-provalit-kvesty-razrabotchiki-dobavili-zaschitu.html",
   "https://vgtimes.ru/news/176225-google-blokiruet-akkaunty-polzovateley-antigravity-lishaya-ih-dostupa-k-pochte-i-faylam.html",
@@ -735,7 +734,9 @@
   "https://vgtimes.ru/gaming-news/177540-supermen-snova-hochet-podchinit-mir-anonsirovana-injustice-3-fayting-vyydet-27-aprelya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177604-neoftcaolnuyu-pk-versiyu-protestirovali-na-narodnyh-videokartah-gtx-1650-3050-3060-4060-rtx-5050-rtx-5050.html",
   "https://vgtimes.ru/free/177554-v-steam-tri-igry-stali-navsegda-besplatnymi-sredi-nih-kiberpank-rogalik-i-ekshen-s-portalami.html",
-  "https://vgtimes.ru/guides/177611-pokopia-dazzling-decorations-kak-nachat-dlc-i-poluchit-kresseliyu.html"
+  "https://vgtimes.ru/guides/177611-pokopia-dazzling-decorations-kak-nachat-dlc-i-poluchit-kresseliyu.html",
+  "https://vgtimes.ru/gaming-news/177553-remeyk-knights-of-the-old-republic-pokazali-na-the-game-awards-posle-zakrytiya-bioware.html",
+  "https://vgtimes.ru/gaming-news/177607-free-game-claimer-avtomaticheski-zabiraet-razdachi-v-steam-epic-games-store-i-gog.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "a3afa9d522df84d7053e563c167cf190",
@@ -2069,7 +2070,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 30,
-  "next_after": 1797016082.664475
+  "count": 31,
+  "next_after": 1797017111.0319626
  }
 }
