@@ -212,7 +212,8 @@
   "https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda",
   "https://stopgame.ru/newsdata/73851/avtory_night_reverie_anonsirovali_pikselnyy_horror_zero_hope",
   "https://stopgame.ru/newsdata/73852/alien_architects_zabavnyy_gradostroitelnyy_simulyator_ob_inoplanetnoy_kolonii_na_zemle",
-  "https://stopgame.ru/newsdata/73853/uyutnyy_simulyator_magicheskogo_dekorirovaniya_design_and_conjure_startuet_23_aprelya_2027_go"
+  "https://stopgame.ru/newsdata/73853/uyutnyy_simulyator_magicheskogo_dekorirovaniya_design_and_conjure_startuet_23_aprelya_2027_go",
+  "https://stopgame.ru/newsdata/73854/kohana_the_northern_cry_narisovannaya_ot_ruki_advenchura_v_volshebnom_polyarnom_mire"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176205-kody-pet-store-tycoon-roblox.html",
@@ -717,7 +718,6 @@
   "https://vgtimes.ru/gaming-news/177543-gta-vi-poluchila-vosem-nagrad-na-the-game-awards-2026-vklyuchaya-igru-goda-i-golos-igrokov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cd658bf19ee5ef4abc444cde41eeb9b5",
   "44e6a02cc1cb5b424f640f93e4b7f2ff",
   "f51975d2e527208d2b2c4dc1a2e3b2e5",
   "c991125ebb82a2dedf6dcb8cac596101",
@@ -1216,7 +1216,8 @@
   "564fc4369dc6456eaf2b85af7b14391f",
   "2dee42cf1f6f36184f21703a9120be00",
   "a42d7a6b574e3d9181a4584c86e207a7",
-  "364e7a902ec2ef5a6b5621881250ce52"
+  "364e7a902ec2ef5a6b5621881250ce52",
+  "8dda2917dc062817b728df9c9564afaf"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896736",
@@ -2011,7 +2012,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 5,
-  "next_after": 1796973737.4159632
+  "count": 6,
+  "next_after": 1796975164.861199
  }
 }
