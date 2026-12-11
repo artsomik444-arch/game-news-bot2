@@ -719,7 +719,6 @@
   "https://vgtimes.ru/quizzes/938-test-ugadayte-missiyu-gta-po-opisaniyu-posledstviy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e2db41c363a1c33865bcf31cb8c3aac9",
   "9be7133c9870dd6dcbf8c435ea1764f2",
   "de6906acaf6cb9bbf4474dad3c15c113",
   "10c04c1d2989cfdf8e8b149bb334d219",
@@ -1218,7 +1217,8 @@
   "1620726f0abc8af190b3f67fff8b1eb6",
   "f476d70a9d39f2eeb1050178b72d4f50",
   "866a60b0f0402fd464aeb08c6200927d",
-  "8327021877ee7b3b8835c465e56ee39a"
+  "8327021877ee7b3b8835c465e56ee39a",
+  "30bfbe15ad644a3937c331b029c68ba6"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896851",
@@ -2015,11 +2015,12 @@
   "AvKcwoSpEpmCUfgmiNoXaQ",
   "nt3wxphDbeDAwCnZrMvatW",
   "bzsEnP5aZBRkGzL8xx84Za",
-  "NbR4ZTB9sNhTXtdBSZ8kqA"
+  "NbR4ZTB9sNhTXtdBSZ8kqA",
+  "PA9qtNG3NK8qgX9VECtPnV"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 17,
-  "next_after": 1796993413.9742012
+  "count": 18,
+  "next_after": 1796995077.5631413
  }
 }
