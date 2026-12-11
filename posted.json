@@ -231,7 +231,8 @@
   "https://stopgame.ru/newsdata/73869/resident_evil_trailery_veronica_dlc_dlya_requiem_i_mini_seriala_po_franshize",
   "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
   "https://stopgame.ru/newsdata/73871/crystal_dynamics_gotovit_igru_pro_legolasa_iz_vlastelina_kolec",
-  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda"
+  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
+  "https://stopgame.ru/newsdata/73873/saber_interactive_pokazala_remeyk_star_wars_knights_of_the_old_republic"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176214-kody-bey-rivals-roblox.html",
@@ -736,9 +737,6 @@
   "https://vgtimes.ru/gaming-news/177540-supermen-snova-hochet-podchinit-mir-anonsirovana-injustice-3-fayting-vyydet-27-aprelya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7d40a2def3684d9c977f6a12d0e0b5b4",
-  "851526bc3181f6011698b683f2264459",
-  "0acddb327a3d466666c2953ec9334bf0",
   "74e93d9e0438e8553890290c1b891a76",
   "140c5fbad7a9621dc82b58a399993a88",
   "1ec897905c12acad0ceba1674db25d7a",
@@ -1235,15 +1233,12 @@
   "33502ec80675938fe65d59e1ba5d0c93",
   "2110a5f91a927ceff1bc55ba45683562",
   "5d3131a44ed59ac76caa9ca997333517",
-  "575c54dc41847e611bf541076528c309"
+  "575c54dc41847e611bf541076528c309",
+  "0aedc6ff99fc7ab2c693ce04e75f97f6",
+  "30eb9bf6d69157092de033b387d4f208",
+  "cc9c44ccfa2cc771709ba01561ea184d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896801",
-  "post-1896803",
-  "post-1896917",
-  "post-1896912",
-  "post-1896933",
-  "post-1896814",
   "post-1896950",
   "post-1896944",
   "post-1896825",
@@ -1737,7 +1732,13 @@
   "post-1898531",
   "post-1898532",
   "post-1898535",
-  "post-1898733"
+  "post-1898733",
+  "post-1898536",
+  "post-1898537",
+  "post-1898538",
+  "post-1898539",
+  "post-1898540",
+  "post-1898739"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2065,7 +2066,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 26,
-  "next_after": 1797009353.2449405
+  "count": 27,
+  "next_after": 1797011501.8354237
  }
 }
