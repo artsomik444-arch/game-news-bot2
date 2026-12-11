@@ -210,7 +210,8 @@
   "https://stopgame.ru/newsdata/73847/dlya_control_resonant_vyshel_bolshoy_patch_s_fotorezhimom_urovnem_slozhnosti_syuzhet_i_qssr_na_ps5",
   "https://stopgame.ru/newsdata/73848/zarplata_dzhensena_huanga_upala_do_1_dollara_posle_vozvrascheniya_v_nvidia",
   "https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda",
-  "https://stopgame.ru/newsdata/73851/avtory_night_reverie_anonsirovali_pikselnyy_horror_zero_hope"
+  "https://stopgame.ru/newsdata/73851/avtory_night_reverie_anonsirovali_pikselnyy_horror_zero_hope",
+  "https://stopgame.ru/newsdata/73852/alien_architects_zabavnyy_gradostroitelnyy_simulyator_ob_inoplanetnoy_kolonii_na_zemle"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176205-kody-pet-store-tycoon-roblox.html",
@@ -1217,7 +1218,6 @@
   "02ccb844ebffb6af45ab3125dce4c7ec"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896733",
   "post-1896845",
   "post-1896736",
   "post-1896737",
@@ -1716,7 +1716,8 @@
   "post-1898287",
   "post-1898292",
   "post-1898294",
-  "post-1898295"
+  "post-1898295",
+  "post-1898563"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2008,7 +2009,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 3,
-  "next_after": 1796969797.662741
+  "count": 4,
+  "next_after": 1796971633.890382
  }
 }
