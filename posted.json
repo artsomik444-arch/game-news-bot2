@@ -738,9 +738,6 @@
   "https://vgtimes.ru/gaming-news/177604-neoftcaolnuyu-pk-versiyu-protestirovali-na-narodnyh-videokartah-gtx-1650-3050-3060-4060-rtx-5050-rtx-5050.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e31c1dc0487874d7fdf72c8926fd83bf",
-  "61e048a07e3c50f1e981e4ffcb065d2c",
-  "4dc2dbcc1897abdd1cfac3df4ee0b056",
   "de956afb4a522cc61eabbe953e6f887f",
   "ff8fa308fab18415f10fa1da21fbfbc5",
   "a3afa9d522df84d7053e563c167cf190",
@@ -1237,15 +1234,12 @@
   "cc9c44ccfa2cc771709ba01561ea184d",
   "acf5a721b45ad9b783a7c826c74824c5",
   "e209b432b687d0a57bae112026fc05d3",
-  "9997d269763743f76d864d54f8685b5e"
+  "9997d269763743f76d864d54f8685b5e",
+  "01fc2d4744ed8fb734256bae4d7e2a13",
+  "5352eb9192699bd09bb97d6331bb0e43",
+  "a3e986fef7a197acd294f259a1912d79"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896977",
-  "post-1896981",
-  "post-1897005",
-  "post-1897015",
-  "post-1897027",
-  "post-1897030",
   "post-1896848",
   "post-1896849",
   "post-1896850",
@@ -1739,7 +1733,13 @@
   "post-1898551",
   "post-1898554",
   "post-1898556",
-  "post-1898557"
+  "post-1898557",
+  "post-1898558",
+  "post-1898559",
+  "post-1898562",
+  "post-1898564",
+  "post-1898567",
+  "post-1898568"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2063,11 +2063,13 @@
   "TJQqDzvXrkofnbBsdAjXBk",
   "4M7y8eQUibHVRUUg5mCVz5",
   "mihY22GDD7rsD4vxpscsiV",
-  "P4XER5Rs5BZjJhuckUXRNm"
+  "P4XER5Rs5BZjJhuckUXRNm",
+  "o4ZNa5ywVi3vwyDCWmUZAh",
+  "uvxfz6GNbCyF45tLcUYBJC"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 28,
-  "next_after": 1797013147.9067707
+  "count": 29,
+  "next_after": 1797014984.7345715
  }
 }
