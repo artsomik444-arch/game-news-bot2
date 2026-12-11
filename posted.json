@@ -223,11 +223,11 @@
   "https://stopgame.ru/newsdata/73862/ranshe_v_etom_mire_bylo_mnogo_bogov_magii_i_chudes_syuzhetnyy_trailer_god_of_war_laufey",
   "https://stopgame.ru/newsdata/73863/anonsirovan_remeyk_the_simpsons_hit_and_run_igra_vyydet_letom_2027_goda",
   "https://stopgame.ru/newsdata/73864/sloniha_nanosit_otvetnyy_udar_anonsirovana_it_takes_another_two",
-  "https://stopgame.ru/newsdata/73865/exodus_obzavelas_demoversiey"
+  "https://stopgame.ru/newsdata/73865/exodus_obzavelas_demoversiey",
+  "https://stopgame.ru/newsdata/73866/cdpr_predstavila_animacionnuyu_antologiyu_cyberpunk_night_city_stories",
+  "https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176211-kody-kukirin-life-roblox.html",
-  "https://vgtimes.ru/cheats/176212-kody-survive-the-swarm-roblox.html",
   "https://vgtimes.ru/cheats/176213-kody-build-an-ant-empire-roblox.html",
   "https://vgtimes.ru/cheats/176214-kody-bey-rivals-roblox.html",
   "https://vgtimes.ru/cheats/176215-kody-flashpoint-roblox.html",
@@ -725,13 +725,11 @@
   "https://vgtimes.ru/video/177563-v-until-dawn-2-vybor-igroka-povliyaet-na-vyzhivanie-personazhey.html",
   "https://vgtimes.ru/quizzes/938-test-ugadayte-missiyu-gta-po-opisaniyu-posledstviy.html",
   "https://vgtimes.ru/gaming-news/177578-v-seti-uzhe-sravnili-remeyk-bioshock-s-originalnoy-igroy-vot-kak-otlichaetsya-grafika.html",
-  "https://vgtimes.ru/gaming-news/177585-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-sredi-nih-est-rogalik-s-reytingom-95.html"
+  "https://vgtimes.ru/gaming-news/177585-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-sredi-nih-est-rogalik-s-reytingom-95.html",
+  "https://vgtimes.ru/gaming-news/177538-judas-vyydet-v-2027-godu-ken-levin-pokazal-novyy-treyler-na-the-game-awards-2026.html",
+  "https://vgtimes.ru/gaming-news/177539-reyting-gta-6-na-metacritic-snizilsya-do-98-recenziya-the-jimquisition-7-iz-10.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "58bcb4182f1cc60934a0ef163941cb2f",
-  "da00c06367a59dcd1673fb113f37bbd0",
-  "e71e5b08538775c29e87b31d3415c563",
-  "48281b316365d81cc6f8941bbbc1f72f",
   "66ac6c37e3f79f8542937eb008567175",
   "93342410c254ec328b03da5a0e358049",
   "2d74a13a2d54d691bf8c03a5ca61f042",
@@ -1227,13 +1225,13 @@
   "86376de2fc648fd9cd75bae7689618c7",
   "a71fdb35f4b049c4f7f88c5a45acb83a",
   "92e86b22b2d63d4111e46d7b17859969",
-  "3bd46b79941512e1d5e6391f8e61df92"
+  "3bd46b79941512e1d5e6391f8e61df92",
+  "e7f8837c1a36b30edfdaa23c33a765ab",
+  "aadefe348ec1ef478dfe7ad1d1b5b44b",
+  "aaaa8e259156b9091bab66556a2cb915",
+  "c2877e1249e315aad6559224047c3608"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896755",
-  "post-1896756",
-  "post-1896757",
-  "post-1896759",
   "post-1896760",
   "post-1896764",
   "post-1896766",
@@ -1729,7 +1727,11 @@
   "post-1898642",
   "post-1898662",
   "post-1898682",
-  "post-1898703"
+  "post-1898703",
+  "post-1898518",
+  "post-1898519",
+  "post-1898520",
+  "post-1898714"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2045,11 +2047,14 @@
   "q4f3jNxiuX6bP7koxrcebg",
   "JpdAozuVxG4EyCgsUo9Asb",
   "XeethYNBYHxLLbne7DoEA6",
-  "FxoVNBvWNuJvzv7ZSxVrTT"
+  "FxoVNBvWNuJvzv7ZSxVrTT",
+  "snKQhuUvcDm78qJ6u7KeqE",
+  "tUnvM7i9PK3bKgHrwt9HE6",
+  "PkiAwuWFETfMHnNYoZprDJ"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 23,
-  "next_after": 1797003953.7450776
+  "count": 24,
+  "next_after": 1797005912.9150963
  }
 }
