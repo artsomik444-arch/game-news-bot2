@@ -208,10 +208,10 @@
   "https://stopgame.ru/newsdata/73844/smotrite_the_game_awards_2026_vmeste_s_nami_i_vybirayte_favoritov",
   "https://stopgame.ru/newsdata/73846/007_first_light_poluchila_besplatnoe_dopolnenie_you_only_live_once",
   "https://stopgame.ru/newsdata/73847/dlya_control_resonant_vyshel_bolshoy_patch_s_fotorezhimom_urovnem_slozhnosti_syuzhet_i_qssr_na_ps5",
-  "https://stopgame.ru/newsdata/73848/zarplata_dzhensena_huanga_upala_do_1_dollara_posle_vozvrascheniya_v_nvidia"
+  "https://stopgame.ru/newsdata/73848/zarplata_dzhensena_huanga_upala_do_1_dollara_posle_vozvrascheniya_v_nvidia",
+  "https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176204-kody-ninja-time-roblox.html",
   "https://vgtimes.ru/cheats/176205-kody-pet-store-tycoon-roblox.html",
   "https://vgtimes.ru/cheats/176206-kody-anime-astral-simulator-roblox.html",
   "https://vgtimes.ru/cheats/176207-kody-drag-drive-simulator-roblox.html",
@@ -710,10 +710,10 @@
   "https://vgtimes.ru/tech-and-hardware/177468-haker-vzlomal-proshivku-ps5-14.40-cherez-nedelyu-posle-reliza-haker-perepisal-kstuff.html",
   "https://vgtimes.ru/articles/177409-pochemu-gta-6-mozhet-ne-vyigrat-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177412-god-of-war-1-i-2-vyshli-na-pc-bez-emulyatora-port-ispolzuet-direct3d-12-i-pozvolyaet-igrat-bez-ogranicheniya-chastoty-kadrov.html",
-  "https://vgtimes.ru/movies-and-tv-series/177407-dyuna-chast-tretya-poluchila-76-na-rotten-tomatoes-hudshiy-reyting-v-trilogii-vilneva.html"
+  "https://vgtimes.ru/movies-and-tv-series/177407-dyuna-chast-tretya-poluchila-76-na-rotten-tomatoes-hudshiy-reyting-v-trilogii-vilneva.html",
+  "https://vgtimes.ru/gaming-news/177543-gta-vi-poluchila-vosem-nagrad-na-the-game-awards-2026-vklyuchaya-igru-goda-i-golos-igrokov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5128c6bb8cf8f2287dff00c3648894e9",
   "f3043d3be704b3f5db84bf7728bd4568",
   "91f1cade6e0550dfe98dfa12f60299de",
   "d0c2379af7346dca840e72ddf149b1c9",
@@ -1212,7 +1212,8 @@
   "ea64ab8b144783f29da2792319a9b5f3",
   "7fdaac025fc7c20ab0237a8f3805d649",
   "5a8d26aabea5d62d438a98f5bab486ae",
-  "8a559891e233e7d56653d7a9acb16688"
+  "8a559891e233e7d56653d7a9acb16688",
+  "9f8139abaea693e21e3b1ded4609c9a3"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896733",
@@ -2000,11 +2001,12 @@
   "vRkHTtM5gDwUHXBoZikHE8",
   "cc7UvJA4FzdGrdJVzpqLEM",
   "fsz6wAULU9PBtjnRzBeCfc",
-  "yYuCGT5NuqQHEGAqqKCYQQ"
+  "yYuCGT5NuqQHEGAqqKCYQQ",
+  "3VqnfBqSjQ9tBw64EjXRL4"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 1,
-  "next_after": 1796966438.66921
+  "count": 2,
+  "next_after": 1796968289.0002685
  }
 }
