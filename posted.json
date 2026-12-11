@@ -213,7 +213,8 @@
   "https://stopgame.ru/newsdata/73851/avtory_night_reverie_anonsirovali_pikselnyy_horror_zero_hope",
   "https://stopgame.ru/newsdata/73852/alien_architects_zabavnyy_gradostroitelnyy_simulyator_ob_inoplanetnoy_kolonii_na_zemle",
   "https://stopgame.ru/newsdata/73853/uyutnyy_simulyator_magicheskogo_dekorirovaniya_design_and_conjure_startuet_23_aprelya_2027_go",
-  "https://stopgame.ru/newsdata/73854/kohana_the_northern_cry_narisovannaya_ot_ruki_advenchura_v_volshebnom_polyarnom_mire"
+  "https://stopgame.ru/newsdata/73854/kohana_the_northern_cry_narisovannaya_ot_ruki_advenchura_v_volshebnom_polyarnom_mire",
+  "https://stopgame.ru/newsdata/73855/v_2027_godu_v_wardogs_zavezut_nochnoy_rezhim_istrebiteli_novye_pushki_i_ne_tolko"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176207-kody-drag-drive-simulator-roblox.html",
@@ -718,7 +719,6 @@
   "https://vgtimes.ru/gaming-news/177561-yorvet-vozvraschaetsya-cd-projekt-red-raskryla-kuda-vedmak-4-otpravit-ciri-i-kto-vstretit-ee-v-puti-svezhie-skrinshoty.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f51975d2e527208d2b2c4dc1a2e3b2e5",
   "c991125ebb82a2dedf6dcb8cac596101",
   "85078b7129c9b7e289c26ad2405bfc61",
   "e2db41c363a1c33865bcf31cb8c3aac9",
@@ -1217,7 +1217,8 @@
   "a42d7a6b574e3d9181a4584c86e207a7",
   "364e7a902ec2ef5a6b5621881250ce52",
   "8dda2917dc062817b728df9c9564afaf",
-  "1620726f0abc8af190b3f67fff8b1eb6"
+  "1620726f0abc8af190b3f67fff8b1eb6",
+  "f476d70a9d39f2eeb1050178b72d4f50"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896736",
@@ -2013,7 +2014,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 9,
-  "next_after": 1796979546.486866
+  "count": 10,
+  "next_after": 1796980827.2639852
  }
 }
