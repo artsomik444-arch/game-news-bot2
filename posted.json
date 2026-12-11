@@ -239,8 +239,6 @@
   "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176240-fanat-delaet-dlya-baldurs-gate-3-mod-s-romanticheskoy-liniey-gortasha-larian-poshutila-chto-emu-nekogda-celovatsya.html",
-  "https://vgtimes.ru/gaming-news/176243-utechka-xbox-gdk-mozhet-uskorit-neoficialnyy-port-gta-6-na-pc.html",
   "https://vgtimes.ru/gaming-news/176242-v-no-mans-sky-na-ps5-poyavitsya-qssr-kachestvo-izobrazheniya-zametno-uluchshitsya.html",
   "https://vgtimes.ru/gaming-news/176244-ubisoft-otmenila-neanonsirovannyy-remeyk-assassins-creed.html",
   "https://vgtimes.ru/gaming-news/176248-uragan-v-gta-6-nazvali-realistichnym-derevya-gnutsya-mashiny-snosyat-vetrom.html",
@@ -738,10 +736,11 @@
   "https://vgtimes.ru/tech-and-hardware/177565-nvidia-app-zapisyvaet-do-550-strok-v-logi-kazhdye-tri-minuty-dazhe-kogda-pk-prostaivaet.html",
   "https://vgtimes.ru/gaming-news/177567-krosspley-v-bete-monster-hunter-wilds-ascendance-svyazal-igrokov-na-ps5-xbox-i-steam.html",
   "https://vgtimes.ru/gaming-news/177566-assassins-creed-valhalla-poluchila-skidku-90-v-steam-akciya-prodlitsya-do-17-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html"
+  "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/177571-v-god-of-war-laufey-bogi-bolshe-ne-mogut-voskresat-istinnaya-smert-menyaet-zagrobnyy-mir.html",
+  "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "22a279b2bf52af9c5cd41f2133dee3d1",
   "74031b9b0da4a494c3470aa8afee2cbb",
   "97233263bfc1e28322c86b4705f71766",
   "1083bcb3103d50e044af41e834233100",
@@ -1240,15 +1239,10 @@
   "a21b618d71bbd2f66c37b5b7fc621d3b",
   "ca289b4877e89e5651b9c7d69b3d711d",
   "bcbcc3267e20e8cbce9adb79642d7a31",
-  "8d97be4f30d79ba154923c83a7a0939e"
+  "8d97be4f30d79ba154923c83a7a0939e",
+  "c80efc35b12453838f3aab41b4e0e3a0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896923",
-  "post-1896929",
-  "post-1896941",
-  "post-1896946",
-  "post-1896949",
-  "post-1896954",
   "post-1896958",
   "post-1896960",
   "post-1896961",
@@ -1742,7 +1736,13 @@
   "post-1898608",
   "post-1898610",
   "post-1898612",
-  "post-1898613"
+  "post-1898613",
+  "post-1898620",
+  "post-1898621",
+  "post-1898622",
+  "post-1898623",
+  "post-1898625",
+  "post-1898626"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
