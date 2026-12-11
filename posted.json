@@ -707,7 +707,6 @@
   "https://vgtimes.ru/tech-and-hardware/177468-haker-vzlomal-proshivku-ps5-14.40-cherez-nedelyu-posle-reliza-haker-perepisal-kstuff.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "024de79fdc4a166210e450fd8d429eb2",
   "c5d6b1d67b27c30ba94268cdd65ad351",
   "05e35837b8b4f04d8f64ea10d2be7915",
   "da3e1f3da40476a94261f32f81dcccc3",
@@ -1206,15 +1205,10 @@
   "56b3fa18cc8cdd416a4a60767ed6baa9",
   "2d175ac029584d586fd2297ec3f2286f",
   "ec66b6a348d1fd6fa4c8eaa0eded188e",
-  "59cf0500740a293d046e648c49b2660a"
+  "59cf0500740a293d046e648c49b2660a",
+  "6e7a8187054a323e09d2d4767a086fbd"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896686",
-  "post-1896688",
-  "post-1896690",
-  "post-1896691",
-  "post-1896694",
-  "post-1896698",
   "post-1896700",
   "post-1896704",
   "post-1896705",
@@ -1708,7 +1702,13 @@
   "post-1898257",
   "post-1898258",
   "post-1898259",
-  "post-1898260"
+  "post-1898260",
+  "post-1898263",
+  "post-1898264",
+  "post-1898265",
+  "post-1898266",
+  "post-1898267",
+  "post-1898269"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -1987,7 +1987,9 @@
   "j927exFvhGHaS57unjh9Hj",
   "eZGLCQPQx5joDRSt7wyiEQ",
   "oCZEBMTWUVw82AFjinKun8",
-  "7EQzWab9u65oJn45SwECM5"
+  "7EQzWab9u65oJn45SwECM5",
+  "97mXPfqgcDQ6bK6seGUrNm",
+  "jiKKqXzZRtr3342bTNtwdi"
  ],
  "_meta": {
   "day": "2026-12-11",
