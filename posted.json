@@ -237,7 +237,6 @@
   "https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176223-remeyki-rayman-2-i-rayman-3-poka-ne-v-planah-ubisoft-reshit-chto-delat-dalshe-po-reakcii-na-legends-retold.html",
   "https://vgtimes.ru/gaming-news/176219-v-lords-of-the-fallen-ii-nelzya-budet-sluchayno-provalit-kvesty-razrabotchiki-dobavili-zaschitu.html",
   "https://vgtimes.ru/news/176225-google-blokiruet-akkaunty-polzovateley-antigravity-lishaya-ih-dostupa-k-pochte-i-faylam.html",
   "https://vgtimes.ru/gaming-news/176231-barotrauma-prevratili-v-3d-igru-s-vidom-ot-pervogo-lica-modeli-sozdal-ii.html",
@@ -736,10 +735,10 @@
   "https://vgtimes.ru/free/177554-v-steam-tri-igry-stali-navsegda-besplatnymi-sredi-nih-kiberpank-rogalik-i-ekshen-s-portalami.html",
   "https://vgtimes.ru/guides/177611-pokopia-dazzling-decorations-kak-nachat-dlc-i-poluchit-kresseliyu.html",
   "https://vgtimes.ru/gaming-news/177553-remeyk-knights-of-the-old-republic-pokazali-na-the-game-awards-posle-zakrytiya-bioware.html",
-  "https://vgtimes.ru/gaming-news/177607-free-game-claimer-avtomaticheski-zabiraet-razdachi-v-steam-epic-games-store-i-gog.html"
+  "https://vgtimes.ru/gaming-news/177607-free-game-claimer-avtomaticheski-zabiraet-razdachi-v-steam-epic-games-store-i-gog.html",
+  "https://vgtimes.ru/gaming-news/177612-akter-sygravshiy-karima-v-gta-6-edva-ne-otkazalsya-ot-roli-posle-smerti-otca-za-neskolko-dney-do-semok.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a3afa9d522df84d7053e563c167cf190",
   "863cc9881da975356ee59c29733fba89",
   "79877312d9b20e9e8a6154b4c2edcb10",
   "22a279b2bf52af9c5cd41f2133dee3d1",
@@ -1238,14 +1237,10 @@
   "5352eb9192699bd09bb97d6331bb0e43",
   "a3e986fef7a197acd294f259a1912d79",
   "302c7376b497ff6dd7e3f0d24f06fec1",
-  "a21b618d71bbd2f66c37b5b7fc621d3b"
+  "a21b618d71bbd2f66c37b5b7fc621d3b",
+  "ca289b4877e89e5651b9c7d69b3d711d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896850",
-  "post-1896853",
-  "post-1896854",
-  "post-1896858",
-  "post-1896863",
   "post-1896864",
   "post-1896865",
   "post-1896866",
@@ -1740,7 +1735,12 @@
   "post-1898567",
   "post-1898568",
   "post-1898569",
-  "post-1898571"
+  "post-1898571",
+  "post-1898574",
+  "post-1898575",
+  "post-1898576",
+  "post-1898577",
+  "post-1898579"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2070,7 +2070,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 31,
-  "next_after": 1797017111.0319626
+  "count": 32,
+  "next_after": 1797018620.304973
  }
 }
