@@ -236,8 +236,6 @@
   "https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176215-kody-flashpoint-roblox.html",
-  "https://vgtimes.ru/cheats/176216-kody-dlya-anime-crusaders-x-roblox.html",
   "https://vgtimes.ru/gaming-news/176221-novyy-fanatskiy-port-gta-6-dlya-pk-vydal-vdvoe-bolshe-fps-chem-konsoli-i-eto-na-rtx-2070.html",
   "https://vgtimes.ru/gaming-news/176218-winx-club-moonlight-quest-vyshla-s-otkrytym-mirom-i-32-kooperativnymi-ispytaniyami.html",
   "https://vgtimes.ru/gaming-news/176223-remeyki-rayman-2-i-rayman-3-poka-ne-v-planah-ubisoft-reshit-chto-delat-dalshe-po-reakcii-na-legends-retold.html",
@@ -735,11 +733,11 @@
   "https://vgtimes.ru/gaming-news/177538-judas-vyydet-v-2027-godu-ken-levin-pokazal-novyy-treyler-na-the-game-awards-2026.html",
   "https://vgtimes.ru/gaming-news/177539-reyting-gta-6-na-metacritic-snizilsya-do-98-recenziya-the-jimquisition-7-iz-10.html",
   "https://vgtimes.ru/gaming-news/177540-supermen-snova-hochet-podchinit-mir-anonsirovana-injustice-3-fayting-vyydet-27-aprelya-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/177604-neoftcaolnuyu-pk-versiyu-protestirovali-na-narodnyh-videokartah-gtx-1650-3050-3060-4060-rtx-5050-rtx-5050.html"
+  "https://vgtimes.ru/gaming-news/177604-neoftcaolnuyu-pk-versiyu-protestirovali-na-narodnyh-videokartah-gtx-1650-3050-3060-4060-rtx-5050-rtx-5050.html",
+  "https://vgtimes.ru/free/177554-v-steam-tri-igry-stali-navsegda-besplatnymi-sredi-nih-kiberpank-rogalik-i-ekshen-s-portalami.html",
+  "https://vgtimes.ru/guides/177611-pokopia-dazzling-decorations-kak-nachat-dlc-i-poluchit-kresseliyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "de956afb4a522cc61eabbe953e6f887f",
-  "ff8fa308fab18415f10fa1da21fbfbc5",
   "a3afa9d522df84d7053e563c167cf190",
   "863cc9881da975356ee59c29733fba89",
   "79877312d9b20e9e8a6154b4c2edcb10",
@@ -1237,11 +1235,11 @@
   "9997d269763743f76d864d54f8685b5e",
   "01fc2d4744ed8fb734256bae4d7e2a13",
   "5352eb9192699bd09bb97d6331bb0e43",
-  "a3e986fef7a197acd294f259a1912d79"
+  "a3e986fef7a197acd294f259a1912d79",
+  "302c7376b497ff6dd7e3f0d24f06fec1",
+  "a21b618d71bbd2f66c37b5b7fc621d3b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896848",
-  "post-1896849",
   "post-1896850",
   "post-1896853",
   "post-1896854",
@@ -1739,7 +1737,9 @@
   "post-1898562",
   "post-1898564",
   "post-1898567",
-  "post-1898568"
+  "post-1898568",
+  "post-1898569",
+  "post-1898571"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2069,7 +2069,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 29,
-  "next_after": 1797014984.7345715
+  "count": 30,
+  "next_after": 1797016082.664475
  }
 }
