@@ -215,10 +215,10 @@
   "https://stopgame.ru/newsdata/73853/uyutnyy_simulyator_magicheskogo_dekorirovaniya_design_and_conjure_startuet_23_aprelya_2027_go",
   "https://stopgame.ru/newsdata/73854/kohana_the_northern_cry_narisovannaya_ot_ruki_advenchura_v_volshebnom_polyarnom_mire",
   "https://stopgame.ru/newsdata/73855/v_2027_godu_v_wardogs_zavezut_nochnoy_rezhim_istrebiteli_novye_pushki_i_ne_tolko",
-  "https://stopgame.ru/newsdata/73857/vse_anonsy_na_the_game_awards_2026_novaya_bioshock_judas_the_witcher_iv"
+  "https://stopgame.ru/newsdata/73857/vse_anonsy_na_the_game_awards_2026_novaya_bioshock_judas_the_witcher_iv",
+  "https://stopgame.ru/newsdata/73858/sostoyalsya_anons_bioshock_memento_mori_i_remeyka_pervoy_chasti"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176209-kody-deep-fishing-roblox.html",
   "https://vgtimes.ru/cheats/176210-kody-command-an-army-roblox.html",
   "https://vgtimes.ru/cheats/176211-kody-kukirin-life-roblox.html",
   "https://vgtimes.ru/cheats/176212-kody-survive-the-swarm-roblox.html",
@@ -717,11 +717,10 @@
   "https://vgtimes.ru/gaming-news/177560-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-ozvuchku-ego-ozvuchat-ben-starr-i-aleks-uilton-regan.html",
   "https://vgtimes.ru/gaming-news/177561-yorvet-vozvraschaetsya-cd-projekt-red-raskryla-kuda-vedmak-4-otpravit-ciri-i-kto-vstretit-ee-v-puti-svezhie-skrinshoty.html",
   "https://vgtimes.ru/video/177563-v-until-dawn-2-vybor-igroka-povliyaet-na-vyzhivanie-personazhey.html",
-  "https://vgtimes.ru/quizzes/938-test-ugadayte-missiyu-gta-po-opisaniyu-posledstviy.html"
+  "https://vgtimes.ru/quizzes/938-test-ugadayte-missiyu-gta-po-opisaniyu-posledstviy.html",
+  "https://vgtimes.ru/gaming-news/177578-v-seti-uzhe-sravnili-remeyk-bioshock-s-originalnoy-igroy-vot-kak-otlichaetsya-grafika.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "de6906acaf6cb9bbf4474dad3c15c113",
-  "10c04c1d2989cfdf8e8b149bb334d219",
   "a17acb6927d2f75f395bfbe660603338",
   "50547ec9ee3194b1aa30f77add68a62a",
   "302bb08c3bf232a93a04006d05d5554c",
@@ -1219,7 +1218,9 @@
   "866a60b0f0402fd464aeb08c6200927d",
   "8327021877ee7b3b8835c465e56ee39a",
   "30bfbe15ad644a3937c331b029c68ba6",
-  "8953b4eb4af6b045db443ae4ef598919"
+  "8953b4eb4af6b045db443ae4ef598919",
+  "19d1628dd26048208745108b5884db3b",
+  "828abdeef7e483d1b0b1058b15f9c061"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896749",
@@ -2020,11 +2021,18 @@
   "PA9qtNG3NK8qgX9VECtPnV",
   "Y3gNN4whCTzmEqMXS6EhyB",
   "ezwNV2J98cLy5m9XAC4Ebb",
-  "M6cELhfm7pTVXkTcAxjvog"
+  "M6cELhfm7pTVXkTcAxjvog",
+  "jLMra8ADHPz33tWzSBH7VX",
+  "wk4WbxnjhpcPUAvFQqi6Qe",
+  "EeLBBbHy67PM6VqRuCynEW",
+  "rFjGCdNCDzxDjfRHmaSYoi",
+  "aaSn2nTVjUeMzKopvEA7Z",
+  "9XJcRugG7ghtYh7Mq4HZMB",
+  "d9dyJxq5TC9hV9pbW9LmhY"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 19,
-  "next_after": 1796997027.1734307
+  "count": 20,
+  "next_after": 1796998877.370594
  }
 }
