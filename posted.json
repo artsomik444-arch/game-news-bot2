@@ -228,7 +228,10 @@
   "https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
   "https://stopgame.ru/newsdata/73856/grand_theft_auto_vi_stala_igroy_2026_goda_po_versii_the_game_awards",
   "https://stopgame.ru/newsdata/73868/avtory_judas_obyavili_okno_reliza_2027_god",
-  "https://stopgame.ru/newsdata/73869/resident_evil_trailery_veronica_dlc_dlya_requiem_i_mini_seriala_po_franshize"
+  "https://stopgame.ru/newsdata/73869/resident_evil_trailery_veronica_dlc_dlya_requiem_i_mini_seriala_po_franshize",
+  "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
+  "https://stopgame.ru/newsdata/73871/crystal_dynamics_gotovit_igru_pro_legolasa_iz_vlastelina_kolec",
+  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cheats/176214-kody-bey-rivals-roblox.html",
@@ -733,9 +736,6 @@
   "https://vgtimes.ru/gaming-news/177540-supermen-snova-hochet-podchinit-mir-anonsirovana-injustice-3-fayting-vyydet-27-aprelya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a2c9d0a1273c2933c0b349e3ef878208",
-  "8802969f81e0c57eb02b22c67de0a1f3",
-  "49a69f566c5247112c7a6027006a3d20",
   "7d40a2def3684d9c977f6a12d0e0b5b4",
   "851526bc3181f6011698b683f2264459",
   "0acddb327a3d466666c2953ec9334bf0",
@@ -1232,15 +1232,12 @@
   "b545785bf28dd2136ace83d1ff569061",
   "0db46911b047be3a1c192cfd3232b35d",
   "80ad36b04ca13feb44c3c51cac4527f4",
-  "33502ec80675938fe65d59e1ba5d0c93"
+  "33502ec80675938fe65d59e1ba5d0c93",
+  "2110a5f91a927ceff1bc55ba45683562",
+  "5d3131a44ed59ac76caa9ca997333517",
+  "575c54dc41847e611bf541076528c309"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896779",
-  "post-1896780",
-  "post-1896781",
-  "post-1896784",
-  "post-1896797",
-  "post-1896799",
   "post-1896801",
   "post-1896803",
   "post-1896917",
@@ -1734,7 +1731,13 @@
   "post-1898523",
   "post-1898524",
   "post-1898525",
-  "post-1898526"
+  "post-1898526",
+  "post-1898527",
+  "post-1898529",
+  "post-1898531",
+  "post-1898532",
+  "post-1898535",
+  "post-1898733"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2056,11 +2059,13 @@
   "PkiAwuWFETfMHnNYoZprDJ",
   "Qm6TpSjizBmjX6kv4ReQV8",
   "TJQqDzvXrkofnbBsdAjXBk",
-  "4M7y8eQUibHVRUUg5mCVz5"
+  "4M7y8eQUibHVRUUg5mCVz5",
+  "mihY22GDD7rsD4vxpscsiV",
+  "P4XER5Rs5BZjJhuckUXRNm"
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 25,
-  "next_after": 1797007678.054193
+  "count": 26,
+  "next_after": 1797009353.2449405
  }
 }
