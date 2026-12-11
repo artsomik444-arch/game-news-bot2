@@ -713,8 +713,6 @@
   "https://vgtimes.ru/movies-and-tv-series/177407-dyuna-chast-tretya-poluchila-76-na-rotten-tomatoes-hudshiy-reyting-v-trilogii-vilneva.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "28845eac7f2f55bfad62e6f4c6313b71",
-  "b3495ae24aad1f242f0e0154ce00c3e4",
   "5128c6bb8cf8f2287dff00c3648894e9",
   "f3043d3be704b3f5db84bf7728bd4568",
   "91f1cade6e0550dfe98dfa12f60299de",
@@ -1212,7 +1210,9 @@
   "878e6e90dc5a0c2f733ab276738572db",
   "8de901e4a44e3385efbc36f8cf7e86cd",
   "ea64ab8b144783f29da2792319a9b5f3",
-  "7fdaac025fc7c20ab0237a8f3805d649"
+  "7fdaac025fc7c20ab0237a8f3805d649",
+  "5a8d26aabea5d62d438a98f5bab486ae",
+  "8a559891e233e7d56653d7a9acb16688"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1896733",
@@ -2004,7 +2004,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 0,
-  "next_after": 1796933577.0142019
+  "count": 1,
+  "next_after": 1796966438.66921
  }
 }
