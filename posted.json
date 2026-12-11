@@ -216,7 +216,6 @@
   "https://stopgame.ru/newsdata/73854/kohana_the_northern_cry_narisovannaya_ot_ruki_advenchura_v_volshebnom_polyarnom_mire"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/176205-kody-pet-store-tycoon-roblox.html",
   "https://vgtimes.ru/cheats/176206-kody-anime-astral-simulator-roblox.html",
   "https://vgtimes.ru/cheats/176207-kody-drag-drive-simulator-roblox.html",
   "https://vgtimes.ru/cheats/176208-kody-runaways-roblox.html",
@@ -715,7 +714,8 @@
   "https://vgtimes.ru/articles/177409-pochemu-gta-6-mozhet-ne-vyigrat-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177412-god-of-war-1-i-2-vyshli-na-pc-bez-emulyatora-port-ispolzuet-direct3d-12-i-pozvolyaet-igrat-bez-ogranicheniya-chastoty-kadrov.html",
   "https://vgtimes.ru/movies-and-tv-series/177407-dyuna-chast-tretya-poluchila-76-na-rotten-tomatoes-hudshiy-reyting-v-trilogii-vilneva.html",
-  "https://vgtimes.ru/gaming-news/177543-gta-vi-poluchila-vosem-nagrad-na-the-game-awards-2026-vklyuchaya-igru-goda-i-golos-igrokov.html"
+  "https://vgtimes.ru/gaming-news/177543-gta-vi-poluchila-vosem-nagrad-na-the-game-awards-2026-vklyuchaya-igru-goda-i-golos-igrokov.html",
+  "https://vgtimes.ru/gaming-news/177560-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-ozvuchku-ego-ozvuchat-ben-starr-i-aleks-uilton-regan.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "f51975d2e527208d2b2c4dc1a2e3b2e5",
@@ -2013,7 +2013,7 @@
  ],
  "_meta": {
   "day": "2026-12-11",
-  "count": 7,
-  "next_after": 1796977090.3028798
+  "count": 8,
+  "next_after": 1796978570.1605422
  }
 }
