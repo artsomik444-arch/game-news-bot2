@@ -245,7 +245,6 @@
   "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176314-obbe-vermey-udivilsya-by-esli-by-sleduyuschey-igroy-rockstar-posle-gta-6-stala-red-dead-redemption-3.html",
   "https://vgtimes.ru/news/176307-v-arc-raiders-8-dekabrya-poyavitsya-pve-uslovie-ceasefire-na-karte-budet-bolshe-arc-mashin-a-vmesto-epicheskogo-oruzhiya-mozhno-budet-nayti-dva-redkih-predmeta.html",
   "https://vgtimes.ru/gaming-news/176309-hideo-kodzima-poshutil-chto-podumyval-dobavit-podguzniki-v-specialnoe-izdanie-od.html",
   "https://vgtimes.ru/guides/176310-vse-avtomobili-v-rob-run-ceny-skorost-i-luchshie-mashiny.html",
@@ -744,7 +743,8 @@
   "https://vgtimes.ru/gaming-news/177630-dlya-persona-4-golden-vyshel-kryak-aktualnoy-64-bitnoy-versii-s-podderzhkoy-modov.html",
   "https://vgtimes.ru/gaming-news/177662-v-hogwarts-legacy-vyshel-mod-na-rp-servery-dlya-512-igrokov-poka-s-bagami.html",
   "https://vgtimes.ru/news/177664-rkn-planiruet-zablokirovat-92-vpn-v-rossii-k-2030-godu.html",
-  "https://vgtimes.ru/gaming-news/177669-izmeneniya-v-sisteme-mod_storage-v-project-zomboid-42.23-mogut-narushit-rabotu-modov.html"
+  "https://vgtimes.ru/gaming-news/177669-izmeneniya-v-sisteme-mod_storage-v-project-zomboid-42.23-mogut-narushit-rabotu-modov.html",
+  "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "23919eef730693e6dd7c923e0b3059ec",
@@ -1249,8 +1249,6 @@
   "f59badcb64eea7903729a206d19a9fcd"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897256",
-  "post-1897257",
   "post-1897258",
   "post-1897262",
   "post-1897264",
@@ -1748,7 +1746,9 @@
   "post-1898917",
   "post-1898811",
   "post-1898813",
-  "post-1898816"
+  "post-1898816",
+  "post-1898817",
+  "post-1898818"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2096,7 +2096,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 22,
-  "next_after": 1797088770.6176047
+  "count": 23,
+  "next_after": 1797090717.0009384
  }
 }
