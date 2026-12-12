@@ -245,8 +245,6 @@
   "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/176289-kak-poluchit-lamborghini-v-rob-run-gde-kupit-i-kak-dostat-besplatno.html",
-  "https://vgtimes.ru/gaming-news/176285-fortnite-infinite-raskroet-lichnost-captain-x-5-dekabrya-fanaty-schitayut-chto-eto-dreyk.html",
   "https://vgtimes.ru/gaming-news/176301-dawn-of-war-4-nazvali-luchshey-rts-so-vremen-starcraft-2-reliz-3-dekabrya-2026.html",
   "https://vgtimes.ru/gaming-news/176294-yager-development-podala-na-bankrotstvo.html",
   "https://vgtimes.ru/gaming-news/176295-asmongold-poshutil-chto-rockstar-oklevetala-ego-v-gta-6-prestupniku-na-plakate-narisovali-slishkom-mnogo-volos.html",
@@ -744,7 +742,9 @@
   "https://vgtimes.ru/gaming-news/177616-path-of-exile-2-vyshla-iz-rannego-dostupa-dobavleny-klassy-ten-i-duelyant-s-novoy-mehanikoy-boya.html",
   "https://vgtimes.ru/gaming-news/177617-razrabotchik-god-of-war-nazval-gta-6-shedevrom-bez-kotorogo-mozhno-bylo-oboytis.html",
   "https://vgtimes.ru/gaming-news/177618-saundtrek-gta-6-ot-justice-vyshel-v-albome-51-kompoziciya-s-the-weeknd-i-tame-impala.html",
-  "https://vgtimes.ru/gaming-news/177620-vyshla-novaya-versiya-neoficialnogo-pk-porta-the-legend-of-zelda-ocarina-of-time-remake-s-trassirovkoy-luchey-i-uluchshennoy-optimizaciey.html"
+  "https://vgtimes.ru/gaming-news/177620-vyshla-novaya-versiya-neoficialnogo-pk-porta-the-legend-of-zelda-ocarina-of-time-remake-s-trassirovkoy-luchey-i-uluchshennoy-optimizaciey.html",
+  "https://vgtimes.ru/gaming-news/177619-final-fantasy-xx-2-hd-remaster-final-fantasy-xii-the-zodiac-age-i-world-of-final-fantasy-vyshli-v-gog-bez-drm-i-so-skidkami-do-70.html",
+  "https://vgtimes.ru/gaming-news/177622-absolyutno-nelepo-polzovatel-reddit-rasskazal-kak-poluchil-kradenuyu-ps5-pro-iz-magazina-sony-i-borolsya-za-ee-rabotu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "402ee66a55d7d78d03c60b589c5b2a3a",
@@ -1249,10 +1249,6 @@
   "5cfa3e0b3297159d237df9b936ec3f1d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897244",
-  "post-1897246",
-  "post-1897247",
-  "post-1897248",
   "post-1897249",
   "post-1897250",
   "post-1897251",
@@ -1748,7 +1744,11 @@
   "post-1898772",
   "post-1898776",
   "post-1898779",
-  "post-1898782"
+  "post-1898782",
+  "post-1898789",
+  "post-1898791",
+  "post-1898796",
+  "post-1898886"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2094,7 +2094,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 11,
-  "next_after": 1797068842.2156913
+  "count": 12,
+  "next_after": 1797070630.764889
  }
 }
