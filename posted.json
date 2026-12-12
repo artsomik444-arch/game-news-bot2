@@ -239,7 +239,6 @@
   "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176242-v-no-mans-sky-na-ps5-poyavitsya-qssr-kachestvo-izobrazheniya-zametno-uluchshitsya.html",
   "https://vgtimes.ru/gaming-news/176244-ubisoft-otmenila-neanonsirovannyy-remeyk-assassins-creed.html",
   "https://vgtimes.ru/gaming-news/176248-uragan-v-gta-6-nazvali-realistichnym-derevya-gnutsya-mashiny-snosyat-vetrom.html",
   "https://vgtimes.ru/news/176249-do-90-rossiyskih-polzovateley-claude-poteryali-dostup.html",
@@ -738,10 +737,10 @@
   "https://vgtimes.ru/gaming-news/177566-assassins-creed-valhalla-poluchila-skidku-90-v-steam-akciya-prodlitsya-do-17-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177571-v-god-of-war-laufey-bogi-bolshe-ne-mogut-voskresat-istinnaya-smert-menyaet-zagrobnyy-mir.html",
-  "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html"
+  "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html",
+  "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a0c1cd66ff7030b8770a4dcf4aa1ebf5",
   "3a7f492e001b6dd2f03322f4954a631a",
   "b35a638d330acde02df8f86f0204c343",
   "348acbe86e3a4dbb05cc127fcef44083",
@@ -1240,12 +1239,10 @@
   "c80efc35b12453838f3aab41b4e0e3a0",
   "b88c08428cbecc7be5454a39faa2f577",
   "6f89d6f70578ea1534080a2e4e880beb",
-  "bb41691de08c14e3ff9ba0edecd3efde"
+  "bb41691de08c14e3ff9ba0edecd3efde",
+  "9dd2e163cd659aa21dcf98507931e079"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897024",
-  "post-1897028",
-  "post-1897029",
   "post-1897036",
   "post-1897042",
   "post-1897044",
@@ -1742,7 +1739,10 @@
   "post-1898647",
   "post-1898649",
   "post-1898651",
-  "post-1898652"
+  "post-1898652",
+  "post-1898653",
+  "post-1898654",
+  "post-1898656"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2071,7 +2071,8 @@
   "uvxfz6GNbCyF45tLcUYBJC",
   "idxMcMaErKa2FYZ4gRGcxc",
   "JaX69e4Y9xadUCmat4FZah",
-  "jdVWw9evnQ4E6GEG67fbYE"
+  "jdVWw9evnQ4E6GEG67fbYE",
+  "ndNQoiyH5EoNSoeB7azSG"
  ],
  "_meta": {
   "day": "2026-12-12",
