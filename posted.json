@@ -239,8 +239,6 @@
   "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176251-v-gta-6-za-pomosch-pozhiloy-pare-vo-vremya-bdsm-sessii-dzheyson-poluchaet-3000-cherez-buckme.html",
-  "https://vgtimes.ru/gaming-news/176253-gta-vi-vpechatlila-razrabotchika-the-witcher-4-svoey-slozhnostyu-i-tehnologichnostyu.html",
   "https://vgtimes.ru/gaming-news/176256-gta-6-poluchila-patch-1.0.3.0-na-ps5-ego-vykatyvayut-poetapno-a-na-xbox-obnovili-vseh-srazu.html",
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
   "https://vgtimes.ru/articles/176257-epic-games-ii-razrabotka-suini.html",
@@ -738,7 +736,9 @@
   "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html",
   "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
-  "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html"
+  "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html",
+  "https://vgtimes.ru/gaming-news/177583-posle-gta-vi-igrokam-povsyudu-mereschitsya-igra.html",
+  "https://vgtimes.ru/gaming-news/177582-v-gta-vi-pokazali-kak-traktorom-s-navozorazbrasyvatelem-nakryvayut-plyazh-i-otdyhayuschih.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3a7f492e001b6dd2f03322f4954a631a",
@@ -1243,9 +1243,6 @@
   "9dd2e163cd659aa21dcf98507931e079"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897073",
-  "post-1897175",
-  "post-1897208",
   "post-1897093",
   "post-1897095",
   "post-1897096",
@@ -1742,7 +1739,10 @@
   "post-1898670",
   "post-1898678",
   "post-1898679",
-  "post-1898681"
+  "post-1898681",
+  "post-1898686",
+  "post-1898688",
+  "post-1898690"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
