@@ -239,7 +239,6 @@
   "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176249-do-90-rossiyskih-polzovateley-claude-poteryali-dostup.html",
   "https://vgtimes.ru/gaming-news/176251-v-gta-6-za-pomosch-pozhiloy-pare-vo-vremya-bdsm-sessii-dzheyson-poluchaet-3000-cherez-buckme.html",
   "https://vgtimes.ru/gaming-news/176253-gta-vi-vpechatlila-razrabotchika-the-witcher-4-svoey-slozhnostyu-i-tehnologichnostyu.html",
   "https://vgtimes.ru/gaming-news/176256-gta-6-poluchila-patch-1.0.3.0-na-ps5-ego-vykatyvayut-poetapno-a-na-xbox-obnovili-vseh-srazu.html",
@@ -738,7 +737,8 @@
   "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html",
   "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html",
   "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
-  "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html"
+  "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
+  "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3a7f492e001b6dd2f03322f4954a631a",
@@ -1243,12 +1243,6 @@
   "9dd2e163cd659aa21dcf98507931e079"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897036",
-  "post-1897042",
-  "post-1897044",
-  "post-1897049",
-  "post-1897050",
-  "post-1897060",
   "post-1897073",
   "post-1897175",
   "post-1897208",
@@ -1742,7 +1736,13 @@
   "post-1898652",
   "post-1898653",
   "post-1898654",
-  "post-1898656"
+  "post-1898656",
+  "post-1898665",
+  "post-1898669",
+  "post-1898670",
+  "post-1898678",
+  "post-1898679",
+  "post-1898681"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2072,7 +2072,8 @@
   "idxMcMaErKa2FYZ4gRGcxc",
   "JaX69e4Y9xadUCmat4FZah",
   "jdVWw9evnQ4E6GEG67fbYE",
-  "ndNQoiyH5EoNSoeB7azSG"
+  "ndNQoiyH5EoNSoeB7azSG",
+  "5Pzto2SHba5ErofgdM3b8C"
  ],
  "_meta": {
   "day": "2026-12-12",
