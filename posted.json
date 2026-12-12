@@ -238,12 +238,11 @@
   "https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation",
   "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
   "https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele",
-  "https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow"
+  "https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
+  "https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
+  "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176264-ubisoft-spryatala-v-karibskom-regione-sunduk-s-sokrovischami-na-500-000-reshite-15-golovolomok-chtoby-ego-nayti.html",
-  "https://vgtimes.ru/gaming-news/176267-v-fanatskom-koop-mode-rdr2-do-chetyreh-igrokov-prohodyat-syuzhet-vmeste.html",
-  "https://vgtimes.ru/gaming-news/176269-v-igre-dlya-playstation-1996-goda-nashli-1100-foto-i-video-nlo.html",
   "https://vgtimes.ru/gaming-news/176273-sboy-steam-v-rossii-zatronul-magazin-i-igry-valve-vklyuchaya-dota-2.html",
   "https://vgtimes.ru/gaming-news/176272-fanatskiy-port-nier-reincarnation-zamenit-poshagovye-boi-na-ekshen.html",
   "https://vgtimes.ru/cosplay/169024-luchshij-kosplej.html",
@@ -740,13 +739,12 @@
   "https://vgtimes.ru/gaming-news/177591-retrofold-zapuskaet-igry-ps1-bez-bios.html",
   "https://vgtimes.ru/gaming-news/177590-v-hollow-knight-silksong-vyshlo-besplatnoe-dopolnenie-sea-of-sorrow-s-novymi-lokaciyami-i-bossami.html",
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
-  "https://vgtimes.ru/gaming-news/177594-kollekcionnoe-izdanie-injustice-3-za-300-poluchit-figurku-betmena-i-supermena-a-takzhe-oblik-iz-batman-arkham-knight.html"
+  "https://vgtimes.ru/gaming-news/177594-kollekcionnoe-izdanie-injustice-3-za-300-poluchit-figurku-betmena-i-supermena-a-takzhe-oblik-iz-batman-arkham-knight.html",
+  "https://vgtimes.ru/gaming-news/177597-ledi-gaga-perevoplotilas-v-aureliyu-iz-the-witcher-4-rolik-sobral-16-mln-prosmotrov-no-fanaty-sporyat.html",
+  "https://vgtimes.ru/gaming-news/177596-aktrisa-sygravshaya-mendi-v-gta-6-vpervye-uvidela-ee-igrovoy-obraz-nezadolgo-do-reliza-blagodarya-strimeru.html",
+  "https://vgtimes.ru/gaming-news/177595-fanaty-gta-6-rasshifrovali-zhesty-shimpanze-i-nashli-v-nih-rikroll.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "449444cad87757e03954b01390a2efd0",
-  "27a92f3230b8c848d70238fd96c3cf23",
-  "df14c3ec7417acba3882c48f5e14ed8a",
-  "dac4a6c4c913b7a9e8747de3dd87e09b",
   "833db39d5fbb5ab5b3e1859ddbf55a5b",
   "87935a0f6a664fa924b093a49d4d5d0e",
   "736d5f736e5a16ffa2174883ebc535dd",
@@ -1242,12 +1240,13 @@
   "037322d6d099200293fe7659565355af",
   "d5880addecb756645b482ad648a1882f",
   "fea5e7e71a6a06de8bb3062027be7db8",
-  "cfb3ce2e1b253aea2e17d5d2900c5067"
+  "cfb3ce2e1b253aea2e17d5d2900c5067",
+  "943610b72d7dcc888b94fa088eadef06",
+  "0b0ca0e015fc99f13a26faea5d4a28cb",
+  "0848f4c3f70d2a294cd8dc8fdbc0e01b",
+  "8e74a5750ad817a9d080180446947ccd"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897101",
-  "post-1897239",
-  "post-1897254",
   "post-1897116",
   "post-1897292",
   "post-1897325",
@@ -1744,7 +1743,10 @@
   "post-1898708",
   "post-1898712",
   "post-1898713",
-  "post-1898715"
+  "post-1898715",
+  "post-1898725",
+  "post-1898726",
+  "post-1898731"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2077,11 +2079,12 @@
   "ndNQoiyH5EoNSoeB7azSG",
   "5Pzto2SHba5ErofgdM3b8C",
   "snyJjUv9CA293iHsiWFJqf",
-  "kpXxLvYBimUYs7FWmp26hK"
+  "kpXxLvYBimUYs7FWmp26hK",
+  "5JYdT6SYpGw2cnRgXLZSsm"
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 0,
-  "next_after": 1797018620.304973
+  "count": 1,
+  "next_after": 1797052605.2281744
  }
 }
