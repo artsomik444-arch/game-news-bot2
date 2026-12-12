@@ -243,7 +243,6 @@
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176273-sboy-steam-v-rossii-zatronul-magazin-i-igry-valve-vklyuchaya-dota-2.html",
   "https://vgtimes.ru/gaming-news/176272-fanatskiy-port-nier-reincarnation-zamenit-poshagovye-boi-na-ekshen.html",
   "https://vgtimes.ru/cosplay/169024-luchshij-kosplej.html",
   "https://vgtimes.ru/tech-and-hardware/176270-iz-za-chatgpt-zhenschina-perestala-hodit-v-zal-i-otmenyala-vstrechi-ona-v-gruppe-podderzhki-itaa.html",
@@ -742,13 +741,10 @@
   "https://vgtimes.ru/gaming-news/177594-kollekcionnoe-izdanie-injustice-3-za-300-poluchit-figurku-betmena-i-supermena-a-takzhe-oblik-iz-batman-arkham-knight.html",
   "https://vgtimes.ru/gaming-news/177597-ledi-gaga-perevoplotilas-v-aureliyu-iz-the-witcher-4-rolik-sobral-16-mln-prosmotrov-no-fanaty-sporyat.html",
   "https://vgtimes.ru/gaming-news/177596-aktrisa-sygravshaya-mendi-v-gta-6-vpervye-uvidela-ee-igrovoy-obraz-nezadolgo-do-reliza-blagodarya-strimeru.html",
-  "https://vgtimes.ru/gaming-news/177595-fanaty-gta-6-rasshifrovali-zhesty-shimpanze-i-nashli-v-nih-rikroll.html"
+  "https://vgtimes.ru/gaming-news/177595-fanaty-gta-6-rasshifrovali-zhesty-shimpanze-i-nashli-v-nih-rikroll.html",
+  "https://vgtimes.ru/gaming-news/177600-pyat-populyarnyh-rpg-i-ekshenov-stali-dostupnee-the-blood-of-dawnwalker-god-of-war-ragnarok-i-drugie-igry-so-skidkami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "833db39d5fbb5ab5b3e1859ddbf55a5b",
-  "87935a0f6a664fa924b093a49d4d5d0e",
-  "736d5f736e5a16ffa2174883ebc535dd",
-  "c2219d46ff92f0eeed578bb389731d0d",
   "8e1a91af4fe7e1f88a358974ba1f1706",
   "679220452c6e63c772f73f384963d7c2",
   "bea46a26d69b4a086af12b5ab7d5d3d8",
@@ -1244,7 +1240,11 @@
   "943610b72d7dcc888b94fa088eadef06",
   "0b0ca0e015fc99f13a26faea5d4a28cb",
   "0848f4c3f70d2a294cd8dc8fdbc0e01b",
-  "8e74a5750ad817a9d080180446947ccd"
+  "8e74a5750ad817a9d080180446947ccd",
+  "83d3cc9d0e07883ac67c1c8589f76282",
+  "5ce2c9f754c4ef425c9e079b393ffab0",
+  "5051ff3957bbd8436910738bf9c02222",
+  "d54362207540bdaec20d179841464776"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897116",
@@ -2080,11 +2080,13 @@
   "5Pzto2SHba5ErofgdM3b8C",
   "snyJjUv9CA293iHsiWFJqf",
   "kpXxLvYBimUYs7FWmp26hK",
-  "5JYdT6SYpGw2cnRgXLZSsm"
+  "5JYdT6SYpGw2cnRgXLZSsm",
+  "bd66bKED7wL3wL6NZ9QKBM",
+  "ZBRZPN6Sp9eNrNXpss3hfK"
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 1,
-  "next_after": 1797052605.2281744
+  "count": 2,
+  "next_after": 1797054504.6973639
  }
 }
