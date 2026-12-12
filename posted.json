@@ -741,7 +741,6 @@
   "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1083bcb3103d50e044af41e834233100",
   "a0c1cd66ff7030b8770a4dcf4aa1ebf5",
   "3a7f492e001b6dd2f03322f4954a631a",
   "b35a638d330acde02df8f86f0204c343",
@@ -1240,16 +1239,10 @@
   "8d97be4f30d79ba154923c83a7a0939e",
   "c80efc35b12453838f3aab41b4e0e3a0",
   "b88c08428cbecc7be5454a39faa2f577",
-  "6f89d6f70578ea1534080a2e4e880beb"
+  "6f89d6f70578ea1534080a2e4e880beb",
+  "bb41691de08c14e3ff9ba0edecd3efde"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1896967",
-  "post-1896968",
-  "post-1896975",
-  "post-1896976",
-  "post-1896978",
-  "post-1896979",
-  "post-1896987",
   "post-1896989",
   "post-1896995",
   "post-1897003",
@@ -1742,7 +1735,14 @@
   "post-1898626",
   "post-1898627",
   "post-1898629",
-  "post-1898631"
+  "post-1898631",
+  "post-1898632",
+  "post-1898633",
+  "post-1898634",
+  "post-1898635",
+  "post-1898636",
+  "post-1898639",
+  "post-1898640"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2068,7 +2068,9 @@
   "mihY22GDD7rsD4vxpscsiV",
   "P4XER5Rs5BZjJhuckUXRNm",
   "o4ZNa5ywVi3vwyDCWmUZAh",
-  "uvxfz6GNbCyF45tLcUYBJC"
+  "uvxfz6GNbCyF45tLcUYBJC",
+  "idxMcMaErKa2FYZ4gRGcxc",
+  "JaX69e4Y9xadUCmat4FZah"
  ],
  "_meta": {
   "day": "2026-12-12",
