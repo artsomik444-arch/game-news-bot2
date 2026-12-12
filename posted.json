@@ -242,7 +242,8 @@
   "https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
   "https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy",
-  "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko"
+  "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko",
+  "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/news/176307-v-arc-raiders-8-dekabrya-poyavitsya-pve-uslovie-ceasefire-na-karte-budet-bolshe-arc-mashin-a-vmesto-epicheskogo-oruzhiya-mozhno-budet-nayti-dva-redkih-predmeta.html",
@@ -1249,10 +1250,6 @@
   "f59badcb64eea7903729a206d19a9fcd"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897258",
-  "post-1897262",
-  "post-1897264",
-  "post-1897265",
   "post-1897267",
   "post-1897268",
   "post-1897269",
@@ -1748,7 +1745,11 @@
   "post-1898813",
   "post-1898816",
   "post-1898817",
-  "post-1898818"
+  "post-1898818",
+  "post-1898819",
+  "post-1898820",
+  "post-1898821",
+  "post-1898962"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2096,7 +2097,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 23,
-  "next_after": 1797090717.0009384
+  "count": 24,
+  "next_after": 1797092409.2982178
  }
 }
