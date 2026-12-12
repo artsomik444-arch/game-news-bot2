@@ -243,7 +243,6 @@
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176276-v-utechke-ishodnogo-koda-portal-2-nashli-fragmenty-otmenennoy-half-life-2-episode-three.html",
   "https://vgtimes.ru/gaming-news/176280-painkiller-s-kolometom-i-ordami-demonov-vyshla-na-android-pricelivanie-cherez-giroskop.html",
   "https://vgtimes.ru/gaming-news/176281-fanat-potratil-2000-na-vosstanovlenie-mobilnoy-kingdom-hearts-coded-igra-zapuschena-na-emulyatore.html",
   "https://vgtimes.ru/movies-and-tv-series/176283-recenzii-na-mstiteley-doktor-dum-vyydut-za-sem-chasov-do-seansov.html",
@@ -742,7 +741,8 @@
   "https://vgtimes.ru/articles/177581-vpechatlenia-tga-26.html",
   "https://vgtimes.ru/gaming-news/177603-ubiystvo-mirnogo-personazha-v-warrants-zavershit-missiyu-igra-vyydet-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html",
-  "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html"
+  "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html",
+  "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "b913a6466d334ea932a252cd44cb8c8a",
@@ -1247,10 +1247,6 @@
   "985101c48a3a912010e065a4bba83380"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897230",
-  "post-1897231",
-  "post-1897232",
-  "post-1897233",
   "post-1897234",
   "post-1897235",
   "post-1897241",
@@ -1746,7 +1742,11 @@
   "post-1898755",
   "post-1898756",
   "post-1898757",
-  "post-1898766"
+  "post-1898766",
+  "post-1898768",
+  "post-1898770",
+  "post-1898771",
+  "post-1898772"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2084,11 +2084,12 @@
   "bd66bKED7wL3wL6NZ9QKBM",
   "ZBRZPN6Sp9eNrNXpss3hfK",
   "39Ek9oTvkVpUkYzZSq9Xjk",
-  "WDAtUTYzJuXAqZasGhajA6"
+  "WDAtUTYzJuXAqZasGhajA6",
+  "TUmeTKPWNKYc4okfyXdozA"
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 6,
-  "next_after": 1797061965.656675
+  "count": 7,
+  "next_after": 1797063217.8435218
  }
 }
