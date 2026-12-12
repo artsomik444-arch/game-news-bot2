@@ -236,10 +236,10 @@
   "https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv",
   "https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
   "https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation",
-  "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy"
+  "https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
+  "https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176256-gta-6-poluchila-patch-1.0.3.0-na-ps5-ego-vykatyvayut-poetapno-a-na-xbox-obnovili-vseh-srazu.html",
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
   "https://vgtimes.ru/articles/176257-epic-games-ii-razrabotka-suini.html",
   "https://vgtimes.ru/gaming-news/176250-v-set-utekli-skrinshoty-last-sentinel-seryy-tokio-i-razrushennye-rayony.html",
@@ -738,11 +738,10 @@
   "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
   "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html",
   "https://vgtimes.ru/gaming-news/177583-posle-gta-vi-igrokam-povsyudu-mereschitsya-igra.html",
-  "https://vgtimes.ru/gaming-news/177582-v-gta-vi-pokazali-kak-traktorom-s-navozorazbrasyvatelem-nakryvayut-plyazh-i-otdyhayuschih.html"
+  "https://vgtimes.ru/gaming-news/177582-v-gta-vi-pokazali-kak-traktorom-s-navozorazbrasyvatelem-nakryvayut-plyazh-i-otdyhayuschih.html",
+  "https://vgtimes.ru/gaming-news/177584-wuthering-waves-poluchit-russkuyu-lokalizaciyu-v-versii-4.1-anons-ot-kuro-games.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3a7f492e001b6dd2f03322f4954a631a",
-  "b35a638d330acde02df8f86f0204c343",
   "348acbe86e3a4dbb05cc127fcef44083",
   "2c608c07371d625587a7a96c5e1c3604",
   "449444cad87757e03954b01390a2efd0",
@@ -1240,7 +1239,9 @@
   "b88c08428cbecc7be5454a39faa2f577",
   "6f89d6f70578ea1534080a2e4e880beb",
   "bb41691de08c14e3ff9ba0edecd3efde",
-  "9dd2e163cd659aa21dcf98507931e079"
+  "9dd2e163cd659aa21dcf98507931e079",
+  "037322d6d099200293fe7659565355af",
+  "d5880addecb756645b482ad648a1882f"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897093",
@@ -2073,7 +2074,8 @@
   "JaX69e4Y9xadUCmat4FZah",
   "jdVWw9evnQ4E6GEG67fbYE",
   "ndNQoiyH5EoNSoeB7azSG",
-  "5Pzto2SHba5ErofgdM3b8C"
+  "5Pzto2SHba5ErofgdM3b8C",
+  "snyJjUv9CA293iHsiWFJqf"
  ],
  "_meta": {
   "day": "2026-12-12",
