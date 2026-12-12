@@ -240,11 +240,10 @@
   "https://stopgame.ru/newsdata/73877/capcom_provedet_prezentaciyu_po_mega_man_na_sleduyuschey_nedele",
   "https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
   "https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
-  "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii"
+  "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
+  "https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176280-painkiller-s-kolometom-i-ordami-demonov-vyshla-na-android-pricelivanie-cherez-giroskop.html",
-  "https://vgtimes.ru/gaming-news/176281-fanat-potratil-2000-na-vosstanovlenie-mobilnoy-kingdom-hearts-coded-igra-zapuschena-na-emulyatore.html",
   "https://vgtimes.ru/movies-and-tv-series/176283-recenzii-na-mstiteley-doktor-dum-vyydut-za-sem-chasov-do-seansov.html",
   "https://vgtimes.ru/gaming-news/176282-cyberpunk-2077-snova-na-vershine-steam-a-fanaty-trebuyut-novoe-dopolnenie.html",
   "https://vgtimes.ru/gaming-news/176288-denezhnyy-glitch-v-gta-6-rabotaet-posle-obnovleniya-za-minutu-mozhno-poluchit-do-300-000-dollarov.html",
@@ -742,10 +741,11 @@
   "https://vgtimes.ru/gaming-news/177603-ubiystvo-mirnogo-personazha-v-warrants-zavershit-missiyu-igra-vyydet-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html",
   "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html",
-  "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html"
+  "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html",
+  "https://vgtimes.ru/gaming-news/177615-igroki-probralis-za-lyusiey-v-vannuyu-v-gta-6-no-scena-bystro-zakonchilas.html",
+  "https://vgtimes.ru/gaming-news/177616-path-of-exile-2-vyshla-iz-rannego-dostupa-dobavleny-klassy-ten-i-duelyant-s-novoy-mehanikoy-boya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3c969433a26ccfe8c62f9f45f40a8fe5",
   "74f30702a55fe9511223c18a5c2a98fd",
   "a57455643b314ada7f59a386c2e51bf0",
   "402ee66a55d7d78d03c60b589c5b2a3a",
@@ -1244,7 +1244,8 @@
   "bb9aaf7181afba15d17460e82d1d5670",
   "d71e3645f75c3bdbeaebc336e48071b2",
   "985101c48a3a912010e065a4bba83380",
-  "baa3f25562197accdd28e981ca73f661"
+  "baa3f25562197accdd28e981ca73f661",
+  "e6bb06642f867d26aa9f04be1ff720a9"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897234",
@@ -2085,11 +2086,13 @@
   "ZBRZPN6Sp9eNrNXpss3hfK",
   "39Ek9oTvkVpUkYzZSq9Xjk",
   "WDAtUTYzJuXAqZasGhajA6",
-  "TUmeTKPWNKYc4okfyXdozA"
+  "TUmeTKPWNKYc4okfyXdozA",
+  "CcJ5gXY3m8Ra4mKGypszqh",
+  "bRdXDQSaBbFFHznxSySt8E"
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 8,
-  "next_after": 1797064285.0579844
+  "count": 9,
+  "next_after": 1797065408.1770134
  }
 }
