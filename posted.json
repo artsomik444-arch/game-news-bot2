@@ -748,8 +748,6 @@
   "https://vgtimes.ru/gaming-news/177675-veteran-naughty-dog-rockstar-osvaivaet-podhod-kotoryy-ego-komanda-ispolzuet-davno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b925c25cf2e1b413d21fbd4d2fcc3360",
-  "980b689a0a15d3f10141af8c207cdd7e",
   "685cb7ac7d7fdfb1aa462b768e6268a9",
   "b581a61f32a670dc9793a34bb667071f",
   "ebae98852e250240ee408621207236bf",
@@ -1247,14 +1245,11 @@
   "99d12d93c57ad0782e693ff0f0a18bda",
   "3b27245342e31a0b342616284593e1c7",
   "f59badcb64eea7903729a206d19a9fcd",
-  "e55846a123126dfe97f369fc01040015"
+  "e55846a123126dfe97f369fc01040015",
+  "0d60a4cc64ea157523b95d30bc58df7e",
+  "1685bed4b63e01590fb1104fc280b59f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897282",
-  "post-1897283",
-  "post-1897284",
-  "post-1897287",
-  "post-1897291",
   "post-1897294",
   "post-1897297",
   "post-1897299",
@@ -1749,7 +1744,12 @@
   "post-1898836",
   "post-1898837",
   "post-1898838",
-  "post-1898989"
+  "post-1898989",
+  "post-1898839",
+  "post-1898841",
+  "post-1898842",
+  "post-1898843",
+  "post-1898990"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2098,7 +2098,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 27,
-  "next_after": 1797097835.7915545
+  "count": 28,
+  "next_after": 1797099471.1206856
  }
 }
