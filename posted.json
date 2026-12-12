@@ -747,7 +747,6 @@
   "https://vgtimes.ru/gaming-news/177622-absolyutno-nelepo-polzovatel-reddit-rasskazal-kak-poluchil-kradenuyu-ps5-pro-iz-magazina-sony-i-borolsya-za-ee-rabotu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "402ee66a55d7d78d03c60b589c5b2a3a",
   "6d96112d2cd9f51f421ab88fcb336a44",
   "8a3185a5dd109091376802f619d77e6d",
   "23919eef730693e6dd7c923e0b3059ec",
@@ -1246,7 +1245,8 @@
   "baa3f25562197accdd28e981ca73f661",
   "e6bb06642f867d26aa9f04be1ff720a9",
   "2a28c483a98cccfa89187ad8c190fd62",
-  "5cfa3e0b3297159d237df9b936ec3f1d"
+  "5cfa3e0b3297159d237df9b936ec3f1d",
+  "99d12d93c57ad0782e693ff0f0a18bda"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897249",
@@ -2094,7 +2094,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 12,
-  "next_after": 1797070630.764889
+  "count": 13,
+  "next_after": 1797072423.362821
  }
 }
