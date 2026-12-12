@@ -243,7 +243,6 @@
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176275-na-pk-vyshel-neoficialnyy-port-killzone-s-podderzhkoy-dlss-fsr-i-240-fps-vot-kak-on-vyglyadit.html",
   "https://vgtimes.ru/gaming-news/176276-v-utechke-ishodnogo-koda-portal-2-nashli-fragmenty-otmenennoy-half-life-2-episode-three.html",
   "https://vgtimes.ru/gaming-news/176280-painkiller-s-kolometom-i-ordami-demonov-vyshla-na-android-pricelivanie-cherez-giroskop.html",
   "https://vgtimes.ru/gaming-news/176281-fanat-potratil-2000-na-vosstanovlenie-mobilnoy-kingdom-hearts-coded-igra-zapuschena-na-emulyatore.html",
@@ -742,10 +741,10 @@
   "https://vgtimes.ru/gaming-news/177600-pyat-populyarnyh-rpg-i-ekshenov-stali-dostupnee-the-blood-of-dawnwalker-god-of-war-ragnarok-i-drugie-igry-so-skidkami.html",
   "https://vgtimes.ru/articles/177581-vpechatlenia-tga-26.html",
   "https://vgtimes.ru/gaming-news/177603-ubiystvo-mirnogo-personazha-v-warrants-zavershit-missiyu-igra-vyydet-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html"
+  "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html",
+  "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ed164386862478628e59fcceebefc7c9",
   "c6207da474e5b124aef3429a125aa58b",
   "4f2b43eb0de32918fc4168347923028c",
   "b913a6466d334ea932a252cd44cb8c8a",
@@ -1244,7 +1243,8 @@
   "262dbfb15db887fbaeb5be3ba8111363",
   "a1814324eac9d7a724e15d39c9d151bc",
   "8c78c6d80acf9e2d6a08eb0b6467b1e3",
-  "789321b55340d376aa06ecfe61536c4a"
+  "789321b55340d376aa06ecfe61536c4a",
+  "bb9aaf7181afba15d17460e82d1d5670"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897229",
@@ -2087,7 +2087,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 4,
-  "next_after": 1797057981.5797112
+  "count": 5,
+  "next_after": 1797060068.3604162
  }
 }
