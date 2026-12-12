@@ -245,7 +245,6 @@
   "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176293-divination-cards-ne-voydut-v-versiyu-1.0-path-of-exile-2-ih-dobavyat-pozzhe.html",
   "https://vgtimes.ru/news/176303-anthropic-priostanovila-obuchenie-flagmanskoy-ii-modeli-na-6-nedel-dlya-usileniya-zaschity.html",
   "https://vgtimes.ru/gaming-news/176300-patch-dlya-gta-6-ubral-populyarnyy-glitch-s-vidom-ot-pervogo-lica.html",
   "https://vgtimes.ru/gaming-news/176304-fanaty-sohranili-arhiv-bioware-blog-s-2008-goda-posle-zakrytiya-studii-ea.html",
@@ -744,7 +743,8 @@
   "https://vgtimes.ru/gaming-news/177622-absolyutno-nelepo-polzovatel-reddit-rasskazal-kak-poluchil-kradenuyu-ps5-pro-iz-magazina-sony-i-borolsya-za-ee-rabotu.html",
   "https://vgtimes.ru/gaming-news/177625-60-kadrov-v-4k-s-trassirovkoy-neoficialnyy-pk-port-gta-6-vodka-proverili-na-rtx-5090.html",
   "https://vgtimes.ru/gaming-news/177628-dzheyson-sluchayno-sbil-lyusiyu-myachom-v-gta-6-ispolzovav-lish-2-sily.html",
-  "https://vgtimes.ru/gaming-news/177626-metro-2039-vyydet-v-4k-pri-60-fps-s-trassirovkoy-luchey-dlya-ps5-i-xbox-series-x.html"
+  "https://vgtimes.ru/gaming-news/177626-metro-2039-vyydet-v-4k-pri-60-fps-s-trassirovkoy-luchey-dlya-ps5-i-xbox-series-x.html",
+  "https://vgtimes.ru/movies-and-tv-series/177653-mstiteli-doktor-dum-otobrali-seansy-u-dyuny-chasti-tretey-iz-za-rekordnyh-predprodazh.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8a3185a5dd109091376802f619d77e6d",
@@ -2095,7 +2095,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 14,
-  "next_after": 1797074549.7762525
+  "count": 15,
+  "next_after": 1797076292.2750218
  }
 }
