@@ -246,8 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176337-steam-next-fest-2027-otmenen-iz-za-peregruzki-moderacii-valve-menyaet-format-festivalya.html",
-  "https://vgtimes.ru/gaming-news/176339-modibox-ne-prinimaet-ps5-i-xbox-do-2027-goda-iz-za-vspleska-polomok-posle-gta-vi.html",
   "https://vgtimes.ru/gaming-news/176341-skyblivion-vyydet-v-pervom-kvartale-2027-goda-tochnuyu-datu-obyavyat-v-dekabre.html",
   "https://vgtimes.ru/gaming-news/176343-space-marine-2-poluchila-reyting-pegi-18-dlya-switch-2-vyhod-ozhidaetsya-v-konce-2026-goda.html",
   "https://vgtimes.ru/gaming-news/176342-holli-longdeyl-vozglavila-komandu-po-klassicheskim-igram-blizzard.html",
@@ -745,10 +743,11 @@
   "https://vgtimes.ru/gaming-news/177645-terminatory-ognemety-i-my-vse-umrem-vyshel-finalnyy-treyler-astartes-2-premera-cherez-nedelyu.html",
   "https://vgtimes.ru/gaming-news/177646-aktrisa-gta-6-na-the-game-awards-ne-tolko-sistemy-i-ii-a-lyudi.html",
   "https://vgtimes.ru/gaming-news/177647-v-zero-sievert-vyshel-kooperativ-s-obschimi-kvestami-i-progressom.html",
-  "https://vgtimes.ru/gaming-news/177649-emulyator-ps2-zapustili-vnutri-gta-vi-na-televizore-v-igre-zapustili-vice-city-stories.html"
+  "https://vgtimes.ru/gaming-news/177649-emulyator-ps2-zapustili-vnutri-gta-vi-na-televizore-v-igre-zapustili-vice-city-stories.html",
+  "https://vgtimes.ru/tech-and-hardware/177650-besplatnaya-ace-music-v1-flash-obhodit-suno-v6-po-kachestvu-zapuskaetsya-s-8-gb-videopamyati.html",
+  "https://vgtimes.ru/gaming-news/177652-doom-snes-recomp-vyshel-na-pc-s-60-fps-i-upravleniem-myshyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "16268ee1a4428feec42c27407a05e7cf",
   "cd1e354fbccef4e44ba102dda1334d63",
   "a752e8e72766c6fd51b5148bf14e5a76",
   "2090e74ba1c16894208868a04f1f4786",
@@ -1247,13 +1246,10 @@
   "c1e73e81f85a685f01c45bf5486951f0",
   "8968677db53bd6b3afaaf7f9115393a9",
   "a0bdf3ad9a76d24a83c7bf02ee3e18cf",
-  "0077bc78da3bde7f44fa3a7037cb0b5a"
+  "0077bc78da3bde7f44fa3a7037cb0b5a",
+  "be8744addfcdf3fb862a67501f86631f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897320",
-  "post-1897321",
-  "post-1897324",
-  "post-1897326",
   "post-1897327",
   "post-1897328",
   "post-1897330",
@@ -1749,7 +1745,11 @@
   "post-1898864",
   "post-1898865",
   "post-1898874",
-  "post-1898878"
+  "post-1898878",
+  "post-1898902",
+  "post-1898904",
+  "post-1898905",
+  "post-1898906"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
