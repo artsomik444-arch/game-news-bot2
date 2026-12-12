@@ -246,9 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/176310-vse-avtomobili-v-rob-run-ceny-skorost-i-luchshie-mashiny.html",
-  "https://vgtimes.ru/gaming-news/176318-rockstar-rasschityvaet-bystree-vypuskat-novye-proekty-posle-grand-theft-auto-6.html",
-  "https://vgtimes.ru/movies-and-tv-series/176320-v-pervom-tizere-star-wars-starfighter-pokazali-goslinga-i-svetovoy-mech.html",
   "https://vgtimes.ru/gaming-news/176321-baldurs-gate-3-polnostyu-pereozvuchili-na-novoy-ii-modeli-ubrali-obryvy-i-toroplivuyu-rech.html",
   "https://vgtimes.ru/gaming-news/176324-muzhchina-voshel-v-chuzhuyu-spalnyu-i-nazvalsya-dzheysonom-dyuvalem-iz-gta-6.html",
   "https://vgtimes.ru/gaming-news/176325-dazhe-ryzen-9950x3d2-ne-obespechivaet-stabilnye-60-fps-v-dawn-of-war-4-na-rtx-5090-byvayut-prosadki-nizhe-30-kadrov.html",
@@ -745,10 +742,12 @@
   "https://vgtimes.ru/gaming-news/177669-izmeneniya-v-sisteme-mod_storage-v-project-zomboid-42.23-mogut-narushit-rabotu-modov.html",
   "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html",
   "https://vgtimes.ru/gaming-news/177675-veteran-naughty-dog-rockstar-osvaivaet-podhod-kotoryy-ego-komanda-ispolzuet-davno.html",
-  "https://vgtimes.ru/guides/177634-ostrova-snov-v-pokopia-vse-kukly-legendarnye-pokemony-i-kak-otkryt.html"
+  "https://vgtimes.ru/guides/177634-ostrova-snov-v-pokopia-vse-kukly-legendarnye-pokemony-i-kak-otkryt.html",
+  "https://vgtimes.ru/cheats/177635-kody-dlya-road-to-area-51-roblox.html",
+  "https://vgtimes.ru/guides/177637-kak-otklyuchit-zaschitnik-windows-11-vremenno-i-navsegda.html",
+  "https://vgtimes.ru/movies-and-tv-series/177681-po-zenless-zone-zero-vyydet-anime-ob-etom-soobschil-insayder-ranee-rasskazavshiy-o-filme-po-star-rail.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5085b16391d2ed102e227e47f33a53cd",
   "73ef82119d25baf444ed64a9f9f69ff7",
   "1094f759a0a485078a9e622fa93729a6",
   "16268ee1a4428feec42c27407a05e7cf",
@@ -1247,11 +1246,10 @@
   "1685bed4b63e01590fb1104fc280b59f",
   "cdcd6f00be34054bde0c508f14f0c1f4",
   "e798d80b9cc63b5a30624d57223b9c43",
-  "c1e73e81f85a685f01c45bf5486951f0"
+  "c1e73e81f85a685f01c45bf5486951f0",
+  "8968677db53bd6b3afaaf7f9115393a9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897299",
-  "post-1897301",
   "post-1897303",
   "post-1897307",
   "post-1897308",
@@ -1749,7 +1747,9 @@
   "post-1898843",
   "post-1898990",
   "post-1898845",
-  "post-1898846"
+  "post-1898846",
+  "post-1898850",
+  "post-1898851"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2099,7 +2099,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 29,
-  "next_after": 1797101254.6327703
+  "count": 30,
+  "next_after": 1797103280.9388556
  }
 }
