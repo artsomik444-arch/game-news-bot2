@@ -246,7 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176321-baldurs-gate-3-polnostyu-pereozvuchili-na-novoy-ii-modeli-ubrali-obryvy-i-toroplivuyu-rech.html",
   "https://vgtimes.ru/gaming-news/176324-muzhchina-voshel-v-chuzhuyu-spalnyu-i-nazvalsya-dzheysonom-dyuvalem-iz-gta-6.html",
   "https://vgtimes.ru/gaming-news/176325-dazhe-ryzen-9950x3d2-ne-obespechivaet-stabilnye-60-fps-v-dawn-of-war-4-na-rtx-5090-byvayut-prosadki-nizhe-30-kadrov.html",
   "https://vgtimes.ru/gaming-news/176326-strategiyu-warhammer-40000-dawn-of-war-4-vzlomali-i-slili-v-set.html",
@@ -745,10 +744,10 @@
   "https://vgtimes.ru/guides/177634-ostrova-snov-v-pokopia-vse-kukly-legendarnye-pokemony-i-kak-otkryt.html",
   "https://vgtimes.ru/cheats/177635-kody-dlya-road-to-area-51-roblox.html",
   "https://vgtimes.ru/guides/177637-kak-otklyuchit-zaschitnik-windows-11-vremenno-i-navsegda.html",
-  "https://vgtimes.ru/movies-and-tv-series/177681-po-zenless-zone-zero-vyydet-anime-ob-etom-soobschil-insayder-ranee-rasskazavshiy-o-filme-po-star-rail.html"
+  "https://vgtimes.ru/movies-and-tv-series/177681-po-zenless-zone-zero-vyydet-anime-ob-etom-soobschil-insayder-ranee-rasskazavshiy-o-filme-po-star-rail.html",
+  "https://vgtimes.ru/gaming-news/177682-until-dawn-2-vyydet-s-russkoy-ozvuchkoy-no-tolko-na-30-kadrah-v-sekundu-na-ps5-i-ps5-pro.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "73ef82119d25baf444ed64a9f9f69ff7",
   "1094f759a0a485078a9e622fa93729a6",
   "16268ee1a4428feec42c27407a05e7cf",
   "cd1e354fbccef4e44ba102dda1334d63",
@@ -1247,10 +1246,10 @@
   "cdcd6f00be34054bde0c508f14f0c1f4",
   "e798d80b9cc63b5a30624d57223b9c43",
   "c1e73e81f85a685f01c45bf5486951f0",
-  "8968677db53bd6b3afaaf7f9115393a9"
+  "8968677db53bd6b3afaaf7f9115393a9",
+  "a0bdf3ad9a76d24a83c7bf02ee3e18cf"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897303",
   "post-1897307",
   "post-1897308",
   "post-1897309",
@@ -1749,7 +1748,8 @@
   "post-1898845",
   "post-1898846",
   "post-1898850",
-  "post-1898851"
+  "post-1898851",
+  "post-1898854"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2099,7 +2099,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 30,
-  "next_after": 1797103280.9388556
+  "count": 31,
+  "next_after": 1797104900.6447432
  }
 }
