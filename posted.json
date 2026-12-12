@@ -246,7 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176307-v-arc-raiders-8-dekabrya-poyavitsya-pve-uslovie-ceasefire-na-karte-budet-bolshe-arc-mashin-a-vmesto-epicheskogo-oruzhiya-mozhno-budet-nayti-dva-redkih-predmeta.html",
   "https://vgtimes.ru/gaming-news/176309-hideo-kodzima-poshutil-chto-podumyval-dobavit-podguzniki-v-specialnoe-izdanie-od.html",
   "https://vgtimes.ru/guides/176310-vse-avtomobili-v-rob-run-ceny-skorost-i-luchshie-mashiny.html",
   "https://vgtimes.ru/gaming-news/176318-rockstar-rasschityvaet-bystree-vypuskat-novye-proekty-posle-grand-theft-auto-6.html",
@@ -745,7 +744,8 @@
   "https://vgtimes.ru/gaming-news/177662-v-hogwarts-legacy-vyshel-mod-na-rp-servery-dlya-512-igrokov-poka-s-bagami.html",
   "https://vgtimes.ru/news/177664-rkn-planiruet-zablokirovat-92-vpn-v-rossii-k-2030-godu.html",
   "https://vgtimes.ru/gaming-news/177669-izmeneniya-v-sisteme-mod_storage-v-project-zomboid-42.23-mogut-narushit-rabotu-modov.html",
-  "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html"
+  "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html",
+  "https://vgtimes.ru/gaming-news/177675-veteran-naughty-dog-rockstar-osvaivaet-podhod-kotoryy-ego-komanda-ispolzuet-davno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "b925c25cf2e1b413d21fbd4d2fcc3360",
@@ -1250,8 +1250,6 @@
   "e55846a123126dfe97f369fc01040015"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897270",
-  "post-1897272",
   "post-1897273",
   "post-1897276",
   "post-1897277",
@@ -1749,7 +1747,9 @@
   "post-1898962",
   "post-1898825",
   "post-1898826",
-  "post-1898828"
+  "post-1898828",
+  "post-1898829",
+  "post-1898830"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2098,7 +2098,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 25,
-  "next_after": 1797094321.358199
+  "count": 26,
+  "next_after": 1797095740.625586
  }
 }
