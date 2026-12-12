@@ -745,7 +745,6 @@
   "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b913a6466d334ea932a252cd44cb8c8a",
   "3c969433a26ccfe8c62f9f45f40a8fe5",
   "74f30702a55fe9511223c18a5c2a98fd",
   "a57455643b314ada7f59a386c2e51bf0",
@@ -1244,7 +1243,8 @@
   "789321b55340d376aa06ecfe61536c4a",
   "bb9aaf7181afba15d17460e82d1d5670",
   "d71e3645f75c3bdbeaebc336e48071b2",
-  "985101c48a3a912010e065a4bba83380"
+  "985101c48a3a912010e065a4bba83380",
+  "baa3f25562197accdd28e981ca73f661"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897234",
@@ -2089,7 +2089,7 @@
  ],
  "_meta": {
   "day": "2026-12-12",
-  "count": 7,
-  "next_after": 1797063217.8435218
+  "count": 8,
+  "next_after": 1797064285.0579844
  }
 }
