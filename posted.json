@@ -246,8 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176343-space-marine-2-poluchila-reyting-pegi-18-dlya-switch-2-vyhod-ozhidaetsya-v-konce-2026-goda.html",
-  "https://vgtimes.ru/gaming-news/176342-holli-longdeyl-vozglavila-komandu-po-klassicheskim-igram-blizzard.html",
   "https://vgtimes.ru/tech-and-hardware/176345-nvidia-obyazala-zarubezhnyh-oblachnyh-provayderov-proveryat-mestopolozhenie-gpu-cherez-fleet-intelligence.html",
   "https://vgtimes.ru/gaming-news/176344-v-forza-horizon-6-dobavili-novye-varianty-zameny-dvigateley-dlya-desyatkov-mashin-obnovlenie-vyshlo-30-noyabrya.html",
   "https://vgtimes.ru/gaming-news/176349-phantom-blade-zero-poluchit-novyy-geympleynyy-kontent-prodazhi-za-pervyy-mesyac-prevzoshli-ozhidaniya.html",
@@ -745,7 +743,9 @@
   "https://vgtimes.ru/gaming-news/177649-emulyator-ps2-zapustili-vnutri-gta-vi-na-televizore-v-igre-zapustili-vice-city-stories.html",
   "https://vgtimes.ru/tech-and-hardware/177650-besplatnaya-ace-music-v1-flash-obhodit-suno-v6-po-kachestvu-zapuskaetsya-s-8-gb-videopamyati.html",
   "https://vgtimes.ru/gaming-news/177652-doom-snes-recomp-vyshel-na-pc-s-60-fps-i-upravleniem-myshyu.html",
-  "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html"
+  "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html",
+  "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
+  "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "2090e74ba1c16894208868a04f1f4786",
@@ -1250,10 +1250,6 @@
   "78ab419bbdfe9d3bc3410b45f3600ed5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897330",
-  "post-1897332",
-  "post-1897334",
-  "post-1897443",
   "post-1897339",
   "post-1897340",
   "post-1897341",
@@ -1749,7 +1745,11 @@
   "post-1898905",
   "post-1898906",
   "post-1898908",
-  "post-1898911"
+  "post-1898911",
+  "post-1898913",
+  "post-1898915",
+  "post-1898916",
+  "post-1898918"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2095,7 +2095,8 @@
   "CTuvrQZvPSUzcC7aaJZ8uJ",
   "xWjNvVwKW3aLnZYy7j9PWB",
   "HekG5JbJBWzU242eXt8jA6",
-  "zmQH6DtX2auZb6Ki7E9bM8"
+  "zmQH6DtX2auZb6Ki7E9bM8",
+  "TaMdCjSUmJD8nQxGvKoFTZ"
  ],
  "_meta": {
   "day": "2026-12-13",
