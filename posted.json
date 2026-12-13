@@ -246,7 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176345-nvidia-obyazala-zarubezhnyh-oblachnyh-provayderov-proveryat-mestopolozhenie-gpu-cherez-fleet-intelligence.html",
   "https://vgtimes.ru/gaming-news/176344-v-forza-horizon-6-dobavili-novye-varianty-zameny-dvigateley-dlya-desyatkov-mashin-obnovlenie-vyshlo-30-noyabrya.html",
   "https://vgtimes.ru/gaming-news/176349-phantom-blade-zero-poluchit-novyy-geympleynyy-kontent-prodazhi-za-pervyy-mesyac-prevzoshli-ozhidaniya.html",
   "https://vgtimes.ru/gaming-news/176351-wingman-stal-postoyannym-rezhimom-v-gears-of-war-e-day.html",
@@ -745,7 +744,8 @@
   "https://vgtimes.ru/gaming-news/177652-doom-snes-recomp-vyshel-na-pc-s-60-fps-i-upravleniem-myshyu.html",
   "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html",
   "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
-  "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html"
+  "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html",
+  "https://vgtimes.ru/gaming-news/177660-v-gta-6-nashli-sposob-obehat-platu-za-proezd-i-sekonomit-5.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "2090e74ba1c16894208868a04f1f4786",
@@ -1250,8 +1250,6 @@
   "78ab419bbdfe9d3bc3410b45f3600ed5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897339",
-  "post-1897340",
   "post-1897341",
   "post-1897342",
   "post-1897343",
@@ -1749,7 +1747,9 @@
   "post-1898913",
   "post-1898915",
   "post-1898916",
-  "post-1898918"
+  "post-1898918",
+  "post-1898919",
+  "post-1898920"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
