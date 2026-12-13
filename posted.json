@@ -248,8 +248,6 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176439-marvels-blade-vyydet-v-xbox-game-pass-v-den-reliza-esli-xbox-prodast-arkane-lyon.html",
-  "https://vgtimes.ru/gaming-news/176386-karta-gta-6-mozhet-rasshiritsya-posle-reliza-rockstar-ostavila-mesto-dlya-novyh-territoriy.html",
   "https://vgtimes.ru/gaming-news/176385-v-demo-attack-on-titan-3-mozhno-sozdat-personazha-i-perenesti-ego-vneshnost-v-polnuyu-versiyu-igry.html",
   "https://vgtimes.ru/gaming-news/176392-neoficialnyy-port-south-park-the-stick-of-truth-vyshel-na-android-nuzhny-fayly-igry-dlya-xbox-360.html",
   "https://vgtimes.ru/gaming-news/176393-mod-dlya-gta-6-pozvolyaet-zamenit-lusiyu-na-mendi-ili-viki-i-razdet-oboih-glavnyh-geroev.html",
@@ -747,10 +745,11 @@
   "https://vgtimes.ru/gaming-news/177699-remeyk-max-payne-mogut-otlozhit-do-2028-goda-reshenie-zavisit-ot-rockstar.html",
   "https://vgtimes.ru/gaming-news/177703-patch-dlya-neoficialnogo-porta-gta-6-obedinil-nvidia-reflex-2-i-generaciyu-kadrov.html",
   "https://vgtimes.ru/gaming-news/177704-racers-paradise-dlya-forza-horizon-6-stoit-2999-na-50-dorozhe-dlc-predyduschih-chastey.html",
-  "https://vgtimes.ru/gaming-news/177705-kommentator-cnn-svyazal-gta-6-so-strelboy-v-mecheti-dokazatelstv-ne-predstavili.html"
+  "https://vgtimes.ru/gaming-news/177705-kommentator-cnn-svyazal-gta-6-so-strelboy-v-mecheti-dokazatelstv-ne-predstavili.html",
+  "https://vgtimes.ru/movies-and-tv-series/177708-zhiteli-arkticheskogo-poseleniya-vidyat-odinakovye-koshmary-a-burya-otrezaet-ih-ot-mira.html",
+  "https://vgtimes.ru/articles/177701-s-kakim-ii-v-igrah-miryatsya-igroki.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "bd2b1372d044872943eedb83dd2eef5f",
   "fec8e384c4d8fd5d2663201bc70ec966",
   "c06ee7ecd3816ff99c956a4b051a6db7",
   "b9953eb1c012dac9ce7bddbb3efa1972",
@@ -1249,15 +1248,10 @@
   "fcd761f5dbbfe1dd4a552b296835065a",
   "e825fc77076a30fc45171d6669ab37df",
   "d2894f9a18d6434bdaae0288be3f39e0",
-  "4c99218d8d80547181744cef5a718ff4"
+  "4c99218d8d80547181744cef5a718ff4",
+  "ab91350e8d0ec5495749cd3a5de0783f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897632",
-  "post-1897633",
-  "post-1897634",
-  "post-1897635",
-  "post-1897636",
-  "post-1897639",
   "post-1897641",
   "post-1897642",
   "post-1897643",
@@ -1751,7 +1745,13 @@
   "post-1899121",
   "post-1899123",
   "post-1899126",
-  "post-1899129"
+  "post-1899129",
+  "post-1899132",
+  "post-1899138",
+  "post-1899140",
+  "post-1899142",
+  "post-1899143",
+  "post-1899147"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
