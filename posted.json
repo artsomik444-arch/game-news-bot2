@@ -247,7 +247,6 @@
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176357-yaponskiy-igrok-nezametno-zachistil-angar-na-voennoy-baze-v-gta-6-video-nabralo-31-million-prosmotrov.html",
   "https://vgtimes.ru/gaming-news/176363-na-gta-6-prishlos-bolee-40-igrovogo-vremeni-na-ps5-i-xbox-series-za-pervuyu-nedelyu.html",
   "https://vgtimes.ru/movies-and-tv-series/176356-ulichnyy-boec-vyshel-na-prime-video-film-mozhno-kupit-ili-arendovat-dostupny-dva-bonusnyh-rolika.html",
   "https://vgtimes.ru/news/176360-vkontakte-vernulas-v-app-store-pod-imenem-vkusnyashka-prilozhenie-vypustil-storonniy-razrabotchik.html",
@@ -746,10 +745,10 @@
   "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html",
   "https://vgtimes.ru/gaming-news/177667-aktery-lyusii-i-dzheysona-iz-gta-6-obmenyalis-poceluem-i-lyublyu-tebya-na-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177668-vo-vremya-100-chasovogo-prohozhdeniya-gta-6-rob-nelson-ne-uspeval-sdelat-vse-chto-hotel.html",
-  "https://vgtimes.ru/gaming-news/177673-v-mayami-pomilovali-sviney-nazvannyh-v-chest-geroev-gta-6-im-ne-grozyat-zvezdy-rozyska.html"
+  "https://vgtimes.ru/gaming-news/177673-v-mayami-pomilovali-sviney-nazvannyh-v-chest-geroev-gta-6-im-ne-grozyat-zvezdy-rozyska.html",
+  "https://vgtimes.ru/guides/177677-kak-zayti-v-bios-na-pk-i-noutbuke-klavishi-obnovlenie-i-sbros.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8a371c9537935aa976076a99af894fa0",
   "26b77c09e89b5c75c9fe02e464d1975c",
   "dd2a2ff5d26352a84dc07b18a9b8e6c5",
   "a212aab8b3626dbc3837dfbe33610ed6",
@@ -1248,10 +1247,10 @@
   "be8744addfcdf3fb862a67501f86631f",
   "68482469195ad166084084b02b7fc4d2",
   "78ab419bbdfe9d3bc3410b45f3600ed5",
-  "1edf0b20249223f72300744421463e1b"
+  "1edf0b20249223f72300744421463e1b",
+  "8a860942f7745a0be0d3755556028e36"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897464",
   "post-1897364",
   "post-1897365",
   "post-1897367",
@@ -1750,7 +1749,8 @@
   "post-1898945",
   "post-1898955",
   "post-1898959",
-  "post-1898969"
+  "post-1898969",
+  "post-1898985"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2103,11 +2103,13 @@
   "i5W9zgUznKxxe8j9sTkW8T",
   "w27FXLHxGhn6o6iDxtfibS",
   "yDPRnnjLAPDz4EBBv2ms",
-  "azfcr5T3EQGLtjNT7gZbgA"
+  "azfcr5T3EQGLtjNT7gZbgA",
+  "riDGm4Ev8o4Ku3q3Ujr3tN",
+  "HeR4HSHuS3YDtSxsgsXeWM"
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 1,
-  "next_after": 1797139066.8440716
+  "count": 2,
+  "next_after": 1797140953.4018338
  }
 }
