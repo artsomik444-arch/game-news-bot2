@@ -247,7 +247,6 @@
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176364-sotrudniki-quantic-dream-poluchat-6-mln-tolko-esli-star-wars-eclipse-okupitsya.html",
   "https://vgtimes.ru/gaming-news/176371-santehnik-raskritikoval-truby-v-gta-6-i-predlozhil-rockstar-svoi-uslugi.html",
   "https://vgtimes.ru/gaming-news/176365-v-stardew-valley-1.7-magazin-pera-prevratilsya-v-ruiny-fanaty-gadayut-rasshirit-li-obnovlenie-syuzhetnuyu-liniyu-joja.html",
   "https://vgtimes.ru/gaming-news/176373-fanaty-uvideli-namek-na-l.a.-noire-2-v-titrah-gta-6-rockstar-australia-popala-v-spisok-blagodarnostey.html",
@@ -746,12 +745,10 @@
   "https://vgtimes.ru/guides/177677-kak-zayti-v-bios-na-pk-i-noutbuke-klavishi-obnovlenie-i-sbros.html",
   "https://vgtimes.ru/gaming-news/177676-v-steam-mozhno-zabrat-v-svoyu-biblioteku-5-besplatnyh-igr.html",
   "https://vgtimes.ru/cosplay/177679-kospley-na-mendi-iz-gta-6-ot-nikawuw-3-foto.html",
-  "https://vgtimes.ru/gaming-news/177693-uzdoom-dostig-versii-5.0-prodolzhiv-razvitie-posle-raskola-komandy-gzdoom.html"
+  "https://vgtimes.ru/gaming-news/177693-uzdoom-dostig-versii-5.0-prodolzhiv-razvitie-posle-raskola-komandy-gzdoom.html",
+  "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2991b2597e78313c1c535545f8241a9d",
-  "fbdb9082c324f4cd6aa75eb6f971bc68",
-  "e46520b5ac15f5f51f5eec6183e1ecfc",
   "23ac63b2074a54f8257b1c7374c82871",
   "cd2fe4a2749ebd4b4d8cb7bbe40aad9a",
   "c2fd54a35e043c4421563d8cb6a7a6e6",
@@ -1248,10 +1245,12 @@
   "91ad8f1813ae36208ce2e29afbd9bfec",
   "e34ed12091ef8e6f0f54e25cfba5ea6a",
   "afbbed766c98996388f8cce596929bbe",
-  "86ea7279a30fc103efc407bfd52fcf06"
+  "86ea7279a30fc103efc407bfd52fcf06",
+  "ef54ad7041769e6bb8544a23fcbabb7f",
+  "442222b2a23a0a69d3fa9fda59dc645b",
+  "90a172322356e741cf5215b2b26f95c7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897364",
   "post-1897365",
   "post-1897367",
   "post-1897368",
@@ -1750,7 +1749,8 @@
   "post-1898955",
   "post-1898959",
   "post-1898969",
-  "post-1898985"
+  "post-1898985",
+  "post-1899003"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2111,7 +2111,7 @@
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 4,
-  "next_after": 1797144723.1321516
+  "count": 5,
+  "next_after": 1797145776.4722188
  }
 }
