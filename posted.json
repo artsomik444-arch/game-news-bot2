@@ -750,7 +750,6 @@
   "https://vgtimes.ru/gaming-news/177703-patch-dlya-neoficialnogo-porta-gta-6-obedinil-nvidia-reflex-2-i-generaciyu-kadrov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7b10de524f8c84d823bdc49583d5b0a3",
   "bd2b1372d044872943eedb83dd2eef5f",
   "fec8e384c4d8fd5d2663201bc70ec966",
   "c06ee7ecd3816ff99c956a4b051a6db7",
@@ -1249,11 +1248,10 @@
   "46ae1f067544ee509e10bf6c1e596023",
   "fcd761f5dbbfe1dd4a552b296835065a",
   "e825fc77076a30fc45171d6669ab37df",
-  "d2894f9a18d6434bdaae0288be3f39e0"
+  "d2894f9a18d6434bdaae0288be3f39e0",
+  "4c99218d8d80547181744cef5a718ff4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897627",
-  "post-1897631",
   "post-1897632",
   "post-1897633",
   "post-1897634",
@@ -1751,7 +1749,9 @@
   "post-1899119",
   "post-1899120",
   "post-1899121",
-  "post-1899123"
+  "post-1899123",
+  "post-1899126",
+  "post-1899129"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2115,8 +2115,8 @@
   "mRSQ5Vkzndim2zFXvdWhUB"
  ],
  "_meta": {
-  "day": "2026-12-13",
-  "count": 8,
+  "day": "2026-12-14",
+  "count": 0,
   "next_after": 1797150097.7415457
  }
 }
