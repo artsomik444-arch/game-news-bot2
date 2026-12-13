@@ -248,7 +248,6 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/176432-umer-britanskiy-akter-maykl-keyn.html",
   "https://vgtimes.ru/news/176380-razrabotchiki-svyazali-uchastivshiesya-blokirovki-vpn-s-trebovaniyami-mincifry.html",
   "https://vgtimes.ru/gaming-news/176381-hela-of-mice-magic-vyshla-kooperativnoe-priklyuchenie-o-myshke-s-volshebnym-ryukzakom-froggy.html",
   "https://vgtimes.ru/gaming-news/176439-marvels-blade-vyydet-v-xbox-game-pass-v-den-reliza-esli-xbox-prodast-arkane-lyon.html",
@@ -747,7 +746,8 @@
   "https://vgtimes.ru/gaming-news/177691-igroki-trebuyut-ot-valve-prinyat-mery-iz-za-klona-dear-passengers-v-steam.html",
   "https://vgtimes.ru/cheats/177695-kody-dlya-fish-it-v-roblox.html",
   "https://vgtimes.ru/gaming-news/177698-larpcity-vypustil-versiyu-1.3.1-dlya-pc-i-linux-za-den-do-zhaloby-take-two.html",
-  "https://vgtimes.ru/gaming-news/177699-remeyk-max-payne-mogut-otlozhit-do-2028-goda-reshenie-zavisit-ot-rockstar.html"
+  "https://vgtimes.ru/gaming-news/177699-remeyk-max-payne-mogut-otlozhit-do-2028-goda-reshenie-zavisit-ot-rockstar.html",
+  "https://vgtimes.ru/gaming-news/177703-patch-dlya-neoficialnogo-porta-gta-6-obedinil-nvidia-reflex-2-i-generaciyu-kadrov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "7b10de524f8c84d823bdc49583d5b0a3",
@@ -1252,11 +1252,6 @@
   "d2894f9a18d6434bdaae0288be3f39e0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897619",
-  "post-1897620",
-  "post-1897622",
-  "post-1897623",
-  "post-1897624",
   "post-1897627",
   "post-1897631",
   "post-1897632",
@@ -1751,7 +1746,12 @@
   "post-1899104",
   "post-1899106",
   "post-1899109",
-  "post-1899110"
+  "post-1899110",
+  "post-1899115",
+  "post-1899119",
+  "post-1899120",
+  "post-1899121",
+  "post-1899123"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
