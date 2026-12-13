@@ -749,10 +749,6 @@
   "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9b00e287383d12510f15c9d85105e95c",
-  "1566bbe97078b8aa73ef29c20578891f",
-  "d7569fd7a33b19f79f4be8d54800080b",
-  "52326e6c5eb5c5db82553098bd7aff40",
   "47ceb86b120fe2f7bca81a1c69d9362c",
   "ec3ba5832ccd4b43b7c965b8dd2c2ff9",
   "d63638c945e328ba10fba396368903a3",
@@ -1248,12 +1244,13 @@
   "90a172322356e741cf5215b2b26f95c7",
   "a346ba8fffa5ec79362a8f1f8f8bed72",
   "0b20d898d352f1325a742564712c44cc",
-  "937114356d0e5132806fd8ea48a1d6bc"
+  "937114356d0e5132806fd8ea48a1d6bc",
+  "834d532d903ae0a915c6dfe753bd4b43",
+  "24781b31e76bd4e4df0fd4d589cb9298",
+  "e500f737f2b932de44140b3455a356c8",
+  "47c3ae3c59f0ce4b718c5a04fa4218d0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897368",
-  "post-1897370",
-  "post-1897476",
   "post-1897377",
   "post-1897380",
   "post-1897382",
@@ -1750,7 +1747,10 @@
   "post-1898985",
   "post-1899003",
   "post-1899006",
-  "post-1899102"
+  "post-1899102",
+  "post-1899016",
+  "post-1899018",
+  "post-1899114"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2111,7 +2111,7 @@
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 7,
-  "next_after": 1797148076.6581542
+  "count": 8,
+  "next_after": 1797150097.7415457
  }
 }
