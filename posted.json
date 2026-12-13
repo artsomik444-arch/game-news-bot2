@@ -246,8 +246,6 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176349-phantom-blade-zero-poluchit-novyy-geympleynyy-kontent-prodazhi-za-pervyy-mesyac-prevzoshli-ozhidaniya.html",
-  "https://vgtimes.ru/gaming-news/176351-wingman-stal-postoyannym-rezhimom-v-gears-of-war-e-day.html",
   "https://vgtimes.ru/gaming-news/176355-v-otvergnutoy-koncovke-death-stranding-povzroslevshaya-lu-vozglavila-raspredelitelnyy-centr.html",
   "https://vgtimes.ru/gaming-news/176357-yaponskiy-igrok-nezametno-zachistil-angar-na-voennoy-baze-v-gta-6-video-nabralo-31-million-prosmotrov.html",
   "https://vgtimes.ru/gaming-news/176363-na-gta-6-prishlos-bolee-40-igrovogo-vremeni-na-ps5-i-xbox-series-za-pervuyu-nedelyu.html",
@@ -745,7 +743,9 @@
   "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
   "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html",
   "https://vgtimes.ru/gaming-news/177660-v-gta-6-nashli-sposob-obehat-platu-za-proezd-i-sekonomit-5.html",
-  "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html"
+  "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html",
+  "https://vgtimes.ru/gaming-news/177667-aktery-lyusii-i-dzheysona-iz-gta-6-obmenyalis-poceluem-i-lyublyu-tebya-na-the-game-awards.html",
+  "https://vgtimes.ru/gaming-news/177668-vo-vremya-100-chasovogo-prohozhdeniya-gta-6-rob-nelson-ne-uspeval-sdelat-vse-chto-hotel.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8a371c9537935aa976076a99af894fa0",
@@ -1250,11 +1250,6 @@
   "1edf0b20249223f72300744421463e1b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897348",
-  "post-1897349",
-  "post-1897351",
-  "post-1897355",
-  "post-1897356",
   "post-1897458",
   "post-1897357",
   "post-1897359",
@@ -1749,7 +1744,12 @@
   "post-1898924",
   "post-1898925",
   "post-1898930",
-  "post-1898936"
+  "post-1898936",
+  "post-1898940",
+  "post-1898942",
+  "post-1898943",
+  "post-1898944",
+  "post-1898945"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2096,7 +2096,8 @@
   "xWjNvVwKW3aLnZYy7j9PWB",
   "HekG5JbJBWzU242eXt8jA6",
   "zmQH6DtX2auZb6Ki7E9bM8",
-  "TaMdCjSUmJD8nQxGvKoFTZ"
+  "TaMdCjSUmJD8nQxGvKoFTZ",
+  "z7VphUTYGiFABmjMRcCHMA"
  ],
  "_meta": {
   "day": "2026-12-13",
