@@ -749,8 +749,6 @@
   "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "23ac63b2074a54f8257b1c7374c82871",
-  "cd2fe4a2749ebd4b4d8cb7bbe40aad9a",
   "c2fd54a35e043c4421563d8cb6a7a6e6",
   "9b00e287383d12510f15c9d85105e95c",
   "1566bbe97078b8aa73ef29c20578891f",
@@ -1248,7 +1246,9 @@
   "86ea7279a30fc103efc407bfd52fcf06",
   "ef54ad7041769e6bb8544a23fcbabb7f",
   "442222b2a23a0a69d3fa9fda59dc645b",
-  "90a172322356e741cf5215b2b26f95c7"
+  "90a172322356e741cf5215b2b26f95c7",
+  "a346ba8fffa5ec79362a8f1f8f8bed72",
+  "0b20d898d352f1325a742564712c44cc"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897365",
@@ -2111,7 +2111,7 @@
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 5,
-  "next_after": 1797145776.4722188
+  "count": 6,
+  "next_after": 1797146761.1941226
  }
 }
