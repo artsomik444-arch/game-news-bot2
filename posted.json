@@ -750,7 +750,6 @@
   "https://vgtimes.ru/gaming-news/177691-igroki-trebuyut-ot-valve-prinyat-mery-iz-za-klona-dear-passengers-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9e0bf4ed3ba4e9d19dcbb1e6779f1605",
   "ac9ade1adfda7ca890ab50da25759144",
   "9fef62c694b6e785e2589f0962cdce1c",
   "97f67115902e357035d1a656b93a81aa",
@@ -1249,14 +1248,10 @@
   "68425e800a32d5a6e9b31a7e477b9d52",
   "a3a277701327a098ca17d177b96a8fdf",
   "450edbfe01d245073966556b19d249e9",
-  "90ac5ff890bf58c2e1e989d2092fdcc4"
+  "90ac5ff890bf58c2e1e989d2092fdcc4",
+  "a823383853a87761b155783b055d8c8d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897421",
-  "post-1897579",
-  "post-1897427",
-  "post-1897589",
-  "post-1897428",
   "post-1897429",
   "post-1897628",
   "post-1897650",
@@ -1751,7 +1746,12 @@
   "post-1899047",
   "post-1899060",
   "post-1899064",
-  "post-1899065"
+  "post-1899065",
+  "post-1899077",
+  "post-1899078",
+  "post-1899079",
+  "post-1899080",
+  "post-1899083"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
