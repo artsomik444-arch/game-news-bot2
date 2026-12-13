@@ -749,7 +749,6 @@
   "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c2fd54a35e043c4421563d8cb6a7a6e6",
   "9b00e287383d12510f15c9d85105e95c",
   "1566bbe97078b8aa73ef29c20578891f",
   "d7569fd7a33b19f79f4be8d54800080b",
@@ -1248,11 +1247,10 @@
   "442222b2a23a0a69d3fa9fda59dc645b",
   "90a172322356e741cf5215b2b26f95c7",
   "a346ba8fffa5ec79362a8f1f8f8bed72",
-  "0b20d898d352f1325a742564712c44cc"
+  "0b20d898d352f1325a742564712c44cc",
+  "937114356d0e5132806fd8ea48a1d6bc"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897365",
-  "post-1897367",
   "post-1897368",
   "post-1897370",
   "post-1897476",
@@ -1750,7 +1748,9 @@
   "post-1898959",
   "post-1898969",
   "post-1898985",
-  "post-1899003"
+  "post-1899003",
+  "post-1899006",
+  "post-1899102"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2111,7 +2111,7 @@
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 6,
-  "next_after": 1797146761.1941226
+  "count": 7,
+  "next_after": 1797148076.6581542
  }
 }
