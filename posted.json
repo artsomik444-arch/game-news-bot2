@@ -247,7 +247,6 @@
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176363-na-gta-6-prishlos-bolee-40-igrovogo-vremeni-na-ps5-i-xbox-series-za-pervuyu-nedelyu.html",
   "https://vgtimes.ru/movies-and-tv-series/176356-ulichnyy-boec-vyshel-na-prime-video-film-mozhno-kupit-ili-arendovat-dostupny-dva-bonusnyh-rolika.html",
   "https://vgtimes.ru/news/176360-vkontakte-vernulas-v-app-store-pod-imenem-vkusnyashka-prilozhenie-vypustil-storonniy-razrabotchik.html",
   "https://vgtimes.ru/gaming-news/176364-sotrudniki-quantic-dream-poluchat-6-mln-tolko-esli-star-wars-eclipse-okupitsya.html",
@@ -746,11 +745,10 @@
   "https://vgtimes.ru/gaming-news/177667-aktery-lyusii-i-dzheysona-iz-gta-6-obmenyalis-poceluem-i-lyublyu-tebya-na-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177668-vo-vremya-100-chasovogo-prohozhdeniya-gta-6-rob-nelson-ne-uspeval-sdelat-vse-chto-hotel.html",
   "https://vgtimes.ru/gaming-news/177673-v-mayami-pomilovali-sviney-nazvannyh-v-chest-geroev-gta-6-im-ne-grozyat-zvezdy-rozyska.html",
-  "https://vgtimes.ru/guides/177677-kak-zayti-v-bios-na-pk-i-noutbuke-klavishi-obnovlenie-i-sbros.html"
+  "https://vgtimes.ru/guides/177677-kak-zayti-v-bios-na-pk-i-noutbuke-klavishi-obnovlenie-i-sbros.html",
+  "https://vgtimes.ru/gaming-news/177676-v-steam-mozhno-zabrat-v-svoyu-biblioteku-5-besplatnyh-igr.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "26b77c09e89b5c75c9fe02e464d1975c",
-  "dd2a2ff5d26352a84dc07b18a9b8e6c5",
   "a212aab8b3626dbc3837dfbe33610ed6",
   "f610971f2b19da7f2b3121d21c2fcb67",
   "5cd4190d8a227984b92c4a68d37432f2",
@@ -1248,7 +1246,9 @@
   "68482469195ad166084084b02b7fc4d2",
   "78ab419bbdfe9d3bc3410b45f3600ed5",
   "1edf0b20249223f72300744421463e1b",
-  "8a860942f7745a0be0d3755556028e36"
+  "8a860942f7745a0be0d3755556028e36",
+  "710dede30fc7c90910809b6b0775e4ee",
+  "91ad8f1813ae36208ce2e29afbd9bfec"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897364",
@@ -2105,11 +2105,12 @@
   "yDPRnnjLAPDz4EBBv2ms",
   "azfcr5T3EQGLtjNT7gZbgA",
   "riDGm4Ev8o4Ku3q3Ujr3tN",
-  "HeR4HSHuS3YDtSxsgsXeWM"
+  "HeR4HSHuS3YDtSxsgsXeWM",
+  "xwzZa9ijm4poJNEFJYfxJ8"
  ],
  "_meta": {
   "day": "2026-12-13",
-  "count": 2,
-  "next_after": 1797140953.4018338
+  "count": 3,
+  "next_after": 1797142598.4214401
  }
 }
