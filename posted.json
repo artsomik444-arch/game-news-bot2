@@ -248,7 +248,6 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/top-and-the-best/176382-luchshie-indi-igry.html",
   "https://vgtimes.ru/gaming-news/176391-entuziasty-sygrali-v-quake-iii-po-radio-na-rasstoyanii-162-km-igra-zavisala-a-ping-dostigal-121-ms.html",
   "https://vgtimes.ru/gaming-news/176397-poezd-v-horrore-going-my-way-mozhet-sest-i-skitalca-i-obychnogo-passazhira.html",
   "https://vgtimes.ru/gaming-news/176398-igrok-s-osteoporozom-poluchil-tri-pereloma-posle-13-chasov-v-gta-6.html",
@@ -747,10 +746,10 @@
   "https://vgtimes.ru/gaming-news/177711-vyshel-eksployt-iptvhaxx-dlya-xbox-360-s-zayavlennoy-stoprocentnoy-nadezhnostyu.html",
   "https://vgtimes.ru/gaming-news/177713-linux-s-kde-plasma-zarabotal-na-nintendo-switch-2.html",
   "https://vgtimes.ru/gaming-news/177714-insayder-nameknul-chto-fanatov-devil-may-cry-zhdut-novosti-ne-menee-vazhnye-chem-anons-novoy-ace-attorney.html",
-  "https://vgtimes.ru/gaming-news/177716-grafika-the-witcher-4-dolzhna-sootvetstvovat-treyleru.html"
+  "https://vgtimes.ru/gaming-news/177716-grafika-the-witcher-4-dolzhna-sootvetstvovat-treyleru.html",
+  "https://vgtimes.ru/articles/177447-realizm-v-igrah-na-primere-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "60a7ef974195ea789eef3a231aeb949b",
   "eacdd302b88c8c1ad8dabe7313cb59ba",
   "a071dad4169837eae7b566418b0fd59b",
   "dfa43cee67c31f083678a680c0f609d7",
@@ -1249,12 +1248,10 @@
   "90f27e0773678ab13e0d593d4673a14b",
   "dbae36ffc1f89d651aee070076ff6f42",
   "c5076a71bea5f3b06696636c5ac1bb83",
-  "81952b344292731eb8c96df0ee342227"
+  "81952b344292731eb8c96df0ee342227",
+  "8d8fcacdd574515944be2b230b5ae0d4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897656",
-  "post-1897660",
-  "post-1897661",
   "post-1897662",
   "post-1897663",
   "post-1897665",
@@ -1751,7 +1748,10 @@
   "post-1899162",
   "post-1899165",
   "post-1899170",
-  "post-1899173"
+  "post-1899173",
+  "post-1899189",
+  "post-1899192",
+  "post-1899196"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
