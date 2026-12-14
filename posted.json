@@ -245,10 +245,10 @@
   "https://stopgame.ru/newsdata/73882/v_crimson_desert_dorabotali_animaciyu_npc_stroitelstvo_i_ne_tolko",
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv",
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
-  "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
+  "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
+  "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176412-gears-of-war-zapustili-na-switch-bez-emulyacii-kod-versii-dlya-xbox-360-pereveli-v-c.html",
   "https://vgtimes.ru/gaming-news/176421-dlya-subnautica-2-vyshlo-pervoe-krupnoe-obnovlenie-tar-trek-s-novym-regionom-i-shagayuschim-mehom.html",
   "https://vgtimes.ru/gaming-news/176414-openff3-enhanced-razblokiroval-chastotu-vyshe-60-fps-v-final-fantasy-iii-3d-i-dobavil-poshagovye-boi.html",
   "https://vgtimes.ru/movies-and-tv-series/176416-piter-parker-srazitsya-s-dedpulom-i-rosomahoy-v-nachale-mstiteley-doktor-dum.html",
@@ -747,10 +747,10 @@
   "https://vgtimes.ru/articles/177665-mashina-mirov.html",
   "https://vgtimes.ru/gaming-news/177724-v-aeroportu-gta-vi-detalno-prorabotali-vnutrennyuyu-chast-samoleta-kotoruyu-vidno-tolko-s-neobychnogo-rakursa.html",
   "https://vgtimes.ru/gaming-news/177725-figurka-famm-sul-iz-pukey-goddess-shot-trick-vyydet-tirazhom-vsego-88-ekzemplyarov.html",
-  "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html"
+  "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html",
+  "https://vgtimes.ru/gaming-news/177732-v-neoficialnyh-portah-gta-6-ultranastroyka-teney-ot-prozrachnyh-obektov-snizhaet-razreshenie-vdvoe.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2e5b00f8784168bf0b35466d9f86853e",
   "52572189ff4611fa40560bf41e5ab495",
   "7f74bf09dd277778458d013282c90c2a",
   "fcf0ea293a243a117d1d03b659d096c4",
@@ -1249,7 +1249,8 @@
   "da940728dcd1070b72f8c4edd9a67b96",
   "db11ec70e4a47ab7b9b0e66ae3e8ff39",
   "8802201e1d0c8c657cc0604f9ef189ac",
-  "3c80515f27152b778371f049180dfb0c"
+  "3c80515f27152b778371f049180dfb0c",
+  "84b42a8a5503bbcf6a92386ec8d9eb86"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897681",
@@ -2115,7 +2116,9 @@
   "mRSQ5Vkzndim2zFXvdWhUB",
   "ZQXX3viJD56ruDVGDXxeJ7",
   "AJYzaGwya9duD55xRgrgtd",
-  "u3FesxLzboJMFVHaSiRNiS"
+  "u3FesxLzboJMFVHaSiRNiS",
+  "Y3mgmi8u4SsboetgDyjP46",
+  "BS24zokWSsZNqKMuqJDRc3"
  ],
  "_meta": {
   "day": "2026-12-14",
