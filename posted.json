@@ -751,8 +751,6 @@
   "https://vgtimes.ru/gaming-news/177744-qa-komanda-capcom-zayavila-chto-rannyaya-versiya-pragmata-neinteresna-i-potrebovala-vernut-potrachennoe-na-razrabotku-vremya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "200e2cf55c1f429c3068d31154ed8ef6",
-  "d86c9a1031ff000572c2fe7efa4d1a44",
   "f51e1fb0c41932b856593b42b3c6adcb",
   "098bddaeb88ed8b89b06731062ac21de",
   "5585e464697bf6aff5edf56a2b6373eb",
@@ -1250,12 +1248,11 @@
   "3d55e834275662323fbfcc2f01c99169",
   "ae490be57697bc4edfce0d3a16f7866b",
   "d592dac92417141b3cf6171c4a8091dd",
-  "2cd9a166f78e1d981788a4b4d01f01c1"
+  "2cd9a166f78e1d981788a4b4d01f01c1",
+  "13290dfec92b0412be38c20215dab35e",
+  "0082119e0a578e5847d3a6a8433f1b78"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897743",
-  "post-1897867",
-  "post-1897746",
   "post-1897877",
   "post-1897750",
   "post-1897751",
@@ -1752,7 +1749,10 @@
   "post-1899297",
   "post-1899298",
   "post-1899302",
-  "post-1899303"
+  "post-1899303",
+  "post-1899305",
+  "post-1899307",
+  "post-1899310"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
