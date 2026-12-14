@@ -249,7 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176414-openff3-enhanced-razblokiroval-chastotu-vyshe-60-fps-v-final-fantasy-iii-3d-i-dobavil-poshagovye-boi.html",
   "https://vgtimes.ru/movies-and-tv-series/176416-piter-parker-srazitsya-s-dedpulom-i-rosomahoy-v-nachale-mstiteley-doktor-dum.html",
   "https://vgtimes.ru/gaming-news/176413-v-lego-rezhime-fortnite-5-dekabrya-nachnetsya-sobytie-doomed-s-doktorom-dumom-i-novymi-kosmeticheskimi-predmetami.html",
   "https://vgtimes.ru/gaming-news/176422-v-angliyskih-shkolah-s-2028-goda-vvedut-gcse-po-igrovomu-dizaynu-ucheniki-smogut-sozdavat-gta-7.html",
@@ -748,7 +747,8 @@
   "https://vgtimes.ru/gaming-news/177725-figurka-famm-sul-iz-pukey-goddess-shot-trick-vyydet-tirazhom-vsego-88-ekzemplyarov.html",
   "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html",
   "https://vgtimes.ru/gaming-news/177732-v-neoficialnyh-portah-gta-6-ultranastroyka-teney-ot-prozrachnyh-obektov-snizhaet-razreshenie-vdvoe.html",
-  "https://vgtimes.ru/gaming-news/177731-back-4-blood-2-potrebuet-internet-dazhe-v-odinochke-oflayn-rezhima-ne-budet.html"
+  "https://vgtimes.ru/gaming-news/177731-back-4-blood-2-potrebuet-internet-dazhe-v-odinochke-oflayn-rezhima-ne-budet.html",
+  "https://vgtimes.ru/movies-and-tv-series/177729-dzho-karnahan-napisal-variant-scenariya-plohih-parney-5-s-pomoschyu-ii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "52572189ff4611fa40560bf41e5ab495",
@@ -1253,10 +1253,6 @@
   "84b42a8a5503bbcf6a92386ec8d9eb86"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897831",
-  "post-1897706",
-  "post-1897707",
-  "post-1897711",
   "post-1897713",
   "post-1897716",
   "post-1897718",
@@ -1752,7 +1748,11 @@
   "post-1899240",
   "post-1899242",
   "post-1899244",
-  "post-1899252"
+  "post-1899252",
+  "post-1899256",
+  "post-1899261",
+  "post-1899262",
+  "post-1899263"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2118,7 +2118,8 @@
   "AJYzaGwya9duD55xRgrgtd",
   "u3FesxLzboJMFVHaSiRNiS",
   "Y3mgmi8u4SsboetgDyjP46",
-  "BS24zokWSsZNqKMuqJDRc3"
+  "BS24zokWSsZNqKMuqJDRc3",
+  "uZ4XhsWzHVrNePpEQ9CwKE"
  ],
  "_meta": {
   "day": "2026-12-14",
