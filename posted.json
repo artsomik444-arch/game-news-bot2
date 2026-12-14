@@ -248,7 +248,6 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176409-gta-6-na-ps5-pro-pokazyvaet-do-120-fps-no-bazovaya-chastota-ne-prevyshaet-40-fps.html",
   "https://vgtimes.ru/gaming-news/176412-gears-of-war-zapustili-na-switch-bez-emulyacii-kod-versii-dlya-xbox-360-pereveli-v-c.html",
   "https://vgtimes.ru/gaming-news/176421-dlya-subnautica-2-vyshlo-pervoe-krupnoe-obnovlenie-tar-trek-s-novym-regionom-i-shagayuschim-mehom.html",
   "https://vgtimes.ru/gaming-news/176414-openff3-enhanced-razblokiroval-chastotu-vyshe-60-fps-v-final-fantasy-iii-3d-i-dobavil-poshagovye-boi.html",
@@ -747,7 +746,8 @@
   "https://vgtimes.ru/gaming-news/177723-ispolnitel-roli-reymonda-hotel-by-uvidet-personazha-v-dlc-dlya-gta-6-igroki-tozhe-zhdut-ego-vozvrascheniya.html",
   "https://vgtimes.ru/articles/177665-mashina-mirov.html",
   "https://vgtimes.ru/gaming-news/177724-v-aeroportu-gta-vi-detalno-prorabotali-vnutrennyuyu-chast-samoleta-kotoruyu-vidno-tolko-s-neobychnogo-rakursa.html",
-  "https://vgtimes.ru/gaming-news/177725-figurka-famm-sul-iz-pukey-goddess-shot-trick-vyydet-tirazhom-vsego-88-ekzemplyarov.html"
+  "https://vgtimes.ru/gaming-news/177725-figurka-famm-sul-iz-pukey-goddess-shot-trick-vyydet-tirazhom-vsego-88-ekzemplyarov.html",
+  "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "2e5b00f8784168bf0b35466d9f86853e",
@@ -1252,14 +1252,6 @@
   "3c80515f27152b778371f049180dfb0c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897666",
-  "post-1897667",
-  "post-1897672",
-  "post-1897674",
-  "post-1897675",
-  "post-1897677",
-  "post-1897678",
-  "post-1897679",
   "post-1897681",
   "post-1897684",
   "post-1897685",
@@ -1751,7 +1743,15 @@
   "post-1899196",
   "post-1899199",
   "post-1899201",
-  "post-1899205"
+  "post-1899205",
+  "post-1899218",
+  "post-1899219",
+  "post-1899220",
+  "post-1899221",
+  "post-1899222",
+  "post-1899224",
+  "post-1899226",
+  "post-1899227"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
