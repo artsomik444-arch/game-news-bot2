@@ -751,8 +751,6 @@
   "https://vgtimes.ru/gaming-news/177740-halo-campaign-evolved-poluchit-besplatnyy-koop-rezhim-firefight-dlya-chetveryh-15-dekabrya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3af2884deeefa0dd7649f769c5892381",
-  "d13688e9a2da1a9b1811db54e3ddd1bb",
   "d3b2cc6283a1560d2b9f5fc5c7f09acf",
   "fd19328788121ef7d570479f23098458",
   "3d5d022acb399378101070a306bdf004",
@@ -1250,7 +1248,9 @@
   "84b42a8a5503bbcf6a92386ec8d9eb86",
   "fc933110356e7d6955b498f5370bfa47",
   "168792fd882c1314805379f54638a479",
-  "2efc299eccd91477558b2a479bacacf0"
+  "2efc299eccd91477558b2a479bacacf0",
+  "1d1929258ef195c5dd3f1654fbf16a6a",
+  "17a971b4823ecd94a7ea7a3c8e54acc3"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897730",
@@ -2120,7 +2120,8 @@
   "Y3mgmi8u4SsboetgDyjP46",
   "BS24zokWSsZNqKMuqJDRc3",
   "uZ4XhsWzHVrNePpEQ9CwKE",
-  "KYAiKUUzDghLFEMrLw5YuV"
+  "KYAiKUUzDghLFEMrLw5YuV",
+  "BwqPXYPZNFF26yqYns4H9o"
  ],
  "_meta": {
   "day": "2026-12-14",
