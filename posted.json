@@ -249,8 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176428-v-gta-6-mozhno-ugrozhat-kassiram-bez-pauzy-a-fotorezhim-stal-luchshe-etih-izmeneniy-net-v-patchnoutah.html",
-  "https://vgtimes.ru/gaming-news/176435-dlya-the-legend-of-zelda-echoes-of-wisdom-vyshla-pervaya-beta-neoficialnogo-porta-na-pk.html",
   "https://vgtimes.ru/gaming-news/176441-na-vzlomannoy-playstation-5-pokazali-gta-6-s-russkoy-ii-ozvuchkoy.html",
   "https://vgtimes.ru/cheats/176442-kody-dlya-murder-mystery-2-mm2-roblox.html",
   "https://vgtimes.ru/guides/176443-windows-11-ne-zagruzhaetsya-posle-obnovleniya-kak-udalit-obnovlenie-cherez-sredu-vosstanovleniya.html",
@@ -748,12 +746,11 @@
   "https://vgtimes.ru/gaming-news/177735-v-tales-of-the-abyss-reprise-upravlyaemym-personazhem-budet-tolko-lyuk.html",
   "https://vgtimes.ru/gaming-news/177738-iskrennyaya-lyubov-v-centre-gta-6-buntarskiy-postupok-v-razobschennom-i-ozloblennom-mire-schitaet-glava-rockstar-north.html",
   "https://vgtimes.ru/gaming-news/177739-doch-geri-plashe-zayavila-chto-ego-obraz-poyavilsya-v-gta-6-rockstar-ne-podtverdila-otsylku.html",
-  "https://vgtimes.ru/gaming-news/177740-halo-campaign-evolved-poluchit-besplatnyy-koop-rezhim-firefight-dlya-chetveryh-15-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/177740-halo-campaign-evolved-poluchit-besplatnyy-koop-rezhim-firefight-dlya-chetveryh-15-dekabrya.html",
+  "https://vgtimes.ru/news/177742-posle-naznacheniya-ashi-sharmy-doverie-sotrudnikov-xbox-k-rukovodstvu-snizilos-do-53-ballov-iz-100.html",
+  "https://vgtimes.ru/gaming-news/177744-qa-komanda-capcom-zayavila-chto-rannyaya-versiya-pragmata-neinteresna-i-potrebovala-vernut-potrachennoe-na-razrabotku-vremya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3d5d022acb399378101070a306bdf004",
-  "122d2a3fa39809bcc50ed57fa1c5ecdb",
-  "57b297e5f1375d980a234d21f6222829",
   "200e2cf55c1f429c3068d31154ed8ef6",
   "d86c9a1031ff000572c2fe7efa4d1a44",
   "f51e1fb0c41932b856593b42b3c6adcb",
@@ -1250,11 +1247,12 @@
   "1d1929258ef195c5dd3f1654fbf16a6a",
   "17a971b4823ecd94a7ea7a3c8e54acc3",
   "e38b9643a90d45403e19fb32ca2afd74",
-  "3d55e834275662323fbfcc2f01c99169"
+  "3d55e834275662323fbfcc2f01c99169",
+  "ae490be57697bc4edfce0d3a16f7866b",
+  "d592dac92417141b3cf6171c4a8091dd",
+  "2cd9a166f78e1d981788a4b4d01f01c1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897741",
-  "post-1897742",
   "post-1897743",
   "post-1897867",
   "post-1897746",
@@ -1752,7 +1750,9 @@
   "post-1899295",
   "post-1899296",
   "post-1899297",
-  "post-1899298"
+  "post-1899298",
+  "post-1899302",
+  "post-1899303"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2121,7 +2121,8 @@
   "BS24zokWSsZNqKMuqJDRc3",
   "uZ4XhsWzHVrNePpEQ9CwKE",
   "KYAiKUUzDghLFEMrLw5YuV",
-  "BwqPXYPZNFF26yqYns4H9o"
+  "BwqPXYPZNFF26yqYns4H9o",
+  "apAkvnFsUJpyKGnmxbGwYN"
  ],
  "_meta": {
   "day": "2026-12-14",
