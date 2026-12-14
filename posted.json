@@ -249,7 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176449-neoficialnye-pk-porty-gta-6-massovo-udalili-s-github-take-two-snesla-okolo-7-900-repozitoriev.html",
   "https://vgtimes.ru/gaming-news/176451-v-gta-6-qr-kod-vedet-na-website-seized-shutka-pro-konfiskaciyu-sayta.html",
   "https://vgtimes.ru/articles/176361-recenziya-na-film-ee-lichnyy-ad.html",
   "https://vgtimes.ru/gaming-news/176453-v-steam-mozhno-besplatno-skachat-zombi-shuter-castleguard-operation-graveyard.html",
@@ -748,11 +747,10 @@
   "https://vgtimes.ru/news/177747-mobilnyy-trafik-k-zarubezhnym-resursam-sverh-50-gb-mogut-sdelat-platnym.html",
   "https://vgtimes.ru/gaming-news/177748-sotrudniki-scooter-bros.-v-gta-6-pronikayut-na-shtrafstoyanki-i-derutsya-chtoby-dostavit-mashinu.html",
   "https://vgtimes.ru/video/177750-super-metroid-rebirth-poluchila-dinamicheskoe-osveschenie-i-3d-effekty-v-obnovlenii-1.5.8.html",
-  "https://vgtimes.ru/gaming-news/177751-god-of-war-laufey-popala-v-top-10-predzakazov.html"
+  "https://vgtimes.ru/gaming-news/177751-god-of-war-laufey-popala-v-top-10-predzakazov.html",
+  "https://vgtimes.ru/gaming-news/177753-v-gta-6-sputnik-mozhet-vremenno-uyti-esli-igrok-vedet-sebya-ryadom-s-nim-zhestoko.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7b0bc1bef09bb7889e90da6ac628a3b1",
-  "92b4e5253448b913100b3387a9561963",
   "5d15973942d0caf30f9411304e7e63ff",
   "09aaef329398e035e9165b50c06b28e2",
   "9a220e836ed2db1f6e8c54c52ba99408",
@@ -1250,7 +1248,9 @@
   "5053dbb594b60b41a38e8bc95257fa61",
   "c08698ac89d2a485704be589ec8f7ad1",
   "874fe3fe905e0fd39bd49a51f4f46c85",
-  "0a61194061ee6cce0e7d65cc077e78e9"
+  "0a61194061ee6cce0e7d65cc077e78e9",
+  "3a47ff9a28e0da4491cdcd4f7aead3e8",
+  "86098594df5be4d1c7a7359b7f8653b8"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897772",
