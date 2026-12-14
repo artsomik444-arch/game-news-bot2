@@ -248,7 +248,6 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176390-sayty-v-domenah-.ru-i-.rf-mogut-otklyuchat-za-tri-chasa-dostup-propadet-po-vsemu-miru.html",
   "https://vgtimes.ru/top-and-the-best/176382-luchshie-indi-igry.html",
   "https://vgtimes.ru/gaming-news/176391-entuziasty-sygrali-v-quake-iii-po-radio-na-rasstoyanii-162-km-igra-zavisala-a-ping-dostigal-121-ms.html",
   "https://vgtimes.ru/gaming-news/176397-poezd-v-horrore-going-my-way-mozhet-sest-i-skitalca-i-obychnogo-passazhira.html",
@@ -747,10 +746,10 @@
   "https://vgtimes.ru/articles/177701-s-kakim-ii-v-igrah-miryatsya-igroki.html",
   "https://vgtimes.ru/gaming-news/177711-vyshel-eksployt-iptvhaxx-dlya-xbox-360-s-zayavlennoy-stoprocentnoy-nadezhnostyu.html",
   "https://vgtimes.ru/gaming-news/177713-linux-s-kde-plasma-zarabotal-na-nintendo-switch-2.html",
-  "https://vgtimes.ru/gaming-news/177714-insayder-nameknul-chto-fanatov-devil-may-cry-zhdut-novosti-ne-menee-vazhnye-chem-anons-novoy-ace-attorney.html"
+  "https://vgtimes.ru/gaming-news/177714-insayder-nameknul-chto-fanatov-devil-may-cry-zhdut-novosti-ne-menee-vazhnye-chem-anons-novoy-ace-attorney.html",
+  "https://vgtimes.ru/gaming-news/177716-grafika-the-witcher-4-dolzhna-sootvetstvovat-treyleru.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "21a36c1e057d25daef33c0100b164f00",
   "60a7ef974195ea789eef3a231aeb949b",
   "eacdd302b88c8c1ad8dabe7313cb59ba",
   "a071dad4169837eae7b566418b0fd59b",
@@ -1249,7 +1248,8 @@
   "ab91350e8d0ec5495749cd3a5de0783f",
   "90f27e0773678ab13e0d593d4673a14b",
   "dbae36ffc1f89d651aee070076ff6f42",
-  "c5076a71bea5f3b06696636c5ac1bb83"
+  "c5076a71bea5f3b06696636c5ac1bb83",
+  "81952b344292731eb8c96df0ee342227"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1897656",
@@ -2112,7 +2112,8 @@
   "kw3Ufbs5bG5T9i9hRKJk2S",
   "gyhBMNthbyJ44aMtU24JyJ",
   "X3XYdzcavqPwHAH8z2myN8",
-  "mRSQ5Vkzndim2zFXvdWhUB"
+  "mRSQ5Vkzndim2zFXvdWhUB",
+  "ZQXX3viJD56ruDVGDXxeJ7"
  ],
  "_meta": {
   "day": "2026-12-14",
