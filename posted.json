@@ -249,7 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176453-v-steam-mozhno-besplatno-skachat-zombi-shuter-castleguard-operation-graveyard.html",
   "https://vgtimes.ru/gaming-news/176455-v-neoficialnom-android-porte-no-mans-sky-mozhno-nastraivat-detalizaciyu-planet-i-vklyuchat-poseleniya.html",
   "https://vgtimes.ru/gaming-news/176456-byvshie-razrabotchiki-blue-archive-yakoby-planirovali-sabotirovat-obnovleniya-chtoby-peremanit-igrokov.html",
   "https://vgtimes.ru/gaming-news/176459-igrok-proshel-syuzhet-gta-6-bez-ubiystv-za-45-chasov-no-v-kat-scenah-igra-ubivaet-sama.html",
@@ -748,13 +747,10 @@
   "https://vgtimes.ru/gaming-news/177751-god-of-war-laufey-popala-v-top-10-predzakazov.html",
   "https://vgtimes.ru/gaming-news/177753-v-gta-6-sputnik-mozhet-vremenno-uyti-esli-igrok-vedet-sebya-ryadom-s-nim-zhestoko.html",
   "https://vgtimes.ru/cheats/177754-kody-dlya-chop-a-tree-and-grow-an-egg-roblox.html",
-  "https://vgtimes.ru/articles/177795-gta-6-spustya-mesyac.html"
+  "https://vgtimes.ru/articles/177795-gta-6-spustya-mesyac.html",
+  "https://vgtimes.ru/gaming-news/177790-remeyk-bioshock-sohranit-osnovnuyu-istoriyu-no-dopolnit-ee-novymi-detalyami-lora-i-syuzheta.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "254ecef7e55f88ec4d6ea0d7d5db34f6",
-  "f7eb4673f133dcc852f9b717dc121dd9",
-  "a1430e33e0a94fad4b08ebbb4c57ae46",
-  "38792b21d8ded0cd9eecae3993655429",
   "97426ed36044c269a8b00c66e0019985",
   "809f31f7e240ba2cfb1c802fd5869893",
   "1d7cf2ea567c34497b306f35041683d4",
@@ -1250,13 +1246,13 @@
   "abbfcbe18a80371b25cfe58a5cb583d0",
   "c0141621b9ff3393252d52972e9dc6ed",
   "a753f83bc753e02aed979f6ae6d2550d",
-  "50959a062b0ce86508ed2bdaa80c10b2"
+  "50959a062b0ce86508ed2bdaa80c10b2",
+  "1b88abda0472ef744437034c16b60a87",
+  "f3ebe5332bbe5319612260ca0c7abd97",
+  "9710eeb4ac07308cdf1869336b88659c",
+  "feb960cf82f5ea12de94dbd98d0a4c65"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898010",
-  "post-1898012",
-  "post-1898014",
-  "post-1898015",
   "post-1898021",
   "post-1898026",
   "post-1898027",
@@ -1752,7 +1748,11 @@
   "post-1899449",
   "post-1899457",
   "post-1899458",
-  "post-1899466"
+  "post-1899466",
+  "post-1899469",
+  "post-1899470",
+  "post-1899473",
+  "post-1899474"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2125,7 +2125,8 @@
   "apAkvnFsUJpyKGnmxbGwYN",
   "qSZRT8a7RtttyQvS8FbKUh",
   "xYuyJTfqLtkwVHyrXdEMqY",
-  "m5QVnSwkTkwrNLeDTnHBBT"
+  "m5QVnSwkTkwrNLeDTnHBBT",
+  "JzFfxkABMvgnWMb2cBg2wY"
  ],
  "_meta": {
   "day": "2026-12-15",
