@@ -751,12 +751,6 @@
   "https://vgtimes.ru/cheats/177754-kody-dlya-chop-a-tree-and-grow-an-egg-roblox.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5a099bbd99df572e519eed30a0c1d0e7",
-  "efa0cac4731c2365b2ecf0cfa5359621",
-  "09931dbb2d0855a3a3f27d7562ebbfca",
-  "bd02eefa387befb2bf8aa4da6be4c63f",
-  "29f8f5e92f7808866b13f9df2c18aca4",
-  "0014bfcbcdc194881d3b5ffb96716c51",
   "5aa09d3d39c7c9f05cf6c1a8290f94d5",
   "959a0c207f46b5f5d263bc2f2461f075",
   "c50c3a4b29c452d37b84e6321066d282",
@@ -1250,12 +1244,15 @@
   "3e829b0388ad7de576d6eb25483d7fb6",
   "26146b99cf5dfaa30021d5063c0f2830",
   "ab734d9983fe145b2315cd510d9f3bcf",
-  "cdfcad000ab75080593bf99e540e389a"
+  "cdfcad000ab75080593bf99e540e389a",
+  "326d9bf441d2be3e764bf0960df9ea82",
+  "7669f0f35715c77b5048dc4c0e648722",
+  "2e409a1ef880ceee22329b7ad3c086ee",
+  "d06bf91a885d1eb01d6f21d3c151bf2b",
+  "788e87bd9ad87d2c8346a1cbcc2a54d0",
+  "1c2c7760804dfe92f682250919e88cc6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897995",
-  "post-1897996",
-  "post-1897999",
   "post-1898001",
   "post-1898004",
   "post-1898006",
@@ -1752,7 +1749,10 @@
   "post-1899413",
   "post-1899414",
   "post-1899419",
-  "post-1899422"
+  "post-1899422",
+  "post-1899430",
+  "post-1899434",
+  "post-1899435"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2128,7 +2128,7 @@
   "m5QVnSwkTkwrNLeDTnHBBT"
  ],
  "_meta": {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "count": 0,
   "next_after": 1797150097.7415457
  }
