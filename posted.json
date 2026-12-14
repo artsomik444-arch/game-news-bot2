@@ -751,7 +751,6 @@
   "https://vgtimes.ru/guides/177746-kak-smenit-region-v-app-store-v-2026-godu-na-ssha-turciyu-i-obratno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f51e1fb0c41932b856593b42b3c6adcb",
   "098bddaeb88ed8b89b06731062ac21de",
   "5585e464697bf6aff5edf56a2b6373eb",
   "5562c0c2cf71300c21f35f6a0b993810",
@@ -1250,11 +1249,10 @@
   "d592dac92417141b3cf6171c4a8091dd",
   "2cd9a166f78e1d981788a4b4d01f01c1",
   "13290dfec92b0412be38c20215dab35e",
-  "0082119e0a578e5847d3a6a8433f1b78"
+  "0082119e0a578e5847d3a6a8433f1b78",
+  "4198c76d75749e505ceb3bc94cd90285"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1897768",
-  "post-1897771",
   "post-1897772",
   "post-1897966",
   "post-1897987",
@@ -1752,7 +1750,9 @@
   "post-1899326",
   "post-1899327",
   "post-1899333",
-  "post-1899334"
+  "post-1899334",
+  "post-1899342",
+  "post-1899343"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2122,7 +2122,9 @@
   "uZ4XhsWzHVrNePpEQ9CwKE",
   "KYAiKUUzDghLFEMrLw5YuV",
   "BwqPXYPZNFF26yqYns4H9o",
-  "apAkvnFsUJpyKGnmxbGwYN"
+  "apAkvnFsUJpyKGnmxbGwYN",
+  "qSZRT8a7RtttyQvS8FbKUh",
+  "xYuyJTfqLtkwVHyrXdEMqY"
  ],
  "_meta": {
   "day": "2026-12-14",
