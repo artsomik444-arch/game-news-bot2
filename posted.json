@@ -261,7 +261,6 @@
   "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176530-v-gta-6-igroka-pytalis-ubit-s-vozduha-zemli-i-vody-fanaty-sravnili-ego-smert-s-punktom-naznacheniya.html",
   "https://vgtimes.ru/gaming-news/176537-byvshiy-grabitel-v-gta-6-geroy-vysovyvaet-golovu-pod-pulyami-v-realnosti-tak-ne-vyzhit.html",
   "https://vgtimes.ru/guides/176538-steam-ne-rabotaet-v-rossii-chto-delat-esli-ne-otkryvaetsya-magazin-ili-net-podklyucheniya.html",
   "https://vgtimes.ru/tech-and-hardware/176529-metod-bler-v-gacl-1.2-umenshaet-razmer-szhatyh-tekstur-do-50.html",
@@ -760,11 +759,10 @@
   "https://vgtimes.ru/gaming-news/177844-mendi-iz-gta-6-pokorila-internet-aktrisa-ne-ozhidala-takoy-populyarnosti-sceny-s-dzheysonom.html",
   "https://vgtimes.ru/cosplay/177846-kospley-na-morrigan-iz-dragon-age-ot-lada-lyumos-12-foto.html",
   "https://vgtimes.ru/gaming-news/177845-v-kat-scene-gta-6-mashina-vzryvaetsya-no-personazhi-vedut-sebya-budto-nichego-ne-proishodit.html",
-  "https://vgtimes.ru/gaming-news/177848-v-frostpunk-2-the-surge-vetryaki-prevraschayut-smertonosnye-buri-v-energiyu.html"
+  "https://vgtimes.ru/gaming-news/177848-v-frostpunk-2-the-surge-vetryaki-prevraschayut-smertonosnye-buri-v-energiyu.html",
+  "https://vgtimes.ru/gaming-news/177847-dlya-domashnego-interneta-mogut-vvesti-otdelnye-tarify-dlya-rossiyskih-i-zarubezhnyh-resursov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "200f0cf924989b1189e358adb65ba056",
-  "9a32c55eb6d53a3d0311df01d3ada502",
   "6509d077f8db32ea4efd9cfdad7f3a21",
   "97d6d0f4740176945905cb26707f5fda",
   "3647306c87787ab456c5314104788731",
@@ -1262,12 +1260,11 @@
   "9b698528c672c14727516178c5c9c75f",
   "2fbd5b4b347fd38426b64cb4817bdd91",
   "d4f7650850b02e991c9fa629ed1de4da",
-  "8cfc636473eff9cd8660455cb7f53b95"
+  "8cfc636473eff9cd8660455cb7f53b95",
+  "815f09e7a479c3b6b50874c8129f5e45",
+  "fbdcd2289b9ac1c6b966070e022c6233"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898157",
-  "post-1898158",
-  "post-1898159",
   "post-1898160",
   "post-1898161",
   "post-1898162",
@@ -1764,7 +1761,10 @@
   "post-1899604",
   "post-1899605",
   "post-1899611",
-  "post-1899613"
+  "post-1899613",
+  "post-1899616",
+  "post-1899617",
+  "post-1899618"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2155,7 +2155,8 @@
   "5hUjJR8yqpiWY5Wf49grpg",
   "3XkPjnN3LVQRgF3WR8YFZC",
   "MdPyQ9Nqoh6SjxsDEB4cVk",
-  "Ms8fybdkvoWsfepBs4NBrX"
+  "Ms8fybdkvoWsfepBs4NBrX",
+  "qmXCNB23G9X7WLnTS7arUW"
  ],
  "_meta": {
   "day": "2026-12-15",
