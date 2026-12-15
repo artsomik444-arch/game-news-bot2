@@ -248,12 +248,10 @@
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya",
   "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
-  "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko"
+  "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
+  "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/176480-tizer-zvezdnyh-voyn-s-goslingom-nabral-126-mln-prosmotrov-za-sutki-rekord-lucasfilm.html",
-  "https://vgtimes.ru/gaming-news/176482-gta-6-ne-stala-huzhe-digital-foundry-sravnila-patchi-i-ne-zametila-izmeneniy-v-grafike.html",
-  "https://vgtimes.ru/gaming-news/176484-professor-leyton-vpervye-otpravitsya-na-priklyuchenie-v-yaponiyu-v-golovolomkah-poyavyatsya-elementy-yaponskoy-kultury.html",
   "https://vgtimes.ru/tech-and-hardware/176481-amd-predstavila-ryzen-8000-s-npu-do-16-tops-ii-blok-est-dazhe-u-modeley-bez-vstroennoy-grafiki.html",
   "https://vgtimes.ru/gaming-news/176490-razrabotchik-foxhound-potratil-korporativnyy-limit-claude-na-port-gta-6-i-lishilsya-dostupa.html",
   "https://vgtimes.ru/tech-and-hardware/176487-sayty-ne-budut-otklyuchat-za-tri-chasa-mincifry-utochnilo-chto-srok-kasaetsya-reakcii-registratora.html",
@@ -750,11 +748,12 @@
   "https://vgtimes.ru/gaming-news/177806-geardox-sam-nastraivaet-dos-igry-i-puskaet-ii-agentov-v-otladchik.html",
   "https://vgtimes.ru/gaming-news/177805-vyshla-versiya-0.7.1-vodka-port-gta-vi-poluchil-podderzhku-radeon-i-linux-a-takzhe-tehnologiyu-frame-warp.html",
   "https://vgtimes.ru/gaming-news/177809-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-odna-iz-nih-poluchila-97-polozhitelnyh-otzyvov.html",
-  "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html"
+  "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html",
+  "https://vgtimes.ru/gaming-news/177813-zriteli-povliyayut-na-hod-pokaza-divinity-larian-provedet-interaktivnuyu-demonstraciyu-na-pax-east.html",
+  "https://vgtimes.ru/gaming-news/177811-v-jurassic-world-evolution-3-ispravili-rastyagivanie-tekstury-pancirya-u-arhelonov-i-peresechenie-chelyustey-u-barbaridaktiley.html",
+  "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e2b305649c05820b52bff8748a250216",
-  "19987c0333def1cb652964229f2b6cfa",
   "dfc91fa8cf79450567fb857c097a72a8",
   "563f6bf27bceb51e0f3f1e61e2ed2f8d",
   "b0c5168d2dedca13fd0c0ca2399ded71",
@@ -1252,13 +1251,11 @@
   "33f7723ce6267385561bf9186ff1aad2",
   "28f8eb4e1e555db347242f453579e0ad",
   "c11be5a7c83e1077f11fa4b1de471b8c",
-  "90100fb426d8b2b2700ee2b86887b0e8"
+  "90100fb426d8b2b2700ee2b86887b0e8",
+  "463c51a5e68825b3dc979e43d083a305",
+  "179cf6a7e421b7fae95b5fad7a37025e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898063",
-  "post-1898066",
-  "post-1898067",
-  "post-1898070",
   "post-1898071",
   "post-1898072",
   "post-1898077",
@@ -1754,7 +1751,11 @@
   "post-1899510",
   "post-1899512",
   "post-1899513",
-  "post-1899515"
+  "post-1899515",
+  "post-1899516",
+  "post-1899519",
+  "post-1899522",
+  "post-1899525"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2136,7 +2137,8 @@
   "DKfFfV7FVBa7vwifyBTxAE",
   "nxg6Szvgkf4a4qWLdEKsS",
   "AMHMHnegnKRuQJEaofy9Yg",
-  "NFafmoXFcdzNDboMjQEtqV"
+  "NFafmoXFcdzNDboMjQEtqV",
+  "B7qBWmL9xQzijFqYBTP8u"
  ],
  "_meta": {
   "day": "2026-12-15",
