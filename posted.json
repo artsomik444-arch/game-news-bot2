@@ -763,9 +763,6 @@
   "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a8ff0e8a024cfca5f9e2b03b7dce7a95",
-  "30cc95271aaa65397e8aa2f099181482",
-  "e5a4f7733a9d163c813166919254d41d",
   "266cf6304efc97677ef38ac1001d3729",
   "95b99db26026d934f2e211ceafdeeaf1",
   "8f746869cea3574aed8137d238e4fd15",
@@ -1262,7 +1259,10 @@
   "29cbdbdf8a112771402b546bf77577a4",
   "946a13ef612267eb9d3c9b3bfcb1d9ef",
   "77f61b27b8bb75f5155b216e1e1fa231",
-  "fd322385d1005f2a5fd9ebf63f8b5889"
+  "fd322385d1005f2a5fd9ebf63f8b5889",
+  "dabfb68447a270d9b04af80ee6b9adbb",
+  "b3e9af16e49cb79197f2c0a896e0943b",
+  "342d4c3a72f7014c0d9da77d27ed2a85"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898173",
@@ -2160,7 +2160,7 @@
   "jMAEDHKYKLbYXApJCHtWiU"
  ],
  "_meta": {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "count": 0,
   "next_after": 1797150097.7415457
  }
