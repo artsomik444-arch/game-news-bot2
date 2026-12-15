@@ -261,7 +261,6 @@
   "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/176538-steam-ne-rabotaet-v-rossii-chto-delat-esli-ne-otkryvaetsya-magazin-ili-net-podklyucheniya.html",
   "https://vgtimes.ru/tech-and-hardware/176529-metod-bler-v-gacl-1.2-umenshaet-razmer-szhatyh-tekstur-do-50.html",
   "https://vgtimes.ru/gaming-news/176545-halyava-na-pk-besplatno-razdayut-psihologicheskiy-triller-overclocked-a-history-of-violence.html",
   "https://vgtimes.ru/gaming-news/176543-pervye-podrobnosti-o-satiricheskoy-igre-dena-hauzera-v-otkrytom-mire-raskroyut-v-2027-godu.html",
@@ -760,7 +759,8 @@
   "https://vgtimes.ru/gaming-news/177845-v-kat-scene-gta-6-mashina-vzryvaetsya-no-personazhi-vedut-sebya-budto-nichego-ne-proishodit.html",
   "https://vgtimes.ru/gaming-news/177848-v-frostpunk-2-the-surge-vetryaki-prevraschayut-smertonosnye-buri-v-energiyu.html",
   "https://vgtimes.ru/gaming-news/177847-dlya-domashnego-interneta-mogut-vvesti-otdelnye-tarify-dlya-rossiyskih-i-zarubezhnyh-resursov.html",
-  "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html"
+  "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html",
+  "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3647306c87787ab456c5314104788731",
@@ -1265,8 +1265,6 @@
   "4b106307ad482e62ac6f7e0779ed4e78"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898310",
-  "post-1898332",
   "post-1898336",
   "post-1898167",
   "post-1898168",
@@ -1764,7 +1762,9 @@
   "post-1899621",
   "post-1899624",
   "post-1899625",
-  "post-1899626"
+  "post-1899626",
+  "post-1899627",
+  "post-1899628"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
