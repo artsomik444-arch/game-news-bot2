@@ -253,10 +253,10 @@
   "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
   "https://stopgame.ru/newsdata/73890/golosovanie_za_luchshie_igry_2026_goda_uzhe_nachalos",
   "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
-  "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6"
+  "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
+  "https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176506-qr-kody-na-printerah-xerox-v-velikobritanii-vedut-na-pornosayt-vmesto-stranicy-tehpodderzhki.html",
   "https://vgtimes.ru/gaming-news/176508-kritiki-pohvalili-novye-urovni-i-grafiku-rayman-legends-retold-no-raskritikovali-syuzhet-i-temp-original-ocenili-vyshe.html",
   "https://vgtimes.ru/gaming-news/176511-mod-s-trassirovkoy-dlya-dark-souls-3-vyydet-v-dekabre-na-rtx-5080-do-100-fps-v-1440p.html",
   "https://vgtimes.ru/gaming-news/176516-v-gta-6-poyavilas-reklama-ko-dnyu-blagodareniya-vozmozhno-v-igre-budut-sezonnye-sobytiya.html",
@@ -755,13 +755,10 @@
   "https://vgtimes.ru/gaming-news/177825-half-life-2-raising-the-bar-vyydet-15-iyunya-2027-goda-s-materialami-o-nezavershennom-tretem-epizode.html",
   "https://vgtimes.ru/movies-and-tv-series/177829-vyshel-pervyy-treyler-filma-vlastelin-kolec-ohota-na-golluma.html",
   "https://vgtimes.ru/gaming-news/177830-pyat-populyarnyh-igr-mozhno-kupit-deshevle-black-myth-wukong-the-first-berserker-khazan-i-drugie.html",
-  "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html"
+  "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html",
+  "https://vgtimes.ru/tech-and-hardware/177828-asus-pokazhet-videokarty-novogo-pokoleniya-na-ces-2027-vozmozhen-anons-rtx-5080-s-24-gb-gddr7.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f707d24603ebcafe00037af301d882e2",
-  "64b29c2f826da8d7476f8555967a2fae",
-  "3efd9f333e55b3897f9131c903b30350",
-  "b06e42d55180c415307052186bc19fd2",
   "7d2b7d10611f363e25aefc66f921638d",
   "4b50f224063bce9407859d614e6a948f",
   "1f5ec9fa3ed0e39e6f28d4c7e1a5f1ad",
@@ -1257,23 +1254,13 @@
   "8791125654554853a1383eae1d664a5c",
   "35cfdd1f0225f4bc43d72c6e68f11b95",
   "e21d0c59370e905a77bf2c81b0a19e32",
-  "d5d5d1da3a4806b660a4acbf48eaf433"
+  "d5d5d1da3a4806b660a4acbf48eaf433",
+  "81a4472cdf7c48f22de2f28b46a33140",
+  "e352319077e032c422e0c81978c17435",
+  "8c2e991f3bd9b14618fd74d77f900cdb",
+  "151949a2b75af58890140bc5247c9a5c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898089",
-  "post-1898091",
-  "post-1898092",
-  "post-1898093",
-  "post-1898095",
-  "post-1898096",
-  "post-1898097",
-  "post-1898216",
-  "post-1898101",
-  "post-1898108",
-  "post-1898109",
-  "post-1898110",
-  "post-1898111",
-  "post-1898112",
   "post-1898114",
   "post-1898118",
   "post-1898120",
@@ -1759,7 +1746,21 @@
   "post-1899535",
   "post-1899536",
   "post-1899540",
-  "post-1899541"
+  "post-1899541",
+  "post-1899543",
+  "post-1899545",
+  "post-1899546",
+  "post-1899548",
+  "post-1899550",
+  "post-1899551",
+  "post-1899552",
+  "post-1899553",
+  "post-1899556",
+  "post-1899558",
+  "post-1899559",
+  "post-1899560",
+  "post-1899563",
+  "post-1899566"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2144,7 +2145,9 @@
   "NFafmoXFcdzNDboMjQEtqV",
   "B7qBWmL9xQzijFqYBTP8u",
   "XgQvbJ4fzKMXUPeKqvVW8P",
-  "44Wycx7nhTcghGZABW9vQ9"
+  "44Wycx7nhTcghGZABW9vQ9",
+  "D86NT2ys57WWNCYwqZvbLa",
+  "N68ppmw7Z8R4VjEcHaD6q"
  ],
  "_meta": {
   "day": "2026-12-15",
