@@ -249,8 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176467-skrinshoty-ranney-half-life-3-iz-2011-goda-poyavilis-v-seti-podlinnost-pod-voprosom.html",
-  "https://vgtimes.ru/gaming-news/176468-hideki-kamiya-predlozhil-xbox-vernutsya-k-razrabotke-scalebound-posle-zaversheniya-sikvela-okami.html",
   "https://vgtimes.ru/news/176470-vse-pyat-skinov-za-predregistraciyu-path-of-exile-2-ostanutsya-eksklyuzivom-i-ne-poyavyatsya-v-magazine.html",
   "https://vgtimes.ru/video/176471-dune-awakening-poluchila-besplatnoe-dopolnenie-35-chasov-kontenta-na-zasnezhennom-arrakise.html",
   "https://vgtimes.ru/news/176474-resident-evil-code-veronica-poluchit-poluotkrytyy-mir-i-motocikl-dlya-kler.html",
@@ -748,11 +746,11 @@
   "https://vgtimes.ru/cheats/177794-pukey-goddess-shot-trick-vse-koncovki-i-dostizheniya.html",
   "https://vgtimes.ru/gaming-news/177793-windranger-vybrali-100-raz-na-dreamleague-30-no-vinreyt-46.html",
   "https://vgtimes.ru/gaming-news/177799-v-seti-sravnili-grafiku-originalnoy-resident-evil-code-veronica-i-remeyka.html",
-  "https://vgtimes.ru/gaming-news/177802-avenged-sevenfold-poluchila-dengi-za-uchastie-v-gta-6-no-ee-pesen-v-igre-net-frontmen-nameknul-na-rol-kerri-kinga.html"
+  "https://vgtimes.ru/gaming-news/177802-avenged-sevenfold-poluchila-dengi-za-uchastie-v-gta-6-no-ee-pesen-v-igre-net-frontmen-nameknul-na-rol-kerri-kinga.html",
+  "https://vgtimes.ru/gaming-news/177804-fanaty-menyayut-vneshnost-dzheysona-i-lyusii-v-gta-6-no-riskuyut-ogranicheniyami-ot-sony.html",
+  "https://vgtimes.ru/video-game-previews/177798-the-war-of-the-worlds-siberia-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "eb678f49f071337404abd0bccbd764c9",
-  "968763835849b4db98a83812d3eabe8a",
   "e2b305649c05820b52bff8748a250216",
   "19987c0333def1cb652964229f2b6cfa",
   "dfc91fa8cf79450567fb857c097a72a8",
@@ -1250,7 +1248,9 @@
   "feb960cf82f5ea12de94dbd98d0a4c65",
   "44203823b62e127dbbfaff6efcc12208",
   "33f7723ce6267385561bf9186ff1aad2",
-  "28f8eb4e1e555db347242f453579e0ad"
+  "28f8eb4e1e555db347242f453579e0ad",
+  "c11be5a7c83e1077f11fa4b1de471b8c",
+  "90100fb426d8b2b2700ee2b86887b0e8"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898048",
@@ -2129,7 +2129,11 @@
   "JzFfxkABMvgnWMb2cBg2wY",
   "eNMJQG6pv636njiEhJD4Ni",
   "TYfHTxppKutkMPVGTQx2k5",
-  "uvAboY8Gd6oxNvx3Z98qTQ"
+  "uvAboY8Gd6oxNvx3Z98qTQ",
+  "RthMpopm4hnj3ivAuWHFr3",
+  "DKfFfV7FVBa7vwifyBTxAE",
+  "nxg6Szvgkf4a4qWLdEKsS",
+  "AMHMHnegnKRuQJEaofy9Yg"
  ],
  "_meta": {
   "day": "2026-12-15",
