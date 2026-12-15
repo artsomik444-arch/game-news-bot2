@@ -249,12 +249,10 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya",
   "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
   "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
-  "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy"
+  "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy",
+  "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176481-amd-predstavila-ryzen-8000-s-npu-do-16-tops-ii-blok-est-dazhe-u-modeley-bez-vstroennoy-grafiki.html",
-  "https://vgtimes.ru/gaming-news/176490-razrabotchik-foxhound-potratil-korporativnyy-limit-claude-na-port-gta-6-i-lishilsya-dostupa.html",
-  "https://vgtimes.ru/tech-and-hardware/176487-sayty-ne-budut-otklyuchat-za-tri-chasa-mincifry-utochnilo-chto-srok-kasaetsya-reakcii-registratora.html",
   "https://vgtimes.ru/gaming-news/176532-take-two-dobilas-udaleniya-bolee-7-855-neoficialnyh-portov-gta-6-s-github.html",
   "https://vgtimes.ru/gaming-news/176549-razrabotchik-mindseye-trebuet-150-mln-s-blogera-kotoryy-mozhet-poteryat-dom.html",
   "https://vgtimes.ru/news/176547-v-telegram-vyshla-lenta-dlya-vas-i-podpisok-snachala-tolko-dlya-premium.html",
@@ -751,12 +749,12 @@
   "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html",
   "https://vgtimes.ru/gaming-news/177813-zriteli-povliyayut-na-hod-pokaza-divinity-larian-provedet-interaktivnuyu-demonstraciyu-na-pax-east.html",
   "https://vgtimes.ru/gaming-news/177811-v-jurassic-world-evolution-3-ispravili-rastyagivanie-tekstury-pancirya-u-arhelonov-i-peresechenie-chelyustey-u-barbaridaktiley.html",
-  "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html"
+  "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html",
+  "https://vgtimes.ru/gaming-news/177815-vedmak-4-vyydet-v-2028-godu-razrabotchiki-hotyat-prevzoyti-cyberpunk-2077-i-gta-6.html",
+  "https://vgtimes.ru/gaming-news/177816-v-the-elder-scrolls-vi-sentinel-korabli-zamenyat-poseleniya-a-galeony-stanut-plavuchimi-bazami.html",
+  "https://vgtimes.ru/movies-and-tv-series/177818-vyshel-treyler-vtorogo-sezona-vashego-druzhelyubnogo-soseda-cheloveka-pauka-piteru-parkeru-predstoit-bitva-s-simbiotom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "dfc91fa8cf79450567fb857c097a72a8",
-  "563f6bf27bceb51e0f3f1e61e2ed2f8d",
-  "b0c5168d2dedca13fd0c0ca2399ded71",
   "a5cd6b7129ad51d1543854fcc6c2e49a",
   "0b3815493a54a94213b4ef22571fbbaa",
   "b13728221ce0b6df82c87ee7ad75f564",
@@ -1253,7 +1251,10 @@
   "c11be5a7c83e1077f11fa4b1de471b8c",
   "90100fb426d8b2b2700ee2b86887b0e8",
   "463c51a5e68825b3dc979e43d083a305",
-  "179cf6a7e421b7fae95b5fad7a37025e"
+  "179cf6a7e421b7fae95b5fad7a37025e",
+  "6438d0ae8585f9e5d9f2f881b6dfe26e",
+  "dbc0944ae08924e264f06c5e6ffe37fc",
+  "abe48eecda9ef8d019b7554b4261de88"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898071",
@@ -2138,7 +2139,8 @@
   "nxg6Szvgkf4a4qWLdEKsS",
   "AMHMHnegnKRuQJEaofy9Yg",
   "NFafmoXFcdzNDboMjQEtqV",
-  "B7qBWmL9xQzijFqYBTP8u"
+  "B7qBWmL9xQzijFqYBTP8u",
+  "XgQvbJ4fzKMXUPeKqvVW8P"
  ],
  "_meta": {
   "day": "2026-12-15",
