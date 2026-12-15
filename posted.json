@@ -249,7 +249,6 @@
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176455-v-neoficialnom-android-porte-no-mans-sky-mozhno-nastraivat-detalizaciyu-planet-i-vklyuchat-poseleniya.html",
   "https://vgtimes.ru/gaming-news/176456-byvshie-razrabotchiki-blue-archive-yakoby-planirovali-sabotirovat-obnovleniya-chtoby-peremanit-igrokov.html",
   "https://vgtimes.ru/gaming-news/176459-igrok-proshel-syuzhet-gta-6-bez-ubiystv-za-45-chasov-no-v-kat-scenah-igra-ubivaet-sama.html",
   "https://vgtimes.ru/gaming-news/176460-vyhod-gta-6-sovpal-s-pervym-snizheniem-noyabrskoy-vyruchki-steam-za-vse-vremya-nablyudeniy.html",
@@ -748,7 +747,8 @@
   "https://vgtimes.ru/gaming-news/177753-v-gta-6-sputnik-mozhet-vremenno-uyti-esli-igrok-vedet-sebya-ryadom-s-nim-zhestoko.html",
   "https://vgtimes.ru/cheats/177754-kody-dlya-chop-a-tree-and-grow-an-egg-roblox.html",
   "https://vgtimes.ru/articles/177795-gta-6-spustya-mesyac.html",
-  "https://vgtimes.ru/gaming-news/177790-remeyk-bioshock-sohranit-osnovnuyu-istoriyu-no-dopolnit-ee-novymi-detalyami-lora-i-syuzheta.html"
+  "https://vgtimes.ru/gaming-news/177790-remeyk-bioshock-sohranit-osnovnuyu-istoriyu-no-dopolnit-ee-novymi-detalyami-lora-i-syuzheta.html",
+  "https://vgtimes.ru/tech-and-hardware/177792-issledovatel-zapisal-video-netflix-v-4k-s-pomoschyu-klyuchey-hdcp-naydennyh-v-proshivkah-monitorov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "97426ed36044c269a8b00c66e0019985",
@@ -1253,8 +1253,6 @@
   "feb960cf82f5ea12de94dbd98d0a4c65"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898021",
-  "post-1898026",
   "post-1898027",
   "post-1898034",
   "post-1898035",
@@ -1752,7 +1750,9 @@
   "post-1899469",
   "post-1899470",
   "post-1899473",
-  "post-1899474"
+  "post-1899474",
+  "post-1899476",
+  "post-1899478"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2126,7 +2126,9 @@
   "qSZRT8a7RtttyQvS8FbKUh",
   "xYuyJTfqLtkwVHyrXdEMqY",
   "m5QVnSwkTkwrNLeDTnHBBT",
-  "JzFfxkABMvgnWMb2cBg2wY"
+  "JzFfxkABMvgnWMb2cBg2wY",
+  "eNMJQG6pv636njiEhJD4Ni",
+  "TYfHTxppKutkMPVGTQx2k5"
  ],
  "_meta": {
   "day": "2026-12-15",
