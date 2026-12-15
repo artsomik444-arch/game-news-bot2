@@ -246,11 +246,10 @@
   "https://stopgame.ru/newsdata/73859/geralt_iorvet_i_ledi_gaga_v_trailere_the_witcher_iv",
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
-  "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya"
+  "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya",
+  "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176470-vse-pyat-skinov-za-predregistraciyu-path-of-exile-2-ostanutsya-eksklyuzivom-i-ne-poyavyatsya-v-magazine.html",
-  "https://vgtimes.ru/video/176471-dune-awakening-poluchila-besplatnoe-dopolnenie-35-chasov-kontenta-na-zasnezhennom-arrakise.html",
   "https://vgtimes.ru/news/176474-resident-evil-code-veronica-poluchit-poluotkrytyy-mir-i-motocikl-dlya-kler.html",
   "https://vgtimes.ru/gaming-news/176479-metacritic-udalil-30-tysyach-otzyvov-na-gta-6-i-ocarina-of-time-reytingi-rezko-vyrosli.html",
   "https://vgtimes.ru/movies-and-tv-series/176480-tizer-zvezdnyh-voyn-s-goslingom-nabral-126-mln-prosmotrov-za-sutki-rekord-lucasfilm.html",
@@ -748,7 +747,9 @@
   "https://vgtimes.ru/gaming-news/177799-v-seti-sravnili-grafiku-originalnoy-resident-evil-code-veronica-i-remeyka.html",
   "https://vgtimes.ru/gaming-news/177802-avenged-sevenfold-poluchila-dengi-za-uchastie-v-gta-6-no-ee-pesen-v-igre-net-frontmen-nameknul-na-rol-kerri-kinga.html",
   "https://vgtimes.ru/gaming-news/177804-fanaty-menyayut-vneshnost-dzheysona-i-lyusii-v-gta-6-no-riskuyut-ogranicheniyami-ot-sony.html",
-  "https://vgtimes.ru/video-game-previews/177798-the-war-of-the-worlds-siberia-preview.html"
+  "https://vgtimes.ru/video-game-previews/177798-the-war-of-the-worlds-siberia-preview.html",
+  "https://vgtimes.ru/gaming-news/177806-geardox-sam-nastraivaet-dos-igry-i-puskaet-ii-agentov-v-otladchik.html",
+  "https://vgtimes.ru/gaming-news/177805-vyshla-versiya-0.7.1-vodka-port-gta-vi-poluchil-podderzhku-radeon-i-linux-a-takzhe-tehnologiyu-frame-warp.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e2b305649c05820b52bff8748a250216",
@@ -1253,12 +1254,6 @@
   "90100fb426d8b2b2700ee2b86887b0e8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898048",
-  "post-1898049",
-  "post-1898050",
-  "post-1898170",
-  "post-1898053",
-  "post-1898056",
   "post-1898057",
   "post-1898059",
   "post-1898060",
@@ -1752,7 +1747,13 @@
   "post-1899492",
   "post-1899494",
   "post-1899496",
-  "post-1899497"
+  "post-1899497",
+  "post-1899498",
+  "post-1899500",
+  "post-1899503",
+  "post-1899504",
+  "post-1899506",
+  "post-1899507"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2133,7 +2134,8 @@
   "RthMpopm4hnj3ivAuWHFr3",
   "DKfFfV7FVBa7vwifyBTxAE",
   "nxg6Szvgkf4a4qWLdEKsS",
-  "AMHMHnegnKRuQJEaofy9Yg"
+  "AMHMHnegnKRuQJEaofy9Yg",
+  "NFafmoXFcdzNDboMjQEtqV"
  ],
  "_meta": {
   "day": "2026-12-15",
