@@ -252,13 +252,10 @@
   "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy",
   "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
   "https://stopgame.ru/newsdata/73890/golosovanie_za_luchshie_igry_2026_goda_uzhe_nachalos",
-  "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight"
+  "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
+  "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176532-take-two-dobilas-udaleniya-bolee-7-855-neoficialnyh-portov-gta-6-s-github.html",
-  "https://vgtimes.ru/gaming-news/176549-razrabotchik-mindseye-trebuet-150-mln-s-blogera-kotoryy-mozhet-poteryat-dom.html",
-  "https://vgtimes.ru/news/176547-v-telegram-vyshla-lenta-dlya-vas-i-podpisok-snachala-tolko-dlya-premium.html",
-  "https://vgtimes.ru/gaming-news/176555-v-gta-6-voditeli-pochti-ne-otreagirovali-na-gruzovik-perekryvshiy-shosse-na-chas.html",
   "https://vgtimes.ru/gaming-news/176569-igry-roblox-teper-zapuskayutsya-v-chrome-bez-ustanovki-prilozheniya.html",
   "https://vgtimes.ru/gaming-news/176575-v-skyrim-poyavilsya-mod-zastavlyayuschiy-igroka-soobschat-rodnym-ubityh-npc-o-smerti-ih-ozvuchivaet-chat-twitch.html",
   "https://vgtimes.ru/gaming-news/176505-chislo-vyzovov-policii-iz-za-ogrableniy-i-drak-v-grinsboro-upalo-na-50-posle-vyhoda-gta-6.html",
@@ -754,10 +751,13 @@
   "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html",
   "https://vgtimes.ru/gaming-news/177815-vedmak-4-vyydet-v-2028-godu-razrabotchiki-hotyat-prevzoyti-cyberpunk-2077-i-gta-6.html",
   "https://vgtimes.ru/gaming-news/177816-v-the-elder-scrolls-vi-sentinel-korabli-zamenyat-poseleniya-a-galeony-stanut-plavuchimi-bazami.html",
-  "https://vgtimes.ru/movies-and-tv-series/177818-vyshel-treyler-vtorogo-sezona-vashego-druzhelyubnogo-soseda-cheloveka-pauka-piteru-parkeru-predstoit-bitva-s-simbiotom.html"
+  "https://vgtimes.ru/movies-and-tv-series/177818-vyshel-treyler-vtorogo-sezona-vashego-druzhelyubnogo-soseda-cheloveka-pauka-piteru-parkeru-predstoit-bitva-s-simbiotom.html",
+  "https://vgtimes.ru/gaming-news/177820-final-fantasy-7-revelation-potrebuet-250-gb-na-ssd-na-50-gb-bolshe-chem-obeschali.html",
+  "https://vgtimes.ru/gaming-news/177823-v-gta-6-nashli-samyy-vonyuchiy-sposob-zarabotat-dengi-bez-oruzhiya-i-perestrelok.html",
+  "https://vgtimes.ru/gaming-news/177821-escape-from-tarkov-ne-rabotaet-uzhe-bolee-17-chasov-tehraboty-prodlili-na-neopredelennyy-srok.html",
+  "https://vgtimes.ru/gaming-news/177825-half-life-2-raising-the-bar-vyydet-15-iyunya-2027-goda-s-materialami-o-nezavershennom-tretem-epizode.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a5cd6b7129ad51d1543854fcc6c2e49a",
   "0b3815493a54a94213b4ef22571fbbaa",
   "b13728221ce0b6df82c87ee7ad75f564",
   "7c3981671c54189c08948f9e26825329",
@@ -1256,7 +1256,8 @@
   "179cf6a7e421b7fae95b5fad7a37025e",
   "6438d0ae8585f9e5d9f2f881b6dfe26e",
   "dbc0944ae08924e264f06c5e6ffe37fc",
-  "abe48eecda9ef8d019b7554b4261de88"
+  "abe48eecda9ef8d019b7554b4261de88",
+  "8cafa3af81092015b7de071467a3d3d2"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898089",
@@ -2142,7 +2143,8 @@
   "AMHMHnegnKRuQJEaofy9Yg",
   "NFafmoXFcdzNDboMjQEtqV",
   "B7qBWmL9xQzijFqYBTP8u",
-  "XgQvbJ4fzKMXUPeKqvVW8P"
+  "XgQvbJ4fzKMXUPeKqvVW8P",
+  "44Wycx7nhTcghGZABW9vQ9"
  ],
  "_meta": {
   "day": "2026-12-15",
