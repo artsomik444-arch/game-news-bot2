@@ -763,10 +763,6 @@
   "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "33df8b25055488524ea89f6f7ba3de57",
-  "e4b3ce9a2e18e209d5af688a81da691c",
-  "2eddcea1565f76b822696d2445bf8556",
-  "33987fac6806977bb7864182b1a0f877",
   "699a84cadc5fa17cee0e68eb761543dd",
   "c0d9008205c3fbb5b8be4b899fa97ce8",
   "1b6e848cd05bf585aebb5f41a3fa1c81",
@@ -1262,22 +1258,13 @@
   "1d163482f4a91f7897d123f1a61786e8",
   "9a7298fcc00f31d34ecc4ada08b996b3",
   "34a7ca6a72c4cb43064ab13f34bdd24c",
-  "d2a2ed733e3bede22359d5bea4e1709c"
+  "d2a2ed733e3bede22359d5bea4e1709c",
+  "5dedba066332090d490cb985aaa4f98a",
+  "98d45e4d0957eee892a46293dbff4aa4",
+  "91c426158471319581be075b0d9b14b0",
+  "0122d623ecfdb7b52ae0ae36dab40c8a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898182",
-  "post-1898184",
-  "post-1898185",
-  "post-1898366",
-  "post-1898189",
-  "post-1898190",
-  "post-1898372",
-  "post-1898390",
-  "post-1898398",
-  "post-1898215",
-  "post-1898217",
-  "post-1898218",
-  "post-1898220",
   "post-1898221",
   "post-1898222",
   "post-1898223",
@@ -1764,7 +1751,20 @@
   "post-1899653",
   "post-1899757",
   "post-1899760",
-  "post-1899761"
+  "post-1899761",
+  "post-1899766",
+  "post-1899768",
+  "post-1899769",
+  "post-1899771",
+  "post-1899773",
+  "post-1899774",
+  "post-1899775",
+  "post-1899777",
+  "post-1899778",
+  "post-1899779",
+  "post-1899781",
+  "post-1899782",
+  "post-1899784"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2157,7 +2157,12 @@
   "MdPyQ9Nqoh6SjxsDEB4cVk",
   "Ms8fybdkvoWsfepBs4NBrX",
   "qmXCNB23G9X7WLnTS7arUW",
-  "jMAEDHKYKLbYXApJCHtWiU"
+  "jMAEDHKYKLbYXApJCHtWiU",
+  "JCyphpAJbg8uouTXQVWN6U",
+  "4phFTcuTvySCkCCnNxVbxH",
+  "Y56u5yvt2MRVnpbNW9ziAn",
+  "m4vcZtQs2uwJWwmD2HAjKY",
+  "YdZBmEhvvs9VRERHwRNFyT"
  ],
  "_meta": {
   "day": "2026-12-16",
