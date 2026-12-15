@@ -261,7 +261,6 @@
   "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176529-metod-bler-v-gacl-1.2-umenshaet-razmer-szhatyh-tekstur-do-50.html",
   "https://vgtimes.ru/gaming-news/176545-halyava-na-pk-besplatno-razdayut-psihologicheskiy-triller-overclocked-a-history-of-violence.html",
   "https://vgtimes.ru/gaming-news/176543-pervye-podrobnosti-o-satiricheskoy-igre-dena-hauzera-v-otkrytom-mire-raskroyut-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/176550-pokazano-18-minut-geympleya-metro-2039-nastroyka-oruzhiya-boi-s-mutantami-i-issledovanie-postapokalipticheskoy-moskvy.html",
@@ -760,10 +759,10 @@
   "https://vgtimes.ru/gaming-news/177848-v-frostpunk-2-the-surge-vetryaki-prevraschayut-smertonosnye-buri-v-energiyu.html",
   "https://vgtimes.ru/gaming-news/177847-dlya-domashnego-interneta-mogut-vvesti-otdelnye-tarify-dlya-rossiyskih-i-zarubezhnyh-resursov.html",
   "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html",
-  "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html"
+  "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html",
+  "https://vgtimes.ru/video/177853-telegram-nachal-generirovat-subtitry-k-video-funkciya-rabotaet-bez-interneta-i-podpiski.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4a621f6799c2ca59387db917bca1516b",
   "a26e0e1b1893dc8d11754c5a8cb1a854",
   "e826ae92227f9b7569ff6ab60509f776",
   "20e4a15de42b10e089173dc5aab2f455",
@@ -1262,7 +1261,8 @@
   "fbdcd2289b9ac1c6b966070e022c6233",
   "9d9fbe770f48e25bdde107416357e51a",
   "4b106307ad482e62ac6f7e0779ed4e78",
-  "9e87c24af1ffdb10e56e2e62d82627ad"
+  "9e87c24af1ffdb10e56e2e62d82627ad",
+  "e471e89fe16a0a91a2480c1430264c9c"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898168",
