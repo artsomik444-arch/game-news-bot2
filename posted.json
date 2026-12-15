@@ -257,7 +257,6 @@
   "https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176508-kritiki-pohvalili-novye-urovni-i-grafiku-rayman-legends-retold-no-raskritikovali-syuzhet-i-temp-original-ocenili-vyshe.html",
   "https://vgtimes.ru/gaming-news/176511-mod-s-trassirovkoy-dlya-dark-souls-3-vyydet-v-dekabre-na-rtx-5080-do-100-fps-v-1440p.html",
   "https://vgtimes.ru/gaming-news/176516-v-gta-6-poyavilas-reklama-ko-dnyu-blagodareniya-vozmozhno-v-igre-budut-sezonnye-sobytiya.html",
   "https://vgtimes.ru/gaming-news/176514-v-discord-mozhno-budet-peredat-drugu-upravlenie-igroy-na-strime-kak-v-steam-remote-play.html",
@@ -756,12 +755,10 @@
   "https://vgtimes.ru/movies-and-tv-series/177829-vyshel-pervyy-treyler-filma-vlastelin-kolec-ohota-na-golluma.html",
   "https://vgtimes.ru/gaming-news/177830-pyat-populyarnyh-igr-mozhno-kupit-deshevle-black-myth-wukong-the-first-berserker-khazan-i-drugie.html",
   "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html",
-  "https://vgtimes.ru/tech-and-hardware/177828-asus-pokazhet-videokarty-novogo-pokoleniya-na-ces-2027-vozmozhen-anons-rtx-5080-s-24-gb-gddr7.html"
+  "https://vgtimes.ru/tech-and-hardware/177828-asus-pokazhet-videokarty-novogo-pokoleniya-na-ces-2027-vozmozhen-anons-rtx-5080-s-24-gb-gddr7.html",
+  "https://vgtimes.ru/tech-and-hardware/177832-sony-zapatentovala-ii-shumopodavlenie-dlya-trassirovki-luchey-bez-nakopleniya-dannyh-mezhdu-kadrami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7d2b7d10611f363e25aefc66f921638d",
-  "4b50f224063bce9407859d614e6a948f",
-  "1f5ec9fa3ed0e39e6f28d4c7e1a5f1ad",
   "752a08548663a3ac27bf75c8bd33c5df",
   "6f6d7041a704883c412fb30ecd1c4d31",
   "50e3dbe9b302561ddb9968e5fe3de51a",
@@ -1258,11 +1255,12 @@
   "81a4472cdf7c48f22de2f28b46a33140",
   "e352319077e032c422e0c81978c17435",
   "8c2e991f3bd9b14618fd74d77f900cdb",
-  "151949a2b75af58890140bc5247c9a5c"
+  "151949a2b75af58890140bc5247c9a5c",
+  "231f5c23dc1a6618263cc0fad2c69932",
+  "b07f2130e045e8c00952058865d47971",
+  "5114c7c251ea25ca589abc3a956e0caa"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898114",
-  "post-1898118",
   "post-1898120",
   "post-1898127",
   "post-1898128",
@@ -1760,7 +1758,9 @@
   "post-1899559",
   "post-1899560",
   "post-1899563",
-  "post-1899566"
+  "post-1899566",
+  "post-1899570",
+  "post-1899572"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2147,7 +2147,8 @@
   "XgQvbJ4fzKMXUPeKqvVW8P",
   "44Wycx7nhTcghGZABW9vQ9",
   "D86NT2ys57WWNCYwqZvbLa",
-  "N68ppmw7Z8R4VjEcHaD6q"
+  "N68ppmw7Z8R4VjEcHaD6q",
+  "5hUjJR8yqpiWY5Wf49grpg"
  ],
  "_meta": {
   "day": "2026-12-15",
