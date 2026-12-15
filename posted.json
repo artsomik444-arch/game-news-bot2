@@ -247,11 +247,10 @@
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
   "https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
   "https://stopgame.ru/newsdata/73885/dve_geroini_iz_zenless_zone_zero_poyavyatsya_v_honkai_star_rail_s_23_dekabrya",
-  "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace"
+  "https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
+  "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176474-resident-evil-code-veronica-poluchit-poluotkrytyy-mir-i-motocikl-dlya-kler.html",
-  "https://vgtimes.ru/gaming-news/176479-metacritic-udalil-30-tysyach-otzyvov-na-gta-6-i-ocarina-of-time-reytingi-rezko-vyrosli.html",
   "https://vgtimes.ru/movies-and-tv-series/176480-tizer-zvezdnyh-voyn-s-goslingom-nabral-126-mln-prosmotrov-za-sutki-rekord-lucasfilm.html",
   "https://vgtimes.ru/gaming-news/176482-gta-6-ne-stala-huzhe-digital-foundry-sravnila-patchi-i-ne-zametila-izmeneniy-v-grafike.html",
   "https://vgtimes.ru/gaming-news/176484-professor-leyton-vpervye-otpravitsya-na-priklyuchenie-v-yaponiyu-v-golovolomkah-poyavyatsya-elementy-yaponskoy-kultury.html",
@@ -749,7 +748,9 @@
   "https://vgtimes.ru/gaming-news/177804-fanaty-menyayut-vneshnost-dzheysona-i-lyusii-v-gta-6-no-riskuyut-ogranicheniyami-ot-sony.html",
   "https://vgtimes.ru/video-game-previews/177798-the-war-of-the-worlds-siberia-preview.html",
   "https://vgtimes.ru/gaming-news/177806-geardox-sam-nastraivaet-dos-igry-i-puskaet-ii-agentov-v-otladchik.html",
-  "https://vgtimes.ru/gaming-news/177805-vyshla-versiya-0.7.1-vodka-port-gta-vi-poluchil-podderzhku-radeon-i-linux-a-takzhe-tehnologiyu-frame-warp.html"
+  "https://vgtimes.ru/gaming-news/177805-vyshla-versiya-0.7.1-vodka-port-gta-vi-poluchil-podderzhku-radeon-i-linux-a-takzhe-tehnologiyu-frame-warp.html",
+  "https://vgtimes.ru/gaming-news/177809-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-odna-iz-nih-poluchila-97-polozhitelnyh-otzyvov.html",
+  "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e2b305649c05820b52bff8748a250216",
@@ -1254,11 +1255,6 @@
   "90100fb426d8b2b2700ee2b86887b0e8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898057",
-  "post-1898059",
-  "post-1898060",
-  "post-1898061",
-  "post-1898062",
   "post-1898063",
   "post-1898066",
   "post-1898067",
@@ -1753,7 +1749,12 @@
   "post-1899503",
   "post-1899504",
   "post-1899506",
-  "post-1899507"
+  "post-1899507",
+  "post-1899508",
+  "post-1899510",
+  "post-1899512",
+  "post-1899513",
+  "post-1899515"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
