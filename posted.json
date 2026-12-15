@@ -256,9 +256,6 @@
   "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176569-igry-roblox-teper-zapuskayutsya-v-chrome-bez-ustanovki-prilozheniya.html",
-  "https://vgtimes.ru/gaming-news/176575-v-skyrim-poyavilsya-mod-zastavlyayuschiy-igroka-soobschat-rodnym-ubityh-npc-o-smerti-ih-ozvuchivaet-chat-twitch.html",
-  "https://vgtimes.ru/gaming-news/176505-chislo-vyzovov-policii-iz-za-ogrableniy-i-drak-v-grinsboro-upalo-na-50-posle-vyhoda-gta-6.html",
   "https://vgtimes.ru/news/176506-qr-kody-na-printerah-xerox-v-velikobritanii-vedut-na-pornosayt-vmesto-stranicy-tehpodderzhki.html",
   "https://vgtimes.ru/gaming-news/176508-kritiki-pohvalili-novye-urovni-i-grafiku-rayman-legends-retold-no-raskritikovali-syuzhet-i-temp-original-ocenili-vyshe.html",
   "https://vgtimes.ru/gaming-news/176511-mod-s-trassirovkoy-dlya-dark-souls-3-vyydet-v-dekabre-na-rtx-5080-do-100-fps-v-1440p.html",
@@ -755,14 +752,12 @@
   "https://vgtimes.ru/gaming-news/177820-final-fantasy-7-revelation-potrebuet-250-gb-na-ssd-na-50-gb-bolshe-chem-obeschali.html",
   "https://vgtimes.ru/gaming-news/177823-v-gta-6-nashli-samyy-vonyuchiy-sposob-zarabotat-dengi-bez-oruzhiya-i-perestrelok.html",
   "https://vgtimes.ru/gaming-news/177821-escape-from-tarkov-ne-rabotaet-uzhe-bolee-17-chasov-tehraboty-prodlili-na-neopredelennyy-srok.html",
-  "https://vgtimes.ru/gaming-news/177825-half-life-2-raising-the-bar-vyydet-15-iyunya-2027-goda-s-materialami-o-nezavershennom-tretem-epizode.html"
+  "https://vgtimes.ru/gaming-news/177825-half-life-2-raising-the-bar-vyydet-15-iyunya-2027-goda-s-materialami-o-nezavershennom-tretem-epizode.html",
+  "https://vgtimes.ru/movies-and-tv-series/177829-vyshel-pervyy-treyler-filma-vlastelin-kolec-ohota-na-golluma.html",
+  "https://vgtimes.ru/gaming-news/177830-pyat-populyarnyh-igr-mozhno-kupit-deshevle-black-myth-wukong-the-first-berserker-khazan-i-drugie.html",
+  "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0b3815493a54a94213b4ef22571fbbaa",
-  "b13728221ce0b6df82c87ee7ad75f564",
-  "7c3981671c54189c08948f9e26825329",
-  "79e75b2461dc299394411b64036671bf",
-  "6f2bb5437d19d374f2d22e208429e5bd",
   "f707d24603ebcafe00037af301d882e2",
   "64b29c2f826da8d7476f8555967a2fae",
   "3efd9f333e55b3897f9131c903b30350",
@@ -1257,7 +1252,12 @@
   "6438d0ae8585f9e5d9f2f881b6dfe26e",
   "dbc0944ae08924e264f06c5e6ffe37fc",
   "abe48eecda9ef8d019b7554b4261de88",
-  "8cafa3af81092015b7de071467a3d3d2"
+  "8cafa3af81092015b7de071467a3d3d2",
+  "3dc22b46f21245f6c3e2b40840c84b29",
+  "8791125654554853a1383eae1d664a5c",
+  "35cfdd1f0225f4bc43d72c6e68f11b95",
+  "e21d0c59370e905a77bf2c81b0a19e32",
+  "d5d5d1da3a4806b660a4acbf48eaf433"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898089",
