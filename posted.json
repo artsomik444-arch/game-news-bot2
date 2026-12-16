@@ -269,11 +269,10 @@
   "https://stopgame.ru/newsdata/73904/nintendo_pokazhet_geympley_metroid_ravenous_v_nachale_2027_goda",
   "https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
   "https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
-  "https://stopgame.ru/newsdata/73907/mne_ne_nravitsya_eto_soobschestvo_akter_iz_saros_ustal_ot_negativa_vokrug_igr"
+  "https://stopgame.ru/newsdata/73907/mne_ne_nravitsya_eto_soobschestvo_akter_iz_saros_ustal_ot_negativa_vokrug_igr",
+  "https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176631-v-gta-6-ne-stali-dobavlyat-memy-67-k-relizu-oni-mogli-ustaret.html",
-  "https://vgtimes.ru/movies-and-tv-series/176590-doktor-strendzh-predupredil-o-gibeli-multivselennoy-vskore-ego-zahvatil-doktor-dum.html",
   "https://vgtimes.ru/top-and-the-best/57310-luchshie-igry-pro-vtoruyu-mirovuyu-na-ps4-ps5-xbox.html",
   "https://vgtimes.ru/gaming-news/176594-akter-gta-6-pyat-let-skryval-svoyu-rol-ot-semi-i-snyal-reakciyu-syna-na-etu-novost.html",
   "https://vgtimes.ru/gaming-news/176662-hogwarts-legacy-na-android-vydala-60-fps-cherez-peanuts-native-emulyatory-pokazali-1-fps.html",
@@ -771,12 +770,11 @@
   "https://vgtimes.ru/gaming-news/173773-testovuyu-sborku-duskbloods-zapustili-na-pc-do-reliza-igra-ostaetsya-eksklyuzivom-dlya-switch-2.html",
   "https://vgtimes.ru/gaming-news/177924-fanatskie-versii-gta-6-dlya-pk-mogut-uskorit-oficialnyy-reliz-igry.html",
   "https://vgtimes.ru/gaming-news/177927-mayami-hit-zarabotal-okolo-5-millionov-dollarov-za-vecher-posvyaschennyy-gta-vi.html",
-  "https://vgtimes.ru/gaming-news/177930-neoficialnyy-pk-port-gta-6-project-kovak-oboshel-vodka-v-reytinge-no-igroki-osparivayut-rezultaty.html"
+  "https://vgtimes.ru/gaming-news/177930-neoficialnyy-pk-port-gta-6-project-kovak-oboshel-vodka-v-reytinge-no-igroki-osparivayut-rezultaty.html",
+  "https://vgtimes.ru/gaming-news/177920-v-reanimal-vyshlo-dlc-red-flags-igroki-snova-sygrayut-za-uznicu-i-soldatku-v-zabroshennom-ofise.html",
+  "https://vgtimes.ru/gaming-news/177932-v-steam-mozhno-besplatno-skachat-sbox-ot-sozdateley-garrys-mod-ranshe-igra-stoila-465-rubley.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7cf48fb3d4a37074f7b339d14f19a53c",
-  "d89d9745ce81a685e4a01ba616c32fdb",
-  "d4a2945b4c533ed48c730f9fcb731767",
   "9e7821817a99fb265bd5fd6daee44a47",
   "57cbe0199169fb04589d1c7255376c3e",
   "d0bc9c390f9b4db2935cc677648997c4",
@@ -1273,20 +1271,12 @@
   "770994c04bda9b38bc886908dd6dde0c",
   "a5ba2eda7ee4dc73180c266177a3eac2",
   "c0ea270e41c30e4c75e733a258711167",
-  "8968a54061d65b2eeef4907ef025a911"
+  "8968a54061d65b2eeef4907ef025a911",
+  "bad5e874d9cc806d2a1c0c496c50990d",
+  "04d5429e1cfad7cf2ed97688d06fb432",
+  "f7fd5b2bc40041677e3df299a3a6dd99"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898519",
-  "post-1898520",
-  "post-1898714",
-  "post-1898521",
-  "post-1898522",
-  "post-1898523",
-  "post-1898524",
-  "post-1898525",
-  "post-1898526",
-  "post-1898527",
-  "post-1898529",
   "post-1898531",
   "post-1898532",
   "post-1898535",
@@ -1775,7 +1765,18 @@
   "post-1899875",
   "post-1899876",
   "post-1899877",
-  "post-1899879"
+  "post-1899879",
+  "post-1899882",
+  "post-1899883",
+  "post-1899886",
+  "post-1899887",
+  "post-1899890",
+  "post-1899892",
+  "post-1899893",
+  "post-1899894",
+  "post-1899896",
+  "post-1899897",
+  "post-1899899"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2178,7 +2179,11 @@
   "bkSMHLaZWqbuXhQVKv2qcT",
   "hmRgYGAieys7RwKJuxRHwm",
   "mxi6WdPVkRsxxdtrdusgxL",
-  "g9rCwMWzqtY5ah852zVStd"
+  "g9rCwMWzqtY5ah852zVStd",
+  "u93ycXetF2aB3iRJzFTL8c",
+  "YZGpUS83RzDHzipY2viPx6",
+  "V8GScNM9LCxxijBXMQ7TNS",
+  "BG3QNchbksvcckVQ4CkXXa"
  ],
  "_meta": {
   "day": "2026-12-16",
