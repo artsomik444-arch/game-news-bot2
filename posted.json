@@ -263,10 +263,12 @@
   "https://stopgame.ru/newsdata/73898/nintendo_uzhestochit_pravila_dlya_razmescheniya_igr_v_eshop_dlya_borby_s_klonami_i_musornymi_taytlami",
   "https://stopgame.ru/newsdata/73899/v_yanvare_iz_ps_plus_uberut_6_igr_vklyuchaya_resident_evil_village",
   "https://stopgame.ru/newsdata/73900/studiya_avtorov_power_rangers_battle_for_the_grid_zakryvaetsya_posle_15_let_raboty",
-  "https://stopgame.ru/newsdata/73901/net_v_the_witcher_4_ne_dadut_poigrat_za_geralta"
+  "https://stopgame.ru/newsdata/73901/net_v_the_witcher_4_ne_dadut_poigrat_za_geralta",
+  "https://stopgame.ru/newsdata/73902/palworld_poluchila_globalnoe_obnovlenie_side_by_side",
+  "https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
+  "https://stopgame.ru/newsdata/73904/nintendo_pokazhet_geympley_metroid_ravenous_v_nachale_2027_goda"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176603-gta-6-oboshla-tears-of-the-kingdom-po-prodazham-fizicheskih-kopiy-v-ssha-v-korobke-tolko-kod-i-poster.html",
   "https://vgtimes.ru/guides/176573-warhammer-40000-dawn-of-war-4-ne-zapuskaetsya-vyletaet-tormozit-chto-delat.html",
   "https://vgtimes.ru/gaming-news/176576-halyava-fallout-76-stala-vremenno-besplatnoy-na-pk-i-konsolyah.html",
   "https://vgtimes.ru/movies-and-tv-series/176578-sem-epizodov-the-one-piece-adaptiruyut-50-glav-mangi-reliz-4-fevralya-2027.html",
@@ -765,11 +767,10 @@
   "https://vgtimes.ru/video-game-previews/177925-prevyu-gold-gold-adventure-gold.html",
   "https://vgtimes.ru/tech-and-hardware/177905-radioupravlyaemaya-mashina-iz-rocket-league-ezdit-po-stenam-i-delaet-dvoynoy-pryzhok.html",
   "https://vgtimes.ru/tech-and-hardware/177908-geforce-rtx-3070-ti-vernut-s-chipami-ot-rtx-3080-ti-ih-nashli-v-zapasah-2022-goda.html",
-  "https://vgtimes.ru/gaming-news/177912-neyroset-za-45-minut-sozdala-svoy-dead-space-igra-besplatnaya-i-zapuskaetsya-pryamo-v-brauzere.html"
+  "https://vgtimes.ru/gaming-news/177912-neyroset-za-45-minut-sozdala-svoy-dead-space-igra-besplatnaya-i-zapuskaetsya-pryamo-v-brauzere.html",
+  "https://vgtimes.ru/movies-and-tv-series/177914-vyshel-treyler-rogue-trooper-animacionnogo-filma-rezhissera-varkrafta-na-unreal-engine-5.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "69b9d4604d3238e1efa4b60cd6bdbb36",
-  "704cb72f503db37fd177215edc6917d4",
   "7fcf31ddfd428817daed541fddd22202",
   "98a093e53bc35f4074c239ee8fe320ea",
   "585135d0b1c3985585c3a84ccc9bf207",
@@ -1267,28 +1268,11 @@
   "125eba88c3da99784bd8d050d2e51fe5",
   "9afefa34c16525a99689786313b7d425",
   "176d75a7a4db243bee2a7627c7453497",
-  "7a38866208c7a6bcd187df0991a3ee45"
+  "7a38866208c7a6bcd187df0991a3ee45",
+  "3725bb52e2997789af5a41191520143c",
+  "733e0e7b827c1f3fbc419e1247c3bf5f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898256",
-  "post-1898257",
-  "post-1898258",
-  "post-1898259",
-  "post-1898260",
-  "post-1898263",
-  "post-1898264",
-  "post-1898265",
-  "post-1898266",
-  "post-1898267",
-  "post-1898269",
-  "post-1898272",
-  "post-1898275",
-  "post-1898278",
-  "post-1898279",
-  "post-1898281",
-  "post-1898285",
-  "post-1898287",
-  "post-1898292",
   "post-1898294",
   "post-1898295",
   "post-1898563",
@@ -1769,7 +1753,26 @@
   "post-1899816",
   "post-1899817",
   "post-1899819",
-  "post-1899821"
+  "post-1899821",
+  "post-1899823",
+  "post-1899832",
+  "post-1899834",
+  "post-1899835",
+  "post-1899836",
+  "post-1899837",
+  "post-1899838",
+  "post-1899840",
+  "post-1899842",
+  "post-1899844",
+  "post-1899845",
+  "post-1899848",
+  "post-1899851",
+  "post-1899853",
+  "post-1899854",
+  "post-1899855",
+  "post-1899856",
+  "post-1899857",
+  "post-1899858"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2170,7 +2173,8 @@
   "YdZBmEhvvs9VRERHwRNFyT",
   "ZqBZoy8CZJkznDjscn6XFX",
   "bkSMHLaZWqbuXhQVKv2qcT",
-  "hmRgYGAieys7RwKJuxRHwm"
+  "hmRgYGAieys7RwKJuxRHwm",
+  "mxi6WdPVkRsxxdtrdusgxL"
  ],
  "_meta": {
   "day": "2026-12-16",
