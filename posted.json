@@ -275,7 +275,6 @@
   "https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cosplay/176694-kospley-na-annu-genriettu-iz-the-witcher-3-ot-lada-lyumos-10-foto.html",
   "https://vgtimes.ru/tech-and-hardware/176633-asus-rog-astral-geforce-rtx-5090-poyavilas-na-amazon-za-15-000-pochti-20-tysyach.html",
   "https://vgtimes.ru/gaming-news/176639-ghostlights-ot-fromsoftware-stanet-smesyu-dark-souls-i-armored-core-s-mehami-v-fentezi-mire.html",
   "https://vgtimes.ru/gaming-news/176640-37-letnyaya-mat-uvleklas-skyrim-radi-syna-i-bukvalno-propala-v-igre.html",
@@ -774,10 +773,10 @@
   "https://vgtimes.ru/gaming-news/177938-v-tainted-grail-a-king-foretold-zaklinaniya-sobirayut-iz-komponentov-reliz-vesnoy-2027-goda.html",
   "https://vgtimes.ru/articles/177937-moy-igrovoy-2026-y.html",
   "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html",
-  "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html"
+  "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
+  "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "438d78fe5b765a6d7b18fae14019fce9",
   "214ef19d63967b2e83b31acb4ec312c7",
   "74cdfdc8d8cdf5ac8fa0b2c5c70e1056",
   "9108bc8b3437f12b2ebf2c13397f6aaf",
@@ -1276,10 +1275,10 @@
   "4a08ec7deea744fab5ddf8ef3416cf54",
   "c0b7e00a307d99dad40439eadbd72ec9",
   "a0da40546c14ad45f420e1755124fb3b",
-  "d821aa36800b5e1e96ff96f34b2bd5b6"
+  "d821aa36800b5e1e96ff96f34b2bd5b6",
+  "4316f0b03766a305d4237fb12fde51a4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898567",
   "post-1898568",
   "post-1898569",
   "post-1898571",
@@ -1778,7 +1777,8 @@
   "post-1899947",
   "post-1899948",
   "post-1899951",
-  "post-1899953"
+  "post-1899953",
+  "post-1899958"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2189,7 +2189,8 @@
   "CoBbKcJim6yJueoEumAEr7",
   "dw5REKMPoHXwfdvZ8Dg9kN",
   "K6HwM5TtWbjDEGaQ9SWYM3",
-  "vuyzDveW3KR4fobMAhcup3"
+  "vuyzDveW3KR4fobMAhcup3",
+  "pWV6NXMApUy9AVHvWMQWkX"
  ],
  "_meta": {
   "day": "2026-12-16",
