@@ -280,7 +280,6 @@
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html",
   "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
   "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html",
   "https://vgtimes.ru/video/176709-helldivers-2-poluchit-varbond-po-dyune-s-tematicheskoy-broney-i-oruzhiem-15-dekabrya.html",
@@ -779,15 +778,10 @@
   "https://vgtimes.ru/gaming-news/177992-modder-pokazal-gotovye-animacii-neoficialnoy-versii-hot-coffee-dlya-gta-vi.html",
   "https://vgtimes.ru/gaming-news/177993-starglade-poluchila-obnovlenie-desyat-novyh-geroev-skiny-i-vtoraya-karta.html",
   "https://vgtimes.ru/news/177994-playstation-blog-pozdravil-s-prazdnikami-vmeste-s-insomniac-naughty-dog-i-cd-projekt-red.html",
-  "https://vgtimes.ru/gaming-news/177995-v-gta-vi-na-xbox-i-ps5-propadaet-kontent-ultimate-edition-igroki-lishayutsya-odezhdy-oruzhiya-i-dostupa-k-magazinam.html"
+  "https://vgtimes.ru/gaming-news/177995-v-gta-vi-na-xbox-i-ps5-propadaet-kontent-ultimate-edition-igroki-lishayutsya-odezhdy-oruzhiya-i-dostupa-k-magazinam.html",
+  "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fbdf6f382a01573587006e9db4c34994",
-  "5f9da5dfdd21d046cd250ff76d736451",
-  "431603c807b114a3bc60cb102dc84048",
-  "32b0683637f25e5b9ec65ce17466bf22",
-  "274290494d75e45a4ceb9d1cd4abb62c",
-  "eb3512bee76eee0c0c5d14d598746f7f",
   "e08476749fc8b7eaaa60df5d377720c8",
   "050d3dfbbdac2ff1803ed8442ec8a006",
   "d0af87d6e6e4c47f26df21b8d0ad7b80",
@@ -1281,14 +1275,15 @@
   "20d36dd92508bc505fe10cfcc74f1ef8",
   "f9f9f6b1375c1efee3879b868182ef7a",
   "ae8940653a1e5c3be21419172a694b40",
-  "cf5fc9d9c16ff54eaa5fbba8b1abd278"
+  "cf5fc9d9c16ff54eaa5fbba8b1abd278",
+  "418f1e47717b5caab588a11f49e05025",
+  "6c94978e8ff1e450239ea52f3a84b4e3",
+  "f57916f3759cd3a5eeba9a58ced62b07",
+  "549dd265a01a163781e67cb834dc4685",
+  "77c6fb259c6d21676e3670d787682512",
+  "bfcf9eb7c5bfb65f28216d268beeb29c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898623",
-  "post-1898625",
-  "post-1898626",
-  "post-1898627",
-  "post-1898629",
   "post-1898631",
   "post-1898632",
   "post-1898633",
@@ -1783,7 +1778,12 @@
   "post-1900001",
   "post-1900007",
   "post-1900150",
-  "post-1900161"
+  "post-1900161",
+  "post-1900166",
+  "post-1900168",
+  "post-1900169",
+  "post-1900170",
+  "post-1900171"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
