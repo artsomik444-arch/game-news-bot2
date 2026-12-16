@@ -280,7 +280,6 @@
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176701-v-steam-stali-vremenno-besplatnymi-2-igry-est-simulyator-golfa.html",
   "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
   "https://vgtimes.ru/gaming-news/176704-arc-raiders-bez-anonsa-dobavili-v-xbox-game-pass-igrat-mozhno-uzhe-seychas.html",
   "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
@@ -779,10 +778,10 @@
   "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html",
   "https://vgtimes.ru/gaming-news/177991-dlya-igry-v-stranger-than-heaven-pri-1080p-i-60-fps-na-vysokih-nastroykah-ponadobitsya-rtx-4070.html",
   "https://vgtimes.ru/gaming-news/177992-modder-pokazal-gotovye-animacii-neoficialnoy-versii-hot-coffee-dlya-gta-vi.html",
-  "https://vgtimes.ru/gaming-news/177993-starglade-poluchila-obnovlenie-desyat-novyh-geroev-skiny-i-vtoraya-karta.html"
+  "https://vgtimes.ru/gaming-news/177993-starglade-poluchila-obnovlenie-desyat-novyh-geroev-skiny-i-vtoraya-karta.html",
+  "https://vgtimes.ru/news/177994-playstation-blog-pozdravil-s-prazdnikami-vmeste-s-insomniac-naughty-dog-i-cd-projekt-red.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "30990c671617c9bdfefc12ae6fb1839c",
   "fbdf6f382a01573587006e9db4c34994",
   "5f9da5dfdd21d046cd250ff76d736451",
   "431603c807b114a3bc60cb102dc84048",
@@ -1281,10 +1280,10 @@
   "3efb78f3c6f062396792a2ecd9f2c819",
   "20d36dd92508bc505fe10cfcc74f1ef8",
   "f9f9f6b1375c1efee3879b868182ef7a",
-  "ae8940653a1e5c3be21419172a694b40"
+  "ae8940653a1e5c3be21419172a694b40",
+  "cf5fc9d9c16ff54eaa5fbba8b1abd278"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898621",
   "post-1898622",
   "post-1898623",
   "post-1898625",
@@ -1783,7 +1782,8 @@
   "post-1899995",
   "post-1899999",
   "post-1900001",
-  "post-1900007"
+  "post-1900007",
+  "post-1900150"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
