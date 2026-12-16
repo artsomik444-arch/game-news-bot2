@@ -259,11 +259,10 @@
   "https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
   "https://stopgame.ru/newsdata/73895/horror_pro_pohischenie_inoplanetyanami_they_are_here_alien_abduction_horror_startuet_4_fevralya_2027_go",
   "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
-  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4"
+  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
+  "https://stopgame.ru/newsdata/73898/nintendo_uzhestochit_pravila_dlya_razmescheniya_igr_v_eshop_dlya_borby_s_klonami_i_musornymi_taytlami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176548-v-gta-6-nashli-bag-kotoryy-pozvolyaet-klonirovat-sumki-i-nakopit-milliony-za-minuty.html",
-  "https://vgtimes.ru/gaming-news/176556-polnyy-treyler-marvels-iron-man-pokazhut-3-dekabrya-v-1900-po-moskve.html",
   "https://vgtimes.ru/gaming-news/176557-kultovaya-thief-vernulas-s-novoy-kampaniey-i-uluchshennoy-grafikoy-kritiki-vystavili-remasteru-88-ballov.html",
   "https://vgtimes.ru/gaming-news/176560-state-of-decay-3-vyydet-v-ranniy-dostup-na-pc-2-marta-2027-goda-cherez-steam-i-microsoft-store.html",
   "https://vgtimes.ru/gaming-news/176565-horses-okupila-75-byudzheta-posle-bana-v-steam-i-epic-v-gog-vyshlo-yubileynoe-izdanie-igry.html",
@@ -761,10 +760,11 @@
   "https://vgtimes.ru/video/177853-telegram-nachal-generirovat-subtitry-k-video-funkciya-rabotaet-bez-interneta-i-podpiski.html",
   "https://vgtimes.ru/gaming-news/177854-pervuyu-popytku-sozdat-remeyk-bioshock-svernuli-posle-smerti-veduschego-razrabotchika-teper-igru-zhdut-v-nachale-2028-goda.html",
   "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html",
-  "https://vgtimes.ru/gaming-news/177897-s-rostom-razresheniya-razrabotchikam-gta-6-vse-trudnee-ponyat-gde-ostanovitsya-v-uslozhnenii-igrovyh-sistem.html"
+  "https://vgtimes.ru/gaming-news/177897-s-rostom-razresheniya-razrabotchikam-gta-6-vse-trudnee-ponyat-gde-ostanovitsya-v-uslozhnenii-igrovyh-sistem.html",
+  "https://vgtimes.ru/gaming-news/177899-lider-tablicy-waink-in-public-poluchit-besplatnuyu-kopiyu-gta-6.html",
+  "https://vgtimes.ru/cheats/177901-duelyant-i-ten-v-poe-2-1.0-prokachka-cherez-vihr-i-vihr-klinkov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c0d9008205c3fbb5b8be4b899fa97ce8",
   "1b6e848cd05bf585aebb5f41a3fa1c81",
   "5f7896f62d0a515dddb52f642616cfeb",
   "69b9d4604d3238e1efa4b60cd6bdbb36",
@@ -1263,15 +1263,10 @@
   "98d45e4d0957eee892a46293dbff4aa4",
   "91c426158471319581be075b0d9b14b0",
   "0122d623ecfdb7b52ae0ae36dab40c8a",
-  "125eba88c3da99784bd8d050d2e51fe5"
+  "125eba88c3da99784bd8d050d2e51fe5",
+  "9afefa34c16525a99689786313b7d425"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898248",
-  "post-1898250",
-  "post-1898251",
-  "post-1898252",
-  "post-1898253",
-  "post-1898255",
   "post-1898256",
   "post-1898257",
   "post-1898258",
@@ -1765,7 +1760,13 @@
   "post-1899799",
   "post-1899801",
   "post-1899803",
-  "post-1899807"
+  "post-1899807",
+  "post-1899813",
+  "post-1899815",
+  "post-1899816",
+  "post-1899817",
+  "post-1899819",
+  "post-1899821"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2163,7 +2164,9 @@
   "4phFTcuTvySCkCCnNxVbxH",
   "Y56u5yvt2MRVnpbNW9ziAn",
   "m4vcZtQs2uwJWwmD2HAjKY",
-  "YdZBmEhvvs9VRERHwRNFyT"
+  "YdZBmEhvvs9VRERHwRNFyT",
+  "ZqBZoy8CZJkznDjscn6XFX",
+  "bkSMHLaZWqbuXhQVKv2qcT"
  ],
  "_meta": {
   "day": "2026-12-16",
