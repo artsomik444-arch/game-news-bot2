@@ -276,8 +276,6 @@
   "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176640-37-letnyaya-mat-uvleklas-skyrim-radi-syna-i-bukvalno-propala-v-igre.html",
-  "https://vgtimes.ru/gaming-news/176644-v-prototype-dobavili-trassirovku-puti-i-obemnyy-tuman-s-pomoschyu-rtx-remix.html",
   "https://vgtimes.ru/gaming-news/176645-v-gta-6-bolee-33-tysyach-npc-svyshe-1000-dostupnyh-dlya-posescheniya-zdaniy-i-bolee-100-barov-rasskazali-v-rockstar.html",
   "https://vgtimes.ru/gaming-news/176647-hunger-ot-sozdateley-hell-let-loose-vyshla-v-rannem-dostupe-steam.html",
   "https://vgtimes.ru/tech-and-hardware/176651-obnovlenie-ps5-mozhet-pomeshat-dzheylbreyku-haker-prizval-ne-obnovlyatsya-vyshe-versii-14.23.html",
@@ -775,7 +773,9 @@
   "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
   "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html",
   "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html",
-  "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html"
+  "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html",
+  "https://vgtimes.ru/gaming-news/177951-byvshiy-rukovoditel-total-war-vozglavit-ubisoft-i-zaymetsya-beyond-good-evil.html",
+  "https://vgtimes.ru/movies-and-tv-series/177952-rezhisser-vervulfa-predlozhil-umenshit-yaichki-teylor-dzhonsona-s-pomoschyu-speceffektov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "9108bc8b3437f12b2ebf2c13397f6aaf",
@@ -1280,11 +1280,6 @@
   "aeaff653750a055b07d4316a090b713f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898579",
-  "post-1898581",
-  "post-1898584",
-  "post-1898587",
-  "post-1898589",
   "post-1898592",
   "post-1898593",
   "post-1898594",
@@ -1779,7 +1774,12 @@
   "post-1899966",
   "post-1899967",
   "post-1899968",
-  "post-1899969"
+  "post-1899969",
+  "post-1899975",
+  "post-1899977",
+  "post-1899978",
+  "post-1899979",
+  "post-1899980"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
