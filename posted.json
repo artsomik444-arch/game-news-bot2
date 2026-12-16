@@ -276,7 +276,6 @@
   "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176647-hunger-ot-sozdateley-hell-let-loose-vyshla-v-rannem-dostupe-steam.html",
   "https://vgtimes.ru/tech-and-hardware/176651-obnovlenie-ps5-mozhet-pomeshat-dzheylbreyku-haker-prizval-ne-obnovlyatsya-vyshe-versii-14.23.html",
   "https://vgtimes.ru/gaming-news/176652-nier-gestalt-vyshla-na-android-fanatskiy-port-predshestvennicy-nier-automata-s-podderzhkoy-geympadov-i-modov.html",
   "https://vgtimes.ru/gaming-news/176653-dyuna-vtorgaetsya-v-helldivers-2-razrabotchiki-gotovyat-novyy-krossover.html",
@@ -775,12 +774,10 @@
   "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html",
   "https://vgtimes.ru/gaming-news/177951-byvshiy-rukovoditel-total-war-vozglavit-ubisoft-i-zaymetsya-beyond-good-evil.html",
   "https://vgtimes.ru/movies-and-tv-series/177952-rezhisser-vervulfa-predlozhil-umenshit-yaichki-teylor-dzhonsona-s-pomoschyu-speceffektov.html",
-  "https://vgtimes.ru/gaming-news/177954-gta-6-poluchila-vosem-nominaciy-na-new-york-game-awards-2027-vklyuchaya-igru-goda-i-akterskie-roli.html"
+  "https://vgtimes.ru/gaming-news/177954-gta-6-poluchila-vosem-nominaciy-na-new-york-game-awards-2027-vklyuchaya-igru-goda-i-akterskie-roli.html",
+  "https://vgtimes.ru/gaming-news/177955-kitayskie-platformy-zapretili-strimy-gta-vi-iz-za-otsutstviya-licenzii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9108bc8b3437f12b2ebf2c13397f6aaf",
-  "3188f00a80e15c59ae6d2672f77576a8",
-  "54a96cdf1d2979927a2e7539e01fd2aa",
   "257404140ad6101be2a6861e15ea6c24",
   "d46af4689837c00004f40d3f9874548b",
   "e00d2710dd7921984a4e1fa2de165585",
@@ -1277,7 +1274,10 @@
   "d821aa36800b5e1e96ff96f34b2bd5b6",
   "4316f0b03766a305d4237fb12fde51a4",
   "2c747d889384363737821377857fd7b0",
-  "aeaff653750a055b07d4316a090b713f"
+  "aeaff653750a055b07d4316a090b713f",
+  "bd6a73ddb5b04deddb9d9c65ca722390",
+  "25ba2bd91323263b5e78629a597df5ee",
+  "7a710fb93122e4e971d3d8d69ebe331f"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898592",
