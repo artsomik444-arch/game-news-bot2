@@ -258,10 +258,10 @@
   "https://stopgame.ru/newsdata/73893/witchfire_dobavili_v_spiski_zhelaemogo_bolee_2_mln_igrokov",
   "https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
   "https://stopgame.ru/newsdata/73895/horror_pro_pohischenie_inoplanetyanami_they_are_here_alien_abduction_horror_startuet_4_fevralya_2027_go",
-  "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii"
+  "https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
+  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176550-pokazano-18-minut-geympleya-metro-2039-nastroyka-oruzhiya-boi-s-mutantami-i-issledovanie-postapokalipticheskoy-moskvy.html",
   "https://vgtimes.ru/gaming-news/176548-v-gta-6-nashli-bag-kotoryy-pozvolyaet-klonirovat-sumki-i-nakopit-milliony-za-minuty.html",
   "https://vgtimes.ru/gaming-news/176556-polnyy-treyler-marvels-iron-man-pokazhut-3-dekabrya-v-1900-po-moskve.html",
   "https://vgtimes.ru/gaming-news/176557-kultovaya-thief-vernulas-s-novoy-kampaniey-i-uluchshennoy-grafikoy-kritiki-vystavili-remasteru-88-ballov.html",
@@ -760,7 +760,8 @@
   "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html",
   "https://vgtimes.ru/video/177853-telegram-nachal-generirovat-subtitry-k-video-funkciya-rabotaet-bez-interneta-i-podpiski.html",
   "https://vgtimes.ru/gaming-news/177854-pervuyu-popytku-sozdat-remeyk-bioshock-svernuli-posle-smerti-veduschego-razrabotchika-teper-igru-zhdut-v-nachale-2028-goda.html",
-  "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html"
+  "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html",
+  "https://vgtimes.ru/gaming-news/177897-s-rostom-razresheniya-razrabotchikam-gta-6-vse-trudnee-ponyat-gde-ostanovitsya-v-uslozhnenii-igrovyh-sistem.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c0d9008205c3fbb5b8be4b899fa97ce8",
@@ -1265,11 +1266,6 @@
   "125eba88c3da99784bd8d050d2e51fe5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898223",
-  "post-1898225",
-  "post-1898226",
-  "post-1898233",
-  "post-1898240",
   "post-1898248",
   "post-1898250",
   "post-1898251",
@@ -1764,7 +1760,12 @@
   "post-1899782",
   "post-1899784",
   "post-1899788",
-  "post-1899793"
+  "post-1899793",
+  "post-1899798",
+  "post-1899799",
+  "post-1899801",
+  "post-1899803",
+  "post-1899807"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
