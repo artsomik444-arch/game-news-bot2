@@ -272,10 +272,10 @@
   "https://stopgame.ru/newsdata/73907/mne_ne_nravitsya_eto_soobschestvo_akter_iz_saros_ustal_ot_negativa_vokrug_igr",
   "https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
   "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
-  "https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail"
+  "https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
+  "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176633-asus-rog-astral-geforce-rtx-5090-poyavilas-na-amazon-za-15-000-pochti-20-tysyach.html",
   "https://vgtimes.ru/gaming-news/176639-ghostlights-ot-fromsoftware-stanet-smesyu-dark-souls-i-armored-core-s-mehami-v-fentezi-mire.html",
   "https://vgtimes.ru/gaming-news/176640-37-letnyaya-mat-uvleklas-skyrim-radi-syna-i-bukvalno-propala-v-igre.html",
   "https://vgtimes.ru/gaming-news/176644-v-prototype-dobavili-trassirovku-puti-i-obemnyy-tuman-s-pomoschyu-rtx-remix.html",
@@ -774,10 +774,10 @@
   "https://vgtimes.ru/articles/177937-moy-igrovoy-2026-y.html",
   "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html",
   "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
-  "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html"
+  "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html",
+  "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "214ef19d63967b2e83b31acb4ec312c7",
   "74cdfdc8d8cdf5ac8fa0b2c5c70e1056",
   "9108bc8b3437f12b2ebf2c13397f6aaf",
   "3188f00a80e15c59ae6d2672f77576a8",
@@ -1276,16 +1276,10 @@
   "c0b7e00a307d99dad40439eadbd72ec9",
   "a0da40546c14ad45f420e1755124fb3b",
   "d821aa36800b5e1e96ff96f34b2bd5b6",
-  "4316f0b03766a305d4237fb12fde51a4"
+  "4316f0b03766a305d4237fb12fde51a4",
+  "2c747d889384363737821377857fd7b0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898568",
-  "post-1898569",
-  "post-1898571",
-  "post-1898574",
-  "post-1898575",
-  "post-1898576",
-  "post-1898577",
   "post-1898579",
   "post-1898581",
   "post-1898584",
@@ -1778,7 +1772,14 @@
   "post-1899948",
   "post-1899951",
   "post-1899953",
-  "post-1899958"
+  "post-1899958",
+  "post-1899963",
+  "post-1899964",
+  "post-1899965",
+  "post-1899966",
+  "post-1899967",
+  "post-1899968",
+  "post-1899969"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
