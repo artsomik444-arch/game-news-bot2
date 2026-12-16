@@ -276,7 +276,6 @@
   "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176639-ghostlights-ot-fromsoftware-stanet-smesyu-dark-souls-i-armored-core-s-mehami-v-fentezi-mire.html",
   "https://vgtimes.ru/gaming-news/176640-37-letnyaya-mat-uvleklas-skyrim-radi-syna-i-bukvalno-propala-v-igre.html",
   "https://vgtimes.ru/gaming-news/176644-v-prototype-dobavili-trassirovku-puti-i-obemnyy-tuman-s-pomoschyu-rtx-remix.html",
   "https://vgtimes.ru/gaming-news/176645-v-gta-6-bolee-33-tysyach-npc-svyshe-1000-dostupnyh-dlya-posescheniya-zdaniy-i-bolee-100-barov-rasskazali-v-rockstar.html",
@@ -775,10 +774,10 @@
   "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html",
   "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
   "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html",
-  "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html"
+  "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html",
+  "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "74cdfdc8d8cdf5ac8fa0b2c5c70e1056",
   "9108bc8b3437f12b2ebf2c13397f6aaf",
   "3188f00a80e15c59ae6d2672f77576a8",
   "54a96cdf1d2979927a2e7539e01fd2aa",
@@ -1277,7 +1276,8 @@
   "a0da40546c14ad45f420e1755124fb3b",
   "d821aa36800b5e1e96ff96f34b2bd5b6",
   "4316f0b03766a305d4237fb12fde51a4",
-  "2c747d889384363737821377857fd7b0"
+  "2c747d889384363737821377857fd7b0",
+  "aeaff653750a055b07d4316a090b713f"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898579",
@@ -2191,7 +2191,8 @@
   "dw5REKMPoHXwfdvZ8Dg9kN",
   "K6HwM5TtWbjDEGaQ9SWYM3",
   "vuyzDveW3KR4fobMAhcup3",
-  "pWV6NXMApUy9AVHvWMQWkX"
+  "pWV6NXMApUy9AVHvWMQWkX",
+  "nzn82ibQUZqMbeHeagTpsG"
  ],
  "_meta": {
   "day": "2026-12-16",
