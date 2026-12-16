@@ -277,7 +277,6 @@
   "https://stopgame.ru/newsdata/73912/ubisoft_naznachila_vyhodca_iz_creative_assembly_i_dice_glavnym_po_rayman_beyond_good_and_evil_i_might_and_magic"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176659-the-witcher-4-mogut-pokazat-na-the-game-awards-dzheff-keyli-i-cd-projekt-red-nameknuli-na-syurpriz.html",
   "https://vgtimes.ru/gaming-news/176663-posle-vyhoda-gta-vi-auditoriya-cyberpunk-2077-na-konsolyah-sokratilas-na-63.html",
   "https://vgtimes.ru/tech-and-hardware/176660-bitkoin-obvalilsya-pochti-do-50-tysyach-na-fone-opaseniy-iz-za-kvantovyh-kompyuterov.html",
   "https://vgtimes.ru/gaming-news/176666-modder-rabotaet-nad-trassirovkoy-puti-dlya-elden-ring-vstroennaya-trassirovka-luchey-snizhaet-fps-do-53.html",
@@ -776,7 +775,8 @@
   "https://vgtimes.ru/gaming-news/177957-watch-dogs-legion-poluchit-directors-cut-s-novym-kontentom-v-pervoy-polovine-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177958-soldaty-v-defilade-sami-evakuiruyut-ranenyh-na-nosilkah.html",
   "https://vgtimes.ru/gaming-news/177960-v-besplatnyh-igrah-roblox-nelzya-otklyuchit-reklamu-razrabotchiki-poluchat-70-dohoda.html",
-  "https://vgtimes.ru/tech-and-hardware/177963-gta-vi-zapustili-na-iphone-18-pro-cherez-emulyator-igra-vydaet-68-kadrov-v-sekundu.html"
+  "https://vgtimes.ru/tech-and-hardware/177963-gta-vi-zapustili-na-iphone-18-pro-cherez-emulyator-igra-vydaet-68-kadrov-v-sekundu.html",
+  "https://vgtimes.ru/gaming-news/177965-posle-preduprezhdeniya-nihon-falcom-o-piratstve-propal-fanatskiy-arhiv-towadb.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "d46af4689837c00004f40d3f9874548b",
@@ -1281,8 +1281,6 @@
   "a319073425b96c67c415c2e91bef076c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898612",
-  "post-1898613",
   "post-1898620",
   "post-1898621",
   "post-1898622",
@@ -1780,7 +1778,9 @@
   "post-1899992",
   "post-1899993",
   "post-1899994",
-  "post-1899995"
+  "post-1899995",
+  "post-1899999",
+  "post-1900001"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2194,7 +2194,8 @@
   "vuyzDveW3KR4fobMAhcup3",
   "pWV6NXMApUy9AVHvWMQWkX",
   "nzn82ibQUZqMbeHeagTpsG",
-  "rYbxjMyXUWAaugzN8mVLCd"
+  "rYbxjMyXUWAaugzN8mVLCd",
+  "Zt8UgPYPn5zs37y9U3LYJT"
  ],
  "_meta": {
   "day": "2026-12-16",
