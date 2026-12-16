@@ -280,8 +280,6 @@
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176695-rayman-legends-retold-vyshla-spustya-13-let-v-remeyke-poyavilis-novye-urovni-i-syuzhetnye-epizody-a-v-komplekte-remaster-origins.html",
-  "https://vgtimes.ru/gaming-news/176732-blizzard-zapretila-ekipirovat-predmety-iz-sack-of-ill-trinkets-v-diablo-iv.html",
   "https://vgtimes.ru/gaming-news/176699-vyshla-neoficialnaya-mobilnaya-versiya-cyberpunk-2077-dlya-android.html",
   "https://vgtimes.ru/gaming-news/176701-v-steam-stali-vremenno-besplatnymi-2-igry-est-simulyator-golfa.html",
   "https://vgtimes.ru/tech-and-hardware/176703-prodazhi-xbox-series-xs-v-britanii-vyrosli-na-263-posle-vyhoda-gta-vi.html",
@@ -779,12 +777,11 @@
   "https://vgtimes.ru/free/177984-nochnaya-dostavka-pisem-mertvym-v-courier-of-the-dead-stanovitsya-vse-opasnee.html",
   "https://vgtimes.ru/gaming-news/177989-makiyazh-lyusii-v-gta-vi-portitsya-ot-dozhdya-kupaniya-i-dolgoy-noski-a-steret-ego-mozhno-u-rakoviny.html",
   "https://vgtimes.ru/guides/177990-liga-conquerors-of-wraeclast-v-poe-2-armiya-kreposti-i-komandiry-gayd.html",
-  "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html"
+  "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html",
+  "https://vgtimes.ru/gaming-news/177991-dlya-igry-v-stranger-than-heaven-pri-1080p-i-60-fps-na-vysokih-nastroykah-ponadobitsya-rtx-4070.html",
+  "https://vgtimes.ru/gaming-news/177992-modder-pokazal-gotovye-animacii-neoficialnoy-versii-hot-coffee-dlya-gta-vi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "558f556633fb5cc206d1558469341ed4",
-  "22b6507f8270a6b233f27c6ca8dc5032",
-  "ccc2c26dbae410034d3c29531e9d0179",
   "30990c671617c9bdfefc12ae6fb1839c",
   "fbdf6f382a01573587006e9db4c34994",
   "5f9da5dfdd21d046cd250ff76d736451",
@@ -1281,7 +1278,10 @@
   "cbb5f866ddc2eda2fae241474f406eab",
   "920dd2ef35c15d4c36e6b041f8307fce",
   "30b7d96d8a03943030c518ccfb7a3b05",
-  "3efb78f3c6f062396792a2ecd9f2c819"
+  "3efb78f3c6f062396792a2ecd9f2c819",
+  "20d36dd92508bc505fe10cfcc74f1ef8",
+  "f9f9f6b1375c1efee3879b868182ef7a",
+  "ae8940653a1e5c3be21419172a694b40"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898621",
@@ -2201,7 +2201,7 @@
   "Zt8UgPYPn5zs37y9U3LYJT"
  ],
  "_meta": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "count": 0,
   "next_after": 1797150097.7415457
  }
