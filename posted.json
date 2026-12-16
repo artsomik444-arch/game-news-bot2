@@ -271,10 +271,10 @@
   "https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
   "https://stopgame.ru/newsdata/73907/mne_ne_nravitsya_eto_soobschestvo_akter_iz_saros_ustal_ot_negativa_vokrug_igr",
   "https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
-  "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027"
+  "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
+  "https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176676-iz-mindseye-udalili-missiyu-s-ohotoy-na-blogera-pohozhego-na-cyberboi-bez-obyasneniy-i-patch-not.html",
   "https://vgtimes.ru/gaming-news/176689-entuziasty-prosyat-ii-perenesti-gta-6-na-pc-hotya-sami-ne-umeyut-programmirovat.html",
   "https://vgtimes.ru/cosplay/176694-kospley-na-annu-genriettu-iz-the-witcher-3-ot-lada-lyumos-10-foto.html",
   "https://vgtimes.ru/tech-and-hardware/176633-asus-rog-astral-geforce-rtx-5090-poyavilas-na-amazon-za-15-000-pochti-20-tysyach.html",
@@ -773,11 +773,10 @@
   "https://vgtimes.ru/gaming-news/177761-dostizhenie-v-gta-6-s-nenormativnoy-leksikoy-vyzvalo-massovye-blokirovki-na-xbox.html",
   "https://vgtimes.ru/gaming-news/177939-vampire-survivors-poluchit-krossover-s-terraria.html",
   "https://vgtimes.ru/gaming-news/177938-v-tainted-grail-a-king-foretold-zaklinaniya-sobirayut-iz-komponentov-reliz-vesnoy-2027-goda.html",
-  "https://vgtimes.ru/articles/177937-moy-igrovoy-2026-y.html"
+  "https://vgtimes.ru/articles/177937-moy-igrovoy-2026-y.html",
+  "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d094bd0748e37b0dbdb4e27892a5d35c",
-  "01ee8842bce657fa280a0ee70a6cd458",
   "bb005fb75bd730d523e9e2fc2bb1846d",
   "438d78fe5b765a6d7b18fae14019fce9",
   "214ef19d63967b2e83b31acb4ec312c7",
@@ -1275,12 +1274,11 @@
   "ed9772cf89de853877844ce223b67d7d",
   "c9041d07a720ff541a71086ef537cf92",
   "6f307f6f5db6186158dadc150e4fa442",
-  "4a08ec7deea744fab5ddf8ef3416cf54"
+  "4a08ec7deea744fab5ddf8ef3416cf54",
+  "c0b7e00a307d99dad40439eadbd72ec9",
+  "a0da40546c14ad45f420e1755124fb3b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898551",
-  "post-1898554",
-  "post-1898556",
   "post-1898557",
   "post-1898558",
   "post-1898559",
@@ -1777,7 +1775,10 @@
   "post-1899931",
   "post-1899932",
   "post-1899934",
-  "post-1899935"
+  "post-1899935",
+  "post-1899941",
+  "post-1899942",
+  "post-1899944"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
