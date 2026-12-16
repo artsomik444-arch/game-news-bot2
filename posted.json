@@ -782,11 +782,6 @@
   "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e08476749fc8b7eaaa60df5d377720c8",
-  "050d3dfbbdac2ff1803ed8442ec8a006",
-  "d0af87d6e6e4c47f26df21b8d0ad7b80",
-  "9f7371301c293551f04839ece0fcb1eb",
-  "293e311229a51462e5ba0be5ad15c667",
   "170acb3446337ff68e5f9baaf742fa51",
   "746f7bc01b8460058a0b761167b477f0",
   "d9d2fb7216087f1a9a61341cb08412ef",
@@ -1281,10 +1276,14 @@
   "f57916f3759cd3a5eeba9a58ced62b07",
   "549dd265a01a163781e67cb834dc4685",
   "77c6fb259c6d21676e3670d787682512",
-  "bfcf9eb7c5bfb65f28216d268beeb29c"
+  "bfcf9eb7c5bfb65f28216d268beeb29c",
+  "fed0ad0c997e26f8dcb51b30b820bb29",
+  "087f1b807acf603800266693e13cb2ce",
+  "10f391f41e4f39d9dd7af1a6a51b3682",
+  "c8f1cbfe4cddd92e8eb60a6037490966",
+  "40a7aed379cda5483d7ad1052e79feaa"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898631",
   "post-1898632",
   "post-1898633",
   "post-1898634",
@@ -1783,7 +1782,8 @@
   "post-1900168",
   "post-1900169",
   "post-1900170",
-  "post-1900171"
+  "post-1900171",
+  "post-1900177"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
