@@ -299,8 +299,6 @@
   "https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176780-s-pomoschyu-ii-pohitili-dannye-737-793-bankovskih-kart-vklyuchaya-rossiyskie.html",
-  "https://vgtimes.ru/gaming-news/176790-na-the-game-awards-2026-ispolnyat-muzyku-iz-gta-6.html",
   "https://vgtimes.ru/tech-and-hardware/176793-amd-rasshiryaet-fsr-na-starye-i-novye-videokarty-obnovlenie-besplatno-dlya-vladelcev-radeon.html",
   "https://vgtimes.ru/gaming-news/176795-s-trassirovkoy-luchey-gta-6-na-rtx-5080-vydaet-lish-20-fps-neoficialnyy-port-v-1440p.html",
   "https://vgtimes.ru/gaming-news/176794-antichit-forza-horizon-6-presek-234-tysyachi-popytok-ispolzovat-chity-proverku-proshli-301-tysyacha-igrokov.html",
@@ -798,12 +796,11 @@
   "https://vgtimes.ru/gaming-news/178039-mod-sdelal-caricu-goloy-v-genshin-impact.html",
   "https://vgtimes.ru/gaming-news/178043-zriteli-twitch-zvonili-geroyu-gta-6-i-otpravlyali-ego-na-ograblenie-mod-ne-menyal-kod-igry.html",
   "https://vgtimes.ru/gaming-news/178042-gothic-1-remake-razoshlas-tirazhom-v-million-kopiy-za-polgoda-polovinu-prodali-za-pervuyu-nedelyu.html",
-  "https://vgtimes.ru/gaming-news/178046-besplatnoe-izdanie-marathon-pozvolit-igrat-s-druzyami-i-pereyti-v-polnuyu-versiyu-bez-poter.html"
+  "https://vgtimes.ru/gaming-news/178046-besplatnoe-izdanie-marathon-pozvolit-igrat-s-druzyami-i-pereyti-v-polnuyu-versiyu-bez-poter.html",
+  "https://vgtimes.ru/cosplay/178051-kospley-na-shedouhart-iz-igry-baldurs-gate-3-ot-fishy-cosplay-4-foto.html",
+  "https://vgtimes.ru/gaming-news/178050-rivals-iz-roblox-debyutiruet-na-kibersportivnom-turnire-32-igroka-srazyatsya-za-250-tys.-na-esports-nations-cup-2027.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "25d3d5939d6fb1f0aa2ff91d06ec1df9",
-  "4c47bf5cf403c439f765ebf869ebc532",
-  "1f5c4f707afdb1365cf1cc6cae25f262",
   "0f6f3228a350eaefbe14fb12329d64d1",
   "07e8924deb039550ef58e42cc01337a5",
   "d189d81b388fe071dab422336d263f9e",
@@ -1300,16 +1297,12 @@
   "d056b781d4f040d1f4eda4aa17ba62e6",
   "eb5ef907505754a69e856123cbabf3ad",
   "55c8388e0ca7f6727d3c5ccd3d9d1c37",
-  "9190a3d0de0336f5d7ee57a4fc388cb3"
+  "9190a3d0de0336f5d7ee57a4fc388cb3",
+  "8f37fcf6b4a0267edb1e591762470c31",
+  "684d85647c589fd617375e9029ac0b03",
+  "12f76bbd49cb34f6d7fb67d2a48637f2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898990",
-  "post-1898845",
-  "post-1898846",
-  "post-1898850",
-  "post-1898851",
-  "post-1898854",
-  "post-1898856",
   "post-1898860",
   "post-1899015",
   "post-1898863",
@@ -1802,7 +1795,14 @@
   "post-1900353",
   "post-1900354",
   "post-1900357",
-  "post-1900358"
+  "post-1900358",
+  "post-1900360",
+  "post-1900362",
+  "post-1900364",
+  "post-1900365",
+  "post-1900366",
+  "post-1900367",
+  "post-1900368"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
