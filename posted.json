@@ -279,10 +279,10 @@
   "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna",
   "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven",
-  "https://stopgame.ru/newsdata/73916/lost_records_bloom_and_rage_prevratyat_v_serial"
+  "https://stopgame.ru/newsdata/73916/lost_records_bloom_and_rage_prevratyat_v_serial",
+  "https://stopgame.ru/newsdata/73917/simulyator_taksista_rideshare_stimulator_podkatit_k_relizu_9_fevralya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176773-arhiv-gta-vi-s-eskizami-i-promezhutochnymi-versiyami-popal-v-nacionalnuyu-biblioteku-francii.html",
   "https://vgtimes.ru/video/176720-v-port-star-wars-battlefront-3-dobavili-kosmicheskie-boi-i-ispravili-oshibki-s-geroyami-i-rezhimom-galactic-conquest.html",
   "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
   "https://vgtimes.ru/gaming-news/176785-mod-witcher-online-dobavil-sovmestnoe-prohozhdenie-syuzhetnyh-kvestov-i-pvp-arenu-v-tussente.html",
@@ -781,7 +781,8 @@
   "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
   "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html",
   "https://vgtimes.ru/gaming-news/178009-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-simulyator-avtomobiley-s-otkrytym-mirom-i-fayting-na-20-igrokov.html",
-  "https://vgtimes.ru/guides/178011-prohozhdenie-aktov-5-i-6-v-path-of-exile-2-1.0-vse-lokacii-bossy-i-nagrady.html"
+  "https://vgtimes.ru/guides/178011-prohozhdenie-aktov-5-i-6-v-path-of-exile-2-1.0-vse-lokacii-bossy-i-nagrady.html",
+  "https://vgtimes.ru/gaming-news/178012-v-neoficialnom-pk-porte-gta-6-pokazali-mod-s-geroinyami-umamusume-vmesto-dzheysona-i-lyusii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "25e6435fed0c44ebfde6a090e80c5849",
@@ -1286,10 +1287,6 @@
   "3bbc258754b65f9f16c50c566f83a6f4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898713",
-  "post-1898715",
-  "post-1898725",
-  "post-1898726",
   "post-1898731",
   "post-1898742",
   "post-1898747",
@@ -1785,7 +1782,11 @@
   "post-1900255",
   "post-1900257",
   "post-1900258",
-  "post-1900260"
+  "post-1900260",
+  "post-1900262",
+  "post-1900263",
+  "post-1900265",
+  "post-1900266"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
