@@ -297,11 +297,10 @@
   "https://stopgame.ru/newsdata/73931/big_walk_pobedila_v_nominacii_igra_goda_ot_pc_gamer",
   "https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
   "https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone",
-  "https://stopgame.ru/newsdata/73934/pereizdanie_gungrave_gore_startuet_25_marta"
+  "https://stopgame.ru/newsdata/73934/pereizdanie_gungrave_gore_startuet_25_marta",
+  "https://stopgame.ru/newsdata/73935/soavtor_myst_rend_miller_obyavil_chto_pokidaet_cyan_worlds_i_uhodit_na_pensiyu"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176842-v-wuthering-waves-22-dekabrya-dobavyat-russkiy-yazyk-novyy-region-i-letayuschuyu-mashinu-s-pushkami.html",
-  "https://vgtimes.ru/gaming-news/176862-iz-za-slabyh-prodazh-mortal-kombat-1-netherrealm-reshila-perezapustit-seriyu-insaydery.html",
   "https://vgtimes.ru/gaming-news/176874-v-fortnite-infinite-pobediteli-smogut-pereyti-v-drugoy-match-i-sohranit-snaryazhenie.html",
   "https://vgtimes.ru/tech-and-hardware/176878-best-buy-otkazala-v-vozvrate-deneg-za-rtx-5080-s-nakleykoy-rtx-5060-hotya-obeschala-vernut-dengi.html",
   "https://vgtimes.ru/gaming-news/176844-modder-perenes-originalnuyu-diablo-v-diablo-ii-resurrected-i-dobavil-pereklyuchenie-grafiki-pryamo-vo-vremya-boya.html",
@@ -799,11 +798,11 @@
   "https://vgtimes.ru/video/178081-v-aion-2-startoval-vtoroy-sezon-vyshel-rolik-s-novym-oruzhiem-i-nachalos-sobytie-twitch-drops.html",
   "https://vgtimes.ru/gaming-news/178082-v-arknights-endfield-mikrofrizy-ischezli-posle-otkata-na-drayver-nvidia-ot-yanvarya-2026-goda.html",
   "https://vgtimes.ru/gaming-news/178083-dlya-neoficialnogo-pk-porta-gta-6-vypustili-masshtabnyy-mod-s-pokupkoy-i-obustroystvom-nedvizhimosti.html",
-  "https://vgtimes.ru/top-and-the-best/76072-luchshie-besplatnye-igry-Android-iOS.html"
+  "https://vgtimes.ru/top-and-the-best/76072-luchshie-besplatnye-igry-Android-iOS.html",
+  "https://vgtimes.ru/gaming-news/178084-v-gta-6-igrok-ispolzoval-policiyu-chtoby-otkryt-dver-magazina-vzorval-bombu-i-dozhdalsya-kopov.html",
+  "https://vgtimes.ru/gaming-news/178086-nexus-mods-zapustil-hab-dlya-modov-gta-6-do-vyhoda-igry-na-pk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "60a8992a2d25786cca5d27245b80d262",
-  "4ec67249adaa60e0711beeb3ea7f9426",
   "10a6a5684cd1d9811078e0a4c7032f6e",
   "2a4223c637233b53736b563da185cbea",
   "19f0068660360b581c0b7b65a6e9383a",
@@ -1301,7 +1300,9 @@
   "4d3674f15d8ed6eaebc9e794904a8f42",
   "9c2a7ddf055b67a099ac4e8344d2a45e",
   "efe9c9dc0f00060904ada56421126d78",
-  "ec74bf9fc146d03ad0c20349d9c27462"
+  "ec74bf9fc146d03ad0c20349d9c27462",
+  "624cd521f55eb17782498b434f823012",
+  "4cecd5ff3333ad040115f17266bcfbeb"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898905",
@@ -2244,7 +2245,8 @@
   "sdQdMSG8oKGWJdYu53XRAY",
   "ZR7YMRPhrwbpRQRGTZXWxh",
   "m2DehRPBuNvrmBRrnaTsiE",
-  "Buxy34i7GXgoKx5AjyiNgn"
+  "Buxy34i7GXgoKx5AjyiNgn",
+  "kYSAaydyByDeF3GCD3FrzY"
  ],
  "_meta": {
   "day": "2026-12-18",
