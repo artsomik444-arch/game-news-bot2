@@ -281,11 +281,12 @@
   "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven",
   "https://stopgame.ru/newsdata/73916/lost_records_bloom_and_rage_prevratyat_v_serial",
   "https://stopgame.ru/newsdata/73917/simulyator_taksista_rideshare_stimulator_podkatit_k_relizu_9_fevralya",
-  "https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group"
+  "https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group",
+  "https://stopgame.ru/newsdata/73919/shrayer_utekshiy_trailer_remeyka_kotor_chut_ne_ubrali_iz_programmy_tga",
+  "https://stopgame.ru/newsdata/73920/obschaya_auditoriya_valor_mortis_vyrosla_do_milliona_igrokov",
+  "https://stopgame.ru/newsdata/73921/vzaimnoe_nedoverie_i_yumor_siara_berkli_i_trevis_fimmel_ob_otnosheniyah_ciri_i_zeyna_v_the_witcher_4"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176800-fallout-perestala-oschuschatsya-rpg-iz-za-uproscheniya-mehanik-kris-avellon.html",
-  "https://vgtimes.ru/tech-and-hardware/176810-anthropic-vykupila-izlishki-gpu-u-ii-podrazdeleniya-spacex-sdelka-proshla-s-bolshoy-skidkoy.html",
   "https://vgtimes.ru/gaming-news/176825-sobytiya-silk-silver-v-crusader-kings-iii-perepishut-ii-teksty-ne-proshli-proverku-kachestva.html",
   "https://vgtimes.ru/gaming-news/176761-niko-bellik-vernulsya-v-gta-6-snachala-razrabotchiki-hoteli-dobavit-personazha-iz-balkanskogo-kartelya.html",
   "https://vgtimes.ru/quizzes/934-test-samye-bezumnye-sekrety-gta.-ugadayte-kakoy-iz-nih-nastoyaschiy.html",
@@ -783,7 +784,9 @@
   "https://vgtimes.ru/gaming-news/178014-ii-sozdal-svoyu-forza-za-48-chasov-v-gonku-s-trassoy-na-24-km-mozhno-igrat-pryamo-v-brauzere.html",
   "https://vgtimes.ru/gaming-news/178019-vedmaka-4-dobavili-v-spiski-zhelaemogo-2-mln-raz-za-pyat-dney-pervyy-million-nabralsya-za-sutki.html",
   "https://vgtimes.ru/gaming-news/178023-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-polnocennuyu-ozvuchku.html",
-  "https://vgtimes.ru/gaming-news/178024-neoficialnyy-pk-port-gta-6-zapustili-na-gtx-1060-i-gtx-1050-ti-i-pokazali-kak-videokarty-2016-goda-spravilis-s-igroy.html"
+  "https://vgtimes.ru/gaming-news/178024-neoficialnyy-pk-port-gta-6-zapustili-na-gtx-1060-i-gtx-1050-ti-i-pokazali-kak-videokarty-2016-goda-spravilis-s-igroy.html",
+  "https://vgtimes.ru/gaming-news/178020-v-dokev-skeytbordy-ispolzuyut-v-boyu-a-v-gorodskih-lokaciyah-igrayut-v-yutnori-i-darts-reliz-v-2028.html",
+  "https://vgtimes.ru/gaming-news/178027-squadron-42-vyydet-30-iyunya-2027-v-igre-snimalis-hemill-oldman-kavill-i-serkis.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "204eff51f7e8fafc8b207750fdbf5aaf",
@@ -1288,9 +1291,6 @@
   "259c2a52513d31ccc43251d73669332b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898768",
-  "post-1898770",
-  "post-1898771",
   "post-1898772",
   "post-1898776",
   "post-1898779",
@@ -1787,7 +1787,10 @@
   "post-1900278",
   "post-1900279",
   "post-1900280",
-  "post-1900281"
+  "post-1900281",
+  "post-1900282",
+  "post-1900284",
+  "post-1900285"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2211,7 +2214,10 @@
   "bGJpAX6dDUuZKomzVcFjRD",
   "SQoQ85rpcmuFrsaCMBrg3E",
   "Es7dDsuSWRwWgZgpqstPih",
-  "n4N8esooypSdW6A5NREjk9"
+  "n4N8esooypSdW6A5NREjk9",
+  "TPU2Q8E5QoY7bMzAd3hAnP",
+  "958rpTiGy46MGr3i4Vv5Sf",
+  "qGoF87V4C4Z7eu4pEwDJu8"
  ],
  "_meta": {
   "day": "2026-12-17",
