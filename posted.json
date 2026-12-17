@@ -280,7 +280,6 @@
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176705-pavel-durov-pokazal-kostyum-dlya-sleduyuschey-prezentacii.html",
   "https://vgtimes.ru/tech-and-hardware/176706-lumine-2-proshel-cyberpunk-2077-i-spider-man-2-na-odnoy-rtx-5090-upravlenie-cherez-skrinshoty-i-mysh.html",
   "https://vgtimes.ru/video/176709-helldivers-2-poluchit-varbond-po-dyune-s-tematicheskoy-broney-i-oruzhiem-15-dekabrya.html",
   "https://vgtimes.ru/gaming-news/176753-iz-the-adventures-of-elliot-udalili-denuvo-spustya-polgoda-posle-vyhoda-igru-uzhe-uspeli-vzlomat.html",
@@ -779,7 +778,8 @@
   "https://vgtimes.ru/gaming-news/177993-starglade-poluchila-obnovlenie-desyat-novyh-geroev-skiny-i-vtoraya-karta.html",
   "https://vgtimes.ru/news/177994-playstation-blog-pozdravil-s-prazdnikami-vmeste-s-insomniac-naughty-dog-i-cd-projekt-red.html",
   "https://vgtimes.ru/gaming-news/177995-v-gta-vi-na-xbox-i-ps5-propadaet-kontent-ultimate-edition-igroki-lishayutsya-odezhdy-oruzhiya-i-dostupa-k-magazinam.html",
-  "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html"
+  "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html",
+  "https://vgtimes.ru/movies-and-tv-series/177999-v-set-utekla-scena-posle-titrov-mstiteley-doktor-dum-chto-pokazali-v-rolike.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "170acb3446337ff68e5f9baaf742fa51",
@@ -1284,15 +1284,6 @@
   "40a7aed379cda5483d7ad1052e79feaa"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898632",
-  "post-1898633",
-  "post-1898634",
-  "post-1898635",
-  "post-1898636",
-  "post-1898639",
-  "post-1898640",
-  "post-1898644",
-  "post-1898645",
   "post-1898646",
   "post-1898647",
   "post-1898649",
@@ -1783,7 +1774,16 @@
   "post-1900169",
   "post-1900170",
   "post-1900171",
-  "post-1900177"
+  "post-1900177",
+  "post-1900183",
+  "post-1900188",
+  "post-1900189",
+  "post-1900191",
+  "post-1900193",
+  "post-1900194",
+  "post-1900200",
+  "post-1900202",
+  "post-1900205"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2198,7 +2198,9 @@
   "pWV6NXMApUy9AVHvWMQWkX",
   "nzn82ibQUZqMbeHeagTpsG",
   "rYbxjMyXUWAaugzN8mVLCd",
-  "Zt8UgPYPn5zs37y9U3LYJT"
+  "Zt8UgPYPn5zs37y9U3LYJT",
+  "tPPuehVPiZX9TyfZibpp8P",
+  "tN9xkBAtrqkFiYTGvAFw74"
  ],
  "_meta": {
   "day": "2026-12-17",
