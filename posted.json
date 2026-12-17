@@ -277,12 +277,10 @@
   "https://stopgame.ru/newsdata/73912/ubisoft_naznachila_vyhodca_iz_creative_assembly_i_dice_glavnym_po_rayman_beyond_good_and_evil_i_might_and_magic",
   "https://stopgame.ru/newsdata/73908/predposlednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
   "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
-  "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
+  "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna",
+  "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176711-alien-trilogy-definitive-edition-vyydet-s-sohraneniyami-i-pereklyucheniem-grafiki-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/176713-thief-reign-of-ash-obedinit-stels-poshagovuyu-taktiku-i-kartochnuyu-kolodu-reliz-letom-2027.html",
-  "https://vgtimes.ru/gaming-news/176715-v-ready-or-not-dobavili-missii-s-soprovozhdeniem-vip-i-formu-nacgvardii-ssha.html",
   "https://vgtimes.ru/gaming-news/176765-sozdatel-minecraft-pokazal-prototip-novoy-pesochnicy-s-celoy-planetoy.html",
   "https://vgtimes.ru/video/176718-neoficialnyy-port-star-wars-rebel-strike-dlya-pc-podderzhivaet-kooperativ-i-razreshenie-4k.html",
   "https://vgtimes.ru/gaming-news/176773-arhiv-gta-vi-s-eskizami-i-promezhutochnymi-versiyami-popal-v-nacionalnuyu-biblioteku-francii.html",
@@ -779,10 +777,12 @@
   "https://vgtimes.ru/movies-and-tv-series/177999-v-set-utekla-scena-posle-titrov-mstiteley-doktor-dum-chto-pokazali-v-rolike.html",
   "https://vgtimes.ru/gaming-news/178000-novuyu-igru-pro-dzheymsa-bonda-teper-mozhno-proyti-besplatno-007-first-light-i-esche-desyatki-igr-popolnili-servis-amazon.html",
   "https://vgtimes.ru/gaming-news/178002-igroki-izbivayut-parikmahershu-v-gta-6-radi-ochkov-kotoryh-net-v-prodazhe.html",
-  "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html"
+  "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html",
+  "https://vgtimes.ru/gaming-news/178006-ea-i-savvy-games-group-obedinyatsya-v-savvy-entertainment-upravlyat-budet-endryu-uilson.html",
+  "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
+  "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6be0946569d1fac8dc37f33b63622a44",
   "78cf3a15d47a7cd7f1804edccb75ce69",
   "e321e619189e444ba2770e235edbb7c8",
   "c691447ae8b6bd3811ff4f812bc9539c",
@@ -1281,7 +1281,8 @@
   "c85d8fc22a36d81db7430a287bf52d16",
   "7b7c1785aed541261bc47c69bf462de6",
   "e2cc5af47782523241458b92ce94fb58",
-  "afafc27e0655f8dadb7ce000a3ebeee8"
+  "afafc27e0655f8dadb7ce000a3ebeee8",
+  "f1a40f1d763a2b8b4dc3c310b5a64d1d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898688",
@@ -2203,7 +2204,8 @@
   "tN9xkBAtrqkFiYTGvAFw74",
   "AfWLhnLHyf7MSochbxjGj4",
   "aVKjYdYTytAoSAtcDjVncb",
-  "EZGfRo6mDjmyjyzknTWARQ"
+  "EZGfRo6mDjmyjyzknTWARQ",
+  "bGJpAX6dDUuZKomzVcFjRD"
  ],
  "_meta": {
   "day": "2026-12-17",
