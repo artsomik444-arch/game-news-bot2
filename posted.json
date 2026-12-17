@@ -286,11 +286,10 @@
   "https://stopgame.ru/newsdata/73920/obschaya_auditoriya_valor_mortis_vyrosla_do_milliona_igrokov",
   "https://stopgame.ru/newsdata/73921/vzaimnoe_nedoverie_i_yumor_siara_berkli_i_trevis_fimmel_ob_otnosheniyah_ciri_i_zeyna_v_the_witcher_4",
   "https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
-  "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz"
+  "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
+  "https://stopgame.ru/newsdata/73924/dokev_ot_avtorov_crimson_desert_vyydet_v_2028_m_smotrite_geympleynyy_trailer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/quizzes/934-test-samye-bezumnye-sekrety-gta.-ugadayte-kakoy-iz-nih-nastoyaschiy.html",
-  "https://vgtimes.ru/gaming-news/176767-resident-evil-dead-aim-poluchila-nativnyy-pk-port-s-kameroy-iz-za-plecha-i-upravleniem-myshyu.html",
   "https://vgtimes.ru/news/176768-lineage-2-ispolnyaetsya-18-let-vo-vseh-versiyah-startovali-prazdnichnye-sobytiya-podarki-i-rozygrysh-mercha.html",
   "https://vgtimes.ru/gaming-news/176769-v-steam-srazu-8-igr-stali-navsegda-besplatnymi-est-ekshen-v-kotorom-mozhno-ispolzovat-svetovoy-mech.html",
   "https://vgtimes.ru/gaming-news/176775-v-demoversii-voyny-mirov-sibir-zaschityat-rybackuyu-hizhinu-ot-marsian-14-dekabrya.html",
@@ -788,12 +787,11 @@
   "https://vgtimes.ru/gaming-news/178020-v-dokev-skeytbordy-ispolzuyut-v-boyu-a-v-gorodskih-lokaciyah-igrayut-v-yutnori-i-darts-reliz-v-2028.html",
   "https://vgtimes.ru/gaming-news/178027-squadron-42-vyydet-30-iyunya-2027-v-igre-snimalis-hemill-oldman-kavill-i-serkis.html",
   "https://vgtimes.ru/movies-and-tv-series/178015-novyy-chuzhoy-bez-ripli-i-weyland-sebastyan-vanichek-snimet-samostoyatelnyy-film-obscura.html",
-  "https://vgtimes.ru/gaming-news/178028-gta-6-vyglyadit-ubeditelnee-the-matrix-awakens-digital-foundry-sravnila-grafiku-na-xbox-series-x.html"
+  "https://vgtimes.ru/gaming-news/178028-gta-6-vyglyadit-ubeditelnee-the-matrix-awakens-digital-foundry-sravnila-grafiku-na-xbox-series-x.html",
+  "https://vgtimes.ru/gaming-news/178031-r.e.p.o.-vyydet-iz-rannego-dostupa-v-2027-godu-sleduyuschim-i-poslednim-obnovleniem-stanet-versiya-1.0.html",
+  "https://vgtimes.ru/gaming-news/178035-pyat-igr-vklyuchaya-silent-hill-f-i-doom-eternal-mozhno-po-snizhennym-cenam-ceny-nachinayutsya-ot-38-rubley.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "204eff51f7e8fafc8b207750fdbf5aaf",
-  "992a7af53861259d4b634504b440f93d",
-  "0d24ce5701bad2304cd08ee4f21ee7cb",
   "e7a6b820289cd69cc631808a87350358",
   "83b30ac5c0fd5cfc4ed0fa6006383fe7",
   "0c09f6cd54b731a89e46b1d7ae838c60",
@@ -1290,13 +1288,12 @@
   "a2b7d0568cd8f9e450cf140f8b40941c",
   "631b79d34f98841cf65347ec01566da9",
   "3d755e91f2d54685369b2f8d5a841b9f",
-  "259c2a52513d31ccc43251d73669332b"
+  "259c2a52513d31ccc43251d73669332b",
+  "4161d3e3257ce743a415146341227ba9",
+  "ab358a50408bc37e723e2f8ccc46c7c8",
+  "8d59e42b3a9c7dd0a2d193a83b0cfe7c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898798",
-  "post-1898912",
-  "post-1898917",
-  "post-1898811",
   "post-1898813",
   "post-1898816",
   "post-1898817",
@@ -1792,7 +1789,11 @@
   "post-1900295",
   "post-1900297",
   "post-1900298",
-  "post-1900300"
+  "post-1900300",
+  "post-1900302",
+  "post-1900306",
+  "post-1900308",
+  "post-1900309"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2221,7 +2222,8 @@
   "958rpTiGy46MGr3i4Vv5Sf",
   "qGoF87V4C4Z7eu4pEwDJu8",
   "VuvuWZKBAvHKe5qoGiqaXU",
-  "sbKNL7ve4EtpF5vgAPC3N8"
+  "sbKNL7ve4EtpF5vgAPC3N8",
+  "EtbzBmG44QZesehMfcp7x4"
  ],
  "_meta": {
   "day": "2026-12-17",
