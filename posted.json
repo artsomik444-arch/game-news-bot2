@@ -280,7 +280,6 @@
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176753-iz-the-adventures-of-elliot-udalili-denuvo-spustya-polgoda-posle-vyhoda-igru-uzhe-uspeli-vzlomat.html",
   "https://vgtimes.ru/gaming-news/176711-alien-trilogy-definitive-edition-vyydet-s-sohraneniyami-i-pereklyucheniem-grafiki-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/176713-thief-reign-of-ash-obedinit-stels-poshagovuyu-taktiku-i-kartochnuyu-kolodu-reliz-letom-2027.html",
   "https://vgtimes.ru/gaming-news/176715-v-ready-or-not-dobavili-missii-s-soprovozhdeniem-vip-i-formu-nacgvardii-ssha.html",
@@ -779,11 +778,10 @@
   "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html",
   "https://vgtimes.ru/movies-and-tv-series/177999-v-set-utekla-scena-posle-titrov-mstiteley-doktor-dum-chto-pokazali-v-rolike.html",
   "https://vgtimes.ru/gaming-news/178000-novuyu-igru-pro-dzheymsa-bonda-teper-mozhno-proyti-besplatno-007-first-light-i-esche-desyatki-igr-popolnili-servis-amazon.html",
-  "https://vgtimes.ru/gaming-news/178002-igroki-izbivayut-parikmahershu-v-gta-6-radi-ochkov-kotoryh-net-v-prodazhe.html"
+  "https://vgtimes.ru/gaming-news/178002-igroki-izbivayut-parikmahershu-v-gta-6-radi-ochkov-kotoryh-net-v-prodazhe.html",
+  "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b1713c0f136a8410a4672c6e1231f0b4",
-  "7efb7eb90f73b5f08e333d8109e63b68",
   "6be0946569d1fac8dc37f33b63622a44",
   "78cf3a15d47a7cd7f1804edccb75ce69",
   "e321e619189e444ba2770e235edbb7c8",
@@ -1281,19 +1279,11 @@
   "b700b923140cb4938ade74c725d6b879",
   "1af6df829f75d7b016b5b3b2e56a4da4",
   "c85d8fc22a36d81db7430a287bf52d16",
-  "7b7c1785aed541261bc47c69bf462de6"
+  "7b7c1785aed541261bc47c69bf462de6",
+  "e2cc5af47782523241458b92ce94fb58",
+  "afafc27e0655f8dadb7ce000a3ebeee8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898653",
-  "post-1898654",
-  "post-1898656",
-  "post-1898665",
-  "post-1898669",
-  "post-1898670",
-  "post-1898678",
-  "post-1898679",
-  "post-1898681",
-  "post-1898686",
   "post-1898688",
   "post-1898690",
   "post-1898694",
@@ -1783,7 +1773,17 @@
   "post-1900212",
   "post-1900219",
   "post-1900220",
-  "post-1900222"
+  "post-1900222",
+  "post-1900223",
+  "post-1900226",
+  "post-1900230",
+  "post-1900231",
+  "post-1900232",
+  "post-1900233",
+  "post-1900235",
+  "post-1900236",
+  "post-1900238",
+  "post-1900239"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2202,7 +2202,8 @@
   "tPPuehVPiZX9TyfZibpp8P",
   "tN9xkBAtrqkFiYTGvAFw74",
   "AfWLhnLHyf7MSochbxjGj4",
-  "aVKjYdYTytAoSAtcDjVncb"
+  "aVKjYdYTytAoSAtcDjVncb",
+  "EZGfRo6mDjmyjyzknTWARQ"
  ],
  "_meta": {
   "day": "2026-12-17",
