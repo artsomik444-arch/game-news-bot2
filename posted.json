@@ -278,11 +278,10 @@
   "https://stopgame.ru/newsdata/73908/predposlednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
   "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna",
-  "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven"
+  "https://stopgame.ru/newsdata/73915/raskryty_sistemnye_trebovaniya_stranger_than_heaven",
+  "https://stopgame.ru/newsdata/73916/lost_records_bloom_and_rage_prevratyat_v_serial"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176765-sozdatel-minecraft-pokazal-prototip-novoy-pesochnicy-s-celoy-planetoy.html",
-  "https://vgtimes.ru/video/176718-neoficialnyy-port-star-wars-rebel-strike-dlya-pc-podderzhivaet-kooperativ-i-razreshenie-4k.html",
   "https://vgtimes.ru/gaming-news/176773-arhiv-gta-vi-s-eskizami-i-promezhutochnymi-versiyami-popal-v-nacionalnuyu-biblioteku-francii.html",
   "https://vgtimes.ru/video/176720-v-port-star-wars-battlefront-3-dobavili-kosmicheskie-boi-i-ispravili-oshibki-s-geroyami-i-rezhimom-galactic-conquest.html",
   "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
@@ -780,13 +779,11 @@
   "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html",
   "https://vgtimes.ru/gaming-news/178006-ea-i-savvy-games-group-obedinyatsya-v-savvy-entertainment-upravlyat-budet-endryu-uilson.html",
   "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
-  "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html"
+  "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html",
+  "https://vgtimes.ru/gaming-news/178009-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-simulyator-avtomobiley-s-otkrytym-mirom-i-fayting-na-20-igrokov.html",
+  "https://vgtimes.ru/guides/178011-prohozhdenie-aktov-5-i-6-v-path-of-exile-2-1.0-vse-lokacii-bossy-i-nagrady.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "78cf3a15d47a7cd7f1804edccb75ce69",
-  "e321e619189e444ba2770e235edbb7c8",
-  "c691447ae8b6bd3811ff4f812bc9539c",
-  "a638a6a7dbb0f9ba8da8739991b4f301",
   "25e6435fed0c44ebfde6a090e80c5849",
   "2be991042f6414ee717200f310890db3",
   "9ff3994e8ab5516f47a5a7c0ffd79446",
@@ -1282,17 +1279,13 @@
   "7b7c1785aed541261bc47c69bf462de6",
   "e2cc5af47782523241458b92ce94fb58",
   "afafc27e0655f8dadb7ce000a3ebeee8",
-  "f1a40f1d763a2b8b4dc3c310b5a64d1d"
+  "f1a40f1d763a2b8b4dc3c310b5a64d1d",
+  "46add181bf8b903a04b682ea2250524c",
+  "32ac83ffa27b0457163af416c3bfcc2a",
+  "f7cff0afb2a9de77f96a097d15da056d",
+  "3bbc258754b65f9f16c50c566f83a6f4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898688",
-  "post-1898690",
-  "post-1898694",
-  "post-1898696",
-  "post-1898700",
-  "post-1898706",
-  "post-1898708",
-  "post-1898712",
   "post-1898713",
   "post-1898715",
   "post-1898725",
@@ -1784,7 +1777,15 @@
   "post-1900235",
   "post-1900236",
   "post-1900238",
-  "post-1900239"
+  "post-1900239",
+  "post-1900243",
+  "post-1900244",
+  "post-1900248",
+  "post-1900254",
+  "post-1900255",
+  "post-1900257",
+  "post-1900258",
+  "post-1900260"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2205,7 +2206,8 @@
   "AfWLhnLHyf7MSochbxjGj4",
   "aVKjYdYTytAoSAtcDjVncb",
   "EZGfRo6mDjmyjyzknTWARQ",
-  "bGJpAX6dDUuZKomzVcFjRD"
+  "bGJpAX6dDUuZKomzVcFjRD",
+  "SQoQ85rpcmuFrsaCMBrg3E"
  ],
  "_meta": {
   "day": "2026-12-17",
