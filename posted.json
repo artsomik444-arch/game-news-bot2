@@ -299,7 +299,6 @@
   "https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video/176854-carica-stanet-poslednim-dostupnym-igrokam-arhontom-genshin-impact-ee-debyut-sostoitsya-v-versii-7.3.html",
   "https://vgtimes.ru/gaming-news/176834-pesnya-carly-rae-jepsen-iz-gta-6-voshla-v-britanskiy-top-40-a-chislo-ee-proslushivaniy-v-ssha-vyroslo-na-1100.html",
   "https://vgtimes.ru/gaming-news/176835-v-steam-mozhno-besplatno-skachat-postapokalipticheskiy-survayval-ekshen-days-after.html",
   "https://vgtimes.ru/gaming-news/176856-v-warhammer-40000-speed-freeks-startovali-besplatnye-vyhodnye.html",
@@ -798,11 +797,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178074-mstiteli-sudnyy-den-poluchil-50-na-rotten-tomatoes-i-stal-chetvertym-s-konca-filmom-marvel-po-ocenkam-kritikov.html",
   "https://vgtimes.ru/gaming-news/178076-v-blackfrost-kostry-pridetsya-skladyvat-vruchnuyu-a-posle-smerti-personazh-budet-poluchat-novye-strahi-ranniy-dostup-nachnetsya-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/178075-gta-razvivalas-30-let-bez-perezapuskov-rockstar-uluchshala-formulu-a-ne-menyala-ee-s-nulya.html",
-  "https://vgtimes.ru/gaming-news/178077-igrok-v-gta-6-ustroil-boynyu-oboydya-zapret-na-oruzhie.html"
+  "https://vgtimes.ru/gaming-news/178077-igrok-v-gta-6-ustroil-boynyu-oboydya-zapret-na-oruzhie.html",
+  "https://vgtimes.ru/movies-and-tv-series/178080-paapa-essiedu-v-roli-sneypa-poluchil-aplodismenty-na-premere-seriala-garri-potter.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "98bc3adde40585328db0bc5e00c4bb9a",
-  "dff127724df30a31d590f0698f3254e0",
   "d7cadea49c11d983d4bff7f654c398ad",
   "91365f6b164c6c36f8ce4919ce99e56e",
   "cd2af24b9eaa41d6dfbd0e4130fb6297",
@@ -1300,7 +1298,9 @@
   "07c67e41a36fd1017cf2c0c1c31ce19d",
   "c70dc478f7d8d0251a61480a5a348ab4",
   "922cd1d2fddfde1acffcde94dc318a88",
-  "71e2a99ca25aff1d04df01d5ceaa9f13"
+  "71e2a99ca25aff1d04df01d5ceaa9f13",
+  "76b207a1e8a89cf1036ae393247bdb92",
+  "9747b5e77ede95ff632b123f7cd3d1e0"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898905",
@@ -2246,7 +2246,7 @@
   "Buxy34i7GXgoKx5AjyiNgn"
  ],
  "_meta": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "count": 0,
   "next_after": 1797150097.7415457
  }
