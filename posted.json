@@ -287,11 +287,10 @@
   "https://stopgame.ru/newsdata/73921/vzaimnoe_nedoverie_i_yumor_siara_berkli_i_trevis_fimmel_ob_otnosheniyah_ciri_i_zeyna_v_the_witcher_4",
   "https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
   "https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
-  "https://stopgame.ru/newsdata/73924/dokev_ot_avtorov_crimson_desert_vyydet_v_2028_m_smotrite_geympleynyy_trailer"
+  "https://stopgame.ru/newsdata/73924/dokev_ot_avtorov_crimson_desert_vyydet_v_2028_m_smotrite_geympleynyy_trailer",
+  "https://stopgame.ru/newsdata/73925/razrabotchiki_splitgate_i_empulse_izbezhali_zakrytiya_blagodarya_investiciyam_prezhnih_sponsorov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/176768-lineage-2-ispolnyaetsya-18-let-vo-vseh-versiyah-startovali-prazdnichnye-sobytiya-podarki-i-rozygrysh-mercha.html",
-  "https://vgtimes.ru/gaming-news/176769-v-steam-srazu-8-igr-stali-navsegda-besplatnymi-est-ekshen-v-kotorom-mozhno-ispolzovat-svetovoy-mech.html",
   "https://vgtimes.ru/gaming-news/176775-v-demoversii-voyny-mirov-sibir-zaschityat-rybackuyu-hizhinu-ot-marsian-14-dekabrya.html",
   "https://vgtimes.ru/gaming-news/176778-igrok-v-gta-6-ugnal-barzhu-i-prevratil-ee-v-plavuchuyu-stoyanku-dlya-ugnannyh-mashin.html",
   "https://vgtimes.ru/movies-and-tv-series/176777-pervyy-bodi-horror-dc-glinolikiy-vyshel-v-seti.html",
@@ -789,14 +788,11 @@
   "https://vgtimes.ru/movies-and-tv-series/178015-novyy-chuzhoy-bez-ripli-i-weyland-sebastyan-vanichek-snimet-samostoyatelnyy-film-obscura.html",
   "https://vgtimes.ru/gaming-news/178028-gta-6-vyglyadit-ubeditelnee-the-matrix-awakens-digital-foundry-sravnila-grafiku-na-xbox-series-x.html",
   "https://vgtimes.ru/gaming-news/178031-r.e.p.o.-vyydet-iz-rannego-dostupa-v-2027-godu-sleduyuschim-i-poslednim-obnovleniem-stanet-versiya-1.0.html",
-  "https://vgtimes.ru/gaming-news/178035-pyat-igr-vklyuchaya-silent-hill-f-i-doom-eternal-mozhno-po-snizhennym-cenam-ceny-nachinayutsya-ot-38-rubley.html"
+  "https://vgtimes.ru/gaming-news/178035-pyat-igr-vklyuchaya-silent-hill-f-i-doom-eternal-mozhno-po-snizhennym-cenam-ceny-nachinayutsya-ot-38-rubley.html",
+  "https://vgtimes.ru/gaming-news/178037-the-elder-scrolls-arena-teper-rabotaet-bez-dosbox-na-shesti-platformah-port-vyshel-na-unity-6.html",
+  "https://vgtimes.ru/guides/178033-luchshiy-bild-caricy-v-genshin-impact-oruzhie-artefakty-i-otryady.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e7a6b820289cd69cc631808a87350358",
-  "83b30ac5c0fd5cfc4ed0fa6006383fe7",
-  "0c09f6cd54b731a89e46b1d7ae838c60",
-  "9c391206e20cfbdcce6b5a94b30d49ae",
-  "34e4ca294d2e123d5fefedd22991d19a",
   "254f67101c9580c8567edd53bcecae6e",
   "49b3f59d3114bdc7c8c51a09681a2c1d",
   "1a189acf2b492422e5c8f5eafcdb1753",
@@ -1291,18 +1287,14 @@
   "259c2a52513d31ccc43251d73669332b",
   "4161d3e3257ce743a415146341227ba9",
   "ab358a50408bc37e723e2f8ccc46c7c8",
-  "8d59e42b3a9c7dd0a2d193a83b0cfe7c"
+  "8d59e42b3a9c7dd0a2d193a83b0cfe7c",
+  "e07986c0768d757bbaa299e1259e3b1b",
+  "3b6a6ec83de3faecd89680d61e0317e6",
+  "898df21edba6605053918343951076a7",
+  "5c23972dda840899f151e3341eace98e",
+  "804626e8be63e7492e43bcbff871037a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898813",
-  "post-1898816",
-  "post-1898817",
-  "post-1898818",
-  "post-1898819",
-  "post-1898820",
-  "post-1898821",
-  "post-1898962",
-  "post-1898825",
   "post-1898826",
   "post-1898828",
   "post-1898829",
@@ -1793,7 +1785,16 @@
   "post-1900302",
   "post-1900306",
   "post-1900308",
-  "post-1900309"
+  "post-1900309",
+  "post-1900311",
+  "post-1900312",
+  "post-1900313",
+  "post-1900314",
+  "post-1900319",
+  "post-1900322",
+  "post-1900323",
+  "post-1900326",
+  "post-1900328"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2223,7 +2224,9 @@
   "qGoF87V4C4Z7eu4pEwDJu8",
   "VuvuWZKBAvHKe5qoGiqaXU",
   "sbKNL7ve4EtpF5vgAPC3N8",
-  "EtbzBmG44QZesehMfcp7x4"
+  "EtbzBmG44QZesehMfcp7x4",
+  "aWVoiNkZ9XCWeDHFmxM26n",
+  "qfpM9Rurs54ec4PTLxRKLR"
  ],
  "_meta": {
   "day": "2026-12-17",
