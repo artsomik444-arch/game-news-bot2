@@ -298,7 +298,6 @@
   "https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/176777-pervyy-bodi-horror-dc-glinolikiy-vyshel-v-seti.html",
   "https://vgtimes.ru/tech-and-hardware/176776-plata-za-radiochastoty-vyrastet-v-27-raza-k-2031-godu.html",
   "https://vgtimes.ru/news/176780-s-pomoschyu-ii-pohitili-dannye-737-793-bankovskih-kart-vklyuchaya-rossiyskie.html",
   "https://vgtimes.ru/gaming-news/176790-na-the-game-awards-2026-ispolnyat-muzyku-iz-gta-6.html",
@@ -797,7 +796,8 @@
   "https://vgtimes.ru/gaming-news/178037-the-elder-scrolls-arena-teper-rabotaet-bez-dosbox-na-shesti-platformah-port-vyshel-na-unity-6.html",
   "https://vgtimes.ru/guides/178033-luchshiy-bild-caricy-v-genshin-impact-oruzhie-artefakty-i-otryady.html",
   "https://vgtimes.ru/gaming-news/178039-mod-sdelal-caricu-goloy-v-genshin-impact.html",
-  "https://vgtimes.ru/gaming-news/178043-zriteli-twitch-zvonili-geroyu-gta-6-i-otpravlyali-ego-na-ograblenie-mod-ne-menyal-kod-igry.html"
+  "https://vgtimes.ru/gaming-news/178043-zriteli-twitch-zvonili-geroyu-gta-6-i-otpravlyali-ego-na-ograblenie-mod-ne-menyal-kod-igry.html",
+  "https://vgtimes.ru/gaming-news/178042-gothic-1-remake-razoshlas-tirazhom-v-million-kopiy-za-polgoda-polovinu-prodali-za-pervuyu-nedelyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "5f2f67a3194d8d6c6d12a93efcd2e6b9",
@@ -1302,8 +1302,6 @@
   "55c8388e0ca7f6727d3c5ccd3d9d1c37"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898842",
-  "post-1898843",
   "post-1898990",
   "post-1898845",
   "post-1898846",
@@ -1801,7 +1799,9 @@
   "post-1900350",
   "post-1900351",
   "post-1900353",
-  "post-1900354"
+  "post-1900354",
+  "post-1900357",
+  "post-1900358"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
