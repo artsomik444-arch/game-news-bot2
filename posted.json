@@ -316,7 +316,6 @@
   "https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176939-entuziast-vypustil-android-port-world-of-demons.html",
   "https://vgtimes.ru/gaming-news/176941-v-kooperative-rdr2together-do-chetyreh-igrokov-proydut-syuzhet-red-dead-redemption-2.html",
   "https://vgtimes.ru/gaming-news/176948-warhammer-40000-dawn-of-war-4-dostigla-pikovogo-onlayna-v-71-163-igroka-v-steam.html",
   "https://vgtimes.ru/video/176952-v-fortnite-poyavilsya-vremennyy-rezhim-korolevskoy-bitvy-ot-pervogo-lica-bez-stroitelstva.html",
@@ -815,7 +814,8 @@
   "https://vgtimes.ru/gaming-news/178135-v-steam-mozhno-zabrat-v-svoyu-biblioteku-5-besplatnyh-igr-est-aviasimulyator.html",
   "https://vgtimes.ru/movies-and-tv-series/178137-huan-antonio-bayona-postavit-i-sprodyusiruet-film-po-mange-ataka-titanov-dlya-warner-bros..html",
   "https://vgtimes.ru/vgtimes-interviews/178139-intervyu-s-razrabotchikami-genshin-impact-o-snezhnoy.html",
-  "https://vgtimes.ru/gaming-news/178142-halyava-v-fortnite-startoval-winterfest-dva-skina-otdayut-bystree-chem-v-proshlom-godu.html"
+  "https://vgtimes.ru/gaming-news/178142-halyava-v-fortnite-startoval-winterfest-dva-skina-otdayut-bystree-chem-v-proshlom-godu.html",
+  "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8204f91456a3264cd59ab9824f46fa33",
@@ -1320,9 +1320,6 @@
   "7c6305ddd88e8b25f266b817e0b4d47a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899221",
-  "post-1899222",
-  "post-1899224",
   "post-1899226",
   "post-1899227",
   "post-1899230",
@@ -1819,7 +1816,10 @@
   "post-1900751",
   "post-1900753",
   "post-1900755",
-  "post-1900761"
+  "post-1900761",
+  "post-1900764",
+  "post-1900765",
+  "post-1900766"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
