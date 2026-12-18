@@ -308,10 +308,10 @@
   "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
   "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy",
   "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4",
-  "https://stopgame.ru/newsdata/73945/avtory_titan_quest_ii_povedali_o_kontente_iz_reliznogo_obnovleniya_10"
+  "https://stopgame.ru/newsdata/73945/avtory_titan_quest_ii_povedali_o_kontente_iz_reliznogo_obnovleniya_10",
+  "https://stopgame.ru/newsdata/73946/20_minut_geympleya_blackfrost_the_long_dark_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176873-mod-dlya-gta-6-daet-plavnye-60-fps-na-ps5-pereklyuchenie-rezhimov-bez-perezapuska.html",
   "https://vgtimes.ru/gaming-news/176876-v-gta-6-operacii-buckme-s-pometkoy-unknown-mogut-byt-svyazany-s-pokupkoy-kradenogo-i-uslugami-skupschikov.html",
   "https://vgtimes.ru/gaming-news/176879-v-gta-6-mozhno-pozvonit-samomu-sebe-akter-zapisal-15-tysyach-replik-dlya-brayana.html",
   "https://vgtimes.ru/gaming-news/176884-v-gta-6-nelzya-snyat-nomer-v-gostinice-igroki-nazyvayut-eto-shagom-nazad-po-sravneniyu-s-rdr-2.html",
@@ -810,11 +810,10 @@
   "https://vgtimes.ru/gaming-news/178102-persona-4-revival-trebuet-rtx-3070-ti-dlya-1080p-vdvoe-moschnee-chem-persona-3-reload.html",
   "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html",
   "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html"
+  "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html",
+  "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3bb80918e937d7e8d56a7d8d62ee43e8",
-  "8c3c0b54544a4961d4811f54357d0fab",
   "cb808a7b4580aec1cb0a9360cabe187a",
   "0fbc751d37e058faf0e70034108d8e07",
   "8dc314a14ab2cfa66af01691af0f6b19",
@@ -1312,11 +1311,11 @@
   "b6428c2ef6ad6c5ad293b9197ae4ba97",
   "5a75eada9d75f8d1632a61502d4704ea",
   "fc61a4fd15d2076bd12d529b5be9bfd4",
-  "d5dd028cfe29758a9ee1ad73245b2c78"
+  "d5dd028cfe29758a9ee1ad73245b2c78",
+  "c1288e1cbdec80f8ee44ff2608b31e3a",
+  "edb0760a49c456bb7d8b7a5e383a4f35"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899115",
-  "post-1899119",
   "post-1899120",
   "post-1899121",
   "post-1899123",
@@ -1814,7 +1813,9 @@
   "post-1900689",
   "post-1900690",
   "post-1900691",
-  "post-1900694"
+  "post-1900694",
+  "post-1900700",
+  "post-1900701"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
