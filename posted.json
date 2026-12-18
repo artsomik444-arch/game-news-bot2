@@ -818,10 +818,6 @@
   "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1cd7d9b1f146fe10022d55f4095eb7e9",
-  "9ad548b055c053da1598fb187097cd56",
-  "847d6b39fadf3ab58f67e090eb381f8f",
-  "b6eaea0292f643b6fee8bc256c7f2669",
   "bb981e1ea90ca6fa096c817819f1d189",
   "c94280858bc6af518537a0707339ddd8",
   "4b3557033ad607451b99e732cb2e9c20",
@@ -1317,10 +1313,13 @@
   "54617b1c8bdb2b9ab43309e9f5c26567",
   "8ad783f2f0ffcff4ec7f030e3e1c1d87",
   "d6e94f3052dc3809e35fe7ac85b775c4",
-  "1d44f3c35f5fc293cbdcc3ac5373038b"
+  "1d44f3c35f5fc293cbdcc3ac5373038b",
+  "a64019109757d0f995d106309db24905",
+  "072872db396bd1a51dcadb57f266a9ee",
+  "23d1a40a76069d0616f415bd5791fed4",
+  "6cfea86fec61f61b2de222a7e2b97532"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899233",
   "post-1899234",
   "post-1899235",
   "post-1899236",
@@ -1819,7 +1818,8 @@
   "post-1900773",
   "post-1900775",
   "post-1900776",
-  "post-1900780"
+  "post-1900780",
+  "post-1900790"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
