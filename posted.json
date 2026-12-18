@@ -309,12 +309,10 @@
   "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy",
   "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4",
   "https://stopgame.ru/newsdata/73945/avtory_titan_quest_ii_povedali_o_kontente_iz_reliznogo_obnovleniya_10",
-  "https://stopgame.ru/newsdata/73946/20_minut_geympleya_blackfrost_the_long_dark_2"
+  "https://stopgame.ru/newsdata/73946/20_minut_geympleya_blackfrost_the_long_dark_2",
+  "https://stopgame.ru/newsdata/73947/kompaniya_neon_snimet_polnometrazhnyy_film_po_outlast"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176876-v-gta-6-operacii-buckme-s-pometkoy-unknown-mogut-byt-svyazany-s-pokupkoy-kradenogo-i-uslugami-skupschikov.html",
-  "https://vgtimes.ru/gaming-news/176879-v-gta-6-mozhno-pozvonit-samomu-sebe-akter-zapisal-15-tysyach-replik-dlya-brayana.html",
-  "https://vgtimes.ru/gaming-news/176884-v-gta-6-nelzya-snyat-nomer-v-gostinice-igroki-nazyvayut-eto-shagom-nazad-po-sravneniyu-s-rdr-2.html",
   "https://vgtimes.ru/tech-and-hardware/176889-intel-podtverdila-apparatnuyu-oshibku-hyper-threading-v-core-ispravleniya-ne-budet-status-no-fix.html",
   "https://vgtimes.ru/gaming-news/176892-v-utechke-raskryli-detali-project-flx-ot-riot-games-matchi-3-na-3-i-geroi-so-sposobnostyami.html",
   "https://vgtimes.ru/gaming-news/176895-v-gta-6-mozhno-smenit-odezhdu-chtoby-sbrosit-rozysk-posle-ogrableniya.html",
@@ -811,7 +809,10 @@
   "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html",
   "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html",
-  "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html"
+  "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html",
+  "https://vgtimes.ru/guides/178124-silver-palace-gayd-dlya-novichkov-reroll-luchshie-personazhi-i-ozareniya.html",
+  "https://vgtimes.ru/gaming-news/178123-v-lords-of-the-fallen-ii-dobivanie-daet-neuyazvimost-i-pozvolyaet-vosstanovit-zdorove.html",
+  "https://vgtimes.ru/gaming-news/178126-the-game-awards-2026-sobrala-205-mln-prosmotrov-pryamogo-efira-na-20-bolshe-chem-godom-ranee.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "cb808a7b4580aec1cb0a9360cabe187a",
@@ -1316,10 +1317,6 @@
   "edb0760a49c456bb7d8b7a5e383a4f35"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899120",
-  "post-1899121",
-  "post-1899123",
-  "post-1899126",
   "post-1899129",
   "post-1899132",
   "post-1899138",
@@ -1815,7 +1812,11 @@
   "post-1900691",
   "post-1900694",
   "post-1900700",
-  "post-1900701"
+  "post-1900701",
+  "post-1900705",
+  "post-1900709",
+  "post-1900711",
+  "post-1900713"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2272,7 +2273,8 @@
   "zKC9buPEKsHWFTkaV6acJE",
   "hjGqmFiBgnxosvvQ9qixjM",
   "r6ZQiSfXHQpFRcHazSZzZg",
-  "jv5UdhX2ynkYFHku3pWNYn"
+  "jv5UdhX2ynkYFHku3pWNYn",
+  "9DpCLj49CXGpW7vN3SxaFL"
  ],
  "_meta": {
   "day": "2026-12-18",
