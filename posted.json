@@ -303,10 +303,6 @@
   "https://stopgame.ru/newsdata/73937/luchshie_novinki_steam_za_noyabr_football_manager_27_remaster_shrek_2_dlc_k_euro_truck_simulator_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html",
-  "https://vgtimes.ru/gaming-news/176896-modder-vosstanovil-vyrezannoe-polzanie-v-gta-6-ono-rabotaet-no-bez-strelby.html",
-  "https://vgtimes.ru/gaming-news/176846-zapechatannuyu-kopiyu-gta-dlya-ps1-prodali-za-25-tysyach-na-fone-azhiotazha-vokrug-gta-6.html",
-  "https://vgtimes.ru/articles/176628-ii-puzyr-lopnet.html",
   "https://vgtimes.ru/gaming-news/176852-sherif-ostanovil-ugnannyy-shkolnyy-avtobus-taranom-i-sravnil-pogonyu-s-gta-6.html",
   "https://vgtimes.ru/movies-and-tv-series/176853-bratya-russo-izmenili-kadr-v-mstitelyah-sudnyy-den-v-chest-chedvika-bouzmana-letisha-rayt.html",
   "https://vgtimes.ru/news/176858-v-gta-6-nashli-eksployt-mozhno-sdat-mashinu-rendi-ne-sadyas-za-rul-i-ne-dat-srabotat-trekeru.html",
@@ -802,12 +798,13 @@
   "https://vgtimes.ru/gaming-news/178087-gpt-63-astra-pomogla-sozdat-brauzernye-gonochnye-igry-v-duhe-need-for-speed-i-cyberpunk-2077.html",
   "https://vgtimes.ru/gaming-news/178089-rockstar-vypustila-otkrovennuyu-pesnyu-real-dimez-i-raskryla-kakoy-variant-teksta-vybral-dzheyson-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/178091-gta-6-prevraschayut-v-igru-pro-cheloveka-pauka-pokazan-neobychnyy-mod-dlya-neoficialnogo-pk-porta.html",
-  "https://vgtimes.ru/movies-and-tv-series/178092-tom-hardi-zaderzhivaet-semki-gangsterlenda-uvlekshis-gta-vi.html"
+  "https://vgtimes.ru/movies-and-tv-series/178092-tom-hardi-zaderzhivaet-semki-gangsterlenda-uvlekshis-gta-vi.html",
+  "https://vgtimes.ru/gaming-news/178095-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-sredi-nih-vyzhivanie-v-mire-zombi-i-simulyator-yaponskogo-drifta.html",
+  "https://vgtimes.ru/movies-and-tv-series/178098-dyuna-chast-tretya-i-mstiteli-doktor-dum-poyavyatsya-v-rossiyskih-kinoteatrah-14-yanvarya.html",
+  "https://vgtimes.ru/gaming-news/178099-kultovaya-strategiya-o-vtoroy-mirovoy-vozvraschaetsya-vyshel-treyler-i-obyavlena-data-vyhoda-company-of-heroes-definitive-edition.html",
+  "https://vgtimes.ru/video-game-previews/178094-dungeon-buster-preview.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "dda37e59411d3cd99ab8b9029e005473",
-  "1ab74f45afad24136641cc26ded1232d",
-  "081822c2c68bfa125086f42e402bd6d3",
   "21d21cf68d6be4d9a16c426aebb3e26e",
   "9d23104e8211a5e87cab0a6f17f1e5bb",
   "bde5c7cbd1c75184bee7e52962b79168",
@@ -1304,19 +1301,12 @@
   "c3e1eaba1bea3d33842ad954a14759db",
   "a56499bb2280ab4468a97f79a8d49843",
   "4c1b7b51abe3695f24bd01e8dd191e60",
-  "0ef39aafc35c3e81530978ff49b2b132"
+  "0ef39aafc35c3e81530978ff49b2b132",
+  "c0f9722491c05e8afac7e738c80868ca",
+  "f5f66e5b60e53b6f8b61967378711e26",
+  "c534c86cc8cd64687269d79cb8c098b8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898906",
-  "post-1898908",
-  "post-1898911",
-  "post-1898913",
-  "post-1898915",
-  "post-1898916",
-  "post-1898918",
-  "post-1898919",
-  "post-1898920",
-  "post-1898924",
   "post-1898925",
   "post-1898930",
   "post-1898936",
@@ -1806,7 +1796,17 @@
   "post-1900382",
   "post-1900384",
   "post-1900398",
-  "post-1900570"
+  "post-1900570",
+  "post-1900576",
+  "post-1900578",
+  "post-1900581",
+  "post-1900582",
+  "post-1900583",
+  "post-1900586",
+  "post-1900587",
+  "post-1900591",
+  "post-1900592",
+  "post-1900595"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2253,7 +2253,8 @@
   "3VcWCcKPr7JFLLnoYP9JTd",
   "Lxti5nmNcaF8rD7hKtVBML",
   "YsZKE85h5R2gHpeseUdCtL",
-  "6WtJ4uFZXmqKjnfei4jUUJ"
+  "6WtJ4uFZXmqKjnfei4jUUJ",
+  "FQRxgDvLGVwD3oSVX5p9h"
  ],
  "_meta": {
   "day": "2026-12-18",
