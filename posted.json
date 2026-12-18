@@ -823,9 +823,6 @@
   "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "848aa2771aab489f07d199be3eef7d04",
-  "878e6e90dc5a0c2f733ab276738572db",
-  "8de901e4a44e3385efbc36f8cf7e86cd",
   "ea64ab8b144783f29da2792319a9b5f3",
   "7fdaac025fc7c20ab0237a8f3805d649",
   "5a8d26aabea5d62d438a98f5bab486ae",
@@ -1322,12 +1319,12 @@
   "195331557cfeda5d27a13630ea5926ca",
   "bfc077038b051adf19176b065c3e27eb",
   "5622d1c1d76af9d7f12d014cc22db8eb",
-  "33a0a168c4d13977b1a5bc64dc7e7f99"
+  "33a0a168c4d13977b1a5bc64dc7e7f99",
+  "a4476bc8b9b887d39254b27c27cc8d3b",
+  "522b40a873aefcac5fc3629c7c6755b9",
+  "cbf25157bac5b298632b3803a52b5360"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899342",
-  "post-1899343",
-  "post-1899362",
   "post-1899363",
   "post-1899364",
   "post-1899366",
@@ -1824,7 +1821,10 @@
   "post-1900920",
   "post-1900921",
   "post-1900922",
-  "post-1900923"
+  "post-1900923",
+  "post-1900926",
+  "post-1900927",
+  "post-1900928"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2285,7 +2285,8 @@
   "9DpCLj49CXGpW7vN3SxaFL",
   "CYTAJygDsepww4DiG4gVFJ",
   "a8VNXnckfthPDksvScvPJ",
-  "KWcfRDnAJte4KZyT8RSjE6"
+  "KWcfRDnAJte4KZyT8RSjE6",
+  "46TWFqHH9A2bSDHvGeUJ6Y"
  ],
  "_meta": {
   "day": "2026-12-19",
