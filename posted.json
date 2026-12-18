@@ -306,10 +306,10 @@
   "https://stopgame.ru/newsdata/73940/novuyu_demonstraciyu_bloodstained_the_scarlet_engagement_posvyatili_personazham_i_syuzhetu",
   "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
   "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
-  "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy"
+  "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy",
+  "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176870-super-mario-rpg-na-pc-podderzhivaet-8k-i-240-fps-neoficialnyy-port-dostupen-v-beta-versii.html",
   "https://vgtimes.ru/gaming-news/176869-v-tizere-anime-zaychik-byasha-stanovitsya-svidetelem-zhutkoy-sceny-a-zatem-ego-zataskivayut-v-chernyy-garazh.html",
   "https://vgtimes.ru/gaming-news/176873-mod-dlya-gta-6-daet-plavnye-60-fps-na-ps5-pereklyuchenie-rezhimov-bez-perezapuska.html",
   "https://vgtimes.ru/gaming-news/176876-v-gta-6-operacii-buckme-s-pometkoy-unknown-mogut-byt-svyazany-s-pokupkoy-kradenogo-i-uslugami-skupschikov.html",
@@ -808,14 +808,10 @@
   "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html",
   "https://vgtimes.ru/gaming-news/178106-grand-theft-auto-vi-pokazala-krupneyshiy-start-prodazh-videoigry-v-istorii-ssha-v-denezhnom-vyrazhenii.html",
   "https://vgtimes.ru/gaming-news/178102-persona-4-revival-trebuet-rtx-3070-ti-dlya-1080p-vdvoe-moschnee-chem-persona-3-reload.html",
-  "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html"
+  "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html",
+  "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c05bad7f655ee58ef3ccf6353a8f0ec3",
-  "33b09851fb8c371cfd40ff0a2c6ec751",
-  "292fe43d6d53458b103c634d35c680ed",
-  "500bda08c9dc58b45c7bf7c06943631d",
-  "e2c8eeb9759b131046543e6c60321b4c",
   "d276f069709f4d8d1b53d56308955284",
   "7c1a05dcde2b4f6d8767ff0412e3da2c",
   "3bb80918e937d7e8d56a7d8d62ee43e8",
@@ -1310,15 +1306,14 @@
   "ef286e1c3525110f659b76f3095f198e",
   "13cd5bf1eac0aa136a563e2473c0be77",
   "545f7798ac613de3d22f42fc9aeed688",
-  "fcd0e526d8aadfaf3f78d62a2439467b"
+  "fcd0e526d8aadfaf3f78d62a2439467b",
+  "36e91ad752154486a9858b0cdabece37",
+  "5cb77daa0f424921e1d0a2be2a4d66bb",
+  "f16c1e78093888dd415b01d7946028d1",
+  "b6428c2ef6ad6c5ad293b9197ae4ba97",
+  "5a75eada9d75f8d1632a61502d4704ea"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899083",
-  "post-1899088",
-  "post-1899095",
-  "post-1899096",
-  "post-1899097",
-  "post-1899099",
   "post-1899104",
   "post-1899106",
   "post-1899109",
@@ -1812,7 +1807,13 @@
   "post-1900665",
   "post-1900667",
   "post-1900669",
-  "post-1900670"
+  "post-1900670",
+  "post-1900671",
+  "post-1900673",
+  "post-1900681",
+  "post-1900682",
+  "post-1900684",
+  "post-1900687"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2266,7 +2267,8 @@
   "LpSiPXrPjZN7JREsjvAPxY",
   "RZcJiaaxCAFAvRiukBu7YZ",
   "Yeq7kYBWwv5tZnyZQEXg7f",
-  "zKC9buPEKsHWFTkaV6acJE"
+  "zKC9buPEKsHWFTkaV6acJE",
+  "hjGqmFiBgnxosvvQ9qixjM"
  ],
  "_meta": {
   "day": "2026-12-18",
