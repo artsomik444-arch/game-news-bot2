@@ -313,9 +313,6 @@
   "https://stopgame.ru/newsdata/73947/kompaniya_neon_snimet_polnometrazhnyy_film_po_outlast"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/176889-intel-podtverdila-apparatnuyu-oshibku-hyper-threading-v-core-ispravleniya-ne-budet-status-no-fix.html",
-  "https://vgtimes.ru/gaming-news/176892-v-utechke-raskryli-detali-project-flx-ot-riot-games-matchi-3-na-3-i-geroi-so-sposobnostyami.html",
-  "https://vgtimes.ru/gaming-news/176895-v-gta-6-mozhno-smenit-odezhdu-chtoby-sbrosit-rozysk-posle-ogrableniya.html",
   "https://vgtimes.ru/gaming-news/176897-remeyk-resident-evil-code-veronica-pokazhut-na-the-game-awards-2026-data-anonsa-10-dekabrya.html",
   "https://vgtimes.ru/gaming-news/176900-star-wars-eclipse-uvyazla-v-proizvodstvennom-adu-dlya-zaversheniya-igry-nuzhny-esche-115-sotrudnikov.html",
   "https://vgtimes.ru/gaming-news/176901-strimer-vel-efir-iz-bolnicy-posle-amputacii-no-medsestra-poprosila-otklyuchit-translyaciyu.html",
@@ -812,7 +809,10 @@
   "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html",
   "https://vgtimes.ru/guides/178124-silver-palace-gayd-dlya-novichkov-reroll-luchshie-personazhi-i-ozareniya.html",
   "https://vgtimes.ru/gaming-news/178123-v-lords-of-the-fallen-ii-dobivanie-daet-neuyazvimost-i-pozvolyaet-vosstanovit-zdorove.html",
-  "https://vgtimes.ru/gaming-news/178126-the-game-awards-2026-sobrala-205-mln-prosmotrov-pryamogo-efira-na-20-bolshe-chem-godom-ranee.html"
+  "https://vgtimes.ru/gaming-news/178126-the-game-awards-2026-sobrala-205-mln-prosmotrov-pryamogo-efira-na-20-bolshe-chem-godom-ranee.html",
+  "https://vgtimes.ru/articles/178125-moy-2026-y-v-treh-igrah-zakonchil-brosil-vernulsya.html",
+  "https://vgtimes.ru/gaming-news/178127-na-android-i-ios-besplatno-otdayut-horror-the-dark-meadow.html",
+  "https://vgtimes.ru/guides/178111-voshozhdenie-v-path-of-exile-2-10-kak-proyti-ispytanie-sehem-i-ispytanie-haosa-poluchiv-vse-ochki-voshozhdeniya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "cb808a7b4580aec1cb0a9360cabe187a",
@@ -1317,9 +1317,6 @@
   "edb0760a49c456bb7d8b7a5e383a4f35"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899129",
-  "post-1899132",
-  "post-1899138",
   "post-1899140",
   "post-1899142",
   "post-1899143",
@@ -1816,7 +1813,10 @@
   "post-1900705",
   "post-1900709",
   "post-1900711",
-  "post-1900713"
+  "post-1900713",
+  "post-1900716",
+  "post-1900718",
+  "post-1900719"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
