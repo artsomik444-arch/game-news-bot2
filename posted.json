@@ -820,10 +820,6 @@
   "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8dcf6d3af7ffde63fecc56c7c4c99f3a",
-  "bd4877e8cb1f2d0109a14d1acb568096",
-  "45daf76d5abc5294463c1cf2938ba208",
-  "7150f0eeec00f2e81977466752f29c79",
   "5068695c375429ea586539d65522ab3a",
   "7f6a5eccfcba3a2c57f57053d0f52fd4",
   "87fe04d4ac51824e77a4008c27512a45",
@@ -1319,12 +1315,13 @@
   "75b6ef61ae6732d487584107a721a893",
   "b09596f124dc50b8dbd103f75d7b7d1b",
   "06f1ea6f88e0970fd506ffe7fa4bf938",
-  "f28e490a03ba43af92ceae24fd998769"
+  "f28e490a03ba43af92ceae24fd998769",
+  "8e29aa310fc46aa251d8f9d86a58f00e",
+  "70ecdb22b93cd2d712765f084d2baf89",
+  "79e789bd7f24bd6b4bb266d48e0eda95",
+  "a17deaab6d45f5e1fac8e03c57d7ea64"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899237",
-  "post-1899238",
-  "post-1899240",
   "post-1899242",
   "post-1899244",
   "post-1899252",
@@ -1821,7 +1818,10 @@
   "post-1900790",
   "post-1900794",
   "post-1900797",
-  "post-1900801"
+  "post-1900801",
+  "post-1900811",
+  "post-1900814",
+  "post-1900815"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
