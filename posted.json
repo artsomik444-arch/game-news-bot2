@@ -301,10 +301,10 @@
   "https://stopgame.ru/newsdata/73935/soavtor_myst_rend_miller_obyavil_chto_pokidaet_cyan_worlds_i_uhodit_na_pensiyu",
   "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
   "https://stopgame.ru/newsdata/73937/luchshie_novinki_steam_za_noyabr_football_manager_27_remaster_shrek_2_dlc_k_euro_truck_simulator_2",
-  "https://stopgame.ru/newsdata/73938/v_no_rest_for_the_wicked_nachalos_otkrytoe_testirovanie_sistemy_klassov"
+  "https://stopgame.ru/newsdata/73938/v_no_rest_for_the_wicked_nachalos_otkrytoe_testirovanie_sistemy_klassov",
+  "https://stopgame.ru/newsdata/73939/remaster_company_of_heroes_vyydet_11_fevralya_smotrite_novyy_trailer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/176853-bratya-russo-izmenili-kadr-v-mstitelyah-sudnyy-den-v-chest-chedvika-bouzmana-letisha-rayt.html",
   "https://vgtimes.ru/news/176858-v-gta-6-nashli-eksployt-mozhno-sdat-mashinu-rendi-ne-sadyas-za-rul-i-ne-dat-srabotat-trekeru.html",
   "https://vgtimes.ru/gaming-news/176860-sbox-ot-sozdateley-garrys-mod-stanet-besplatnoy-15-dekabrya.html",
   "https://vgtimes.ru/movies-and-tv-series/176864-serial-sparta-ot-snaydera-prikvel-300-spartancev-v-stile-igry-prestolov.html",
@@ -803,10 +803,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178098-dyuna-chast-tretya-i-mstiteli-doktor-dum-poyavyatsya-v-rossiyskih-kinoteatrah-14-yanvarya.html",
   "https://vgtimes.ru/gaming-news/178099-kultovaya-strategiya-o-vtoroy-mirovoy-vozvraschaetsya-vyshel-treyler-i-obyavlena-data-vyhoda-company-of-heroes-definitive-edition.html",
   "https://vgtimes.ru/video-game-previews/178094-dungeon-buster-preview.html",
-  "https://vgtimes.ru/guides/178093-vse-golovolomki-hollow-knight-silksong-more-skorbi-sea-of-sorrow-kolokolchiki-molnii-gamorgi-yayca-grollov-i-primanki-dlya-krilcov.html"
+  "https://vgtimes.ru/guides/178093-vse-golovolomki-hollow-knight-silksong-more-skorbi-sea-of-sorrow-kolokolchiki-molnii-gamorgi-yayca-grollov-i-primanki-dlya-krilcov.html",
+  "https://vgtimes.ru/gaming-news/178101-v-gta-6-tank-stal-lichnym-transportom-ego-mozhno-zaregistrirovat-i-vyzyvat-po-knopke.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "bde5c7cbd1c75184bee7e52962b79168",
   "e646109faedbfe58f5ba60d34a1d6f17",
   "57bf52595f4b3598303a16f567be1961",
   "ed91b1d03d6bd1f21d4ebafb4fe24730",
@@ -1305,20 +1305,10 @@
   "f5f66e5b60e53b6f8b61967378711e26",
   "c534c86cc8cd64687269d79cb8c098b8",
   "7ea0bee96e80e37b2633470af9b77e28",
-  "dd95b08e7c0d4bd2543ba918f89b3f18"
+  "dd95b08e7c0d4bd2543ba918f89b3f18",
+  "ba5d2147a025ad787efb5ff057adf73e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1898925",
-  "post-1898930",
-  "post-1898936",
-  "post-1898940",
-  "post-1898942",
-  "post-1898943",
-  "post-1898944",
-  "post-1898945",
-  "post-1898955",
-  "post-1898959",
-  "post-1898969",
   "post-1898985",
   "post-1899003",
   "post-1899006",
@@ -1807,7 +1797,18 @@
   "post-1900587",
   "post-1900591",
   "post-1900592",
-  "post-1900595"
+  "post-1900595",
+  "post-1900596",
+  "post-1900600",
+  "post-1900601",
+  "post-1900604",
+  "post-1900605",
+  "post-1900606",
+  "post-1900607",
+  "post-1900608",
+  "post-1900609",
+  "post-1900610",
+  "post-1900611"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
