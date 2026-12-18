@@ -321,7 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176921-v-zhalobe-take-two-ob-utechke-gta-6-zametili-namek-na-versiyu-dlya-pk.html",
   "https://vgtimes.ru/top-and-the-best/162012-igry-pro-fermu.html",
   "https://vgtimes.ru/gaming-news/176923-x-men-origins-wolverine-portirovali-na-android-s-xbox-360-igru-adaptirovali-dlya-sensornogo-upravleniya.html",
   "https://vgtimes.ru/gaming-news/176928-novaya-igra-batman-arkham-s-geympleem-v-duhe-arkham-knight-vyydet-v-2028-godu.html",
@@ -820,7 +819,8 @@
   "https://vgtimes.ru/gaming-news/178156-v-konami-style-utekli-dannye-224-mln-akkauntov-i-cifrovye-kody-igr.html",
   "https://vgtimes.ru/gaming-news/178155-modder-zapustil-claude-i-codex-cherez-telefon-v-gta-vi-eto-vaybkoding.html",
   "https://vgtimes.ru/gaming-news/178157-aion-2-podnyalas-na-chetvertoe-mesto-v-steam-vo-vtorom-sezone-dobavili-klass-brawler-i-ekspediciyu.html",
-  "https://vgtimes.ru/gaming-news/178159-v-kitayskih-studiyah-v-afrike-rabotnikov-zastavlyali-est-syrye-yayca-i-tabletki-za-nevypolnenie-zadaniy-v-delta-force.html"
+  "https://vgtimes.ru/gaming-news/178159-v-kitayskih-studiyah-v-afrike-rabotnikov-zastavlyali-est-syrye-yayca-i-tabletki-za-nevypolnenie-zadaniy-v-delta-force.html",
+  "https://vgtimes.ru/gaming-news/178160-si-dzhey-i-big-smouk-rasstrelyali-velikana-v-skyrim-fanatskiy-rolik-s-grouv-strit-pokoril-set.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "59cf0500740a293d046e648c49b2660a",
@@ -1325,8 +1325,6 @@
   "9ab99ce1493f92811e0ff7f45124325a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899302",
-  "post-1899303",
   "post-1899305",
   "post-1899307",
   "post-1899310",
@@ -1824,7 +1822,9 @@
   "post-1900856",
   "post-1900860",
   "post-1900864",
-  "post-1900865"
+  "post-1900865",
+  "post-1900868",
+  "post-1900870"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2288,7 +2288,7 @@
   "KWcfRDnAJte4KZyT8RSjE6"
  ],
  "_meta": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "count": 0,
   "next_after": 1797150097.7415457
  }
