@@ -313,7 +313,8 @@
   "https://stopgame.ru/newsdata/73947/kompaniya_neon_snimet_polnometrazhnyy_film_po_outlast",
   "https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
   "https://stopgame.ru/newsdata/73949/v_steam_startovala_zimnyaya_rasprodazha",
-  "https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam"
+  "https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam",
+  "https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/gaming-news/176941-v-kooperative-rdr2together-do-chetyreh-igrokov-proydut-syuzhet-red-dead-redemption-2.html",
@@ -818,11 +819,6 @@
   "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1866b3ee9a9ddb80bda9c3956a7c92ea",
-  "1c594a0ace2f388c1f004cbd0b193b58",
-  "aa1726c5092600c47bbbaa07df022d93",
-  "f88c412f01435d73f706ddea34df7eff",
-  "c3cda190a3a4e2ab309498e767ca44ec",
   "a7631611a42309e13b0cd7d8f401cbae",
   "c96db22be930cbc989b5f72a454ed0c1",
   "8dcf6d3af7ffde63fecc56c7c4c99f3a",
@@ -1317,11 +1313,14 @@
   "6cfea86fec61f61b2de222a7e2b97532",
   "266f4e0c6db3befa45896c738ae8c06a",
   "fe909de6c769ae65d6174d083ccbc8f3",
-  "f9af474e85f79ef178aa529434c53291"
+  "f9af474e85f79ef178aa529434c53291",
+  "aebabece8cf771d65632be016838545e",
+  "bc1d52885bc1d139921c2c30c331ba53",
+  "2876a4dbcfd1387ce94d3458228d60fd",
+  "75b6ef61ae6732d487584107a721a893",
+  "b09596f124dc50b8dbd103f75d7b7d1b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899235",
-  "post-1899236",
   "post-1899237",
   "post-1899238",
   "post-1899240",
@@ -1819,7 +1818,9 @@
   "post-1900776",
   "post-1900780",
   "post-1900790",
-  "post-1900794"
+  "post-1900794",
+  "post-1900797",
+  "post-1900801"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
