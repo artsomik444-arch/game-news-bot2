@@ -304,11 +304,10 @@
   "https://stopgame.ru/newsdata/73938/v_no_rest_for_the_wicked_nachalos_otkrytoe_testirovanie_sistemy_klassov",
   "https://stopgame.ru/newsdata/73939/remaster_company_of_heroes_vyydet_11_fevralya_smotrite_novyy_trailer",
   "https://stopgame.ru/newsdata/73940/novuyu_demonstraciyu_bloodstained_the_scarlet_engagement_posvyatili_personazham_i_syuzhetu",
-  "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto"
+  "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
+  "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/176864-serial-sparta-ot-snaydera-prikvel-300-spartancev-v-stile-igry-prestolov.html",
-  "https://vgtimes.ru/guides/176863-warhammer-40000-dawn-of-war-iv-gayd-dlya-novichkov.html",
   "https://vgtimes.ru/gaming-news/176866-muzhchina-predpochel-gta-6-pohodu-v-restoran-syuzhet-fox-news-o-gta-vdovah.html",
   "https://vgtimes.ru/movies-and-tv-series/151905-chto-posmotret-v-etom-mesyatse.html",
   "https://vgtimes.ru/gaming-news/176867-gta-6-ustupila-pervoe-mesto-na-metacritic-iz-za-odnoy-recenzii-na-80-ballov.html",
@@ -806,11 +805,11 @@
   "https://vgtimes.ru/guides/178093-vse-golovolomki-hollow-knight-silksong-more-skorbi-sea-of-sorrow-kolokolchiki-molnii-gamorgi-yayca-grollov-i-primanki-dlya-krilcov.html",
   "https://vgtimes.ru/gaming-news/178101-v-gta-6-tank-stal-lichnym-transportom-ego-mozhno-zaregistrirovat-i-vyzyvat-po-knopke.html",
   "https://vgtimes.ru/video/178107-machlator-zapuskaet-igry-s-macos-na-android-bez-emulyacii.html",
-  "https://vgtimes.ru/gaming-news/178103-halyava-raskryta-sleduyuschaya-prazdnichnaya-razdacha-v-epic-games-store.html"
+  "https://vgtimes.ru/gaming-news/178103-halyava-raskryta-sleduyuschaya-prazdnichnaya-razdacha-v-epic-games-store.html",
+  "https://vgtimes.ru/movies-and-tv-series/178108-v-rossiyskih-kinoteatrah-pokazhut-pervye-dve-serii-seriala-garri-potter-ot-hbo.html",
+  "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f68b2fbbe600d617159565fd9bd324e5",
-  "36c8a0bee5189035b3009711eda16be8",
   "5820875beaf94d26686e5bb1c7bb9280",
   "c55f11a62db9f0d31c550af9b840ea16",
   "c81bf6b9da6d88037fa3f827676aeaf1",
@@ -1308,7 +1307,9 @@
   "e72c05a06fe3a7f8594acf5812fa34b6",
   "5577ef674c1cd2652cb880f2935516bd",
   "10ab73f658da71763e17a59190593a1c",
-  "e9653db47920f2745119f690c257538f"
+  "e9653db47920f2745119f690c257538f",
+  "d486940aa85bfb7f04e6fed9a8b275de",
+  "da1ecbe8e1faad5178949ef703238f84"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899031",
@@ -2261,7 +2262,8 @@
   "FQRxgDvLGVwD3oSVX5p9h",
   "f8sa4SLGnn8sAtuy6HPwQ",
   "iTAP6B9ykGoEYRc25AUReb",
-  "LpSiPXrPjZN7JREsjvAPxY"
+  "LpSiPXrPjZN7JREsjvAPxY",
+  "RZcJiaaxCAFAvRiukBu7YZ"
  ],
  "_meta": {
   "day": "2026-12-18",
