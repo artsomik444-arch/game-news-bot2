@@ -321,8 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176945-v-gta-6-poyavyatsya-multserialy-the-johnsons-i-barnyard-blue-ih-sozdala-studiya-titmouse.html",
-  "https://vgtimes.ru/gaming-news/176946-castlevania-grimoire-of-souls-vernulas-na-android-posle-zakrytiya-originalnoy-versii-i-apple-arcade.html",
   "https://vgtimes.ru/gaming-news/176947-v-spyro-a-realm-beyond-vpervye-pochti-za-20-let-poyavyatsya-svobodnyy-polet-i-dalnoboynye-ognennye-ataki.html",
   "https://vgtimes.ru/gaming-news/176950-u-crimson-desert-poyavitsya-sikvel-i-dlc-pearl-abyss-planiruet-prevratit-igru-v-seriyu.html",
   "https://vgtimes.ru/gaming-news/176973-sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii.html",
@@ -820,12 +818,11 @@
   "https://vgtimes.ru/movies-and-tv-series/178169-multfilm-rey-gann-ot-rezhissera-supersemeyki-vyshel-na-netflix-s-91-na-rotten-tomatoes.html",
   "https://vgtimes.ru/gaming-news/178166-v-gta-6-nashli-sposob-udvaivat-dengi-s-sumkoy-i-lestnicey-rockstar-uzhe-zakryvala-pohozhiy-eksployt.html",
   "https://vgtimes.ru/top-and-the-best/40274-igry-pohozhie-na-gta-na-android-i-ios.html",
-  "https://vgtimes.ru/gaming-news/178171-call-of-juarez-the-cartel-vypustili-ranshe-sroka-hotya-komanda-ne-schitala-igru-gotovoy.html"
+  "https://vgtimes.ru/gaming-news/178171-call-of-juarez-the-cartel-vypustili-ranshe-sroka-hotya-komanda-ne-schitala-igru-gotovoy.html",
+  "https://vgtimes.ru/gaming-news/178173-neoficialnaya-sborka-gta-vi-sokratila-potreblenie-videopamyati-na-42-posle-pererabotki-trassirovki-luchey.html",
+  "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "81b059f9412fc55f2b36bf29d582ca8d",
-  "e8f4d8451024c380a34ee5b484797034",
-  "056f996878ebd31acfeff4c80ac6e77a",
   "848aa2771aab489f07d199be3eef7d04",
   "878e6e90dc5a0c2f733ab276738572db",
   "8de901e4a44e3385efbc36f8cf7e86cd",
@@ -1322,14 +1319,12 @@
   "aa00611abe62bad6c0277e4ec6ab3cb7",
   "9ab99ce1493f92811e0ff7f45124325a",
   "d8dc03fd8197b473f3ea012c965ab8c2",
-  "195331557cfeda5d27a13630ea5926ca"
+  "195331557cfeda5d27a13630ea5926ca",
+  "bfc077038b051adf19176b065c3e27eb",
+  "5622d1c1d76af9d7f12d014cc22db8eb",
+  "33a0a168c4d13977b1a5bc64dc7e7f99"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899325",
-  "post-1899326",
-  "post-1899327",
-  "post-1899333",
-  "post-1899334",
   "post-1899342",
   "post-1899343",
   "post-1899362",
@@ -1824,7 +1819,12 @@
   "post-1900895",
   "post-1900904",
   "post-1900913",
-  "post-1900917"
+  "post-1900917",
+  "post-1900918",
+  "post-1900920",
+  "post-1900921",
+  "post-1900922",
+  "post-1900923"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
