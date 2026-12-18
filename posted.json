@@ -305,12 +305,10 @@
   "https://stopgame.ru/newsdata/73939/remaster_company_of_heroes_vyydet_11_fevralya_smotrite_novyy_trailer",
   "https://stopgame.ru/newsdata/73940/novuyu_demonstraciyu_bloodstained_the_scarlet_engagement_posvyatili_personazham_i_syuzhetu",
   "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
-  "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven"
+  "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
+  "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176866-muzhchina-predpochel-gta-6-pohodu-v-restoran-syuzhet-fox-news-o-gta-vdovah.html",
-  "https://vgtimes.ru/movies-and-tv-series/151905-chto-posmotret-v-etom-mesyatse.html",
-  "https://vgtimes.ru/gaming-news/176867-gta-6-ustupila-pervoe-mesto-na-metacritic-iz-za-odnoy-recenzii-na-80-ballov.html",
   "https://vgtimes.ru/gaming-news/176870-super-mario-rpg-na-pc-podderzhivaet-8k-i-240-fps-neoficialnyy-port-dostupen-v-beta-versii.html",
   "https://vgtimes.ru/gaming-news/176869-v-tizere-anime-zaychik-byasha-stanovitsya-svidetelem-zhutkoy-sceny-a-zatem-ego-zataskivayut-v-chernyy-garazh.html",
   "https://vgtimes.ru/gaming-news/176873-mod-dlya-gta-6-daet-plavnye-60-fps-na-ps5-pereklyuchenie-rezhimov-bez-perezapuska.html",
@@ -807,10 +805,12 @@
   "https://vgtimes.ru/video/178107-machlator-zapuskaet-igry-s-macos-na-android-bez-emulyacii.html",
   "https://vgtimes.ru/gaming-news/178103-halyava-raskryta-sleduyuschaya-prazdnichnaya-razdacha-v-epic-games-store.html",
   "https://vgtimes.ru/movies-and-tv-series/178108-v-rossiyskih-kinoteatrah-pokazhut-pervye-dve-serii-seriala-garri-potter-ot-hbo.html",
-  "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html"
+  "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html",
+  "https://vgtimes.ru/gaming-news/178106-grand-theft-auto-vi-pokazala-krupneyshiy-start-prodazh-videoigry-v-istorii-ssha-v-denezhnom-vyrazhenii.html",
+  "https://vgtimes.ru/gaming-news/178102-persona-4-revival-trebuet-rtx-3070-ti-dlya-1080p-vdvoe-moschnee-chem-persona-3-reload.html",
+  "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5820875beaf94d26686e5bb1c7bb9280",
   "c55f11a62db9f0d31c550af9b840ea16",
   "c81bf6b9da6d88037fa3f827676aeaf1",
   "9c46f570200b3c2c4a72c11cba081638",
@@ -1309,7 +1309,8 @@
   "10ab73f658da71763e17a59190593a1c",
   "e9653db47920f2745119f690c257538f",
   "d486940aa85bfb7f04e6fed9a8b275de",
-  "da1ecbe8e1faad5178949ef703238f84"
+  "da1ecbe8e1faad5178949ef703238f84",
+  "45f72c00a4aaf6d76d1cd4b200f1d9e7"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899031",
@@ -2263,7 +2264,8 @@
   "f8sa4SLGnn8sAtuy6HPwQ",
   "iTAP6B9ykGoEYRc25AUReb",
   "LpSiPXrPjZN7JREsjvAPxY",
-  "RZcJiaaxCAFAvRiukBu7YZ"
+  "RZcJiaaxCAFAvRiukBu7YZ",
+  "Yeq7kYBWwv5tZnyZQEXg7f"
  ],
  "_meta": {
   "day": "2026-12-18",
