@@ -302,8 +302,6 @@
   "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176844-modder-perenes-originalnuyu-diablo-v-diablo-ii-resurrected-i-dobavil-pereklyuchenie-grafiki-pryamo-vo-vremya-boya.html",
-  "https://vgtimes.ru/cosplay/176881-kospley-na-asku-iz-anime-evangelion-ot-peachmilky-6-foto.html",
   "https://vgtimes.ru/gaming-news/176887-utek-ishodnyy-kod-left-4-dead-2-v-arhive-nashli-fayly-ranney-versii-terror-strike.html",
   "https://vgtimes.ru/gaming-news/176896-modder-vosstanovil-vyrezannoe-polzanie-v-gta-6-ono-rabotaet-no-bez-strelby.html",
   "https://vgtimes.ru/gaming-news/176846-zapechatannuyu-kopiyu-gta-dlya-ps1-prodali-za-25-tysyach-na-fone-azhiotazha-vokrug-gta-6.html",
@@ -801,11 +799,11 @@
   "https://vgtimes.ru/gaming-news/178084-v-gta-6-igrok-ispolzoval-policiyu-chtoby-otkryt-dver-magazina-vzorval-bombu-i-dozhdalsya-kopov.html",
   "https://vgtimes.ru/gaming-news/178086-nexus-mods-zapustil-hab-dlya-modov-gta-6-do-vyhoda-igry-na-pk.html",
   "https://vgtimes.ru/gaming-news/178087-gpt-63-astra-pomogla-sozdat-brauzernye-gonochnye-igry-v-duhe-need-for-speed-i-cyberpunk-2077.html",
-  "https://vgtimes.ru/gaming-news/178089-rockstar-vypustila-otkrovennuyu-pesnyu-real-dimez-i-raskryla-kakoy-variant-teksta-vybral-dzheyson-v-gta-6.html"
+  "https://vgtimes.ru/gaming-news/178089-rockstar-vypustila-otkrovennuyu-pesnyu-real-dimez-i-raskryla-kakoy-variant-teksta-vybral-dzheyson-v-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178091-gta-6-prevraschayut-v-igru-pro-cheloveka-pauka-pokazan-neobychnyy-mod-dlya-neoficialnogo-pk-porta.html",
+  "https://vgtimes.ru/movies-and-tv-series/178092-tom-hardi-zaderzhivaet-semki-gangsterlenda-uvlekshis-gta-vi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "047943c973c9403b57d3f1308c9404c0",
-  "202ded8eb64827fc4b5e26006d5af97e",
   "f67ab4359e147d80de0f3d2da937067b",
   "dda37e59411d3cd99ab8b9029e005473",
   "1ab74f45afad24136641cc26ded1232d",
@@ -1303,7 +1301,9 @@
   "4cecd5ff3333ad040115f17266bcfbeb",
   "3182e7e1ba8bc1e98d6ca44d05c0e40b",
   "d9d6a26c8f6e4b17d9a271a40695424a",
-  "c3e1eaba1bea3d33842ad954a14759db"
+  "c3e1eaba1bea3d33842ad954a14759db",
+  "a56499bb2280ab4468a97f79a8d49843",
+  "4c1b7b51abe3695f24bd01e8dd191e60"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898906",
@@ -2249,7 +2249,10 @@
   "Buxy34i7GXgoKx5AjyiNgn",
   "kYSAaydyByDeF3GCD3FrzY",
   "LgodHTD752Dbg5Dj3McL4R",
-  "3VcWCcKPr7JFLLnoYP9JTd"
+  "3VcWCcKPr7JFLLnoYP9JTd",
+  "Lxti5nmNcaF8rD7hKtVBML",
+  "YsZKE85h5R2gHpeseUdCtL",
+  "6WtJ4uFZXmqKjnfei4jUUJ"
  ],
  "_meta": {
   "day": "2026-12-18",
