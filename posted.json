@@ -803,8 +803,6 @@
   "https://vgtimes.ru/gaming-news/178086-nexus-mods-zapustil-hab-dlya-modov-gta-6-do-vyhoda-igry-na-pk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "10a6a5684cd1d9811078e0a4c7032f6e",
-  "2a4223c637233b53736b563da185cbea",
   "19f0068660360b581c0b7b65a6e9383a",
   "047943c973c9403b57d3f1308c9404c0",
   "202ded8eb64827fc4b5e26006d5af97e",
@@ -1302,7 +1300,9 @@
   "efe9c9dc0f00060904ada56421126d78",
   "ec74bf9fc146d03ad0c20349d9c27462",
   "624cd521f55eb17782498b434f823012",
-  "4cecd5ff3333ad040115f17266bcfbeb"
+  "4cecd5ff3333ad040115f17266bcfbeb",
+  "3182e7e1ba8bc1e98d6ca44d05c0e40b",
+  "d9d6a26c8f6e4b17d9a271a40695424a"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1898905",
@@ -2246,7 +2246,8 @@
   "ZR7YMRPhrwbpRQRGTZXWxh",
   "m2DehRPBuNvrmBRrnaTsiE",
   "Buxy34i7GXgoKx5AjyiNgn",
-  "kYSAaydyByDeF3GCD3FrzY"
+  "kYSAaydyByDeF3GCD3FrzY",
+  "LgodHTD752Dbg5Dj3McL4R"
  ],
  "_meta": {
   "day": "2026-12-18",
