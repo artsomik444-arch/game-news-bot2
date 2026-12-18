@@ -307,10 +307,10 @@
   "https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
   "https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
   "https://stopgame.ru/newsdata/73943/tirazh_queens_domain_prevysil_otmetku_v_polmilliona_kopiy",
-  "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4"
+  "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4",
+  "https://stopgame.ru/newsdata/73945/avtory_titan_quest_ii_povedali_o_kontente_iz_reliznogo_obnovleniya_10"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176869-v-tizere-anime-zaychik-byasha-stanovitsya-svidetelem-zhutkoy-sceny-a-zatem-ego-zataskivayut-v-chernyy-garazh.html",
   "https://vgtimes.ru/gaming-news/176873-mod-dlya-gta-6-daet-plavnye-60-fps-na-ps5-pereklyuchenie-rezhimov-bez-perezapuska.html",
   "https://vgtimes.ru/gaming-news/176876-v-gta-6-operacii-buckme-s-pometkoy-unknown-mogut-byt-svyazany-s-pokupkoy-kradenogo-i-uslugami-skupschikov.html",
   "https://vgtimes.ru/gaming-news/176879-v-gta-6-mozhno-pozvonit-samomu-sebe-akter-zapisal-15-tysyach-replik-dlya-brayana.html",
@@ -809,11 +809,10 @@
   "https://vgtimes.ru/gaming-news/178106-grand-theft-auto-vi-pokazala-krupneyshiy-start-prodazh-videoigry-v-istorii-ssha-v-denezhnom-vyrazhenii.html",
   "https://vgtimes.ru/gaming-news/178102-persona-4-revival-trebuet-rtx-3070-ti-dlya-1080p-vdvoe-moschnee-chem-persona-3-reload.html",
   "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html",
-  "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html"
+  "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d276f069709f4d8d1b53d56308955284",
-  "7c1a05dcde2b4f6d8767ff0412e3da2c",
   "3bb80918e937d7e8d56a7d8d62ee43e8",
   "8c3c0b54544a4961d4811f54357d0fab",
   "cb808a7b4580aec1cb0a9360cabe187a",
@@ -1311,13 +1310,11 @@
   "5cb77daa0f424921e1d0a2be2a4d66bb",
   "f16c1e78093888dd415b01d7946028d1",
   "b6428c2ef6ad6c5ad293b9197ae4ba97",
-  "5a75eada9d75f8d1632a61502d4704ea"
+  "5a75eada9d75f8d1632a61502d4704ea",
+  "fc61a4fd15d2076bd12d529b5be9bfd4",
+  "d5dd028cfe29758a9ee1ad73245b2c78"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899104",
-  "post-1899106",
-  "post-1899109",
-  "post-1899110",
   "post-1899115",
   "post-1899119",
   "post-1899120",
@@ -1813,7 +1810,11 @@
   "post-1900681",
   "post-1900682",
   "post-1900684",
-  "post-1900687"
+  "post-1900687",
+  "post-1900689",
+  "post-1900690",
+  "post-1900691",
+  "post-1900694"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2268,7 +2269,9 @@
   "RZcJiaaxCAFAvRiukBu7YZ",
   "Yeq7kYBWwv5tZnyZQEXg7f",
   "zKC9buPEKsHWFTkaV6acJE",
-  "hjGqmFiBgnxosvvQ9qixjM"
+  "hjGqmFiBgnxosvvQ9qixjM",
+  "r6ZQiSfXHQpFRcHazSZzZg",
+  "jv5UdhX2ynkYFHku3pWNYn"
  ],
  "_meta": {
   "day": "2026-12-18",
