@@ -315,10 +315,10 @@
   "https://stopgame.ru/newsdata/73949/v_steam_startovala_zimnyaya_rasprodazha",
   "https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam",
   "https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii",
-  "https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu"
+  "https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu",
+  "https://stopgame.ru/newsdata/73953/remeyk_bioshock_dobavili_v_zhelaemoe_bolee_milliona_igrokov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176957-v-gta-6-mozhno-zachistit-lager-banditov-bez-strelby-vzryv-c4-privlechet-policiyu.html",
   "https://vgtimes.ru/gaming-news/176960-v-gta-6-rockstar-prishlos-menyat-podhod-k-animacii-iz-za-raznoobraziya-teloslozheniya-personazhey.html",
   "https://vgtimes.ru/gaming-news/176909-smertelno-bolnoy-fanat-sygral-v-the-elder-scrolls-vi-do-reliza-bethesda-priglasila-ego-v-ofis.html",
   "https://vgtimes.ru/gaming-news/176911-spustya-dve-nedeli-posle-reliza-chetvertuyu-glavu-gta-6-zavershili-tolko-96-igrokov.html",
@@ -817,11 +817,10 @@
   "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html",
   "https://vgtimes.ru/gaming-news/178144-poklonniki-gta-6-nashli-sledy-treh-lokaciy-kotoryh-net-na-karte.html",
   "https://vgtimes.ru/free/178145-v-steam-besplatno-otdayut-pyat-igr-sredi-nih-horror-i-kooperativnyy-ekshen.html",
-  "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html"
+  "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html",
+  "https://vgtimes.ru/gaming-news/178149-issledovanie-mira-v-vedmake-4-vdohnovleno-red-dead-redemption-2.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5068695c375429ea586539d65522ab3a",
-  "7f6a5eccfcba3a2c57f57053d0f52fd4",
   "87fe04d4ac51824e77a4008c27512a45",
   "96bd2a1c8c217a8142d0e7daadaf1b94",
   "0de42f5e1f6d535b2067a176c40f61f7",
@@ -1319,10 +1318,11 @@
   "8e29aa310fc46aa251d8f9d86a58f00e",
   "70ecdb22b93cd2d712765f084d2baf89",
   "79e789bd7f24bd6b4bb266d48e0eda95",
-  "a17deaab6d45f5e1fac8e03c57d7ea64"
+  "a17deaab6d45f5e1fac8e03c57d7ea64",
+  "eb7e9aa376166ff6e6dbb403d7712d00",
+  "ce2497ec1a157a6f47b7121a6a889065"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899242",
   "post-1899244",
   "post-1899252",
   "post-1899256",
@@ -1821,7 +1821,8 @@
   "post-1900801",
   "post-1900811",
   "post-1900814",
-  "post-1900815"
+  "post-1900815",
+  "post-1900818"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
