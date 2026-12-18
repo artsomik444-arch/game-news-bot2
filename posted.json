@@ -314,12 +314,10 @@
   "https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
   "https://stopgame.ru/newsdata/73949/v_steam_startovala_zimnyaya_rasprodazha",
   "https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam",
-  "https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii"
+  "https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii",
+  "https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176941-v-kooperative-rdr2together-do-chetyreh-igrokov-proydut-syuzhet-red-dead-redemption-2.html",
-  "https://vgtimes.ru/gaming-news/176948-warhammer-40000-dawn-of-war-4-dostigla-pikovogo-onlayna-v-71-163-igroka-v-steam.html",
-  "https://vgtimes.ru/video/176952-v-fortnite-poyavilsya-vremennyy-rezhim-korolevskoy-bitvy-ot-pervogo-lica-bez-stroitelstva.html",
   "https://vgtimes.ru/gaming-news/176957-v-gta-6-mozhno-zachistit-lager-banditov-bez-strelby-vzryv-c4-privlechet-policiyu.html",
   "https://vgtimes.ru/gaming-news/176960-v-gta-6-rockstar-prishlos-menyat-podhod-k-animacii-iz-za-raznoobraziya-teloslozheniya-personazhey.html",
   "https://vgtimes.ru/gaming-news/176909-smertelno-bolnoy-fanat-sygral-v-the-elder-scrolls-vi-do-reliza-bethesda-priglasila-ego-v-ofis.html",
@@ -816,11 +814,12 @@
   "https://vgtimes.ru/movies-and-tv-series/178137-huan-antonio-bayona-postavit-i-sprodyusiruet-film-po-mange-ataka-titanov-dlya-warner-bros..html",
   "https://vgtimes.ru/vgtimes-interviews/178139-intervyu-s-razrabotchikami-genshin-impact-o-snezhnoy.html",
   "https://vgtimes.ru/gaming-news/178142-halyava-v-fortnite-startoval-winterfest-dva-skina-otdayut-bystree-chem-v-proshlom-godu.html",
-  "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html"
+  "https://vgtimes.ru/gaming-news/178140-ned-lyuk-zayavil-chto-u-teh-kto-schitaet-syuzhet-gta-5-luchshe-istorii-gta-6-golova-v-zadnice.html",
+  "https://vgtimes.ru/gaming-news/178144-poklonniki-gta-6-nashli-sledy-treh-lokaciy-kotoryh-net-na-karte.html",
+  "https://vgtimes.ru/free/178145-v-steam-besplatno-otdayut-pyat-igr-sredi-nih-horror-i-kooperativnyy-ekshen.html",
+  "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a7631611a42309e13b0cd7d8f401cbae",
-  "c96db22be930cbc989b5f72a454ed0c1",
   "8dcf6d3af7ffde63fecc56c7c4c99f3a",
   "bd4877e8cb1f2d0109a14d1acb568096",
   "45daf76d5abc5294463c1cf2938ba208",
@@ -1318,7 +1317,9 @@
   "bc1d52885bc1d139921c2c30c331ba53",
   "2876a4dbcfd1387ce94d3458228d60fd",
   "75b6ef61ae6732d487584107a721a893",
-  "b09596f124dc50b8dbd103f75d7b7d1b"
+  "b09596f124dc50b8dbd103f75d7b7d1b",
+  "06f1ea6f88e0970fd506ffe7fa4bf938",
+  "f28e490a03ba43af92ceae24fd998769"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899237",
