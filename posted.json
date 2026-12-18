@@ -320,8 +320,6 @@
   "https://stopgame.ru/newsdata/73954/bandai_namco_vypustila_demoversiyu_ace_combat_8"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176911-spustya-dve-nedeli-posle-reliza-chetvertuyu-glavu-gta-6-zavershili-tolko-96-igrokov.html",
-  "https://vgtimes.ru/gaming-news/176913-mod-dobavit-trassirovku-putey-v-final-fantasy-vii-rebirth-osveschenie-i-otrazheniya-v-realnom-vremeni.html",
   "https://vgtimes.ru/gaming-news/176916-max-payne-zapustili-v-brauzere-bez-emulyatora-igra-rabotaet-cherez-webassembly-i-webgpu.html",
   "https://vgtimes.ru/gaming-news/176918-bez-vyletov-i-frizov-v-sravnenii-treh-neoficialnyh-pk-portov-gta-6-novichok-larp-okazalsya-na-61-bystree-darner.html",
   "https://vgtimes.ru/gaming-news/176921-v-zhalobe-take-two-ob-utechke-gta-6-zametili-namek-na-versiyu-dlya-pk.html",
@@ -819,10 +817,11 @@
   "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html",
   "https://vgtimes.ru/gaming-news/178149-issledovanie-mira-v-vedmake-4-vdohnovleno-red-dead-redemption-2.html",
   "https://vgtimes.ru/gaming-news/178150-epic-vernet-dengi-za-palworld-no-ostavit-igru-pokupatelyam-iz-za-sboya-s-kostyumom-depresso-v-fortnite.html",
-  "https://vgtimes.ru/gaming-news/178153-shest-dopolneniy-bethesda-poyavilis-v-xbox-game-pass-dva-dostupny-tolko-na-konsolyah.html"
+  "https://vgtimes.ru/gaming-news/178153-shest-dopolneniy-bethesda-poyavilis-v-xbox-game-pass-dva-dostupny-tolko-na-konsolyah.html",
+  "https://vgtimes.ru/gaming-news/178156-v-konami-style-utekli-dannye-224-mln-akkauntov-i-cifrovye-kody-igr.html",
+  "https://vgtimes.ru/gaming-news/178155-modder-zapustil-claude-i-codex-cherez-telefon-v-gta-vi-eto-vaybkoding.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "56b3fa18cc8cdd416a4a60767ed6baa9",
   "2d175ac029584d586fd2297ec3f2286f",
   "ec66b6a348d1fd6fa4c8eaa0eded188e",
   "59cf0500740a293d046e648c49b2660a",
@@ -1321,16 +1320,10 @@
   "ce2497ec1a157a6f47b7121a6a889065",
   "dd8440082510ee176c5afa28129eb477",
   "adeb4b1e324d4ae78249fc6e669abac9",
-  "1328364368e6f856fe509595a4658081"
+  "1328364368e6f856fe509595a4658081",
+  "8c715187126b072be91b1f525beeac3e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899263",
-  "post-1899270",
-  "post-1899271",
-  "post-1899277",
-  "post-1899278",
-  "post-1899280",
-  "post-1899281",
   "post-1899283",
   "post-1899284",
   "post-1899285",
@@ -1823,7 +1816,14 @@
   "post-1900830",
   "post-1900831",
   "post-1900833",
-  "post-1900835"
+  "post-1900835",
+  "post-1900837",
+  "post-1900843",
+  "post-1900844",
+  "post-1900845",
+  "post-1900846",
+  "post-1900847",
+  "post-1900848"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
