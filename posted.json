@@ -318,10 +318,11 @@
   "https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu",
   "https://stopgame.ru/newsdata/73953/remeyk_bioshock_dobavili_v_zhelaemoe_bolee_milliona_igrokov",
   "https://stopgame.ru/newsdata/73954/bandai_namco_vypustila_demoversiyu_ace_combat_8",
-  "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
+  "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare",
+  "https://stopgame.ru/newsdata/73956/geymery_opredelili_luchshie_igry_dlya_playstation_v_uhodyaschem_godu",
+  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/175322-kak-poluchit-trofey-evropeyskaya-legenda-v-ea-sports-fc-25.html",
   "https://vgtimes.ru/gaming-news/176969-v-neoficialnom-porte-valkyria-chronicles-2-dlya-pk-poyavilsya-kooperativnyy-rezhim.html",
   "https://vgtimes.ru/news/177016-odno-nazhatie-vosproizvesti-i-ustroystvo-vzlomano-v-telegram-ispravili-uyazvimost-svyazannuyu-s-golosovymi-soobscheniyami.html",
   "https://vgtimes.ru/video-game-previews/177009-prevyu-engagement.html",
@@ -820,7 +821,8 @@
   "https://vgtimes.ru/gaming-news/178185-sikvel-007-first-light-zapuschen-v-razrabotku-io-interactive-i-amazon-mgm-studios-prodolzhat-istoriyu-bonda.html",
   "https://vgtimes.ru/gaming-news/178188-halyava-dlya-steam-besplatno-razdayut-kosmicheskiy-vyzhivach-breathedge-dostupno-30-tysyach-klyuchey.html",
   "https://vgtimes.ru/top-and-the-best/93813-igry-pohozhie-na-call-of-duty.html",
-  "https://vgtimes.ru/gaming-news/178194-podpischiki-rassylki-rockstar-poluchat-v-gta-online-beluyu-prazdnichnuyu-shapku-s-olenem.html"
+  "https://vgtimes.ru/gaming-news/178194-podpischiki-rassylki-rockstar-poluchat-v-gta-online-beluyu-prazdnichnuyu-shapku-s-olenem.html",
+  "https://vgtimes.ru/movies-and-tv-series/178193-vpervye-pokazhut-kadry-filma-the-legend-of-zelda-premera-30-aprelya-2027.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "564fc4369dc6456eaf2b85af7b14391f",
@@ -1325,9 +1327,6 @@
   "a26163c7de992b62c6834903b5dcf744"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899403",
-  "post-1899406",
-  "post-1899413",
   "post-1899414",
   "post-1899419",
   "post-1899422",
@@ -1824,7 +1823,10 @@
   "post-1900989",
   "post-1900993",
   "post-1900994",
-  "post-1900999"
+  "post-1900999",
+  "post-1901005",
+  "post-1901006",
+  "post-1901010"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2291,7 +2293,8 @@
   "kxc6jAzMmrCF2oKmaDSewB",
   "j2sUEu3vnvp7hGw7Q7KjtD",
   "ufb76HY7AyVBxXLGNvHZPf",
-  "dUbbpJoGGjMwqpKfpmftk6"
+  "dUbbpJoGGjMwqpKfpmftk6",
+  "X23WduuEW2jE4ArPT4nnQf"
  ],
  "_meta": {
   "day": "2026-12-19",
