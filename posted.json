@@ -324,10 +324,10 @@
   "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov",
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat",
-  "https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya"
+  "https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
+  "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
   "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html",
   "https://vgtimes.ru/video/177099-overwatch-nameknula-na-kollaboraciyu-s-fallout-v-treylere-6-sezona-poyavilsya-vault-boy.html",
   "https://vgtimes.ru/gaming-news/177100-registraciya-v-xbox-cherez-apple-i-google-teper-zanimaet-144-sekundy.html",
@@ -826,11 +826,10 @@
   "https://vgtimes.ru/top-and-the-best/88741-igry-pohozhie-na-skyrim.html",
   "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html",
   "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html",
-  "https://vgtimes.ru/gaming-news/178255-parasite-eve-ii-poluchila-fanatskiy-hd-remaster-dlya-pc-bez-emulyatora.html"
+  "https://vgtimes.ru/gaming-news/178255-parasite-eve-ii-poluchila-fanatskiy-hd-remaster-dlya-pc-bez-emulyatora.html",
+  "https://vgtimes.ru/gaming-news/178256-v-gta-6-chast-transporta-ultimate-edition-stala-dostupna-v-standartnoy-versii-bez-doplaty.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5352eb9192699bd09bb97d6331bb0e43",
-  "a3e986fef7a197acd294f259a1912d79",
   "302c7376b497ff6dd7e3f0d24f06fec1",
   "a21b618d71bbd2f66c37b5b7fc621d3b",
   "ca289b4877e89e5651b9c7d69b3d711d",
@@ -1328,11 +1327,11 @@
   "dbe0e743ffea2c23da33ad7a2f21ca2c",
   "6f8faaa0d23278375ea08a58135532a1",
   "056856d9fdc28863c41864cc548b8d3c",
-  "6c84ca19af96f3b942c34e4a7a34d049"
+  "6c84ca19af96f3b942c34e4a7a34d049",
+  "b4a68ed1acc7367c09405448a087fdb2",
+  "fb810257433da34ee7faa8660b46d8f6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899625",
-  "post-1899626",
   "post-1899627",
   "post-1899628",
   "post-1899629",
@@ -1830,7 +1829,9 @@
   "post-1901218",
   "post-1901222",
   "post-1901224",
-  "post-1901229"
+  "post-1901229",
+  "post-1901240",
+  "post-1901244"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2307,7 +2308,8 @@
   "Fsr6Vr8Jm6GqHW2NauQPiZ",
   "6yB6BpaSMTdPLCbmTLV3NJ",
   "26t4t8Zdvia6fuswpFRpsK",
-  "9J7djJgVmmWRhMDbjYNXLR"
+  "9J7djJgVmmWRhMDbjYNXLR",
+  "Vse823qmFJ5HACY7SJLa7Z"
  ],
  "_meta": {
   "day": "2026-12-20",
