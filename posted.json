@@ -323,8 +323,6 @@
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177016-odno-nazhatie-vosproizvesti-i-ustroystvo-vzlomano-v-telegram-ispravili-uyazvimost-svyazannuyu-s-golosovymi-soobscheniyami.html",
-  "https://vgtimes.ru/video-game-previews/177009-prevyu-engagement.html",
   "https://vgtimes.ru/cheats/176971-kody-dlya-snipe-for-animals-roblox.html",
   "https://vgtimes.ru/gaming-news/177041-od-hideo-kodzimy-mogut-pokazat-na-the-game-awards-na-eto-nameknula-fotografiya-dzhordana-pila.html",
   "https://vgtimes.ru/gaming-news/177048-v-steam-vyshel-fenteziynyy-vyzhivach-trollheim-gnomes-s-otkrytym-mirom-stroitelstvom-i-suschestvami-iz-skandinavskih-mifov.html",
@@ -822,7 +820,9 @@
   "https://vgtimes.ru/top-and-the-best/93813-igry-pohozhie-na-call-of-duty.html",
   "https://vgtimes.ru/gaming-news/178194-podpischiki-rassylki-rockstar-poluchat-v-gta-online-beluyu-prazdnichnuyu-shapku-s-olenem.html",
   "https://vgtimes.ru/movies-and-tv-series/178193-vpervye-pokazhut-kadry-filma-the-legend-of-zelda-premera-30-aprelya-2027.html",
-  "https://vgtimes.ru/gaming-news/178191-stala-izvestna-tretya-prazdnichnaya-razdacha-v-epic-games-store-eto-proekt-2022-goda-s-reytingom-94.html"
+  "https://vgtimes.ru/gaming-news/178191-stala-izvestna-tretya-prazdnichnaya-razdacha-v-epic-games-store-eto-proekt-2022-goda-s-reytingom-94.html",
+  "https://vgtimes.ru/gaming-news/178197-reliznuyu-versiyu-path-of-exile-2-protestirovali-na-35-videokartah-skolko-fps-vydayut-rtx-3060-rtx-4060-i-drugie-gpu.html",
+  "https://vgtimes.ru/gaming-news/178198-gta-6-poluchila-devyat-nagrad-na-premii-playstation-blog-game-of-the-year.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "564fc4369dc6456eaf2b85af7b14391f",
@@ -1327,9 +1327,6 @@
   "a26163c7de992b62c6834903b5dcf744"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899435",
-  "post-1899449",
-  "post-1899457",
   "post-1899458",
   "post-1899466",
   "post-1899469",
@@ -1826,7 +1823,10 @@
   "post-1901015",
   "post-1901016",
   "post-1901019",
-  "post-1901020"
+  "post-1901020",
+  "post-1901023",
+  "post-1901024",
+  "post-1901027"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
