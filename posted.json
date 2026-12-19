@@ -326,7 +326,6 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177067-v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove.html",
   "https://vgtimes.ru/gaming-news/177080-blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go.html",
   "https://vgtimes.ru/gaming-news/177082-v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka.html",
   "https://vgtimes.ru/gaming-news/177136-igrok-perenes-sohranenie-gta-vi-s-ps5-na-pk-bez-vzloma-konsoli-igra-esche-ne-vyshla-na-kompyuter.html",
@@ -825,10 +824,10 @@
   "https://vgtimes.ru/gaming-news/178240-neoficialnyy-pk-port-gta-6-vodka-obnovilsya-do-0-8-0-profil-grafiki-ps5-pro.html",
   "https://vgtimes.ru/gaming-news/178242-celyy-multserial-narkotiki-i-intimnye-sceny-datamayner-perechislil-chto-vyrezali-iz-yaponskoy-i-avstraliyskoy-versii-gta-6.html",
   "https://vgtimes.ru/gaming-news/178244-halyava-v-steam-navsegda-besplatnymi-stali-tri-igry-futbol-na-desyateryh-voleybol-ot-pervogo-lica-i-golovolomka.html",
-  "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html"
+  "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html",
+  "https://vgtimes.ru/movies-and-tv-series/178246-mstiteli-doktor-dum-sobral-75-mln-na-predpokazah-rekord-pered-startom-uik-enda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "92e86b22b2d63d4111e46d7b17859969",
   "3bd46b79941512e1d5e6391f8e61df92",
   "e7f8837c1a36b30edfdaa23c33a765ab",
   "aadefe348ec1ef478dfe7ad1d1b5b44b",
@@ -1327,13 +1326,10 @@
   "4b65b50717605be0b34821ee2ceedb87",
   "1ec7c31fb7210ccb7499cd8be0466fb7",
   "02cec321c1b5cfab53f70d5e8ff0f8ab",
-  "b31e44ec89e81aa52a77d3b291eb3412"
+  "b31e44ec89e81aa52a77d3b291eb3412",
+  "c18fe84082004ce0745f93f13d62e87a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899556",
-  "post-1899558",
-  "post-1899559",
-  "post-1899560",
   "post-1899563",
   "post-1899566",
   "post-1899570",
@@ -1829,7 +1825,11 @@
   "post-1901151",
   "post-1901152",
   "post-1901154",
-  "post-1901157"
+  "post-1901157",
+  "post-1901164",
+  "post-1901166",
+  "post-1901167",
+  "post-1901169"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
