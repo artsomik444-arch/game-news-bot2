@@ -321,7 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html",
   "https://vgtimes.ru/gaming-news/176963-pikovyy-onlayn-dota-2-dostig-1119-mln-luchshiy-rezultat-s-2016-goda.html",
   "https://vgtimes.ru/gaming-news/176978-v-virtual-apocalypse-mozhno-sbrasyvat-asteroidy-i-topit-goroda.html",
   "https://vgtimes.ru/gaming-news/176966-neoficialnyy-pk-port-gta-6-dostig-60-fps-s-dlss-no-vyletaet-kazhdye-1530-minut.html",
@@ -820,7 +819,8 @@
   "https://vgtimes.ru/news/178174-oplachivat-chatgpt-netflix-i-spotify-stanet-slozhnee-es-zapretil-operacii-s-posrednikami.html",
   "https://vgtimes.ru/movies-and-tv-series/178175-robert-dauni-mladshiy-spas-mstiteley-doktor-dum-zriteli-ocenili-film-vyshe-kritikov.html",
   "https://vgtimes.ru/gaming-news/178176-entuziast-pokazal-sobstvennuyu-igru-pro-drevniy-rim-s-otkrytym-mirom-kotoruyu-sozdaet-s-pomoschyu-ii.html",
-  "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html"
+  "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html",
+  "https://vgtimes.ru/gaming-news/178181-v-it-takes-another-two-ne-budet-russkogo-yazyka-hazelight-raskryla-spisok-lokalizaciy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c6a8c2aaf43c6f0ae0ca5c4e1a480abd",
@@ -1325,8 +1325,6 @@
   "9f204dd579346f3d35ba814e0f619846"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899375",
-  "post-1899377",
   "post-1899378",
   "post-1899379",
   "post-1899380",
@@ -1824,7 +1822,9 @@
   "post-1900937",
   "post-1900942",
   "post-1900945",
-  "post-1900951"
+  "post-1900951",
+  "post-1900956",
+  "post-1900957"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2289,7 +2289,8 @@
   "46TWFqHH9A2bSDHvGeUJ6Y",
   "obo6WEHhF4GP2bVN5gntZ7",
   "kxc6jAzMmrCF2oKmaDSewB",
-  "j2sUEu3vnvp7hGw7Q7KjtD"
+  "j2sUEu3vnvp7hGw7Q7KjtD",
+  "ufb76HY7AyVBxXLGNvHZPf"
  ],
  "_meta": {
   "day": "2026-12-19",
