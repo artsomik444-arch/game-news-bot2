@@ -321,10 +321,10 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare",
   "https://stopgame.ru/newsdata/73956/geymery_opredelili_luchshie_igry_dlya_playstation_v_uhodyaschem_godu",
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
-  "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov"
+  "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov",
+  "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177065-fanat-prevratit-halo-spartan-assault-i-spartan-strike-v-shutery-ot-pervogo-lica.html",
   "https://vgtimes.ru/news/177083-v-final-golosa-igrokov-na-tga-2026-vyshli-gta-6-pragmata-re-requiem-ocarina-of-time-i-wuthering-waves.html",
   "https://vgtimes.ru/gaming-news/177086-osnovnoy-syuzhet-fable-zaymet-1520-chasov-esche-stolko-zhe-na-pobochnyy-kontent.html",
   "https://vgtimes.ru/gaming-news/177046-vyshel-neoficialnyy-mobilnyy-port-kultovoy-gonki-nfs-most-wanted-dlya-android-i-ios.html",
@@ -823,7 +823,8 @@
   "https://vgtimes.ru/gaming-news/178198-gta-6-poluchila-devyat-nagrad-na-premii-playstation-blog-game-of-the-year.html",
   "https://vgtimes.ru/gaming-news/178201-pyat-igr-po-snizhennym-cenam-dark-souls-remastered-hollow-knight-silksong-sekiro-i-elden-ring.html",
   "https://vgtimes.ru/gaming-news/178205-polnyy-vzlom-denuvo-v-shin-megami-tensei-v-vengeance-haker-natsue-oboshel-zaschitu-bez-gipervizora.html",
-  "https://vgtimes.ru/gaming-news/178208-v-steam-razdayut-vampire-party-igroki-mogut-brosat-drug-druga-kak-oruzhie.html"
+  "https://vgtimes.ru/gaming-news/178208-v-steam-razdayut-vampire-party-igroki-mogut-brosat-drug-druga-kak-oruzhie.html",
+  "https://vgtimes.ru/gaming-news/178209-geroi-bashni-v-remeyke-heroes-of-might-and-magic-iii-nachinayut-igru-s-bolshim-zapasom-many.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8327021877ee7b3b8835c465e56ee39a",
@@ -1328,16 +1329,6 @@
   "f0ab5f4f3ef32526bd2bf177a20432a2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899474",
-  "post-1899476",
-  "post-1899478",
-  "post-1899480",
-  "post-1899483",
-  "post-1899486",
-  "post-1899488",
-  "post-1899489",
-  "post-1899492",
-  "post-1899494",
   "post-1899496",
   "post-1899497",
   "post-1899498",
@@ -1827,7 +1818,17 @@
   "post-1901043",
   "post-1901044",
   "post-1901049",
-  "post-1901050"
+  "post-1901050",
+  "post-1901052",
+  "post-1901053",
+  "post-1901054",
+  "post-1901055",
+  "post-1901059",
+  "post-1901060",
+  "post-1901061",
+  "post-1901062",
+  "post-1901065",
+  "post-1901066"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
