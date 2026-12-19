@@ -326,7 +326,6 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177091-v-gta-6-mozhno-osushit-vodohranilische-za-57-dney-i-nayti-na-dne-razbituyu-mashinu-s-pistoletom.html",
   "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html",
   "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
   "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html",
@@ -825,13 +824,10 @@
   "https://vgtimes.ru/articles/178032-vozvraschenie-bioshock-chto-raduet-a-chto-net.html",
   "https://vgtimes.ru/gaming-news/178248-v-fallout-76-testiruyut-ubezhischa-s-boyami-protiv-the-drifter-i-broney-m35-secret-service-v-nagradah.html",
   "https://vgtimes.ru/top-and-the-best/88741-igry-pohozhie-na-skyrim.html",
-  "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html"
+  "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html",
+  "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2110a5f91a927ceff1bc55ba45683562",
-  "5d3131a44ed59ac76caa9ca997333517",
-  "575c54dc41847e611bf541076528c309",
-  "0aedc6ff99fc7ab2c693ce04e75f97f6",
   "30eb9bf6d69157092de033b387d4f208",
   "cc9c44ccfa2cc771709ba01561ea184d",
   "acf5a721b45ad9b783a7c826c74824c5",
@@ -1327,16 +1323,13 @@
   "1a25974f39c4971980df371c5d6c5795",
   "abf86fb02bf2a3b760d4c793a88da759",
   "1616f499ef755169fe3b3f57d16cd3b1",
-  "926e099f25f8295715e8ce1083d63dec"
+  "926e099f25f8295715e8ce1083d63dec",
+  "6193277964f34ac1836854f5d390ccf2",
+  "b8d8f4ef7e6c90295e2339afca8262ef",
+  "95a71ff3515e8d3e9b74daefda17533b",
+  "286e7983a77be941a4026cee5daf3f60"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899601",
-  "post-1899603",
-  "post-1899604",
-  "post-1899605",
-  "post-1899611",
-  "post-1899613",
-  "post-1899616",
   "post-1899617",
   "post-1899618",
   "post-1899619",
@@ -1829,7 +1822,14 @@
   "post-1901188",
   "post-1901190",
   "post-1901194",
-  "post-1901196"
+  "post-1901196",
+  "post-1901199",
+  "post-1901201",
+  "post-1901202",
+  "post-1901205",
+  "post-1901209",
+  "post-1901210",
+  "post-1901212"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
