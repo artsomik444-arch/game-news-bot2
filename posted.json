@@ -326,8 +326,6 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video/177077-gta-3-stala-stabilno-derzhat-30-fps-lish-za-mesyac-do-konca-razrabotki.html",
-  "https://vgtimes.ru/movies-and-tv-series/177078-klan-soprano-vyshel-v-4k-na-hbo-max-obnovili-vse-86-epizodov.html",
   "https://vgtimes.ru/gaming-news/177067-v-mode-sjolthryn-dlya-skyrim-igroki-rassleduyut-sudbu-propavshey-ekspedicii-doma-redoran-na-novom-ostrove.html",
   "https://vgtimes.ru/gaming-news/177080-blizzcon-ne-sostoitsya-v-2027-godu-sleduyuschaya-vystavka-proydet-v-noyabre-2028-go.html",
   "https://vgtimes.ru/gaming-news/177082-v-battlefield-6-dobavili-zasnezhennyy-vegas-strip-i-rezhim-operaciya-krupnaya-stavka.html",
@@ -825,11 +823,11 @@
   "https://vgtimes.ru/gaming-news/178237-remaster-alundry-poluchit-ii-masshtabirovanie-i-vyydet-v-steam.html",
   "https://vgtimes.ru/movies-and-tv-series/178239-film-po-halo-i-serial-po-warcraft-ot-avtorov-follauta-xbox-obyavila-sdelku-so-skydance.html",
   "https://vgtimes.ru/gaming-news/178240-neoficialnyy-pk-port-gta-6-vodka-obnovilsya-do-0-8-0-profil-grafiki-ps5-pro.html",
-  "https://vgtimes.ru/gaming-news/178242-celyy-multserial-narkotiki-i-intimnye-sceny-datamayner-perechislil-chto-vyrezali-iz-yaponskoy-i-avstraliyskoy-versii-gta-6.html"
+  "https://vgtimes.ru/gaming-news/178242-celyy-multserial-narkotiki-i-intimnye-sceny-datamayner-perechislil-chto-vyrezali-iz-yaponskoy-i-avstraliyskoy-versii-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178244-halyava-v-steam-navsegda-besplatnymi-stali-tri-igry-futbol-na-desyateryh-voleybol-ot-pervogo-lica-i-golovolomka.html",
+  "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "86376de2fc648fd9cd75bae7689618c7",
-  "a71fdb35f4b049c4f7f88c5a45acb83a",
   "92e86b22b2d63d4111e46d7b17859969",
   "3bd46b79941512e1d5e6391f8e61df92",
   "e7f8837c1a36b30edfdaa23c33a765ab",
@@ -1327,15 +1325,11 @@
   "27c05952f57dcc513ad3c3bfcfbbde7c",
   "31e9101a93448d47ac4d965148f953ab",
   "4b65b50717605be0b34821ee2ceedb87",
-  "1ec7c31fb7210ccb7499cd8be0466fb7"
+  "1ec7c31fb7210ccb7499cd8be0466fb7",
+  "02cec321c1b5cfab53f70d5e8ff0f8ab",
+  "b31e44ec89e81aa52a77d3b291eb3412"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899546",
-  "post-1899548",
-  "post-1899550",
-  "post-1899551",
-  "post-1899552",
-  "post-1899553",
   "post-1899556",
   "post-1899558",
   "post-1899559",
@@ -1829,7 +1823,13 @@
   "post-1901140",
   "post-1901143",
   "post-1901144",
-  "post-1901146"
+  "post-1901146",
+  "post-1901148",
+  "post-1901150",
+  "post-1901151",
+  "post-1901152",
+  "post-1901154",
+  "post-1901157"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
