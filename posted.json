@@ -321,7 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176966-neoficialnyy-pk-port-gta-6-dostig-60-fps-s-dlss-no-vyletaet-kazhdye-1530-minut.html",
   "https://vgtimes.ru/guides/176967-kak-ustanovit-dlss-5-cherez-dlss-5-swapper-poshagovaya-instrukciya-otkat-i-chastye-oshibki.html",
   "https://vgtimes.ru/movies-and-tv-series/176995-genri-kavill-sygraet-konnora-maklauda-v-perezapuske-gorca-reliz-ozhidaetsya-v-2028-godu.html",
   "https://vgtimes.ru/news/176998-sozdatel-krupnogo-piratskogo-anime-servisa-hianime-poluchil-10-let-tyurmy.html",
@@ -820,7 +819,8 @@
   "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html",
   "https://vgtimes.ru/gaming-news/178181-v-it-takes-another-two-ne-budet-russkogo-yazyka-hazelight-raskryla-spisok-lokalizaciy.html",
   "https://vgtimes.ru/gaming-news/178180-v-gta-6-nashli-sposob-zavodit-zapertye-mashiny-bez-key-cloner-s-pomoschyu-sboya-na-zapravke.html",
-  "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html"
+  "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
+  "https://vgtimes.ru/gaming-news/178182-posle-sceny-s-trenirovkoy-v-gta-6-igrok-vpervye-za-mnogo-let-shodil-v-sportzal.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c6a8c2aaf43c6f0ae0ca5c4e1a480abd",
@@ -1325,10 +1325,6 @@
   "9f204dd579346f3d35ba814e0f619846"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899382",
-  "post-1899383",
-  "post-1899384",
-  "post-1899385",
   "post-1899386",
   "post-1899387",
   "post-1899388",
@@ -1824,7 +1820,11 @@
   "post-1900962",
   "post-1900964",
   "post-1900966",
-  "post-1900969"
+  "post-1900969",
+  "post-1900970",
+  "post-1900973",
+  "post-1900974",
+  "post-1900975"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
