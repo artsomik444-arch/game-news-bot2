@@ -325,7 +325,6 @@
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177046-vyshel-neoficialnyy-mobilnyy-port-kultovoy-gonki-nfs-most-wanted-dlya-android-i-ios.html",
   "https://vgtimes.ru/gaming-news/177049-a.o.t.-3-slili-na-torrenty-za-tri-dnya-do-reliza-igra-uzhe-v-seti.html",
   "https://vgtimes.ru/gaming-news/177057-neoficialnyy-pk-port-gta-vi-zapustili-na-portativnoy-legion-go-s-40-fps-tolko-s-generaciey-kadrov.html",
   "https://vgtimes.ru/tech-and-hardware/177051-iphone-18-pro-i-ps5-podorozhayut-v-rossii-s-1-yanvarya-2027-goda-iz-za-nds-v-22.html",
@@ -824,7 +823,8 @@
   "https://vgtimes.ru/gaming-news/178208-v-steam-razdayut-vampire-party-igroki-mogut-brosat-drug-druga-kak-oruzhie.html",
   "https://vgtimes.ru/gaming-news/178209-geroi-bashni-v-remeyke-heroes-of-might-and-magic-iii-nachinayut-igru-s-bolshim-zapasom-many.html",
   "https://vgtimes.ru/gaming-news/178212-call-of-duty-modern-warfare-4-poluchivshuyu-luchshie-otzyvy-za-poslednee-desyatiletie-mozhno-besplatno-oprobovat-s-18-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/178213-fallout-3-prevratili-v-poshagovuyu-izometricheskuyu-rpg-v-duhe-pervoy-chasti.html"
+  "https://vgtimes.ru/gaming-news/178213-fallout-3-prevratili-v-poshagovuyu-izometricheskuyu-rpg-v-duhe-pervoy-chasti.html",
+  "https://vgtimes.ru/gaming-news/178214-pk-versiyu-ace-combat-8-wings-of-theve-vzlomali-i-slili-v-set-igra-byla-zaschischena-denuvo.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8327021877ee7b3b8835c465e56ee39a",
@@ -1329,10 +1329,6 @@
   "f0ab5f4f3ef32526bd2bf177a20432a2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899496",
-  "post-1899497",
-  "post-1899498",
-  "post-1899500",
   "post-1899503",
   "post-1899504",
   "post-1899506",
@@ -1828,7 +1824,11 @@
   "post-1901061",
   "post-1901062",
   "post-1901065",
-  "post-1901066"
+  "post-1901066",
+  "post-1901068",
+  "post-1901070",
+  "post-1901071",
+  "post-1901073"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
