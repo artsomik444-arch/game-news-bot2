@@ -321,8 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176947-v-spyro-a-realm-beyond-vpervye-pochti-za-20-let-poyavyatsya-svobodnyy-polet-i-dalnoboynye-ognennye-ataki.html",
-  "https://vgtimes.ru/gaming-news/176950-u-crimson-desert-poyavitsya-sikvel-i-dlc-pearl-abyss-planiruet-prevratit-igru-v-seriyu.html",
   "https://vgtimes.ru/gaming-news/176973-sleduyuschaya-mortal-kombat-ne-stanet-ocherednym-perezapuskom-vozmozhny-remeyk-ili-vozvraschenie-k-prezhney-vremennoy-linii.html",
   "https://vgtimes.ru/gaming-news/176961-darius-ne-dotyanul-43-sekundy-do-vyigrysha-v-166-tysyach-v-gta-6-mrbeast-dobavil-finalnoe-uslovie.html",
   "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html",
@@ -820,11 +818,11 @@
   "https://vgtimes.ru/top-and-the-best/40274-igry-pohozhie-na-gta-na-android-i-ios.html",
   "https://vgtimes.ru/gaming-news/178171-call-of-juarez-the-cartel-vypustili-ranshe-sroka-hotya-komanda-ne-schitala-igru-gotovoy.html",
   "https://vgtimes.ru/gaming-news/178173-neoficialnaya-sborka-gta-vi-sokratila-potreblenie-videopamyati-na-42-posle-pererabotki-trassirovki-luchey.html",
-  "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html"
+  "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html",
+  "https://vgtimes.ru/news/178174-oplachivat-chatgpt-netflix-i-spotify-stanet-slozhnee-es-zapretil-operacii-s-posrednikami.html",
+  "https://vgtimes.ru/movies-and-tv-series/178175-robert-dauni-mladshiy-spas-mstiteley-doktor-dum-zriteli-ocenili-film-vyshe-kritikov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ea64ab8b144783f29da2792319a9b5f3",
-  "7fdaac025fc7c20ab0237a8f3805d649",
   "5a8d26aabea5d62d438a98f5bab486ae",
   "8a559891e233e7d56653d7a9acb16688",
   "9f8139abaea693e21e3b1ded4609c9a3",
@@ -1322,12 +1320,11 @@
   "33a0a168c4d13977b1a5bc64dc7e7f99",
   "a4476bc8b9b887d39254b27c27cc8d3b",
   "522b40a873aefcac5fc3629c7c6755b9",
-  "cbf25157bac5b298632b3803a52b5360"
+  "cbf25157bac5b298632b3803a52b5360",
+  "052a8927efb3e0e9b1bcacf50076b379",
+  "3e6b3ea3db0f5bfceac227301635fc6b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899363",
-  "post-1899364",
-  "post-1899366",
   "post-1899367",
   "post-1899368",
   "post-1899369",
@@ -1824,7 +1821,10 @@
   "post-1900923",
   "post-1900926",
   "post-1900927",
-  "post-1900928"
+  "post-1900928",
+  "post-1900929",
+  "post-1900930",
+  "post-1900931"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2286,7 +2286,9 @@
   "CYTAJygDsepww4DiG4gVFJ",
   "a8VNXnckfthPDksvScvPJ",
   "KWcfRDnAJte4KZyT8RSjE6",
-  "46TWFqHH9A2bSDHvGeUJ6Y"
+  "46TWFqHH9A2bSDHvGeUJ6Y",
+  "obo6WEHhF4GP2bVN5gntZ7",
+  "kxc6jAzMmrCF2oKmaDSewB"
  ],
  "_meta": {
   "day": "2026-12-19",
