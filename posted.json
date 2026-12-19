@@ -326,7 +326,6 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177092-vyshla-polnaya-fanatskaya-russkaya-ozvuchka-stalker-2-ot-voice-of-folk.html",
   "https://vgtimes.ru/news/177094-investor-podal-v-sud-na-sovet-nvidia-huanga-vernuli-cherez-11-dney-posle-otstavki.html",
   "https://vgtimes.ru/gaming-news/177096-v-pokmon-twilight-pokemonov-slivayut-vmesto-evolyucii-vyshla-fanatskaya-igra.html",
   "https://vgtimes.ru/video/177099-overwatch-nameknula-na-kollaboraciyu-s-fallout-v-treylere-6-sezona-poyavilsya-vault-boy.html",
@@ -825,13 +824,10 @@
   "https://vgtimes.ru/gaming-news/178248-v-fallout-76-testiruyut-ubezhischa-s-boyami-protiv-the-drifter-i-broney-m35-secret-service-v-nagradah.html",
   "https://vgtimes.ru/top-and-the-best/88741-igry-pohozhie-na-skyrim.html",
   "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html",
-  "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html"
+  "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html",
+  "https://vgtimes.ru/gaming-news/178255-parasite-eve-ii-poluchila-fanatskiy-hd-remaster-dlya-pc-bez-emulyatora.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "30eb9bf6d69157092de033b387d4f208",
-  "cc9c44ccfa2cc771709ba01561ea184d",
-  "acf5a721b45ad9b783a7c826c74824c5",
-  "e209b432b687d0a57bae112026fc05d3",
   "9997d269763743f76d864d54f8685b5e",
   "01fc2d4744ed8fb734256bae4d7e2a13",
   "5352eb9192699bd09bb97d6331bb0e43",
@@ -1327,14 +1323,13 @@
   "6193277964f34ac1836854f5d390ccf2",
   "b8d8f4ef7e6c90295e2339afca8262ef",
   "95a71ff3515e8d3e9b74daefda17533b",
-  "286e7983a77be941a4026cee5daf3f60"
+  "286e7983a77be941a4026cee5daf3f60",
+  "b1967b7bd4c5b66058478667d1871274",
+  "debb204854c42f33783e5643a04e87b8",
+  "dbe0e743ffea2c23da33ad7a2f21ca2c",
+  "6f8faaa0d23278375ea08a58135532a1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899617",
-  "post-1899618",
-  "post-1899619",
-  "post-1899621",
-  "post-1899624",
   "post-1899625",
   "post-1899626",
   "post-1899627",
@@ -1829,7 +1824,12 @@
   "post-1901205",
   "post-1901209",
   "post-1901210",
-  "post-1901212"
+  "post-1901212",
+  "post-1901217",
+  "post-1901218",
+  "post-1901222",
+  "post-1901224",
+  "post-1901229"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
