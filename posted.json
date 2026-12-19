@@ -326,7 +326,6 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177130-v-death-stranding-vyshel-mod-dlya-prohozhdeniya-vdvoem.html",
   "https://vgtimes.ru/gaming-news/177128-v-gta-6-iskazhennyy-golos-prizyvaet-otpravitsya-za-boloto-igroki-posledovali-sovetu-no-nichego-ne-nashli.html",
   "https://vgtimes.ru/video/177077-gta-3-stala-stabilno-derzhat-30-fps-lish-za-mesyac-do-konca-razrabotki.html",
   "https://vgtimes.ru/movies-and-tv-series/177078-klan-soprano-vyshel-v-4k-na-hbo-max-obnovili-vse-86-epizodov.html",
@@ -825,7 +824,8 @@
   "https://vgtimes.ru/gaming-news/178234-fanaty-vypustili-neoficialnyy-pk-port-the-getaway-s-trassirovkoy-luchey-i-vyrezannym-dozhdem.html",
   "https://vgtimes.ru/gaming-news/178236-lusiya-iz-gta-6-stala-ikonoy-stilya-v-instagram-fanaty-kopiruyut-ee-pricheski-makiyazh-i-naryady.html",
   "https://vgtimes.ru/gaming-news/178237-remaster-alundry-poluchit-ii-masshtabirovanie-i-vyydet-v-steam.html",
-  "https://vgtimes.ru/movies-and-tv-series/178239-film-po-halo-i-serial-po-warcraft-ot-avtorov-follauta-xbox-obyavila-sdelku-so-skydance.html"
+  "https://vgtimes.ru/movies-and-tv-series/178239-film-po-halo-i-serial-po-warcraft-ot-avtorov-follauta-xbox-obyavila-sdelku-so-skydance.html",
+  "https://vgtimes.ru/gaming-news/178240-neoficialnyy-pk-port-gta-6-vodka-obnovilsya-do-0-8-0-profil-grafiki-ps5-pro.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "62418d2e6573575958a02e01811d7fb6",
@@ -1330,9 +1330,6 @@
   "96fbb119058f3d7903261b3143a4ffa5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899541",
-  "post-1899543",
-  "post-1899545",
   "post-1899546",
   "post-1899548",
   "post-1899550",
@@ -1829,7 +1826,10 @@
   "post-1901131",
   "post-1901135",
   "post-1901136",
-  "post-1901140"
+  "post-1901140",
+  "post-1901143",
+  "post-1901144",
+  "post-1901146"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
