@@ -321,8 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/176967-kak-ustanovit-dlss-5-cherez-dlss-5-swapper-poshagovaya-instrukciya-otkat-i-chastye-oshibki.html",
-  "https://vgtimes.ru/movies-and-tv-series/176995-genri-kavill-sygraet-konnora-maklauda-v-perezapuske-gorca-reliz-ozhidaetsya-v-2028-godu.html",
   "https://vgtimes.ru/news/176998-sozdatel-krupnogo-piratskogo-anime-servisa-hianime-poluchil-10-let-tyurmy.html",
   "https://vgtimes.ru/articles/176665-kakaya-igra-stanet-samoy-ozhidaemoy-posle-gta-6.html",
   "https://vgtimes.ru/guides/175322-kak-poluchit-trofey-evropeyskaya-legenda-v-ea-sports-fc-25.html",
@@ -820,11 +818,11 @@
   "https://vgtimes.ru/gaming-news/178181-v-it-takes-another-two-ne-budet-russkogo-yazyka-hazelight-raskryla-spisok-lokalizaciy.html",
   "https://vgtimes.ru/gaming-news/178180-v-gta-6-nashli-sposob-zavodit-zapertye-mashiny-bez-key-cloner-s-pomoschyu-sboya-na-zapravke.html",
   "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
-  "https://vgtimes.ru/gaming-news/178182-posle-sceny-s-trenirovkoy-v-gta-6-igrok-vpervye-za-mnogo-let-shodil-v-sportzal.html"
+  "https://vgtimes.ru/gaming-news/178182-posle-sceny-s-trenirovkoy-v-gta-6-igrok-vpervye-za-mnogo-let-shodil-v-sportzal.html",
+  "https://vgtimes.ru/gaming-news/178185-sikvel-007-first-light-zapuschen-v-razrabotku-io-interactive-i-amazon-mgm-studios-prodolzhat-istoriyu-bonda.html",
+  "https://vgtimes.ru/gaming-news/178188-halyava-dlya-steam-besplatno-razdayut-kosmicheskiy-vyzhivach-breathedge-dostupno-30-tysyach-klyuchey.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c6a8c2aaf43c6f0ae0ca5c4e1a480abd",
-  "e3c2263263274df7ce506e38a6a8a562",
   "02ccb844ebffb6af45ab3125dce4c7ec",
   "564fc4369dc6456eaf2b85af7b14391f",
   "2dee42cf1f6f36184f21703a9120be00",
@@ -1322,7 +1320,9 @@
   "1455e0a927bd5c7807600d5ff145d7ff",
   "493c2063dd74292f534ec81a3bd864ab",
   "2283ac3c1e552361f1d1586e4e83d4f6",
-  "9f204dd579346f3d35ba814e0f619846"
+  "9f204dd579346f3d35ba814e0f619846",
+  "321eecb9630b5d4a9c1a686ff0e003a5",
+  "59312a60fbb70bb3b7e81d6dd3206094"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899386",
@@ -2290,7 +2290,8 @@
   "obo6WEHhF4GP2bVN5gntZ7",
   "kxc6jAzMmrCF2oKmaDSewB",
   "j2sUEu3vnvp7hGw7Q7KjtD",
-  "ufb76HY7AyVBxXLGNvHZPf"
+  "ufb76HY7AyVBxXLGNvHZPf",
+  "dUbbpJoGGjMwqpKfpmftk6"
  ],
  "_meta": {
   "day": "2026-12-19",
