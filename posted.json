@@ -324,7 +324,6 @@
   "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177041-od-hideo-kodzimy-mogut-pokazat-na-the-game-awards-na-eto-nameknula-fotografiya-dzhordana-pila.html",
   "https://vgtimes.ru/gaming-news/177048-v-steam-vyshel-fenteziynyy-vyzhivach-trollheim-gnomes-s-otkrytym-mirom-stroitelstvom-i-suschestvami-iz-skandinavskih-mifov.html",
   "https://vgtimes.ru/gaming-news/177065-fanat-prevratit-halo-spartan-assault-i-spartan-strike-v-shutery-ot-pervogo-lica.html",
   "https://vgtimes.ru/news/177083-v-final-golosa-igrokov-na-tga-2026-vyshli-gta-6-pragmata-re-requiem-ocarina-of-time-i-wuthering-waves.html",
@@ -823,13 +822,10 @@
   "https://vgtimes.ru/gaming-news/178191-stala-izvestna-tretya-prazdnichnaya-razdacha-v-epic-games-store-eto-proekt-2022-goda-s-reytingom-94.html",
   "https://vgtimes.ru/gaming-news/178197-reliznuyu-versiyu-path-of-exile-2-protestirovali-na-35-videokartah-skolko-fps-vydayut-rtx-3060-rtx-4060-i-drugie-gpu.html",
   "https://vgtimes.ru/gaming-news/178198-gta-6-poluchila-devyat-nagrad-na-premii-playstation-blog-game-of-the-year.html",
-  "https://vgtimes.ru/gaming-news/178201-pyat-igr-po-snizhennym-cenam-dark-souls-remastered-hollow-knight-silksong-sekiro-i-elden-ring.html"
+  "https://vgtimes.ru/gaming-news/178201-pyat-igr-po-snizhennym-cenam-dark-souls-remastered-hollow-knight-silksong-sekiro-i-elden-ring.html",
+  "https://vgtimes.ru/gaming-news/178205-polnyy-vzlom-denuvo-v-shin-megami-tensei-v-vengeance-haker-natsue-oboshel-zaschitu-bez-gipervizora.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2dee42cf1f6f36184f21703a9120be00",
-  "a42d7a6b574e3d9181a4584c86e207a7",
-  "364e7a902ec2ef5a6b5621881250ce52",
-  "8dda2917dc062817b728df9c9564afaf",
   "1620726f0abc8af190b3f67fff8b1eb6",
   "f476d70a9d39f2eeb1050178b72d4f50",
   "866a60b0f0402fd464aeb08c6200927d",
@@ -1325,7 +1321,11 @@
   "321eecb9630b5d4a9c1a686ff0e003a5",
   "59312a60fbb70bb3b7e81d6dd3206094",
   "a26163c7de992b62c6834903b5dcf744",
-  "916b1ced32bc3fb8f8c3cd63a04d8fb3"
+  "916b1ced32bc3fb8f8c3cd63a04d8fb3",
+  "81490610317ba085b376ac58bfcd7b77",
+  "8ed24d2a0812a17900a4d7114ebe24b1",
+  "23bb660da1431c3adc204c7c488938dc",
+  "a099eaacd0af3b40b425934e3e2dbe88"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899466",
@@ -2298,7 +2298,8 @@
   "X23WduuEW2jE4ArPT4nnQf",
   "yVtmXE5mJJ9BbT93XLNEn5",
   "Qiqs9c3Uwq9bFoQBLcQeUW",
-  "86Todvyt8y5nyp8fR7cSFX"
+  "86Todvyt8y5nyp8fR7cSFX",
+  "c8Bknv7eLBps5Hd6TJynPF"
  ],
  "_meta": {
   "day": "2026-12-19",
