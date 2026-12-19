@@ -321,7 +321,6 @@
   "https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/176961-darius-ne-dotyanul-43-sekundy-do-vyigrysha-v-166-tysyach-v-gta-6-mrbeast-dobavil-finalnoe-uslovie.html",
   "https://vgtimes.ru/gaming-news/176974-dzheff-keyli-sam-smontiroval-hayp-treyler-the-game-awards-2026-s-gta-6-i-zelda.html",
   "https://vgtimes.ru/gaming-news/176963-pikovyy-onlayn-dota-2-dostig-1119-mln-luchshiy-rezultat-s-2016-goda.html",
   "https://vgtimes.ru/gaming-news/176978-v-virtual-apocalypse-mozhno-sbrasyvat-asteroidy-i-topit-goroda.html",
@@ -820,12 +819,10 @@
   "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html",
   "https://vgtimes.ru/news/178174-oplachivat-chatgpt-netflix-i-spotify-stanet-slozhnee-es-zapretil-operacii-s-posrednikami.html",
   "https://vgtimes.ru/movies-and-tv-series/178175-robert-dauni-mladshiy-spas-mstiteley-doktor-dum-zriteli-ocenili-film-vyshe-kritikov.html",
-  "https://vgtimes.ru/gaming-news/178176-entuziast-pokazal-sobstvennuyu-igru-pro-drevniy-rim-s-otkrytym-mirom-kotoruyu-sozdaet-s-pomoschyu-ii.html"
+  "https://vgtimes.ru/gaming-news/178176-entuziast-pokazal-sobstvennuyu-igru-pro-drevniy-rim-s-otkrytym-mirom-kotoruyu-sozdaet-s-pomoschyu-ii.html",
+  "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9f8139abaea693e21e3b1ded4609c9a3",
-  "01b3f7c43476db323d299ab9fd716b83",
-  "8edceae5731f19a2865d4c2ad52c019e",
   "c6a8c2aaf43c6f0ae0ca5c4e1a480abd",
   "e3c2263263274df7ce506e38a6a8a562",
   "02ccb844ebffb6af45ab3125dce4c7ec",
@@ -1322,15 +1319,12 @@
   "052a8927efb3e0e9b1bcacf50076b379",
   "3e6b3ea3db0f5bfceac227301635fc6b",
   "faf80a2a81fdcf94f6f49d3dabb57453",
-  "1455e0a927bd5c7807600d5ff145d7ff"
+  "1455e0a927bd5c7807600d5ff145d7ff",
+  "493c2063dd74292f534ec81a3bd864ab",
+  "2283ac3c1e552361f1d1586e4e83d4f6",
+  "9f204dd579346f3d35ba814e0f619846"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899367",
-  "post-1899368",
-  "post-1899369",
-  "post-1899370",
-  "post-1899373",
-  "post-1899374",
   "post-1899375",
   "post-1899377",
   "post-1899378",
@@ -1824,7 +1818,13 @@
   "post-1900928",
   "post-1900929",
   "post-1900930",
-  "post-1900931"
+  "post-1900931",
+  "post-1900934",
+  "post-1900936",
+  "post-1900937",
+  "post-1900942",
+  "post-1900945",
+  "post-1900951"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2288,7 +2288,8 @@
   "KWcfRDnAJte4KZyT8RSjE6",
   "46TWFqHH9A2bSDHvGeUJ6Y",
   "obo6WEHhF4GP2bVN5gntZ7",
-  "kxc6jAzMmrCF2oKmaDSewB"
+  "kxc6jAzMmrCF2oKmaDSewB",
+  "j2sUEu3vnvp7hGw7Q7KjtD"
  ],
  "_meta": {
   "day": "2026-12-19",
