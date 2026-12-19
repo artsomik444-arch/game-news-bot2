@@ -324,7 +324,6 @@
   "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177048-v-steam-vyshel-fenteziynyy-vyzhivach-trollheim-gnomes-s-otkrytym-mirom-stroitelstvom-i-suschestvami-iz-skandinavskih-mifov.html",
   "https://vgtimes.ru/gaming-news/177065-fanat-prevratit-halo-spartan-assault-i-spartan-strike-v-shutery-ot-pervogo-lica.html",
   "https://vgtimes.ru/news/177083-v-final-golosa-igrokov-na-tga-2026-vyshli-gta-6-pragmata-re-requiem-ocarina-of-time-i-wuthering-waves.html",
   "https://vgtimes.ru/gaming-news/177086-osnovnoy-syuzhet-fable-zaymet-1520-chasov-esche-stolko-zhe-na-pobochnyy-kontent.html",
@@ -823,11 +822,10 @@
   "https://vgtimes.ru/gaming-news/178197-reliznuyu-versiyu-path-of-exile-2-protestirovali-na-35-videokartah-skolko-fps-vydayut-rtx-3060-rtx-4060-i-drugie-gpu.html",
   "https://vgtimes.ru/gaming-news/178198-gta-6-poluchila-devyat-nagrad-na-premii-playstation-blog-game-of-the-year.html",
   "https://vgtimes.ru/gaming-news/178201-pyat-igr-po-snizhennym-cenam-dark-souls-remastered-hollow-knight-silksong-sekiro-i-elden-ring.html",
-  "https://vgtimes.ru/gaming-news/178205-polnyy-vzlom-denuvo-v-shin-megami-tensei-v-vengeance-haker-natsue-oboshel-zaschitu-bez-gipervizora.html"
+  "https://vgtimes.ru/gaming-news/178205-polnyy-vzlom-denuvo-v-shin-megami-tensei-v-vengeance-haker-natsue-oboshel-zaschitu-bez-gipervizora.html",
+  "https://vgtimes.ru/gaming-news/178208-v-steam-razdayut-vampire-party-igroki-mogut-brosat-drug-druga-kak-oruzhie.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1620726f0abc8af190b3f67fff8b1eb6",
-  "f476d70a9d39f2eeb1050178b72d4f50",
   "866a60b0f0402fd464aeb08c6200927d",
   "8327021877ee7b3b8835c465e56ee39a",
   "30bfbe15ad644a3937c331b029c68ba6",
@@ -1325,12 +1323,11 @@
   "81490610317ba085b376ac58bfcd7b77",
   "8ed24d2a0812a17900a4d7114ebe24b1",
   "23bb660da1431c3adc204c7c488938dc",
-  "a099eaacd0af3b40b425934e3e2dbe88"
+  "a099eaacd0af3b40b425934e3e2dbe88",
+  "8ed543cd7741f540533ddcf058882e6d",
+  "db7e5814e2b334d804231d49fd228ba3"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899469",
-  "post-1899470",
-  "post-1899473",
   "post-1899474",
   "post-1899476",
   "post-1899478",
@@ -1827,7 +1824,10 @@
   "post-1901024",
   "post-1901027",
   "post-1901034",
-  "post-1901043"
+  "post-1901043",
+  "post-1901044",
+  "post-1901049",
+  "post-1901050"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2300,7 +2300,8 @@
   "Qiqs9c3Uwq9bFoQBLcQeUW",
   "86Todvyt8y5nyp8fR7cSFX",
   "c8Bknv7eLBps5Hd6TJynPF",
-  "QC8EJcTiqD9X39QKP62hRB"
+  "QC8EJcTiqD9X39QKP62hRB",
+  "Fsr6Vr8Jm6GqHW2NauQPiZ"
  ],
  "_meta": {
   "day": "2026-12-19",
