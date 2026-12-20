@@ -328,8 +328,6 @@
   "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177103-v-marathon-dobavyat-pervyy-postoyannyy-pve-rezhim-obnovlenie-simbioz-vyydet-8-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/177105-v-persona-4-revival-pokazali-komandu-syschikov-geroi-raskroyut-tayny-i-probudyat-persony.html",
   "https://vgtimes.ru/news/177101-vyshla-russkaya-ozvuchka-pervoy-devil-may-cry-ot-chpok-street.html",
   "https://vgtimes.ru/movies-and-tv-series/177107-kameo-urodlivogo-sonika-v-filme-dobavili-bez-razresheniya-sega-i-paramount.html",
   "https://vgtimes.ru/gaming-news/177109-za-chetyre-goda-zakrylis-203-igrovye-studii-a-v-2026-m-uvolili-14-666-chelovek.html",
@@ -827,7 +825,9 @@
   "https://vgtimes.ru/gaming-news/178256-v-gta-6-chast-transporta-ultimate-edition-stala-dostupna-v-standartnoy-versii-bez-doplaty.html",
   "https://vgtimes.ru/articles/178257-pochemu-ya-reshil-zanyatsya-razrabotkoy-brauzernoy-mmorpg-na-primere-r2.html",
   "https://vgtimes.ru/gaming-news/178259-shipyat-derutsya-i-dayut-sebya-pogladit-v-gta-6-pokazali-kak-zhivut-ulichnye-koshki.html",
-  "https://vgtimes.ru/top-and-the-best/95465-top-igr-pohozhih-na-hogwarts-legacy.html"
+  "https://vgtimes.ru/top-and-the-best/95465-top-igr-pohozhih-na-hogwarts-legacy.html",
+  "https://vgtimes.ru/tech-and-hardware/178260-modder-dobavil-podderzhku-frame-warp-v-dlss-igry-s-generaciey-kadrov-do-6x.html",
+  "https://vgtimes.ru/gaming-news/178261-v-gta-6-nashli-skrytuyu-papku-kela-s-kompromatom-na-brayana-otkryt-ee-nelzya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "ca289b4877e89e5651b9c7d69b3d711d",
@@ -1332,10 +1332,6 @@
   "ef68dd9658a3c9062c9acf0859cfdb1d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899627",
-  "post-1899628",
-  "post-1899629",
-  "post-1899631",
   "post-1899635",
   "post-1899637",
   "post-1899639",
@@ -1831,7 +1827,11 @@
   "post-1901224",
   "post-1901229",
   "post-1901240",
-  "post-1901244"
+  "post-1901244",
+  "post-1901253",
+  "post-1901262",
+  "post-1901269",
+  "post-1901271"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
