@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video-game-previews/177168-prevyu-shataaaap.html",
   "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html",
   "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html",
   "https://vgtimes.ru/gaming-news/177233-gta-6-ustanovila-rekord-prodazh-sredi-igr-xbox-na-starte-i-teper-dostupna-na-televizorah-samsung.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/gaming-news/178277-pervuyu-igru-iz-predpolagaemogo-spiska-egs-obeschayut-razdat-22-dekabrya.html",
   "https://vgtimes.ru/video/178279-v-mange-shadow-rising-naruto-dobetsya-priznaniya-cheloveka-kotoryy-do-sih-por-ego-ne-priznaval.html",
   "https://vgtimes.ru/movies-and-tv-series/178278-v-novom-filme-moya-geroyskaya-akademiya-pokazhut-moment-kotorogo-ne-bylo-v-mange.html",
-  "https://vgtimes.ru/gaming-news/178282-sindzi-mikami-zapisal-gta-3-na-vhs-i-poshel-s-prosboy-k-prezidentu-capcom.html"
+  "https://vgtimes.ru/gaming-news/178282-sindzi-mikami-zapisal-gta-3-na-vhs-i-poshel-s-prosboy-k-prezidentu-capcom.html",
+  "https://vgtimes.ru/gaming-news/178287-igroki-gta-6-nashli-sposob-uhodit-ot-policii-s-pomoschyu-poceluev-dzheysona-i-lusii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b88c08428cbecc7be5454a39faa2f577",
-  "6f89d6f70578ea1534080a2e4e880beb",
   "bb41691de08c14e3ff9ba0edecd3efde",
   "9dd2e163cd659aa21dcf98507931e079",
   "037322d6d099200293fe7659565355af",
@@ -1330,10 +1328,11 @@
   "b9685b5ba5770eb85362b7ad24235625",
   "b1ca3c430b8dafb239465fe4716e1349",
   "912c4202d6dca1631d3048ddaa57951d",
-  "89a132c0947b3636631bcd5a7911131d"
+  "89a132c0947b3636631bcd5a7911131d",
+  "5026cfd10d67969be94099380a3bcbd7",
+  "be79cf50b59207bb585903b36bc66daa"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899779",
   "post-1899781",
   "post-1899782",
   "post-1899784",
@@ -1832,7 +1831,8 @@
   "post-1901341",
   "post-1901348",
   "post-1901351",
-  "post-1901355"
+  "post-1901355",
+  "post-1901357"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2317,7 +2317,8 @@
   "wuCaQJ3hDJRSpkunG2g7dZ",
   "5jFJEgUnSTsavVm9wxet3N",
   "Qs3y2qT4YD8ZojC7Vk8Joe",
-  "aCLZG2UR66qNStnQwWn643"
+  "aCLZG2UR66qNStnQwWn643",
+  "7aM7LDZ5wRBDwKKuPj3psA"
  ],
  "_meta": {
   "day": "2026-12-20",
