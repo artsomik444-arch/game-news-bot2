@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177203-reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih.html",
-  "https://vgtimes.ru/gaming-news/177206-pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera.html",
   "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html",
   "https://vgtimes.ru/gaming-news/177214-wolfenstein-2-doom-i-metro-exodus-poluchili-skidki-igry-mozhno-kupit-ot-39-rubley.html",
   "https://vgtimes.ru/gaming-news/177208-v-steam-srazu-tri-igry-stali-navsegda-besplatnymi.html",
@@ -828,10 +826,11 @@
   "https://vgtimes.ru/gaming-news/178300-besplatnyy-mesyac-discord-nitro-stal-dostupen-v-egs-posle-nego-podpiska-prodlitsya-za-999-v-mesyac.html",
   "https://vgtimes.ru/top-and-the-best/145367-luchshie-rpg-dlya-slabogo-pk-i-noutbuka.html",
   "https://vgtimes.ru/movies-and-tv-series/178302-dandadan-vpervye-vyydet-v-kino-film-pokazhut-v-2028-godu-a-tretiy-sezon-startuet-v-iyule.html",
-  "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html"
+  "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html",
+  "https://vgtimes.ru/gaming-news/178305-patch-ne-pomog-v-gta-6-nashli-dva-novyh-sposoba-ostavit-lusiyu-bez-odezhdy.html",
+  "https://vgtimes.ru/top-and-the-best/178307-igry-pohozhie-na-gta.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1685bed4b63e01590fb1104fc280b59f",
   "cdcd6f00be34054bde0c508f14f0c1f4",
   "e798d80b9cc63b5a30624d57223b9c43",
   "c1e73e81f85a685f01c45bf5486951f0",
@@ -1330,7 +1329,8 @@
   "a8edb34b9224599efaebf6eebcb5eca9",
   "9f1153d1f5c86bdc40065734c0f0c284",
   "0e5f80984b4402d2df6f04de67907d8e",
-  "cef8ac4b7b4dfa40d0ee4e2aacd0a0c4"
+  "cef8ac4b7b4dfa40d0ee4e2aacd0a0c4",
+  "756daf07b0f90cc73771abef3b87bc96"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899815",
