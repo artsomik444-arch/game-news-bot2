@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video/177123-ananta-pokazala-boevuyu-sistemu-s-pereklyucheniem-mezhdu-taynymi-stilyami-kung-fu.html",
   "https://vgtimes.ru/gaming-news/177204-v-fallout-new-vegas-rtx-uskorili-trassirovku-putey-vyshel-patch-1.3.0-s-optimizaciey-i-ispravleniyami.html",
   "https://vgtimes.ru/gaming-news/177233-gta-6-ustanovila-rekord-prodazh-sredi-igr-xbox-na-starte-i-teper-dostupna-na-televizorah-samsung.html",
   "https://vgtimes.ru/gaming-news/177184-neoficialnye-porty-mogut-uskorit-vyhod-gta-6-na-pc.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/video/178279-v-mange-shadow-rising-naruto-dobetsya-priznaniya-cheloveka-kotoryy-do-sih-por-ego-ne-priznaval.html",
   "https://vgtimes.ru/movies-and-tv-series/178278-v-novom-filme-moya-geroyskaya-akademiya-pokazhut-moment-kotorogo-ne-bylo-v-mange.html",
   "https://vgtimes.ru/gaming-news/178282-sindzi-mikami-zapisal-gta-3-na-vhs-i-poshel-s-prosboy-k-prezidentu-capcom.html",
-  "https://vgtimes.ru/gaming-news/178287-igroki-gta-6-nashli-sposob-uhodit-ot-policii-s-pomoschyu-poceluev-dzheysona-i-lusii.html"
+  "https://vgtimes.ru/gaming-news/178287-igroki-gta-6-nashli-sposob-uhodit-ot-policii-s-pomoschyu-poceluev-dzheysona-i-lusii.html",
+  "https://vgtimes.ru/gaming-news/178289-valve-zapretila-storonnie-festivali-demoversiy-v-steam-posle-otmeny-igram-byt.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "bb41691de08c14e3ff9ba0edecd3efde",
-  "9dd2e163cd659aa21dcf98507931e079",
   "037322d6d099200293fe7659565355af",
   "d5880addecb756645b482ad648a1882f",
   "fea5e7e71a6a06de8bb3062027be7db8",
@@ -1330,10 +1328,11 @@
   "912c4202d6dca1631d3048ddaa57951d",
   "89a132c0947b3636631bcd5a7911131d",
   "5026cfd10d67969be94099380a3bcbd7",
-  "be79cf50b59207bb585903b36bc66daa"
+  "be79cf50b59207bb585903b36bc66daa",
+  "3fe9f4451824956e9a2a3224467be9b9",
+  "9c8f849820fc42babf3a96c909e1272b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899781",
   "post-1899782",
   "post-1899784",
   "post-1899788",
@@ -1832,7 +1831,8 @@
   "post-1901348",
   "post-1901351",
   "post-1901355",
-  "post-1901357"
+  "post-1901357",
+  "post-1901362"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
