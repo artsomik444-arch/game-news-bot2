@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177214-wolfenstein-2-doom-i-metro-exodus-poluchili-skidki-igry-mozhno-kupit-ot-39-rubley.html",
-  "https://vgtimes.ru/gaming-news/177208-v-steam-srazu-tri-igry-stali-navsegda-besplatnymi.html",
   "https://vgtimes.ru/movies-and-tv-series/177217-obamy-i-dzhina-prins-baytvud-vypustyat-serial-po-south-of-midnight-o-heyzel-i-magicheskom-yuge.html",
   "https://vgtimes.ru/gaming-news/177266-v-gta-6-na-vzlomannoy-ps5-nashli-76-nastroek-grafiki-vklyuchaya-vybor-videokarty-i-monitora-vozmozhnyy-priznak-pk-versii.html",
   "https://vgtimes.ru/gaming-news/177223-playstation-wrap-up-2026-pokazyvaet-tvoi-igry-zhanry-i-dostizheniya-statistika-dostupna-do-8-yanvarya.html",
@@ -828,10 +826,11 @@
   "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html",
   "https://vgtimes.ru/gaming-news/178305-patch-ne-pomog-v-gta-6-nashli-dva-novyh-sposoba-ostavit-lusiyu-bez-odezhdy.html",
   "https://vgtimes.ru/top-and-the-best/178307-igry-pohozhie-na-gta.html",
-  "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html"
+  "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html",
+  "https://vgtimes.ru/gaming-news/178310-gasite-svet-zapuskayte-shuter-doom-zarabotal-na-umnom-vyklyuchatele-kotoryy-ego-sozdateli-edva-ne-prevratili-v-kirpich.html",
+  "https://vgtimes.ru/gaming-news/178311-v-gta-6-igroka-ne-poymali-pri-ograblenii-uchastka-on-otvlek-kopov-vzryvom-i-obyskal-zdanie.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e798d80b9cc63b5a30624d57223b9c43",
   "c1e73e81f85a685f01c45bf5486951f0",
   "8968677db53bd6b3afaaf7f9115393a9",
   "a0bdf3ad9a76d24a83c7bf02ee3e18cf",
@@ -1330,17 +1329,10 @@
   "0e5f80984b4402d2df6f04de67907d8e",
   "cef8ac4b7b4dfa40d0ee4e2aacd0a0c4",
   "756daf07b0f90cc73771abef3b87bc96",
-  "b46272a22b83a8e8271b16e47950ccc0"
+  "b46272a22b83a8e8271b16e47950ccc0",
+  "355074422756036afa2ff93598e4fcc0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899815",
-  "post-1899816",
-  "post-1899817",
-  "post-1899819",
-  "post-1899821",
-  "post-1899823",
-  "post-1899832",
-  "post-1899834",
   "post-1899835",
   "post-1899836",
   "post-1899837",
@@ -1832,7 +1824,15 @@
   "post-1901421",
   "post-1901422",
   "post-1901426",
-  "post-1901441"
+  "post-1901441",
+  "post-1901461",
+  "post-1901464",
+  "post-1901466",
+  "post-1901467",
+  "post-1901469",
+  "post-1901476",
+  "post-1901478",
+  "post-1901479"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
