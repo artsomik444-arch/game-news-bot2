@@ -831,11 +831,6 @@
   "https://vgtimes.ru/movies-and-tv-series/178294-chernovaya-versiya-gremlinov-utekla-v-set-pochti-tri-chasa-i-dopolnitelnye-zhestokie-sceny.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "262dbfb15db887fbaeb5be3ba8111363",
-  "a1814324eac9d7a724e15d39c9d151bc",
-  "8c78c6d80acf9e2d6a08eb0b6467b1e3",
-  "789321b55340d376aa06ecfe61536c4a",
-  "bb9aaf7181afba15d17460e82d1d5670",
   "d71e3645f75c3bdbeaebc336e48071b2",
   "985101c48a3a912010e065a4bba83380",
   "baa3f25562197accdd28e981ca73f661",
@@ -1330,10 +1325,14 @@
   "762ca54676b2f2d7b7e89fc3b260d62c",
   "ba13e1284d9fa627833b562a3be8f67a",
   "821372df637678adbd89232e66b1a01c",
-  "c4965799b07ec736c0c4723e0e481b8f"
+  "c4965799b07ec736c0c4723e0e481b8f",
+  "f809093098bae685ead69750b30c529a",
+  "6538aa5a9e2489f03b1fd7810b500fe8",
+  "c67c3b5ea58358a3b8f96a623e4fb8b4",
+  "0b3f641966da0c793135279544ec9379",
+  "0b1cb2b83d94bf8922d370b9a5d72a3d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899793",
   "post-1899798",
   "post-1899799",
   "post-1899801",
@@ -1832,7 +1831,8 @@
   "post-1901362",
   "post-1901388",
   "post-1901398",
-  "post-1901399"
+  "post-1901399",
+  "post-1901412"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
