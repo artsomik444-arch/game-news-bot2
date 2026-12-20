@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177197-v-gta-6-ne-budet-pohodov-v-tualet-i-oplaty-u-kassira-razrabotchiki-nazvali-eto-skuchnym.html",
-  "https://vgtimes.ru/gaming-news/177202-build-ot-roblox-sozdaet-igry-po-tekstovomu-zaprosu-zapusk-v-ssha-8-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177203-reklamnye-schity-v-gta-6-mogli-by-stat-cennym-reklamnym-mestom-no-rockstar-ne-prodaet-ih.html",
   "https://vgtimes.ru/gaming-news/177206-pivz-trehgolovyy-pes-i-tainstvennaya-ruka-vyshel-finalnyy-treyler-garri-pottera.html",
   "https://vgtimes.ru/movies-and-tv-series/177205-frenk-miller-umer-v-69-let-rabotaya-nad-novym-komiksom-gorod-grehov.html",
@@ -828,7 +826,9 @@
   "https://vgtimes.ru/articles/178297-ya-hotel-dozhit-do-utra-a-ponyal-za-chto-lyublyu-horrorynmoy-igrovoy-2026-y-v-roblox.html",
   "https://vgtimes.ru/guides/178301-kak-nastroit-lossless-scaling-lsfg-4-i-luchshie-nastroyki.html",
   "https://vgtimes.ru/gaming-news/178300-besplatnyy-mesyac-discord-nitro-stal-dostupen-v-egs-posle-nego-podpiska-prodlitsya-za-999-v-mesyac.html",
-  "https://vgtimes.ru/top-and-the-best/145367-luchshie-rpg-dlya-slabogo-pk-i-noutbuka.html"
+  "https://vgtimes.ru/top-and-the-best/145367-luchshie-rpg-dlya-slabogo-pk-i-noutbuka.html",
+  "https://vgtimes.ru/movies-and-tv-series/178302-dandadan-vpervye-vyydet-v-kino-film-pokazhut-v-2028-godu-a-tretiy-sezon-startuet-v-iyule.html",
+  "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "0d60a4cc64ea157523b95d30bc58df7e",
@@ -2326,7 +2326,7 @@
   "owYPSt2i7dXdBu7tNFqkaQ"
  ],
  "_meta": {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "count": 0,
   "next_after": 1797150097.7415457
  }
