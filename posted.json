@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177183-gothic-ii-s-nochyu-vorona-i-russkoy-lokalizaciey-vyshla-na-iphone-i-ipad.html",
   "https://vgtimes.ru/gaming-news/177187-mod-dlya-elden-ring-dobavil-trassirovku-luchey-dlya-osvescheniya-i-otrazheniy-dlya-igry-nuzhno-otklyuchit-antichit.html",
   "https://vgtimes.ru/gaming-news/177189-sony-s-1-dekabrya-2027-goda-perestanet-prinimat-zayavki-na-vypusk-igr-na-diskah.html",
   "https://vgtimes.ru/gaming-news/177191-v-spatula-smackdown-po-tft-na-roblox-mozhno-bit-sopernikov-gigantskoy-lopatkoy.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/gaming-news/178289-valve-zapretila-storonnie-festivali-demoversiy-v-steam-posle-otmeny-igram-byt.html",
   "https://vgtimes.ru/movies-and-tv-series/178291--mstiteli-doktor-dum-oboshli-cheloveka-pauka-i-ustanovili-rekord-startovogo-dnya-v-ssha.html",
   "https://vgtimes.ru/movies-and-tv-series/178294-chernovaya-versiya-gremlinov-utekla-v-set-pochti-tri-chasa-i-dopolnitelnye-zhestokie-sceny.html",
-  "https://vgtimes.ru/gaming-news/178295-v-steam-razdayut-prazdnichnye-dlc-dlya-train-simulator-classic-i-tsw-7-bolee-500-dopolneniy-v-serii.html"
+  "https://vgtimes.ru/gaming-news/178295-v-steam-razdayut-prazdnichnye-dlc-dlya-train-simulator-classic-i-tsw-7-bolee-500-dopolneniy-v-serii.html",
+  "https://vgtimes.ru/movies-and-tv-series/178296-vo-vtorom-sezone-cheloveka-benzopily-killery-so-vsego-mira-nachnut-ohotitsya-za-serdcem-dendzi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "baa3f25562197accdd28e981ca73f661",
-  "e6bb06642f867d26aa9f04be1ff720a9",
   "2a28c483a98cccfa89187ad8c190fd62",
   "5cfa3e0b3297159d237df9b936ec3f1d",
   "99d12d93c57ad0782e693ff0f0a18bda",
@@ -1330,10 +1328,11 @@
   "0b3f641966da0c793135279544ec9379",
   "0b1cb2b83d94bf8922d370b9a5d72a3d",
   "32d851c3d015464278e6790ade892701",
-  "286ce5f9c1e917e5e8fdbe8f164f2872"
+  "286ce5f9c1e917e5e8fdbe8f164f2872",
+  "3de08ced4ef72bf8b58fc478fa308fff",
+  "804c070b430d9021391f8959fde8590f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899807",
   "post-1899813",
   "post-1899815",
   "post-1899816",
@@ -1832,7 +1831,8 @@
   "post-1901419",
   "post-1901420",
   "post-1901421",
-  "post-1901422"
+  "post-1901422",
+  "post-1901426"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
