@@ -329,9 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177189-sony-s-1-dekabrya-2027-goda-perestanet-prinimat-zayavki-na-vypusk-igr-na-diskah.html",
-  "https://vgtimes.ru/gaming-news/177191-v-spatula-smackdown-po-tft-na-roblox-mozhno-bit-sopernikov-gigantskoy-lopatkoy.html",
-  "https://vgtimes.ru/movies-and-tv-series/177194-pobeditel-realiti-shou-po-motivam-fallout-poluchit-million-dollarov.html",
   "https://vgtimes.ru/gaming-news/177195-gta-5-zapustili-na-android-s-pomoschyu-xendroid-na-snapdragon-8-elite-igra-vydaet-30-kadrov-v-sekundu.html",
   "https://vgtimes.ru/gaming-news/177196-gorgonu-peredelali-v-remeyke-homm-3-posle-kritiki-fanatov-oblik-stal-blizhe-k-originalu.html",
   "https://vgtimes.ru/gaming-news/177197-v-gta-6-ne-budet-pohodov-v-tualet-i-oplaty-u-kassira-razrabotchiki-nazvali-eto-skuchnym.html",
@@ -828,7 +825,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178294-chernovaya-versiya-gremlinov-utekla-v-set-pochti-tri-chasa-i-dopolnitelnye-zhestokie-sceny.html",
   "https://vgtimes.ru/gaming-news/178295-v-steam-razdayut-prazdnichnye-dlc-dlya-train-simulator-classic-i-tsw-7-bolee-500-dopolneniy-v-serii.html",
   "https://vgtimes.ru/movies-and-tv-series/178296-vo-vtorom-sezone-cheloveka-benzopily-killery-so-vsego-mira-nachnut-ohotitsya-za-serdcem-dendzi.html",
-  "https://vgtimes.ru/movies-and-tv-series/178298-anime-voleybol-poluchilo-srazu-dva-novyh-treylera-novyy-film-vyydet-4-iyunya-a-speshl-pro-bokuto-v-2027-godu.html"
+  "https://vgtimes.ru/movies-and-tv-series/178298-anime-voleybol-poluchilo-srazu-dva-novyh-treylera-novyy-film-vyydet-4-iyunya-a-speshl-pro-bokuto-v-2027-godu.html",
+  "https://vgtimes.ru/gaming-news/178299-tame-impala-sza-i-king-gizzard-voshli-v-saundtrek-gta-6-s-trekom-flower-in-a-hurricane.html",
+  "https://vgtimes.ru/articles/178297-ya-hotel-dozhit-do-utra-a-ponyal-za-chto-lyublyu-horrorynmoy-igrovoy-2026-y-v-roblox.html",
+  "https://vgtimes.ru/guides/178301-kak-nastroit-lossless-scaling-lsfg-4-i-luchshie-nastroyki.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3b27245342e31a0b342616284593e1c7",
@@ -1333,7 +1333,6 @@
   "1285f4df81d9c08d6718464abc15e6bc"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899813",
   "post-1899815",
   "post-1899816",
   "post-1899817",
@@ -1832,7 +1831,8 @@
   "post-1901420",
   "post-1901421",
   "post-1901422",
-  "post-1901426"
+  "post-1901426",
+  "post-1901441"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
