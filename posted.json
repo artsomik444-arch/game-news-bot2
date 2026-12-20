@@ -830,7 +830,6 @@
   "https://vgtimes.ru/gaming-news/178261-v-gta-6-nashli-skrytuyu-papku-kela-s-kompromatom-na-brayana-otkryt-ee-nelzya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ca289b4877e89e5651b9c7d69b3d711d",
   "bcbcc3267e20e8cbce9adb79642d7a31",
   "8d97be4f30d79ba154923c83a7a0939e",
   "c80efc35b12453838f3aab41b4e0e3a0",
@@ -1329,11 +1328,10 @@
   "b4a68ed1acc7367c09405448a087fdb2",
   "fb810257433da34ee7faa8660b46d8f6",
   "e94f5f256b5e8c52b5c0b1b6558c2d26",
-  "ef68dd9658a3c9062c9acf0859cfdb1d"
+  "ef68dd9658a3c9062c9acf0859cfdb1d",
+  "b9685b5ba5770eb85362b7ad24235625"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899635",
-  "post-1899637",
   "post-1899639",
   "post-1899653",
   "post-1899757",
@@ -1831,7 +1829,9 @@
   "post-1901253",
   "post-1901262",
   "post-1901269",
-  "post-1901271"
+  "post-1901271",
+  "post-1901279",
+  "post-1901281"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
