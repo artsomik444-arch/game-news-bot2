@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177299-telegram-sboit-po-vsemu-miru-polzovateli-ne-mogut-zagruzit-media-i-otkryt-chaty.html",
-  "https://vgtimes.ru/gaming-news/177304-originalnuyu-diablo-mozhno-proyti-ot-pervogo-lica-vyshel-besplatnyy-mod.html",
   "https://vgtimes.ru/gaming-news/177305-cyberpunk-2077-v-patche-2.51-oslabili-strelbu-iz-dvuh-stvolov-igroki-vozmuscheny.html",
   "https://vgtimes.ru/movies-and-tv-series/177309-daungreyd-ili-stalo-luchshe-v-seti-sravnili-pushka-iz-seriala-garri-potter-s-versiey-iz-filma-2001-goda.html",
   "https://vgtimes.ru/gaming-news/177308-valve-prigrozila-ubrat-overgrowth-iz-steam-esli-igru-budut-prodavat-deshevle-na-sayte-razrabotchika.html",
@@ -828,10 +826,11 @@
   "https://vgtimes.ru/gaming-news/178361-ledi-gaga-ne-budet-pet-v-the-witcher-4-ona-lish-zapisala-dvizheniya-dlya-svoey-geroini.html",
   "https://vgtimes.ru/gaming-news/178366-ii-agenty-openai-brosili-rabotu-nad-chipom-chtoby-ustroit-svadbu-i-sozdat-svoyu-doch.html",
   "https://vgtimes.ru/gaming-news/178368-utechka-v-eve-online-svyazala-personazhey-s-akkauntami-igroki-boyatsya-raskrytiya-shpionskih-setey.html",
-  "https://vgtimes.ru/gaming-news/178367-podpiska-na-kosynku-v-windows-podorozhala-vdvoe-teper-1999-v-god.html"
+  "https://vgtimes.ru/gaming-news/178367-podpiska-na-kosynku-v-windows-podorozhala-vdvoe-teper-1999-v-god.html",
+  "https://vgtimes.ru/tech-and-hardware/178365-drayvery-nvidia-pishut-na-ssd-do-30-gb-v-chas-obnovleniya-ne-u-vseh-pomogli.html",
+  "https://vgtimes.ru/gaming-news/178369-peeping-office-worker-razoshlas-tirazhom-bolee-50-tysyach-kopiy-za-den-i-voshla-v-top-prodazh-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a823383853a87761b155783b055d8c8d",
   "c89b0e3259cfe402c75ae2dc8a3e94c9",
   "6b8ffd5fdcdd51e48b1038817b21b00e",
   "46ae1f067544ee509e10bf6c1e596023",
@@ -1330,12 +1329,10 @@
   "d8b08de77485cfaa8d9aabea793d4316",
   "4cd661c5046e63273a9da9d5a26b57ed",
   "3a1060e4645defb896d85a0ca3011c0a",
-  "9c85266bab3b0959fdd02f8ba369f775"
+  "9c85266bab3b0959fdd02f8ba369f775",
+  "894744022a7b8020d4cb35f3d74d8ef0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899953",
-  "post-1899958",
-  "post-1899963",
   "post-1899964",
   "post-1899965",
   "post-1899966",
@@ -1832,7 +1829,10 @@
   "post-1901706",
   "post-1901707",
   "post-1901709",
-  "post-1901711"
+  "post-1901711",
+  "post-1901715",
+  "post-1901718",
+  "post-1901722"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7fJuP3pjXDYqWgAe4Xcdhe",
