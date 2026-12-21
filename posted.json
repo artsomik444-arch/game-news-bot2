@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/177097-moy-igrovoy-2026-god.html",
   "https://vgtimes.ru/gaming-news/177237-v-runescape-dragonwilds-dobavili-navyk-molitva-i-nabor-dlya-stroitelstva-elfiyskih-gorodov.html",
   "https://vgtimes.ru/gaming-news/177240-v-steam-mozhno-besplatno-skachat-simulyator-arheologa-digsite-archeology-in-egypt.html",
   "https://vgtimes.ru/gaming-news/177239-v-stellaris-victoria-3-i-afterworld-raskryli-kak-ispolzuyut-ii-v-razrabotke.html",
@@ -828,7 +827,8 @@
   "https://vgtimes.ru/gaming-news/178320-aktrise-sygravshey-mendi-v-gta-6-slozhno-dazhe-ehat-v-igre-po-pryamoy.html",
   "https://vgtimes.ru/tech-and-hardware/178316-diskovyy-telefon-prevratili-v-portal-v-vymyshlennyy-gorod.html",
   "https://vgtimes.ru/gaming-news/178322-neoficialnyy-linux-port-gta-6-vydal-okolo-35-fps-i-poluchil-ocenku-igrabelnosti-972.html",
-  "https://vgtimes.ru/gaming-news/178324-iran-zapretil-gta-6-iz-za-nasiliya-nagoty-i-netradicionnyh-otnosheniy.html"
+  "https://vgtimes.ru/gaming-news/178324-iran-zapretil-gta-6-iz-za-nasiliya-nagoty-i-netradicionnyh-otnosheniy.html",
+  "https://vgtimes.ru/gaming-news/178325-operacionnyy-direktor-epic-games-nazval-gta-6-shedevrom-posle-sporov-ob-ii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "0077bc78da3bde7f44fa3a7037cb0b5a",
@@ -1333,8 +1333,6 @@
   "1810168d286b432ba480575f81c92481"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899845",
-  "post-1899848",
   "post-1899851",
   "post-1899853",
   "post-1899854",
@@ -1832,7 +1830,9 @@
   "post-1901518",
   "post-1901522",
   "post-1901526",
-  "post-1901527"
+  "post-1901527",
+  "post-1901533",
+  "post-1901535"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2326,7 +2326,8 @@
   "owYPSt2i7dXdBu7tNFqkaQ",
   "23TKEhcnhb4K2ft9eFwVB5",
   "tter4FkUbTemSNahC5cZZn",
-  "teXxZn3ySa7ivXTitFTLzc"
+  "teXxZn3ySa7ivXTitFTLzc",
+  "fRyusWGvH3cfp83My9eQf5"
  ],
  "_meta": {
   "day": "2026-12-21",
