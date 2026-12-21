@@ -831,10 +831,6 @@
   "https://vgtimes.ru/gaming-news/178344-gta-vi-online-poluchit-krosspley-premialnuyu-valyutu-i-rezhimy-sumo-i-zahvat.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e34ed12091ef8e6f0f54e25cfba5ea6a",
-  "afbbed766c98996388f8cce596929bbe",
-  "86ea7279a30fc103efc407bfd52fcf06",
-  "ef54ad7041769e6bb8544a23fcbabb7f",
   "442222b2a23a0a69d3fa9fda59dc645b",
   "90a172322356e741cf5215b2b26f95c7",
   "a346ba8fffa5ec79362a8f1f8f8bed72",
@@ -1330,11 +1326,13 @@
   "433a693416189f3269333592844791e6",
   "24312ca9965b3ba0c9d3647fa08deadc",
   "151e4f4aea314d0530eabd010205e9b7",
-  "ad6f4c9c532e8b55ffb6c6aed3b6efb2"
+  "ad6f4c9c532e8b55ffb6c6aed3b6efb2",
+  "9ff91d1ec7424484a29651a16352bd5f",
+  "fd59f8fdefea0b565d0c9a279e499e1f",
+  "f123b58c7e5777c4104b405405bffd28",
+  "b6568eedc733541d074cad79893fd3e0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899865",
-  "post-1899868",
   "post-1899873",
   "post-1899874",
   "post-1899875",
@@ -1832,7 +1830,9 @@
   "post-1901599",
   "post-1901603",
   "post-1901621",
-  "post-1901629"
+  "post-1901629",
+  "post-1901631",
+  "post-1901632"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
