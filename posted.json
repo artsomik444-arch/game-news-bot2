@@ -831,8 +831,6 @@
   "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ab91350e8d0ec5495749cd3a5de0783f",
-  "90f27e0773678ab13e0d593d4673a14b",
   "dbae36ffc1f89d651aee070076ff6f42",
   "c5076a71bea5f3b06696636c5ac1bb83",
   "81952b344292731eb8c96df0ee342227",
@@ -1330,15 +1328,11 @@
   "97666c17926be30c9ce8898a85eb558b",
   "62f5cc8db7ae61168207aca6f6555fad",
   "267e2a22fe09409d5b03b3753d9519c4",
-  "2f3342bf062e41ff2bb845bfc2c96850"
+  "2f3342bf062e41ff2bb845bfc2c96850",
+  "f29c31bfa7a71122c25768f768515b45",
+  "caa60fd5428ff17fe654f2a05b32f990"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899979",
-  "post-1899980",
-  "post-1899985",
-  "post-1899986",
-  "post-1899987",
-  "post-1899988",
   "post-1899989",
   "post-1899992",
   "post-1899993",
@@ -1832,7 +1826,13 @@
   "post-1901751",
   "post-1901753",
   "post-1901756",
-  "post-1901758"
+  "post-1901758",
+  "post-1901766",
+  "post-1901767",
+  "post-1901771",
+  "post-1901775",
+  "post-1901776",
+  "post-1901777"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "EfBAod75i4gRa7cSeJ6YKR",
