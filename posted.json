@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177246-v-pukey-goddess-shot-trick-nuzhno-perepit-demonicu-v-pyanoy-russkoy-ruletke-i-ne-otklyuchitsya.html",
   "https://vgtimes.ru/movies-and-tv-series/177249-treyler-cheloveka-pauka-za-predelami-vselennyh-pobil-rekord-moany-2-2725-mln-prosmotrov-za-sutki-bolshe-chem-u-lyubogo-multfilma-v-istorii.html",
   "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177253-v-steam-srazu-pyat-igr-stali-navsegda-besplatnymi-sredi-nih-rogalik-pro-oboronu-kuznicy-i-srednevekovyy-detektiv.html",
@@ -828,7 +827,8 @@
   "https://vgtimes.ru/gaming-news/178327-seriya-halo-razoshlas-tirazhom-svyshe-90-mln-kopiy-i-prinesla-franshize-bolee-75-mlrd.html",
   "https://vgtimes.ru/gaming-news/178330-v-egs-nachalas-pyataya-prazdnichnaya-razdacha-daryat-simulyator-s-reytingom-85-v-steam.html",
   "https://vgtimes.ru/news/178333-vtuber-chacha-pokazala-lico-v-x-chtoby-shantazhist-ne-opublikoval-ee-shkolnye-foto.html",
-  "https://vgtimes.ru/gaming-news/178334-remeyk-bioshock-vyydet-v-2028-godu-sozdatel-ken-levin-ne-uchastvuet-v-razrabotke.html"
+  "https://vgtimes.ru/gaming-news/178334-remeyk-bioshock-vyydet-v-2028-godu-sozdatel-ken-levin-ne-uchastvuet-v-razrabotke.html",
+  "https://vgtimes.ru/movies-and-tv-series/178336-mstiteli-sudnyy-den-sobrali-365-mln-za-pervyy-uikend-rekord-v-ssha-no-reyting-kritikov-sostavil-41.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "0077bc78da3bde7f44fa3a7037cb0b5a",
@@ -1333,8 +1333,6 @@
   "1810168d286b432ba480575f81c92481"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899855",
-  "post-1899856",
   "post-1899857",
   "post-1899858",
   "post-1899859",
@@ -1832,7 +1830,9 @@
   "post-1901535",
   "post-1901557",
   "post-1901561",
-  "post-1901580"
+  "post-1901580",
+  "post-1901588",
+  "post-1901589"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
@@ -2328,7 +2328,11 @@
   "tter4FkUbTemSNahC5cZZn",
   "teXxZn3ySa7ivXTitFTLzc",
   "fRyusWGvH3cfp83My9eQf5",
-  "7dKAXTWNrRGWrGvhn3oaKZ"
+  "7dKAXTWNrRGWrGvhn3oaKZ",
+  "QjK8jCgADR8dr3XLPEwXUS",
+  "AVXyXkZDxwkrkiD6nRgVTn",
+  "qyNwXLBm9em8yegybqcNMG",
+  "f47d6ZZXpZZ7w85GjzSd6A"
  ],
  "_meta": {
   "day": "2026-12-21",
