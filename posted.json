@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177249-treyler-cheloveka-pauka-za-predelami-vselennyh-pobil-rekord-moany-2-2725-mln-prosmotrov-za-sutki-bolshe-chem-u-lyubogo-multfilma-v-istorii.html",
   "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177253-v-steam-srazu-pyat-igr-stali-navsegda-besplatnymi-sredi-nih-rogalik-pro-oboronu-kuznicy-i-srednevekovyy-detektiv.html",
   "https://vgtimes.ru/gaming-news/177257-pokmon-pokopia-i-esche-dve-igry-dlya-switch-2-zapustili-na-originalnoy-switch-v-zagruzhennyh-oblastyah-chastota-kadrov-padaet-nizhe-30.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/gaming-news/178330-v-egs-nachalas-pyataya-prazdnichnaya-razdacha-daryat-simulyator-s-reytingom-85-v-steam.html",
   "https://vgtimes.ru/news/178333-vtuber-chacha-pokazala-lico-v-x-chtoby-shantazhist-ne-opublikoval-ee-shkolnye-foto.html",
   "https://vgtimes.ru/gaming-news/178334-remeyk-bioshock-vyydet-v-2028-godu-sozdatel-ken-levin-ne-uchastvuet-v-razrabotke.html",
-  "https://vgtimes.ru/movies-and-tv-series/178336-mstiteli-sudnyy-den-sobrali-365-mln-za-pervyy-uikend-rekord-v-ssha-no-reyting-kritikov-sostavil-41.html"
+  "https://vgtimes.ru/movies-and-tv-series/178336-mstiteli-sudnyy-den-sobrali-365-mln-za-pervyy-uikend-rekord-v-ssha-no-reyting-kritikov-sostavil-41.html",
+  "https://vgtimes.ru/gaming-news/178339-vyshel-neoficialnyy-remaster-kultovoy-mortal-kombat-s-uluchshennoy-grafikoy-treyler.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0077bc78da3bde7f44fa3a7037cb0b5a",
-  "be8744addfcdf3fb862a67501f86631f",
   "68482469195ad166084084b02b7fc4d2",
   "78ab419bbdfe9d3bc3410b45f3600ed5",
   "1edf0b20249223f72300744421463e1b",
@@ -1330,7 +1328,9 @@
   "355074422756036afa2ff93598e4fcc0",
   "f74551ad321dd75abf168e779275b644",
   "af13dd387e11a1ab10244e7fcf2dc18b",
-  "1810168d286b432ba480575f81c92481"
+  "1810168d286b432ba480575f81c92481",
+  "1df5365cbbf7c6259b0fc317fd22819a",
+  "3277eb03cbd04e4b046887b527b2e374"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1899857",
