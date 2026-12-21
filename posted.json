@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177266-v-gta-6-na-vzlomannoy-ps5-nashli-76-nastroek-grafiki-vklyuchaya-vybor-videokarty-i-monitora-vozmozhnyy-priznak-pk-versii.html",
   "https://vgtimes.ru/gaming-news/177223-playstation-wrap-up-2026-pokazyvaet-tvoi-igry-zhanry-i-dostizheniya-statistika-dostupna-do-8-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177221-reyting-metroid-ravenous-raskryl-detali-syuzheta-samus-poterpit-krushenie-posle-napadeniya-ubiyc.html",
   "https://vgtimes.ru/movies-and-tv-series/177220-anime-po-ghost-of-tsushima-legends-pokazhet-vtorzhenie-mongolov-i-poyavlenie-prizraka.html",
@@ -828,10 +827,10 @@
   "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html",
   "https://vgtimes.ru/gaming-news/178310-gasite-svet-zapuskayte-shuter-doom-zarabotal-na-umnom-vyklyuchatele-kotoryy-ego-sozdateli-edva-ne-prevratili-v-kirpich.html",
   "https://vgtimes.ru/gaming-news/178311-v-gta-6-igroka-ne-poymali-pri-ograblenii-uchastka-on-otvlek-kopov-vzryvom-i-obyskal-zdanie.html",
-  "https://vgtimes.ru/gaming-news/178313-kopiyu-spgp-sdelali-s-chatgpt-za-11-i-20-minut-razrabotchik-uhodit-iz-industrii.html"
+  "https://vgtimes.ru/gaming-news/178313-kopiyu-spgp-sdelali-s-chatgpt-za-11-i-20-minut-razrabotchik-uhodit-iz-industrii.html",
+  "https://vgtimes.ru/gaming-news/178315-na-ps5-pro-gta-6-vydaet-do-114-fps-s-modom-framegen-i-lsfg-4.0.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8968677db53bd6b3afaaf7f9115393a9",
   "a0bdf3ad9a76d24a83c7bf02ee3e18cf",
   "0077bc78da3bde7f44fa3a7037cb0b5a",
   "be8744addfcdf3fb862a67501f86631f",
@@ -1330,11 +1329,10 @@
   "756daf07b0f90cc73771abef3b87bc96",
   "b46272a22b83a8e8271b16e47950ccc0",
   "355074422756036afa2ff93598e4fcc0",
-  "f74551ad321dd75abf168e779275b644"
+  "f74551ad321dd75abf168e779275b644",
+  "af13dd387e11a1ab10244e7fcf2dc18b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899835",
-  "post-1899836",
   "post-1899837",
   "post-1899838",
   "post-1899840",
@@ -1832,7 +1830,9 @@
   "post-1901469",
   "post-1901476",
   "post-1901478",
-  "post-1901479"
+  "post-1901479",
+  "post-1901496",
+  "post-1901504"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
