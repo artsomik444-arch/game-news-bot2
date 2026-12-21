@@ -831,10 +831,6 @@
   "https://vgtimes.ru/gaming-news/178349-v-steam-mozhno-zabrat-v-svoyu-biblioteku-5-besplatnyh-igr-est-sbornik-korotkih-horrorov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ae6fb55ad15c7092ae4451ad32d1beb0",
-  "287c6f16342e743ad9feeea5d07b0c1c",
-  "89b39bb222b089bf8e04f997faa5344e",
-  "1ee1e82ebc232eea06605ba416fede25",
   "20edcc55c3a031f98f3365815e6b4628",
   "e976315e11667587570faa1cb593bf39",
   "7ab50148dc873eea429f3d0d9154d950",
@@ -1330,11 +1326,13 @@
   "98066118b08c7b342167dcb7b4a57c6e",
   "dc910f9c3b5bc1f91cf0431b35a128b5",
   "849bc91bc511df4230033a14e1856c8e",
-  "8043b7df2895c06613f6f5e1948d77fb"
+  "8043b7df2895c06613f6f5e1948d77fb",
+  "ef1982e698a80357856a75c62bd89b3a",
+  "aa60d246e2cee74328c5ffc84198d4d8",
+  "bda1d035a75ec2ed0e6c1a68606b2c93",
+  "31b898b604f71e6f05b04450881eb8e9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899876",
-  "post-1899877",
   "post-1899879",
   "post-1899882",
   "post-1899883",
@@ -1832,7 +1830,9 @@
   "post-1901632",
   "post-1901643",
   "post-1901646",
-  "post-1901647"
+  "post-1901647",
+  "post-1901664",
+  "post-1901665"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7fJuP3pjXDYqWgAe4Xcdhe",
