@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177305-cyberpunk-2077-v-patche-2.51-oslabili-strelbu-iz-dvuh-stvolov-igroki-vozmuscheny.html",
   "https://vgtimes.ru/movies-and-tv-series/177309-daungreyd-ili-stalo-luchshe-v-seti-sravnili-pushka-iz-seriala-garri-potter-s-versiey-iz-filma-2001-goda.html",
   "https://vgtimes.ru/gaming-news/177308-valve-prigrozila-ubrat-overgrowth-iz-steam-esli-igru-budut-prodavat-deshevle-na-sayte-razrabotchika.html",
   "https://vgtimes.ru/gaming-news/177312-albom-vice-city-dreamin-s-muzykoy-iz-gta-6-vyydet-v-marte-2027-goda.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/gaming-news/178368-utechka-v-eve-online-svyazala-personazhey-s-akkauntami-igroki-boyatsya-raskrytiya-shpionskih-setey.html",
   "https://vgtimes.ru/gaming-news/178367-podpiska-na-kosynku-v-windows-podorozhala-vdvoe-teper-1999-v-god.html",
   "https://vgtimes.ru/tech-and-hardware/178365-drayvery-nvidia-pishut-na-ssd-do-30-gb-v-chas-obnovleniya-ne-u-vseh-pomogli.html",
-  "https://vgtimes.ru/gaming-news/178369-peeping-office-worker-razoshlas-tirazhom-bolee-50-tysyach-kopiy-za-den-i-voshla-v-top-prodazh-steam.html"
+  "https://vgtimes.ru/gaming-news/178369-peeping-office-worker-razoshlas-tirazhom-bolee-50-tysyach-kopiy-za-den-i-voshla-v-top-prodazh-steam.html",
+  "https://vgtimes.ru/gaming-news/178373-igrok-6-let-ne-krutil-bannery-v-genshin-impact-potratil-660-molitv-na-anastasiyu-i-sohranil-679-000-primogemov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c89b0e3259cfe402c75ae2dc8a3e94c9",
-  "6b8ffd5fdcdd51e48b1038817b21b00e",
   "46ae1f067544ee509e10bf6c1e596023",
   "fcd761f5dbbfe1dd4a552b296835065a",
   "e825fc77076a30fc45171d6669ab37df",
@@ -1330,12 +1328,11 @@
   "4cd661c5046e63273a9da9d5a26b57ed",
   "3a1060e4645defb896d85a0ca3011c0a",
   "9c85266bab3b0959fdd02f8ba369f775",
-  "894744022a7b8020d4cb35f3d74d8ef0"
+  "894744022a7b8020d4cb35f3d74d8ef0",
+  "0031db5cfac544b8ac67d4a9e06bf960",
+  "d18c718fc5688f4d275ff4c27f4653f4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899964",
-  "post-1899965",
-  "post-1899966",
   "post-1899967",
   "post-1899968",
   "post-1899969",
@@ -1832,7 +1829,10 @@
   "post-1901711",
   "post-1901715",
   "post-1901718",
-  "post-1901722"
+  "post-1901722",
+  "post-1901729",
+  "post-1901732",
+  "post-1901735"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7fJuP3pjXDYqWgAe4Xcdhe",
@@ -2337,7 +2337,7 @@
   "UsahMJX5Qeos4NHeGJmqem"
  ],
  "_meta": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "count": 0,
   "next_after": 1797150097.7415457
  }
