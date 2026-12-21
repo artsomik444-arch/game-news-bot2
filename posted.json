@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177319-prodavcam-gta-6-v-irake-grozit-shtraf-v-20-tysyach-dollarov-za-kazhdoe-narushenie.html",
   "https://vgtimes.ru/gaming-news/177320-spyro-a-realm-beyond-mozhet-vyyti-4-aprelya-2027-goda-data-ne-podtverzhdena.html",
   "https://vgtimes.ru/gaming-news/177322-syuzhet-grafiku-i-muzyku-the-witcher-4-sozdadut-lyudi-a-ne-ii-reliz-v-2028.html",
   "https://vgtimes.ru/articles/177325-pashalki-gta-6.html",
@@ -828,10 +827,10 @@
   "https://vgtimes.ru/gaming-news/178378-marvels-midnight-suns-i-star-wars-squadrons-bez-denuvo.html",
   "https://vgtimes.ru/articles/178376-moy-igrovoy-2026-y-ot-obychnogo-igroka-do-mododela-beamng.drive.html",
   "https://vgtimes.ru/gaming-news/178380-neoficialnaya-sborka-gta-6-na-linux-dostigla-30-fps-testy-na-steam-deck-s-generaciey-kadrov.html",
-  "https://vgtimes.ru/gaming-news/178381-dlya-fallout-4-vyshel-mod-pozvolyayuschiy-razrushat-bolee-900-obektov-teper-mozhno-valit-derevya-i-fonari.html"
+  "https://vgtimes.ru/gaming-news/178381-dlya-fallout-4-vyshel-mod-pozvolyayuschiy-razrushat-bolee-900-obektov-teper-mozhno-valit-derevya-i-fonari.html",
+  "https://vgtimes.ru/gaming-news/178383-vr-mod-dlya-gta-vi-dobavil-pricelivanie-oruzhiem-i-otslezhivanie-dvizheniy-tela-no-mozhet-vyletat.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fcd761f5dbbfe1dd4a552b296835065a",
   "e825fc77076a30fc45171d6669ab37df",
   "d2894f9a18d6434bdaae0288be3f39e0",
   "4c99218d8d80547181744cef5a718ff4",
@@ -1330,11 +1329,10 @@
   "894744022a7b8020d4cb35f3d74d8ef0",
   "0031db5cfac544b8ac67d4a9e06bf960",
   "d18c718fc5688f4d275ff4c27f4653f4",
-  "c65e25354cf3470a8c6e9d2c531b78b0"
+  "c65e25354cf3470a8c6e9d2c531b78b0",
+  "97666c17926be30c9ce8898a85eb558b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899977",
-  "post-1899978",
   "post-1899979",
   "post-1899980",
   "post-1899985",
@@ -1832,7 +1830,9 @@
   "post-1901744",
   "post-1901749",
   "post-1901751",
-  "post-1901753"
+  "post-1901753",
+  "post-1901756",
+  "post-1901758"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "EfBAod75i4gRa7cSeJ6YKR",
