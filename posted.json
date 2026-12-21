@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177224-kristallicheskie-meteority-predveschayut-kosmicheskuyu-ugrozu-v-treylere-godzilly-i-konga-sverhnovaya.html",
-  "https://vgtimes.ru/gaming-news/177219-denezhnyy-eksployt-s-sumkoy-v-gta-6-ispravili-spustya-19-dney.html",
   "https://vgtimes.ru/movies-and-tv-series/177232-lyudi-iks-i-mstiteli-vpervye-vstretilis-v-treylere-mstiteley-dumsdey.html",
   "https://vgtimes.ru/gaming-news/177229-v-minecraft-dobavili-ledyanye-peschery-i-novogo-moroznogo-zombi-kotoryy-brosaetsya-ledyanymi-sharami.html",
   "https://vgtimes.ru/articles/177097-moy-igrovoy-2026-god.html",
@@ -828,7 +826,9 @@
   "https://vgtimes.ru/gaming-news/178315-na-ps5-pro-gta-6-vydaet-do-114-fps-s-modom-framegen-i-lsfg-4.0.html",
   "https://vgtimes.ru/gaming-news/178321-valentina-iz-gta-6-mozhet-vernutsya-v-dlc-aktrisa-nadeetsya-sygrat-ee-snova.html",
   "https://vgtimes.ru/guides/178262-warhammer-40000-rogue-trader-prohozhdenie-dlc-processional-of-the-damned.html",
-  "https://vgtimes.ru/articles/178284-gta-6-kotoruyu-my-poteryali-chem-pozhertvovala-rockstar.html"
+  "https://vgtimes.ru/articles/178284-gta-6-kotoruyu-my-poteryali-chem-pozhertvovala-rockstar.html",
+  "https://vgtimes.ru/gaming-news/178320-aktrise-sygravshey-mendi-v-gta-6-slozhno-dazhe-ehat-v-igre-po-pryamoy.html",
+  "https://vgtimes.ru/tech-and-hardware/178316-diskovyy-telefon-prevratili-v-portal-v-vymyshlennyy-gorod.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "0077bc78da3bde7f44fa3a7037cb0b5a",
@@ -1333,9 +1333,6 @@
   "1810168d286b432ba480575f81c92481"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899837",
-  "post-1899838",
-  "post-1899840",
   "post-1899842",
   "post-1899844",
   "post-1899845",
@@ -1832,7 +1829,10 @@
   "post-1901478",
   "post-1901479",
   "post-1901496",
-  "post-1901504"
+  "post-1901504",
+  "post-1901513",
+  "post-1901518",
+  "post-1901522"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
