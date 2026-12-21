@@ -329,8 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177311-sonik-i-shedou-otpravyatsya-v-puteshestvie-vo-vremeni-chtoby-ostanovit-robotnika-i-metal-sonika-vyshel-treyler.html",
-  "https://vgtimes.ru/gaming-news/177316-v-steam-dve-igry-stali-navsegda-besplatnymi-est-moba-s-25-geroyami-i-neobychnaya-bitva-obezyan.html",
   "https://vgtimes.ru/gaming-news/177329-entuziasty-zapustili-ios-27-v-okne-windows-rabotaet-safari-no-net-app-store.html",
   "https://vgtimes.ru/gaming-news/177343-vizualnyy-bag-v-gta-6-ostavlyaet-sinyaki-na-lice-lusii-posle-salona-krasoty.html",
   "https://vgtimes.ru/video/177349-fanatskiy-port-paper-mario-na-pc-podderzhivaet-do-144-kadrov-v-sekundu-i-razreshenie-4k.html",
@@ -828,10 +826,11 @@
   "https://vgtimes.ru/cheats/178351-kody-dlya-steal-an-anime-pack.html",
   "https://vgtimes.ru/cheats/178353-kody-dlya-shinobi-origins-roblox.html",
   "https://vgtimes.ru/gaming-news/178355-gta-6-stala-igroy-novogo-pokoleniya-po-versii-kena-levina.html",
-  "https://vgtimes.ru/gaming-news/178357-v-gta-6-poyavilsya-neobychnyy-igrabelnyy-personazh-tomas-malenkiy-syn-lusii-i-dzheysona.html"
+  "https://vgtimes.ru/gaming-news/178357-v-gta-6-poyavilsya-neobychnyy-igrabelnyy-personazh-tomas-malenkiy-syn-lusii-i-dzheysona.html",
+  "https://vgtimes.ru/movies-and-tv-series/178358-lens-henriksen-sygravshiy-bishopa-v-chuzhih-umer-v-vozraste-86-let.html",
+  "https://vgtimes.ru/gaming-news/178360-ecio-auditore-mozhet-vernutsya-v-assassins-creed-hexe.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "719dc1079b605050a0a60cb951e57912",
   "d37026157d4dc1f70828a5bd4acdc2d0",
   "58ed7c040c8854f27144ee211ec66cb8",
   "a4ec97c94c0f088ab8d03356afaab935",
@@ -1330,11 +1329,10 @@
   "0d98a31771b0f449a81138e4033ab409",
   "8039c73ed492cac0b8dd982f0071a14a",
   "1fdb13ac96d7b3bcd9487e08c0fa5765",
-  "0733f460bd875262eb0a0c696f822e1c"
+  "0733f460bd875262eb0a0c696f822e1c",
+  "039ed4f57b30b1cd0b507e756ccef7ff"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899932",
-  "post-1899934",
   "post-1899935",
   "post-1899941",
   "post-1899942",
@@ -1832,7 +1830,9 @@
   "post-1901686",
   "post-1901687",
   "post-1901688",
-  "post-1901689"
+  "post-1901689",
+  "post-1901694",
+  "post-1901695"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7fJuP3pjXDYqWgAe4Xcdhe",
