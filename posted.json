@@ -329,9 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177251-midzu-protiv-londona-netflix-vypustil-polnocennyy-treyler-vtorogo-sezona-goluboglazogo-samuraya-premera-19-yanvarya.html",
-  "https://vgtimes.ru/gaming-news/177253-v-steam-srazu-pyat-igr-stali-navsegda-besplatnymi-sredi-nih-rogalik-pro-oboronu-kuznicy-i-srednevekovyy-detektiv.html",
-  "https://vgtimes.ru/gaming-news/177257-pokmon-pokopia-i-esche-dve-igry-dlya-switch-2-zapustili-na-originalnoy-switch-v-zagruzhennyh-oblastyah-chastota-kadrov-padaet-nizhe-30.html",
   "https://vgtimes.ru/tech-and-hardware/177293-vosstanovlennaya-ps5-pro-za-900-okazalas-zablokirovannoy-sony-otmetila-ee-kak-ukradennuyu.html",
   "https://vgtimes.ru/gaming-news/177258-lusiya-iz-gta-6-i-leon-kennedi-voshli-v-top-10-pornhub-za-2026-god.html",
   "https://vgtimes.ru/news/177261-iranskoe-izdanie-gamefa-bez-soglasiya-glavreda-povysilo-ocenku-gta-6-s-8-do-10-ballov.html",
@@ -828,11 +825,12 @@
   "https://vgtimes.ru/news/178333-vtuber-chacha-pokazala-lico-v-x-chtoby-shantazhist-ne-opublikoval-ee-shkolnye-foto.html",
   "https://vgtimes.ru/gaming-news/178334-remeyk-bioshock-vyydet-v-2028-godu-sozdatel-ken-levin-ne-uchastvuet-v-razrabotke.html",
   "https://vgtimes.ru/movies-and-tv-series/178336-mstiteli-sudnyy-den-sobrali-365-mln-za-pervyy-uikend-rekord-v-ssha-no-reyting-kritikov-sostavil-41.html",
-  "https://vgtimes.ru/gaming-news/178339-vyshel-neoficialnyy-remaster-kultovoy-mortal-kombat-s-uluchshennoy-grafikoy-treyler.html"
+  "https://vgtimes.ru/gaming-news/178339-vyshel-neoficialnyy-remaster-kultovoy-mortal-kombat-s-uluchshennoy-grafikoy-treyler.html",
+  "https://vgtimes.ru/articles/178338-52-chasa-i-100-dney-na-granice-akaristana-slomannyy-pk-ukradennyy-akkaunt-i-ozhidanie-crimson-fall.html",
+  "https://vgtimes.ru/gaming-news/178343-2k-games-udalila-denuvo-iz-marvels-midnight-suns-spustya-chetyre-goda-vzloma-tak-i-ne-bylo.html",
+  "https://vgtimes.ru/gaming-news/178341-tolko-rtx-5090-dostigla-60-fps-v-4k-v-demoversii-exodus-ostalnye-ne-spravlyayutsya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "68482469195ad166084084b02b7fc4d2",
-  "78ab419bbdfe9d3bc3410b45f3600ed5",
   "1edf0b20249223f72300744421463e1b",
   "8a860942f7745a0be0d3755556028e36",
   "710dede30fc7c90910809b6b0775e4ee",
@@ -1330,12 +1328,11 @@
   "af13dd387e11a1ab10244e7fcf2dc18b",
   "1810168d286b432ba480575f81c92481",
   "1df5365cbbf7c6259b0fc317fd22819a",
-  "3277eb03cbd04e4b046887b527b2e374"
+  "3277eb03cbd04e4b046887b527b2e374",
+  "b06c5cda24b8b9612f7de836f1216dec",
+  "95439cfe8c8cc26c31b0f9603fb33c38"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899857",
-  "post-1899858",
-  "post-1899859",
   "post-1899861",
   "post-1899862",
   "post-1899865",
@@ -1832,7 +1829,10 @@
   "post-1901561",
   "post-1901580",
   "post-1901588",
-  "post-1901589"
+  "post-1901589",
+  "post-1901596",
+  "post-1901599",
+  "post-1901603"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qrV4mMqSqihK2kLPgivfrM",
