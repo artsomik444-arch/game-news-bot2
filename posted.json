@@ -329,7 +329,6 @@
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177343-vizualnyy-bag-v-gta-6-ostavlyaet-sinyaki-na-lice-lusii-posle-salona-krasoty.html",
   "https://vgtimes.ru/video/177349-fanatskiy-port-paper-mario-na-pc-podderzhivaet-do-144-kadrov-v-sekundu-i-razreshenie-4k.html",
   "https://vgtimes.ru/articles/177288-chto-byvaet-so-studiyami-posle-pokupki.html",
   "https://vgtimes.ru/news/177299-telegram-sboit-po-vsemu-miru-polzovateli-ne-mogut-zagruzit-media-i-otkryt-chaty.html",
@@ -828,11 +827,10 @@
   "https://vgtimes.ru/gaming-news/178357-v-gta-6-poyavilsya-neobychnyy-igrabelnyy-personazh-tomas-malenkiy-syn-lusii-i-dzheysona.html",
   "https://vgtimes.ru/movies-and-tv-series/178358-lens-henriksen-sygravshiy-bishopa-v-chuzhih-umer-v-vozraste-86-let.html",
   "https://vgtimes.ru/gaming-news/178360-ecio-auditore-mozhet-vernutsya-v-assassins-creed-hexe.html",
-  "https://vgtimes.ru/gaming-news/178361-ledi-gaga-ne-budet-pet-v-the-witcher-4-ona-lish-zapisala-dvizheniya-dlya-svoey-geroini.html"
+  "https://vgtimes.ru/gaming-news/178361-ledi-gaga-ne-budet-pet-v-the-witcher-4-ona-lish-zapisala-dvizheniya-dlya-svoey-geroini.html",
+  "https://vgtimes.ru/gaming-news/178366-ii-agenty-openai-brosili-rabotu-nad-chipom-chtoby-ustroit-svadbu-i-sozdat-svoyu-doch.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a4ec97c94c0f088ab8d03356afaab935",
-  "68425e800a32d5a6e9b31a7e477b9d52",
   "a3a277701327a098ca17d177b96a8fdf",
   "450edbfe01d245073966556b19d249e9",
   "90ac5ff890bf58c2e1e989d2092fdcc4",
@@ -1330,14 +1328,11 @@
   "0733f460bd875262eb0a0c696f822e1c",
   "039ed4f57b30b1cd0b507e756ccef7ff",
   "218ddb87bddd49fabd5bf48fcb477905",
-  "095d827d2d2c56bd7246808216d7960f"
+  "095d827d2d2c56bd7246808216d7960f",
+  "f79a1dcd17ce9c005a8ec06bdc38a295",
+  "d8b08de77485cfaa8d9aabea793d4316"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899941",
-  "post-1899942",
-  "post-1899944",
-  "post-1899946",
-  "post-1899947",
   "post-1899948",
   "post-1899951",
   "post-1899953",
@@ -1832,7 +1827,12 @@
   "post-1901689",
   "post-1901694",
   "post-1901695",
-  "post-1901699"
+  "post-1901699",
+  "post-1901703",
+  "post-1901704",
+  "post-1901705",
+  "post-1901706",
+  "post-1901707"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7fJuP3pjXDYqWgAe4Xcdhe",
