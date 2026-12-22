@@ -335,8 +335,6 @@
   "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html",
-  "https://vgtimes.ru/gaming-news/177364-fallout-3-i-new-vegas-zapustili-na-android-blagodarya-neoficialnomu-portu-dlya-arm64.html",
   "https://vgtimes.ru/gaming-news/177358-na-tga-2026-mogut-pokazat-treyler-judas-s-datoy-vyhoda-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/177391-veterany-guild-wars-2-kritikuyut-zal-monumentov-za-nagrady-dlya-gw3-nuzhno-zanovo-grindit-pvp-i-wvw.html",
   "https://vgtimes.ru/gaming-news/177365-v-gta-6-nashli-glitch-s-gonkoy-top-fun-igroki-nevidimy-dlya-policii-i-grabyat-banki.html",
@@ -834,7 +832,9 @@
   "https://vgtimes.ru/gaming-news/178411-stalker-2-heart-of-chornobyl-poluchila-patch-215-razrabotchiki-raskryli-spisok-izmeneniy.html",
   "https://vgtimes.ru/gaming-news/178407-ps5-slim-v-rossii-podorozhala-v-iyule-ona-stoila-65-000-rubley-a-teper-pochti-100-000.html",
   "https://vgtimes.ru/gaming-news/178409-v-egs-nachalas-shestaya-prazdnichnaya-razdacha-daryat-kartochnyy-rogalik-s-reytingom-95-v-steam.html",
-  "https://vgtimes.ru/gaming-news/178412-gta-6-zapustili-na-12-letney-videokarte-nvidia-skolko-fps-vydala-legendarnaya-gtx-980.html"
+  "https://vgtimes.ru/gaming-news/178412-gta-6-zapustili-na-12-letney-videokarte-nvidia-skolko-fps-vydala-legendarnaya-gtx-980.html",
+  "https://vgtimes.ru/gaming-news/178406-dlya-besplatnyh-hronik-mirtany-arholos-vyshlo-izdanie-modifikaciya-desyatiletiya.html",
+  "https://vgtimes.ru/gaming-news/178414-bioticheskaya-sfera-v-mass-effect-universe-sochetala-teleportaciyu-uron-i-oglushenie.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "84b42a8a5503bbcf6a92386ec8d9eb86",
@@ -1841,9 +1841,6 @@
   "post-1901849"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "L8Wy6wiAq8XPe4aW3iL84H",
-  "ccA2eBzzeJUxtMAedhZpv4",
-  "yFt8Aw5LfVZg6fuzkFiJk7",
   "DMoa8PwjL4sKTGiAiv7oYF",
   "xzsBV5m6fBYK33Zc8wWyGe",
   "ibuH6fjzJeewcnpvqfyWFP",
@@ -2340,7 +2337,10 @@
   "Q52bBcDnbiyCsQJugNAhUm",
   "KRQJTvTCyWgzz77PHzunaQ",
   "PWy2GCjmCk8FaXpPVrrKpK",
-  "4LnDH9PMvZqgjfZpKmYKBo"
+  "4LnDH9PMvZqgjfZpKmYKBo",
+  "HeSJoR2NV3n9dKcFbTbUM7",
+  "9YkWFVKNn78pUQmTRVUMFL",
+  "jjRBry9mXVMswhWdxAs2xW"
  ],
  "_meta": {
   "day": "2026-12-22",
