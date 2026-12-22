@@ -333,11 +333,10 @@
   "https://stopgame.ru/newsdata/73967/tirazh_drunken_goddess_reflux_dostig_3_mln_kopiy",
   "https://stopgame.ru/newsdata/73968/rassledovaniya_v_the_witcher_4_obeschayut_sdelat_slozhnee_chem_v_trikvele",
   "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
-  "https://stopgame.ru/newsdata/73970/trilogiya_monster_hunter_stories_razoshlas_obschim_tirazhom_v_5_mln_kopiy"
+  "https://stopgame.ru/newsdata/73970/trilogiya_monster_hunter_stories_razoshlas_obschim_tirazhom_v_5_mln_kopiy",
+  "https://stopgame.ru/newsdata/73971/devolver_digital_izdast_srednevekovyy_zombi_vyzhivach_god_save_birmingham"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177365-v-gta-6-nashli-glitch-s-gonkoy-top-fun-igroki-nevidimy-dlya-policii-i-grabyat-banki.html",
-  "https://vgtimes.ru/movies-and-tv-series/177366-finalnyy-sezon-hodyachih-mertvecov-deril-dikson-vyydet-21-fevralya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html",
   "https://vgtimes.ru/gaming-news/177368-gta-6-poluchila-devyat-nominaciy-na-the-game-awards-vklyuchaya-igru-goda.html",
   "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html",
@@ -835,12 +834,11 @@
   "https://vgtimes.ru/gaming-news/178406-dlya-besplatnyh-hronik-mirtany-arholos-vyshlo-izdanie-modifikaciya-desyatiletiya.html",
   "https://vgtimes.ru/gaming-news/178414-bioticheskaya-sfera-v-mass-effect-universe-sochetala-teleportaciyu-uron-i-oglushenie.html",
   "https://vgtimes.ru/gaming-news/178416-srazu-5-izvestnyh-igr-dostupny-deshevle-baldurs-gate-3-stellar-blade-assassins-creed-shadows-i-ne-tolko.html",
-  "https://vgtimes.ru/movies-and-tv-series/178415-lyucius-malfoy-v-seriale-hbo-korotkaya-strizhka-i-ochki-razdelili-fanatov.html"
+  "https://vgtimes.ru/movies-and-tv-series/178415-lyucius-malfoy-v-seriale-hbo-korotkaya-strizhka-i-ochki-razdelili-fanatov.html",
+  "https://vgtimes.ru/gaming-news/178418-alfa-test-fragmentary-order-ot-sozdatelya-escape-from-tarkov-perenesli-na-neopredelennyy-srok.html",
+  "https://vgtimes.ru/gaming-news/178419-onimusha-way-of-the-sword-prodala-bolee-2-mln-kopiy-novyh-proektov-franshizy-poka-net.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "168792fd882c1314805379f54638a479",
-  "2efc299eccd91477558b2a479bacacf0",
-  "1d1929258ef195c5dd3f1654fbf16a6a",
   "17a971b4823ecd94a7ea7a3c8e54acc3",
   "e38b9643a90d45403e19fb32ca2afd74",
   "3d55e834275662323fbfcc2f01c99169",
@@ -1337,7 +1335,10 @@
   "97c4efcc111cdb293158ec603f5fdfb5",
   "c001c738d0e3c31b7c9c46e38f40f724",
   "4e0b63b7339cedfcefd864ef7d57187e",
-  "b65f8846c09b0fce90b3d90983131194"
+  "b65f8846c09b0fce90b3d90983131194",
+  "cc6006f599313068ed2e2dfb83c5d73c",
+  "6e641c9b36051ef44f2040e0ee279bf9",
+  "db294c642ab4a2248b96599eedca7444"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1900265",
@@ -1842,9 +1843,6 @@
   "post-1901888"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "DMoa8PwjL4sKTGiAiv7oYF",
-  "xzsBV5m6fBYK33Zc8wWyGe",
-  "ibuH6fjzJeewcnpvqfyWFP",
   "iA369d9MbWDbnuycBXvThe",
   "zHnMXozGwbYM7SmYJy9AJQ",
   "9F7kPMbVbDsgFtDejoMuC4",
@@ -2341,7 +2339,10 @@
   "4LnDH9PMvZqgjfZpKmYKBo",
   "HeSJoR2NV3n9dKcFbTbUM7",
   "9YkWFVKNn78pUQmTRVUMFL",
-  "jjRBry9mXVMswhWdxAs2xW"
+  "jjRBry9mXVMswhWdxAs2xW",
+  "4q6TEtLXHtAiQCpUMfmMCH",
+  "rCKPL2DwYpG4zadqcxkreS",
+  "YsvbjCiwjjg6myhitHFMmB"
  ],
  "_meta": {
   "day": "2026-12-22",
