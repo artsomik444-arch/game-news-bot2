@@ -328,11 +328,10 @@
   "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva",
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
   "https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect",
-  "https://stopgame.ru/newsdata/73965/servery_mobilnoy_destiny_rising_otklyuchat_v_fevrale_2027_go"
+  "https://stopgame.ru/newsdata/73965/servery_mobilnoy_destiny_rising_otklyuchat_v_fevrale_2027_go",
+  "https://stopgame.ru/newsdata/73966/zapusk_alfa_versii_fragmentary_order_otlozhili_na_neopredelennyy_srok"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
-  "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html",
   "https://vgtimes.ru/gaming-news/177344-poezdka-na-poezde-v-gta-6-ot-pervogo-lica-vyglyadit-kak-video-iz-realnogo-puteshestviya-po-yugu-ssha.html",
   "https://vgtimes.ru/gaming-news/177347-tvin-piks-igra-v-stile-ps1-s-krasnymi-komnatami-i-odobreniem-marka-frosta.html",
   "https://vgtimes.ru/gaming-news/177348-call-of-juarez-gunslinger-razdayut-besplatno-v-steam-do-11-dekabrya-igra-ostanetsya-navsegda.html",
@@ -830,10 +829,11 @@
   "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
   "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html",
   "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html",
-  "https://vgtimes.ru/gaming-news/178395-dlya-neoficialnoy-pk-versii-gta-6-vyshel-mod-po-zvezdnym-voynam-so-svetovymi-mechami-i-siloy.html"
+  "https://vgtimes.ru/gaming-news/178395-dlya-neoficialnoy-pk-versii-gta-6-vyshel-mod-po-zvezdnym-voynam-so-svetovymi-mechami-i-siloy.html",
+  "https://vgtimes.ru/guides/178398-drayver-nvidia-iznashivaet-ssd-kak-proverit-i-ostanovit-lishnyuyu-zapis.html",
+  "https://vgtimes.ru/game-reviews/178392-going-my-way-review.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c5076a71bea5f3b06696636c5ac1bb83",
   "81952b344292731eb8c96df0ee342227",
   "8d8fcacdd574515944be2b230b5ae0d4",
   "da940728dcd1070b72f8c4edd9a67b96",
@@ -1332,7 +1332,8 @@
   "2f3342bf062e41ff2bb845bfc2c96850",
   "f29c31bfa7a71122c25768f768515b45",
   "caa60fd5428ff17fe654f2a05b32f990",
-  "79e01f344f9deed3b7bc83419ea91188"
+  "79e01f344f9deed3b7bc83419ea91188",
+  "26d1c759339b0195ee70456843c81361"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1900169",
