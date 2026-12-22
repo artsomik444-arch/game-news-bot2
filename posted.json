@@ -327,10 +327,10 @@
   "https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
   "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva",
   "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
-  "https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect"
+  "https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect",
+  "https://stopgame.ru/newsdata/73965/servery_mobilnoy_destiny_rising_otklyuchat_v_fevrale_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html",
   "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
   "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html",
   "https://vgtimes.ru/gaming-news/177344-poezdka-na-poezde-v-gta-6-ot-pervogo-lica-vyglyadit-kak-video-iz-realnogo-puteshestviya-po-yugu-ssha.html",
@@ -829,7 +829,8 @@
   "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html",
   "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
   "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html",
-  "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html"
+  "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html",
+  "https://vgtimes.ru/gaming-news/178395-dlya-neoficialnoy-pk-versii-gta-6-vyshel-mod-po-zvezdnym-voynam-so-svetovymi-mechami-i-siloy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c5076a71bea5f3b06696636c5ac1bb83",
@@ -1334,8 +1335,6 @@
   "79e01f344f9deed3b7bc83419ea91188"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900166",
-  "post-1900168",
   "post-1900169",
   "post-1900170",
   "post-1900171",
@@ -1833,7 +1832,9 @@
   "post-1901799",
   "post-1901800",
   "post-1901802",
-  "post-1901804"
+  "post-1901804",
+  "post-1901807",
+  "post-1901808"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "mWQNxiawi6aKwHVfAgtfQk",
