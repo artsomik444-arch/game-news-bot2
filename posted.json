@@ -340,8 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177560-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-ozvuchku-ego-ozvuchat-ben-starr-i-aleks-uilton-regan.html",
-  "https://vgtimes.ru/gaming-news/177561-yorvet-vozvraschaetsya-cd-projekt-red-raskryla-kuda-vedmak-4-otpravit-ciri-i-kto-vstretit-ee-v-puti-svezhie-skrinshoty.html",
   "https://vgtimes.ru/video/177563-v-until-dawn-2-vybor-igroka-povliyaet-na-vyzhivanie-personazhey.html",
   "https://vgtimes.ru/quizzes/938-test-ugadayte-missiyu-gta-po-opisaniyu-posledstviy.html",
   "https://vgtimes.ru/gaming-news/177578-v-seti-uzhe-sravnili-remeyk-bioshock-s-originalnoy-igroy-vot-kak-otlichaetsya-grafika.html",
@@ -839,7 +837,9 @@
   "https://vgtimes.ru/gaming-news/178436-vozmozhnost-ezdit-kuda-ugodno.html",
   "https://vgtimes.ru/guides/178438-luchshiy-bild-daniki-v-genshin-impact-oruzhie-artefakty-i-otryady-7.3.html",
   "https://vgtimes.ru/articles/178437-provalnye-igry-v-steam-issledovanie.html",
-  "https://vgtimes.ru/video-game-previews/178399-arknights-endfield-2-0-gipsoziya-raskolotyy-protokol-zolotaya-vetv.html"
+  "https://vgtimes.ru/video-game-previews/178399-arknights-endfield-2-0-gipsoziya-raskolotyy-protokol-zolotaya-vetv.html",
+  "https://vgtimes.ru/gaming-news/178441-ananta-pozvolit-pereklyuchatsya-mezhdu-geroyami-ugonyat-mashiny-i-uchastvovat-v-perestrelkah-vo-vremya-pogon.html",
+  "https://vgtimes.ru/gaming-news/178444-v-gta-6-mozhno-kupit-8-garazhey-za-160-000-dollarov-no-doma-dzheysona-i-lyusii-ne-prodayutsya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "4198c76d75749e505ceb3bc94cd90285",
@@ -1344,10 +1344,6 @@
   "8d55ae513aa9be3bddca89f598df679d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900333",
-  "post-1900337",
-  "post-1900342",
-  "post-1900343",
   "post-1900348",
   "post-1900349",
   "post-1900350",
@@ -1843,7 +1839,11 @@
   "post-1902011",
   "post-1902012",
   "post-1902028",
-  "post-1902029"
+  "post-1902029",
+  "post-1902030",
+  "post-1902033",
+  "post-1902034",
+  "post-1902036"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "WFJ5tkMXz2Dwc7xHaMZg67",
