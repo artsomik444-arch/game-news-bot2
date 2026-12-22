@@ -340,8 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177539-reyting-gta-6-na-metacritic-snizilsya-do-98-recenziya-the-jimquisition-7-iz-10.html",
-  "https://vgtimes.ru/gaming-news/177540-supermen-snova-hochet-podchinit-mir-anonsirovana-injustice-3-fayting-vyydet-27-aprelya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177604-neoftcaolnuyu-pk-versiyu-protestirovali-na-narodnyh-videokartah-gtx-1650-3050-3060-4060-rtx-5050-rtx-5050.html",
   "https://vgtimes.ru/free/177554-v-steam-tri-igry-stali-navsegda-besplatnymi-sredi-nih-kiberpank-rogalik-i-ekshen-s-portalami.html",
   "https://vgtimes.ru/guides/177611-pokopia-dazzling-decorations-kak-nachat-dlc-i-poluchit-kresseliyu.html",
@@ -839,7 +837,9 @@
   "https://vgtimes.ru/gaming-news/178446-pswloader-razblokiroval-vse-40-blokov-gpu-na-ps5-i-60-na-ps5-pro-pod-windows-11.html",
   "https://vgtimes.ru/tech-and-hardware/178443-nvidia-perehodit-k-vychisleniyam-v-kosmose-s-dsx-pod-i-kyber-galaxy-plany-na-2027-god.html",
   "https://vgtimes.ru/gaming-news/178448-the-elder-scrolls-vi-mozhet-vyyti-tolko-v-2029-godu-xbox-byl-by-rad-relizu-v-2028.html",
-  "https://vgtimes.ru/gaming-news/178450-v-gta-6-mogli-vyrezat-bolee-500-pesen-datamayner-nashel-propuski-v-radiostanciyah.html"
+  "https://vgtimes.ru/gaming-news/178450-v-gta-6-mogli-vyrezat-bolee-500-pesen-datamayner-nashel-propuski-v-radiostanciyah.html",
+  "https://vgtimes.ru/gaming-news/178452-glava-arrowhead-helldivers-3-mozhet-razvivat-formulu-serii-po-primeru-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178453-vedmak-3-vyshel-na-android-port-s-podderzhkoy-modov-i-generacii-kadrov-osnovan-na-versii-dlya-switch.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "4198c76d75749e505ceb3bc94cd90285",
@@ -1344,10 +1344,6 @@
   "8d55ae513aa9be3bddca89f598df679d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900351",
-  "post-1900353",
-  "post-1900354",
-  "post-1900357",
   "post-1900358",
   "post-1900360",
   "post-1900362",
@@ -1843,7 +1839,11 @@
   "post-1902036",
   "post-1902041",
   "post-1902046",
-  "post-1902048"
+  "post-1902048",
+  "post-1902049",
+  "post-1902054",
+  "post-1902055",
+  "post-1902059"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "WFJ5tkMXz2Dwc7xHaMZg67",
