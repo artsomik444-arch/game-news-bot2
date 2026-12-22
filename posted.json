@@ -333,7 +333,6 @@
   "https://stopgame.ru/newsdata/73967/tirazh_drunken_goddess_reflux_dostig_3_mln_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177347-tvin-piks-igra-v-stile-ps1-s-krasnymi-komnatami-i-odobreniem-marka-frosta.html",
   "https://vgtimes.ru/gaming-news/177348-call-of-juarez-gunslinger-razdayut-besplatno-v-steam-do-11-dekabrya-igra-ostanetsya-navsegda.html",
   "https://vgtimes.ru/gaming-news/177352-konteynerovoz-platypus-iv-v-gta-6-porodil-teoriyu-o-remastere-gta-4-k-yubileyu.html",
   "https://vgtimes.ru/gaming-news/177354-gta-6-stala-luchshey-novoy-igroy-noyabrya-po-versii-igrokov-playstation.html",
@@ -832,11 +831,10 @@
   "https://vgtimes.ru/gaming-news/178395-dlya-neoficialnoy-pk-versii-gta-6-vyshel-mod-po-zvezdnym-voynam-so-svetovymi-mechami-i-siloy.html",
   "https://vgtimes.ru/guides/178398-drayver-nvidia-iznashivaet-ssd-kak-proverit-i-ostanovit-lishnyuyu-zapis.html",
   "https://vgtimes.ru/game-reviews/178392-going-my-way-review.html",
-  "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html"
+  "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html",
+  "https://vgtimes.ru/gaming-news/178402-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-vampirov-s-reytingom-87-i-neobychnyy-rogalik.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8d8fcacdd574515944be2b230b5ae0d4",
-  "da940728dcd1070b72f8c4edd9a67b96",
   "db11ec70e4a47ab7b9b0e66ae3e8ff39",
   "8802201e1d0c8c657cc0604f9ef189ac",
   "3c80515f27152b778371f049180dfb0c",
@@ -1334,10 +1332,11 @@
   "caa60fd5428ff17fe654f2a05b32f990",
   "79e01f344f9deed3b7bc83419ea91188",
   "26d1c759339b0195ee70456843c81361",
-  "219a9c7366cfedc32380cda7d12c5006"
+  "219a9c7366cfedc32380cda7d12c5006",
+  "e32d9265b4921b30a541eb1e82eb558e",
+  "23b92dff500391d08fbd97c6646cfae2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900205",
   "post-1900209",
   "post-1900212",
   "post-1900219",
@@ -1836,7 +1835,8 @@
   "post-1901827",
   "post-1901828",
   "post-1901829",
-  "post-1901830"
+  "post-1901830",
+  "post-1901840"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "m2hwnczkXcYcVshvffV2GK",
