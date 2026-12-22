@@ -338,8 +338,6 @@
   "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177397-v-gta-6-zapustili-virtualnuyu-ios-27-dostupny-safari-i-igry-no-ne-app-store.html",
-  "https://vgtimes.ru/gaming-news/177368-gta-6-poluchila-devyat-nominaciy-na-the-game-awards-vklyuchaya-igru-goda.html",
   "https://vgtimes.ru/movies-and-tv-series/177403-iman-vellani-vernetsya-k-roli-miss-marvel-v-mstitelyah-doktor-dum-film-namekaet-na-poyavlenie-molodyh-mstiteley.html",
   "https://vgtimes.ru/gaming-news/177371-beks-i-bogg-v-dota-2-svodyat-vragov-s-uma-te-nachinayut-napadat-na-soyuznikov.html",
   "https://vgtimes.ru/video/177374-trevis-skott-snimaet-klip-s-aktrisoy-sygravshey-lyusiyu-v-gta-6-foto-so-semok.html",
@@ -837,7 +835,9 @@
   "https://vgtimes.ru/gaming-news/178416-srazu-5-izvestnyh-igr-dostupny-deshevle-baldurs-gate-3-stellar-blade-assassins-creed-shadows-i-ne-tolko.html",
   "https://vgtimes.ru/movies-and-tv-series/178415-lyucius-malfoy-v-seriale-hbo-korotkaya-strizhka-i-ochki-razdelili-fanatov.html",
   "https://vgtimes.ru/gaming-news/178418-alfa-test-fragmentary-order-ot-sozdatelya-escape-from-tarkov-perenesli-na-neopredelennyy-srok.html",
-  "https://vgtimes.ru/gaming-news/178419-onimusha-way-of-the-sword-prodala-bolee-2-mln-kopiy-novyh-proektov-franshizy-poka-net.html"
+  "https://vgtimes.ru/gaming-news/178419-onimusha-way-of-the-sword-prodala-bolee-2-mln-kopiy-novyh-proektov-franshizy-poka-net.html",
+  "https://vgtimes.ru/articles/178420-moy-2026-god-poznanie-filosofii-igr-bessmyslennyy-grind-i-token-v-fortnayte.html",
+  "https://vgtimes.ru/gaming-news/178423-mortal-shell-ii-prodala-million-kopiy-za-chetyre-mesyaca-v-shest-raz-bystree-originala.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "2cd9a166f78e1d981788a4b4d01f01c1",
@@ -1342,14 +1342,6 @@
   "169356008c70440877d16173aa2f013d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900279",
-  "post-1900280",
-  "post-1900281",
-  "post-1900282",
-  "post-1900284",
-  "post-1900285",
-  "post-1900287",
-  "post-1900290",
   "post-1900292",
   "post-1900294",
   "post-1900295",
@@ -1841,10 +1833,17 @@
   "post-1901904",
   "post-1901913",
   "post-1901914",
-  "post-1901915"
+  "post-1901915",
+  "post-1901919",
+  "post-1901922",
+  "post-1901926",
+  "post-1901927",
+  "post-1901928",
+  "post-1901929",
+  "post-1901930",
+  "post-1901932"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "iA369d9MbWDbnuycBXvThe",
   "zHnMXozGwbYM7SmYJy9AJQ",
   "9F7kPMbVbDsgFtDejoMuC4",
   "PgGfvp7FjZw8aMMxUGWNMN",
@@ -2343,7 +2342,8 @@
   "jjRBry9mXVMswhWdxAs2xW",
   "4q6TEtLXHtAiQCpUMfmMCH",
   "rCKPL2DwYpG4zadqcxkreS",
-  "YsvbjCiwjjg6myhitHFMmB"
+  "YsvbjCiwjjg6myhitHFMmB",
+  "poqNGkQxuDZXoFv8scknUZ"
  ],
  "_meta": {
   "day": "2026-12-22",
