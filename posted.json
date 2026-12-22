@@ -334,10 +334,6 @@
   "https://stopgame.ru/newsdata/73968/rassledovaniya_v_the_witcher_4_obeschayut_sdelat_slozhnee_chem_v_trikvele"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177352-konteynerovoz-platypus-iv-v-gta-6-porodil-teoriyu-o-remastere-gta-4-k-yubileyu.html",
-  "https://vgtimes.ru/gaming-news/177354-gta-6-stala-luchshey-novoy-igroy-noyabrya-po-versii-igrokov-playstation.html",
-  "https://vgtimes.ru/gaming-news/177356-sluh-gta-6-online-vyydet-ne-ranshe-leta-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/177361-take-two-dobilas-vremennoy-blokirovki-portwatch-vi-sayta-kotoryy-otslezhival-razrabotku-neoficialnyh-pk-portov-gta-6.html",
   "https://vgtimes.ru/movies-and-tv-series/177353-raketa-na-rastitelnom-toplive-svela-inzhenera-i-astrobotanika-v-multfilme-ne-odni.html",
   "https://vgtimes.ru/movies-and-tv-series/177392-dzhessi-ayzenbergu-ugrozhali-ubiystvom-iz-za-roli-leksa-lyutora-v-betmene-protiv-supermena.html",
   "https://vgtimes.ru/gaming-news/177364-fallout-3-i-new-vegas-zapustili-na-android-blagodarya-neoficialnomu-portu-dlya-arm64.html",
@@ -833,12 +829,13 @@
   "https://vgtimes.ru/game-reviews/178392-going-my-way-review.html",
   "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html",
   "https://vgtimes.ru/gaming-news/178402-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-vampirov-s-reytingom-87-i-neobychnyy-rogalik.html",
-  "https://vgtimes.ru/gaming-news/178404-kultovuyu-star-wars-jedi-knight-jedi-academy-perenesli-na-unreal-engine-5-vyshla-pervaya-versiya-neoficialnogo-remastera.html"
+  "https://vgtimes.ru/gaming-news/178404-kultovuyu-star-wars-jedi-knight-jedi-academy-perenesli-na-unreal-engine-5-vyshla-pervaya-versiya-neoficialnogo-remastera.html",
+  "https://vgtimes.ru/gaming-news/178408-v-gta-6-nashli-sposob-poluchit-grotti-cheetah-bez-ispytaniya-1010-muralov.html",
+  "https://vgtimes.ru/gaming-news/178411-stalker-2-heart-of-chornobyl-poluchila-patch-215-razrabotchiki-raskryli-spisok-izmeneniy.html",
+  "https://vgtimes.ru/gaming-news/178407-ps5-slim-v-rossii-podorozhala-v-iyule-ona-stoila-65-000-rubley-a-teper-pochti-100-000.html",
+  "https://vgtimes.ru/gaming-news/178409-v-egs-nachalas-shestaya-prazdnichnaya-razdacha-daryat-kartochnyy-rogalik-s-reytingom-95-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "db11ec70e4a47ab7b9b0e66ae3e8ff39",
-  "8802201e1d0c8c657cc0604f9ef189ac",
-  "3c80515f27152b778371f049180dfb0c",
   "84b42a8a5503bbcf6a92386ec8d9eb86",
   "fc933110356e7d6955b498f5370bfa47",
   "168792fd882c1314805379f54638a479",
@@ -1335,7 +1332,10 @@
   "26d1c759339b0195ee70456843c81361",
   "219a9c7366cfedc32380cda7d12c5006",
   "e32d9265b4921b30a541eb1e82eb558e",
-  "23b92dff500391d08fbd97c6646cfae2"
+  "23b92dff500391d08fbd97c6646cfae2",
+  "d1fa35f7d6d1ca89c7d07aa7b2a224be",
+  "97c4efcc111cdb293158ec603f5fdfb5",
+  "c001c738d0e3c31b7c9c46e38f40f724"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1900222",
@@ -1840,8 +1840,6 @@
   "post-1901849"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "ShcmLLzEL5Si5XFQhsgVWV",
-  "62fAmb4pVxEDDWAY3Z9oz",
   "L8Wy6wiAq8XPe4aW3iL84H",
   "ccA2eBzzeJUxtMAedhZpv4",
   "yFt8Aw5LfVZg6fuzkFiJk7",
@@ -2339,7 +2337,9 @@
   "epPPTshMbeEfXpieD8nrKS",
   "b6gUfCh2yjT7VPxYi3CKnC",
   "Q52bBcDnbiyCsQJugNAhUm",
-  "KRQJTvTCyWgzz77PHzunaQ"
+  "KRQJTvTCyWgzz77PHzunaQ",
+  "PWy2GCjmCk8FaXpPVrrKpK",
+  "4LnDH9PMvZqgjfZpKmYKBo"
  ],
  "_meta": {
   "day": "2026-12-22",
