@@ -330,7 +330,6 @@
   "https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177326-gta-6-mozhet-stat-tehnologicheskim-proryvom-blagodarya-talantu-a-ne-tolko-dengam.html",
   "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html",
   "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
   "https://vgtimes.ru/gaming-news/177342-final-fantasy-resonance-vzlomali-i-slili-v-set.html",
@@ -829,10 +828,10 @@
   "https://vgtimes.ru/gaming-news/178387-destiny-rising-udalili-s-ios-i-android-servery-otklyuchat-21-fevralya-2027-goda.html",
   "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html",
   "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
-  "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html"
+  "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html",
+  "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "dbae36ffc1f89d651aee070076ff6f42",
   "c5076a71bea5f3b06696636c5ac1bb83",
   "81952b344292731eb8c96df0ee342227",
   "8d8fcacdd574515944be2b230b5ae0d4",
@@ -1331,13 +1330,10 @@
   "267e2a22fe09409d5b03b3753d9519c4",
   "2f3342bf062e41ff2bb845bfc2c96850",
   "f29c31bfa7a71122c25768f768515b45",
-  "caa60fd5428ff17fe654f2a05b32f990"
+  "caa60fd5428ff17fe654f2a05b32f990",
+  "79e01f344f9deed3b7bc83419ea91188"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900001",
-  "post-1900007",
-  "post-1900150",
-  "post-1900161",
   "post-1900166",
   "post-1900168",
   "post-1900169",
@@ -1833,7 +1829,11 @@
   "post-1901789",
   "post-1901791",
   "post-1901792",
-  "post-1901797"
+  "post-1901797",
+  "post-1901799",
+  "post-1901800",
+  "post-1901802",
+  "post-1901804"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "mWQNxiawi6aKwHVfAgtfQk",
