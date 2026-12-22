@@ -326,10 +326,10 @@
   "https://stopgame.ru/newsdata/73960/sony_ne_sobiraetsya_toropitsya_s_vypuskom_playstation_6_iz_za_rosta_cen_na_pamyat",
   "https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
   "https://stopgame.ru/newsdata/73962/sozdatel_bioshock_ken_levin_schitaet_chto_ii_polezen_dlya_testirovaniya_igr_no_ne_dlya_tvorchestva",
-  "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft"
+  "https://stopgame.ru/newsdata/73963/xbox_i_skydance_gotovyat_kino_po_halo_i_serial_po_warcraft",
+  "https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cosplay/177331-kospley-na-serafiyu-iz-gothic-1-remake-ot-ksana-syn-3-foto.html",
   "https://vgtimes.ru/gaming-news/177326-gta-6-mozhet-stat-tehnologicheskim-proryvom-blagodarya-talantu-a-ne-tolko-dengam.html",
   "https://vgtimes.ru/gaming-news/177337-luchshaya-igra-2024-goda-i-ne-tolko-sony-raskryla-kakie-proekty-skoro-poyavyatsya-v-ps-plus-extra.html",
   "https://vgtimes.ru/tech-and-hardware/177339-otkrytyy-drayver-nvdriver-windows-na-rust-vyshel-v-alfa-versii.html",
@@ -828,7 +828,8 @@
   "https://vgtimes.ru/gaming-news/178382-v-gta-6-mozhno-igrat-cherez-igromir-v-brauzere-i-na-televizore-sohranyaya-progress-mezhdu-ustroystvami.html",
   "https://vgtimes.ru/gaming-news/178387-destiny-rising-udalili-s-ios-i-android-servery-otklyuchat-21-fevralya-2027-goda.html",
   "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html",
-  "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html"
+  "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
+  "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "dbae36ffc1f89d651aee070076ff6f42",
@@ -1333,12 +1334,6 @@
   "caa60fd5428ff17fe654f2a05b32f990"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1899989",
-  "post-1899992",
-  "post-1899993",
-  "post-1899994",
-  "post-1899995",
-  "post-1899999",
   "post-1900001",
   "post-1900007",
   "post-1900150",
@@ -1832,10 +1827,15 @@
   "post-1901771",
   "post-1901775",
   "post-1901776",
-  "post-1901777"
+  "post-1901777",
+  "post-1901783",
+  "post-1901788",
+  "post-1901789",
+  "post-1901791",
+  "post-1901792",
+  "post-1901797"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "kYBjXcUudtfbeeiKsCJ3dG",
   "mWQNxiawi6aKwHVfAgtfQk",
   "EcoiQ2eJKnj7spG8qPYNXa",
   "m2hwnczkXcYcVshvffV2GK",
@@ -2334,7 +2334,8 @@
   "UsahMJX5Qeos4NHeGJmqem",
   "nXTF8PTCgP3yW8K45ydFV5",
   "y72RDvPKk3xD8UegBncM5R",
-  "4kRmgCJvBGaDEn9A44vKHD"
+  "4kRmgCJvBGaDEn9A44vKHD",
+  "ZoW8ngppgmhAbrYzoTt2D7"
  ],
  "_meta": {
   "day": "2026-12-22",
