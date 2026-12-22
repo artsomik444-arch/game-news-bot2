@@ -340,8 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/177565-nvidia-app-zapisyvaet-do-550-strok-v-logi-kazhdye-tri-minuty-dazhe-kogda-pk-prostaivaet.html",
-  "https://vgtimes.ru/gaming-news/177567-krosspley-v-bete-monster-hunter-wilds-ascendance-svyazal-igrokov-na-ps5-xbox-i-steam.html",
   "https://vgtimes.ru/gaming-news/177566-assassins-creed-valhalla-poluchila-skidku-90-v-steam-akciya-prodlitsya-do-17-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177571-v-god-of-war-laufey-bogi-bolshe-ne-mogut-voskresat-istinnaya-smert-menyaet-zagrobnyy-mir.html",
@@ -839,15 +837,11 @@
   "https://vgtimes.ru/gaming-news/178464-instrument-dlya-zapuska-neoficialnoy-pk-versii-gta-6-obnovili-do-vodka-090-ispravleny-frizy-i-mercanie-okon.html",
   "https://vgtimes.ru/top-and-the-best/106436-mobilnye-igry-dlya-dvoih-na-ios-i-android.html",
   "https://vgtimes.ru/gaming-news/178465-v-stalker-shadow-of-chernobyl-dobavili-trassirovku-puti-dx12-i-dlss-ray-reconstruction-vyshel-neoficialnyy-mod.html",
-  "https://vgtimes.ru/quizzes/944-test-po-gta-6-splaniruyte-ograblenie-i-uydite-krasivo.html"
+  "https://vgtimes.ru/quizzes/944-test-po-gta-6-splaniruyte-ograblenie-i-uydite-krasivo.html",
+  "https://vgtimes.ru/gaming-news/178467-gta-vi-zanyala-vtoroe-mesto-v-yaponskom-reytinge-igr-goda-po-versii-predstaviteley-igrovoy-industrii.html",
+  "https://vgtimes.ru/gaming-news/178469-gta-6-dobralas-do-16-bitnoy-super-nintendo-razrabotchik-pokazal-neveroyatnoe-tehnicheskoe-demo.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4198c76d75749e505ceb3bc94cd90285",
-  "628a4ea46bf69e92394bbafa178b2089",
-  "02bb9e8d71ec409a95bf4b8c9913f93c",
-  "e9665aea57eb6548d3ea4c54f4fd233c",
-  "0a89ad34da398de8cd4cc9e0c85ebd77",
-  "9e336c27822e2dfb55d1ec9f3d186197",
   "0cf39a35643f384624261671a7852a11",
   "bcaf307ca96d2f4adf489d995fe57c04",
   "5053dbb594b60b41a38e8bc95257fa61",
@@ -1341,13 +1335,15 @@
   "169356008c70440877d16173aa2f013d",
   "3a2f39511f178d885c9e9d4898ccfdce",
   "5922d46c4a6aa8c571c4934ef91d8d55",
-  "8d55ae513aa9be3bddca89f598df679d"
+  "8d55ae513aa9be3bddca89f598df679d",
+  "e8b77a9585ddbe2efad8e6b23477d5c0",
+  "1400310fce59a962492b660d9ecfe434",
+  "d76401cd15a551fecd3a4fbaa9d49de2",
+  "9ffe0a6c95eb48941d6a2d3257ffab91",
+  "43bb258019da0e9233848a225d1d60ff",
+  "a03ab3115e4bf426a9d3275b3b14d7f9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900378",
-  "post-1900379",
-  "post-1900380",
-  "post-1900381",
   "post-1900382",
   "post-1900384",
   "post-1900398",
@@ -1843,7 +1839,11 @@
   "post-1902095",
   "post-1902099",
   "post-1902102",
-  "post-1902106"
+  "post-1902106",
+  "post-1902108",
+  "post-1902110",
+  "post-1902111",
+  "post-1902113"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "WFJ5tkMXz2Dwc7xHaMZg67",
