@@ -340,8 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177422-gta-6-protiv-cyberpunk-2077-v-seti-sravnili-fiziku-dvuh-otkrytyh-mirov.html",
-  "https://vgtimes.ru/video-game-previews/177416-datacenter-tycoon-preview.html",
   "https://vgtimes.ru/top-and-the-best/117868-chto-podarit-geymeru-na-novyy-god.html",
   "https://vgtimes.ru/gaming-news/177430-v-anno-117-stroitelstvo-piramid-daet-bonus-k-vere-na-vseh-ostrovah-ego-sila-zavisit-ot-rasstoyaniya-do-aegyptus.html",
   "https://vgtimes.ru/gaming-news/177450-pesnya-iz-gta-6-podhodit-dlya-obucheniya-reanimacii-ee-temp-119-udarov-v-minutu.html",
@@ -839,11 +837,11 @@
   "https://vgtimes.ru/gaming-news/178423-mortal-shell-ii-prodala-million-kopiy-za-chetyre-mesyaca-v-shest-raz-bystree-originala.html",
   "https://vgtimes.ru/gaming-news/178427-poyavilsya-top-10-hudshih-igr-2026-goda-pervoe-mesto-zanyal-ps5-eksklyuziv.html",
   "https://vgtimes.ru/articles/178425-moi-itogi-2026-go-kak-geymera.html",
-  "https://vgtimes.ru/gaming-news/178422-sikvel-007-first-light-budet-razvivatsya-otdelno-ot-filma-s-robertom-pattinsonom.html"
+  "https://vgtimes.ru/gaming-news/178422-sikvel-007-first-light-budet-razvivatsya-otdelno-ot-filma-s-robertom-pattinsonom.html",
+  "https://vgtimes.ru/gaming-news/178430-bobbi-moynihan-rasskazal-kak-rockstar-poprosila-ego-udalit-selfi-v-kostyume-dlya-zahvata-dvizheniy-cherez-pyat-minut-posle-publikacii.html",
+  "https://vgtimes.ru/gaming-news/178432-v-gta-6-mozhno-za-minuty-prokachat-otnosheniya-dzheysona-i-lyusii-povtoryaya-pobeg-iz-quick-buck.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2cd9a166f78e1d981788a4b4d01f01c1",
-  "13290dfec92b0412be38c20215dab35e",
   "0082119e0a578e5847d3a6a8433f1b78",
   "4198c76d75749e505ceb3bc94cd90285",
   "628a4ea46bf69e92394bbafa178b2089",
@@ -1341,10 +1339,11 @@
   "99b68009fc7001dc0e69fb51d4f8765e",
   "6aa6bd2e829d0a97307eb829f9df9c7b",
   "3585338be91e9b0405b9ef616f173641",
-  "169356008c70440877d16173aa2f013d"
+  "169356008c70440877d16173aa2f013d",
+  "3a2f39511f178d885c9e9d4898ccfdce",
+  "5922d46c4a6aa8c571c4934ef91d8d55"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900295",
   "post-1900297",
   "post-1900298",
   "post-1900300",
@@ -1843,7 +1842,8 @@
   "post-1901930",
   "post-1901932",
   "post-1901934",
-  "post-1901937"
+  "post-1901937",
+  "post-1901958"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "zHnMXozGwbYM7SmYJy9AJQ",
