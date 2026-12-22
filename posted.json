@@ -340,8 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/177409-pochemu-gta-6-mozhet-ne-vyigrat-the-game-awards.html",
-  "https://vgtimes.ru/gaming-news/177412-god-of-war-1-i-2-vyshli-na-pc-bez-emulyatora-port-ispolzuet-direct3d-12-i-pozvolyaet-igrat-bez-ogranicheniya-chastoty-kadrov.html",
   "https://vgtimes.ru/movies-and-tv-series/177407-dyuna-chast-tretya-poluchila-76-na-rotten-tomatoes-hudshiy-reyting-v-trilogii-vilneva.html",
   "https://vgtimes.ru/gaming-news/177543-gta-vi-poluchila-vosem-nagrad-na-the-game-awards-2026-vklyuchaya-igru-goda-i-golos-igrokov.html",
   "https://vgtimes.ru/gaming-news/177560-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-ozvuchku-ego-ozvuchat-ben-starr-i-aleks-uilton-regan.html",
@@ -839,7 +837,9 @@
   "https://vgtimes.ru/articles/178038-obzor-zimnego-sezona-warface-ledyanoy-rubezh-odinochnaya-kampaniya-vozvraschenie-legendarnogo-oruzhiya-i-novogodnie-sobytiya.html",
   "https://vgtimes.ru/gaming-news/178433-v-gta-6-mozhno-ugnat-mashinu-no-nelzya-ostavit-igroki-trebuyut-novuyu-igru.html",
   "https://vgtimes.ru/gaming-news/178434-v-gta-6-nashli-sposob-ograbit-nedostupnyy-bank-v-kazhdom-seyfe-po-10-tysyach-dollarov.html",
-  "https://vgtimes.ru/gaming-news/178435-zhurnalist-hotel-raskritikovat-gta-6-no-ugnal-passazhirskiy-layner-i-vnezapno-peredumal.html"
+  "https://vgtimes.ru/gaming-news/178435-zhurnalist-hotel-raskritikovat-gta-6-no-ugnal-passazhirskiy-layner-i-vnezapno-peredumal.html",
+  "https://vgtimes.ru/gaming-news/178436-vozmozhnost-ezdit-kuda-ugodno.html",
+  "https://vgtimes.ru/guides/178438-luchshiy-bild-daniki-v-genshin-impact-oruzhie-artefakty-i-otryady-7.3.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "4198c76d75749e505ceb3bc94cd90285",
@@ -1344,8 +1344,6 @@
   "8d55ae513aa9be3bddca89f598df679d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900306",
-  "post-1900308",
   "post-1900309",
   "post-1900311",
   "post-1900312",
@@ -1843,10 +1841,11 @@
   "post-1901970",
   "post-1901982",
   "post-1901985",
-  "post-1901986"
+  "post-1901986",
+  "post-1901991",
+  "post-1901996"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "PgGfvp7FjZw8aMMxUGWNMN",
   "WFJ5tkMXz2Dwc7xHaMZg67",
   "rWTPfZPc2zHZ5dL2uTVHZS",
   "GqvXw3wreWfhyN4rAtju6h",
@@ -2345,7 +2344,8 @@
   "YsvbjCiwjjg6myhitHFMmB",
   "poqNGkQxuDZXoFv8scknUZ",
   "4kECzuW4HMH6HHHkzLcMAA",
-  "VkpzjSdu7SDg54qPST9Mw"
+  "VkpzjSdu7SDg54qPST9Mw",
+  "iwKHFNuKB6ifL75SMWpi4Q"
  ],
  "_meta": {
   "day": "2026-12-22",
