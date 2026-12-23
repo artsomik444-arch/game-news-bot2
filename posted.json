@@ -351,8 +351,6 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/177581-vpechatlenia-tga-26.html",
-  "https://vgtimes.ru/gaming-news/177603-ubiystvo-mirnogo-personazha-v-warrants-zavershit-missiyu-igra-vyydet-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html",
   "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html",
   "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html",
@@ -850,14 +848,11 @@
   "https://vgtimes.ru/top-and-the-best/158925-luchshie-igry-na-pc.html",
   "https://vgtimes.ru/movies-and-tv-series/178496-metacritic-nazval-15-hudshih-filmov-2026-goda.html",
   "https://vgtimes.ru/top-and-the-best/52282-luchshie-kiberpank-igry.html",
-  "https://vgtimes.ru/tech-and-hardware/178499-dzhensen-huang-zayavil-chto-nvidia-podgotovila-plan-na-sluchay-smeny-rukovodstva.html"
+  "https://vgtimes.ru/tech-and-hardware/178499-dzhensen-huang-zayavil-chto-nvidia-podgotovila-plan-na-sluchay-smeny-rukovodstva.html",
+  "https://vgtimes.ru/gaming-news/178503-s-2027-goda-bungie-sosredotochitsya-na-destiny-i-nachnet-sozdavat-dlya-strazhey-postoyannyy-dom-za-predelami-destiny-2.html",
+  "https://vgtimes.ru/guides/178505-luchshie-otryady-v-silver-palace-besplatnyy-zolushka-reks-i-bannery.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cdfcad000ab75080593bf99e540e389a",
-  "326d9bf441d2be3e764bf0960df9ea82",
-  "7669f0f35715c77b5048dc4c0e648722",
-  "2e409a1ef880ceee22329b7ad3c086ee",
-  "d06bf91a885d1eb01d6f21d3c151bf2b",
   "788e87bd9ad87d2c8346a1cbcc2a54d0",
   "1c2c7760804dfe92f682250919e88cc6",
   "9098cb940bf5c37f4cde3dabcbad515d",
@@ -1352,12 +1347,14 @@
   "1af2cdb8abcf813545510b8d00393f9d",
   "04e19489da18927ce3ec2551b81771de",
   "7a18891a9ec841c6da0e9ff79f89e0d4",
-  "3257b578ffe6f06f4e07882e399362ab"
+  "3257b578ffe6f06f4e07882e399362ab",
+  "74799399e51755e440389bb8b1e5846c",
+  "1204c8c88ddc93fd106ca1d031decdfe",
+  "10a401fbdf878711aeadfa5af76e73eb",
+  "ccb2de8ff1ee19c89c0017a3b247931d",
+  "b13d6d40d1d4ff4f71d58fee24d1f494"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900724",
-  "post-1900725",
-  "post-1900727",
   "post-1900728",
   "post-1900729",
   "post-1900730",
@@ -1854,10 +1851,12 @@
   "post-1902263",
   "post-1902264",
   "post-1902268",
-  "post-1902270"
+  "post-1902270",
+  "post-1902281",
+  "post-1902285",
+  "post-1902286"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "ofeXKEcx5xVi7suZedZTB9",
   "LPPhgEPmdqQw7yhuTfbnNP",
   "o3CatLf5NBaiJzoPcyzqVg",
   "bpvjXJ2J4VNqnyNQqtjtxK",
@@ -2356,7 +2355,8 @@
   "agDCW48xC5Towa4yrJCS9f",
   "CtWydcNRXnmXQDzXZoMLNg",
   "HxSJfEa5vKPLLmy49umYQn",
-  "KJQHtcw4eeLT3sVzKgVXzb"
+  "KJQHtcw4eeLT3sVzKgVXzb",
+  "Xwj4WiHzkEbjQeyBgDA5H"
  ],
  "_meta": {
   "day": "2026-12-23",
