@@ -853,7 +853,6 @@
   "https://vgtimes.ru/gaming-news/178527-tizer-klipa-trevisa-skotta-s-aktrisoy-lusii-vyshel-za-den-do-premery-23-dekabrya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "feb960cf82f5ea12de94dbd98d0a4c65",
   "44203823b62e127dbbfaff6efcc12208",
   "33f7723ce6267385561bf9186ff1aad2",
   "28f8eb4e1e555db347242f453579e0ad",
@@ -1352,7 +1351,8 @@
   "8985edcda863bdde1f9b8918dd68b7be",
   "930ba05853a3b060f0b6488a35801f48",
   "b65a4597b9488590c8b330eb1164a5ec",
-  "bbf5d0ced478090bb5a2d759ceb7d7ec"
+  "bbf5d0ced478090bb5a2d759ceb7d7ec",
+  "17b19db2c4488189f1d62ab0c91de097"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1900746",
@@ -1857,8 +1857,6 @@
   "post-1902316"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "o3CatLf5NBaiJzoPcyzqVg",
-  "bpvjXJ2J4VNqnyNQqtjtxK",
   "p5jCMub6s9Bc9LkWDUJWoi",
   "W2Ln6Ng4kTWkTWngULWKi8",
   "c3ZDLYJYowYJeBNaFbXCG3",
@@ -2356,7 +2354,9 @@
   "HxSJfEa5vKPLLmy49umYQn",
   "KJQHtcw4eeLT3sVzKgVXzb",
   "Xwj4WiHzkEbjQeyBgDA5H",
-  "JQJcGdmhGrb25p6hsg9hWb"
+  "JQJcGdmhGrb25p6hsg9hWb",
+  "zvwQsw75X23dKszzKq9kMf",
+  "J7tncULdWWA4VUrXNtHrYE"
  ],
  "_meta": {
   "day": "2026-12-23",
