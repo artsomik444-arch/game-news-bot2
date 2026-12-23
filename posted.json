@@ -352,9 +352,6 @@
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177644-cinder-city-poluchit-odinochnyy-rezhim-anons-na-the-game-awards-2026.html",
-  "https://vgtimes.ru/gaming-news/177645-terminatory-ognemety-i-my-vse-umrem-vyshel-finalnyy-treyler-astartes-2-premera-cherez-nedelyu.html",
-  "https://vgtimes.ru/gaming-news/177646-aktrisa-gta-6-na-the-game-awards-ne-tolko-sistemy-i-ii-a-lyudi.html",
   "https://vgtimes.ru/gaming-news/177647-v-zero-sievert-vyshel-kooperativ-s-obschimi-kvestami-i-progressom.html",
   "https://vgtimes.ru/gaming-news/177649-emulyator-ps2-zapustili-vnutri-gta-vi-na-televizore-v-igre-zapustili-vice-city-stories.html",
   "https://vgtimes.ru/tech-and-hardware/177650-besplatnaya-ace-music-v1-flash-obhodit-suno-v6-po-kachestvu-zapuskaetsya-s-8-gb-videopamyati.html",
@@ -851,12 +848,12 @@
   "https://vgtimes.ru/guides/178538-zolushka-v-silver-palace-gayd-bild-motiv-ozarenie-i-otryad.html",
   "https://vgtimes.ru/gaming-news/178540-razrabotchik-steam-porta-alundry-otmenit-reliz-esli-sony-poprosit.html",
   "https://vgtimes.ru/gaming-news/178539-besplatnoe-dopolnenie-steelslayer-s-novymi-bossami-i-muzykoy-vyydet-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/178541-id-software-izuchala-perfect-dark-no-ogranichilas-koncept-artami-prototipov-igry-ne-bylo.html"
+  "https://vgtimes.ru/gaming-news/178541-id-software-izuchala-perfect-dark-no-ogranichilas-koncept-artami-prototipov-igry-ne-bylo.html",
+  "https://vgtimes.ru/gaming-news/178546-dlya-vodka-neoficialnogo-pk-porta-gta-vi-vyshla-versiya-0.9.1-posle-udaleniya-proekta-s-github.html",
+  "https://vgtimes.ru/gaming-news/178545-vse-aktualnye-versii-proshivki-ps5-mozhno-vzlomat-razrabotchik-anonsiroval-clanker-na-25-dekabrya.html",
+  "https://vgtimes.ru/top-and-the-best/55488-besplatnye-igry-dlya-ps4-i-ps5.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8c2e991f3bd9b14618fd74d77f900cdb",
-  "151949a2b75af58890140bc5247c9a5c",
-  "231f5c23dc1a6618263cc0fad2c69932",
   "b07f2130e045e8c00952058865d47971",
   "5114c7c251ea25ca589abc3a956e0caa",
   "9b698528c672c14727516178c5c9c75f",
@@ -1353,12 +1350,12 @@
   "6de580ce84d19c525a7833bce05aa0d5",
   "3f6cdfffcbf3ed8a01e459f6e810ee1a",
   "f70b5ee68215a1ff97c0545f680270ae",
-  "0c85cba22ec58c6a4be28de612b9d12c"
+  "0c85cba22ec58c6a4be28de612b9d12c",
+  "1699409730efdc97f5c672bbeab6fe70",
+  "313542bee99ddcf5f57debb85a9b399d",
+  "8f5cdcfc539022d971a53bff86b3504d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900845",
-  "post-1900846",
-  "post-1900847",
   "post-1900848",
   "post-1900851",
   "post-1900853",
@@ -1855,7 +1852,10 @@
   "post-1902376",
   "post-1902379",
   "post-1902380",
-  "post-1902382"
+  "post-1902382",
+  "post-1902393",
+  "post-1902395",
+  "post-1902398"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
