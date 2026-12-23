@@ -352,8 +352,6 @@
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177681-po-zenless-zone-zero-vyydet-anime-ob-etom-soobschil-insayder-ranee-rasskazavshiy-o-filme-po-star-rail.html",
-  "https://vgtimes.ru/gaming-news/177682-until-dawn-2-vyydet-s-russkoy-ozvuchkoy-no-tolko-na-30-kadrah-v-sekundu-na-ps5-i-ps5-pro.html",
   "https://vgtimes.ru/tech-and-hardware/177642-drayver-geforce-621.47-snizil-pokazatel-1-lows-v-processorozavisimyh-igrah-na-18.html",
   "https://vgtimes.ru/articles/177608-arkane-lyon-marvels-blade.html",
   "https://vgtimes.ru/gaming-news/177644-cinder-city-poluchit-odinochnyy-rezhim-anons-na-the-game-awards-2026.html",
@@ -851,12 +849,11 @@
   "https://vgtimes.ru/tech-and-hardware/178533-nvidia-overlay-pri-zapuske-zanovo-indeksiruet-galereyu-iz-27-tysyach-faylov-nagruzhaya-processor-i-uvelichivaya-chislo-zapisey-na-ssd.html",
   "https://vgtimes.ru/gaming-news/178534-fable-stanet-igroy-na-smenu-gta-6-v-ign-obyasnili-pochemu.html",
   "https://vgtimes.ru/gaming-news/178535-dlya-resident-evil-requiem-vyydet-dlc-eho-spensera.html",
-  "https://vgtimes.ru/gaming-news/178537-fanaty-vernuli-v-resident-evil-requiem-to-ot-chego-otkazalas-capcom-syuzhet-mozhno-prohodit-vchetverom.html"
+  "https://vgtimes.ru/gaming-news/178537-fanaty-vernuli-v-resident-evil-requiem-to-ot-chego-otkazalas-capcom-syuzhet-mozhno-prohodit-vchetverom.html",
+  "https://vgtimes.ru/guides/178538-zolushka-v-silver-palace-gayd-bild-motiv-ozarenie-i-otryad.html",
+  "https://vgtimes.ru/gaming-news/178540-razrabotchik-steam-porta-alundry-otmenit-reliz-esli-sony-poprosit.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8791125654554853a1383eae1d664a5c",
-  "35cfdd1f0225f4bc43d72c6e68f11b95",
-  "e21d0c59370e905a77bf2c81b0a19e32",
   "d5d5d1da3a4806b660a4acbf48eaf433",
   "81a4472cdf7c48f22de2f28b46a33140",
   "e352319077e032c422e0c81978c17435",
@@ -1353,19 +1350,12 @@
   "5b906b652d481cade94ce37129815dcb",
   "f3c3f4ad384b6fd00c68d373f69f7234",
   "66a2787f7ab58587b789a5aac74463b3",
-  "74a313e90ffa90c700cdcb76a88aa0c8"
+  "74a313e90ffa90c700cdcb76a88aa0c8",
+  "b5b1d59a71b7565409b92f3406543bc4",
+  "ee964186c12a6639191c7f88c61518c7",
+  "6de580ce84d19c525a7833bce05aa0d5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900801",
-  "post-1900811",
-  "post-1900814",
-  "post-1900815",
-  "post-1900818",
-  "post-1900829",
-  "post-1900830",
-  "post-1900831",
-  "post-1900833",
-  "post-1900835",
   "post-1900837",
   "post-1900843",
   "post-1900844",
@@ -1855,7 +1845,17 @@
   "post-1902355",
   "post-1902356",
   "post-1902357",
-  "post-1902358"
+  "post-1902358",
+  "post-1902366",
+  "post-1902368",
+  "post-1902369",
+  "post-1902370",
+  "post-1902371",
+  "post-1902372",
+  "post-1902373",
+  "post-1902374",
+  "post-1902375",
+  "post-1902376"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
