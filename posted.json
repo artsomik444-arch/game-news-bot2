@@ -844,8 +844,6 @@
   "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "86098594df5be4d1c7a7359b7f8653b8",
-  "6040367892ee58e420dee3dc10a1176c",
   "09a122b7266821620c455f2c7cabc275",
   "aa8e5c92ac2b4e1911941519088eb621",
   "713037b494752c76b187ba05a066b0bc",
@@ -1343,18 +1341,11 @@
   "8fd9bf9f9db9efe8153a5bfc28fe3af8",
   "98d232306bc9294e4c0baa655b6f3ab6",
   "f070ae87ecef03b0e60c48dc5181ff9c",
-  "09196bf5c98e40e8df0e67c346e5b443"
+  "09196bf5c98e40e8df0e67c346e5b443",
+  "09bf01e7a7ca20a930ffba0f42fea7bd",
+  "8126665fab48d88bdac5c1efe3489533"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900605",
-  "post-1900606",
-  "post-1900607",
-  "post-1900608",
-  "post-1900609",
-  "post-1900610",
-  "post-1900611",
-  "post-1900614",
-  "post-1900615",
   "post-1900617",
   "post-1900618",
   "post-1900620",
@@ -1845,10 +1836,18 @@
   "post-1902154",
   "post-1902155",
   "post-1902156",
-  "post-1902157"
+  "post-1902157",
+  "post-1902161",
+  "post-1902162",
+  "post-1902163",
+  "post-1902164",
+  "post-1902166",
+  "post-1902167",
+  "post-1902168",
+  "post-1902172",
+  "post-1902173"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "PchcLovZeRJwp8CT4SRnie",
   "dwnkSoJ7kuRAYey9ztqq4H",
   "nh4eY4zeEnHA9hszfi7Sge",
   "YtUsidnuEmr6qPJ3MRaQWX",
@@ -2347,7 +2346,8 @@
   "jM5zCm233yrsU88R7LcFvB",
   "mpTrrdDCfuh5YPDe2dzmzg",
   "KJ2U5KbUvmfnB43oxdJQVf",
-  "yWwWApv2AxR3qhNn2hvUze"
+  "yWwWApv2AxR3qhNn2hvUze",
+  "NKi2mvixM6pbiHX9cUE5dF"
  ],
  "_meta": {
   "day": "2026-12-23",
