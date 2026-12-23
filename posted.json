@@ -341,11 +341,10 @@
   "https://stopgame.ru/newsdata/73975/remaster_shrek_2_code_violet_i_1348_ex_voto_popali_v_antireyting_metacritic_za_2026_god",
   "https://stopgame.ru/newsdata/73976/v_set_popali_kadry_iz_ranney_versii_mass_effect_5",
   "https://stopgame.ru/newsdata/73977/sostoyalsya_reliz_rasshirennoy_versii_arholosa",
-  "https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer"
+  "https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
+  "https://stopgame.ru/newsdata/73979/2026_y_v_cifrah_gospodstvo_gta_vi_i_padenie_doli_konsoley"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
-  "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
   "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html",
   "https://vgtimes.ru/gaming-news/177583-posle-gta-vi-igrokam-povsyudu-mereschitsya-igra.html",
   "https://vgtimes.ru/gaming-news/177582-v-gta-vi-pokazali-kak-traktorom-s-navozorazbrasyvatelem-nakryvayut-plyazh-i-otdyhayuschih.html",
@@ -843,10 +842,11 @@
   "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html",
   "https://vgtimes.ru/movies-and-tv-series/178477-pokazan-pervyy-treyler-filma-the-legend-of-zelda-s-linkom-zeldoy-ganondorfom-impoy-i-korolem-hayrula.html",
   "https://vgtimes.ru/tech-and-hardware/178479-dzheylbreyk-elnino-dlya-ps5-zapuskaetsya-cherez-brauzer-podderzhivaet-proshivki-14.22-i-14.23.html",
-  "https://vgtimes.ru/gaming-news/178481-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-boevogo-meha-i-horror-c-reytingom-90.html"
+  "https://vgtimes.ru/gaming-news/178481-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-boevogo-meha-i-horror-c-reytingom-90.html",
+  "https://vgtimes.ru/gaming-news/178484-gta-6-vozglavila-reyting-igr-s-luchshey-grafikoy-2026-goda-po-versii-digital-foundry.html",
+  "https://vgtimes.ru/gaming-news/178485-neoficialnyy-port-castlevania-lords-of-shadow-vyshel-na-android-s-dopolneniyami-i-podderzhkoy-geympada.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "50d23926c7dd0e1620ef738aeba805ac",
   "8627eb48b8991e8c5d9d871e57474329",
   "f5cee3a0b32c4f88268ac2d831ebbc54",
   "aa814383399f754d5b52b9d7e923e1ee",
@@ -1345,12 +1345,10 @@
   "3ee723ce46daf280818f2715c6ee8785",
   "33d742280f406eb4369a7f08845f47ff",
   "a746fc6c8ee9458a6342bbbf20eae21e",
-  "083a0b30603df16fb10f86df6d7d9e4b"
+  "083a0b30603df16fb10f86df6d7d9e4b",
+  "78a0973c36d0f7e89188d5967c9e0206"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900649",
-  "post-1900650",
-  "post-1900651",
   "post-1900653",
   "post-1900655",
   "post-1900663",
@@ -1847,7 +1845,10 @@
   "post-1902192",
   "post-1902194",
   "post-1902195",
-  "post-1902196"
+  "post-1902196",
+  "post-1902198",
+  "post-1902199",
+  "post-1902206"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YtUsidnuEmr6qPJ3MRaQWX",
