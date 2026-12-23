@@ -340,10 +340,10 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5",
   "https://stopgame.ru/newsdata/73975/remaster_shrek_2_code_violet_i_1348_ex_voto_popali_v_antireyting_metacritic_za_2026_god",
   "https://stopgame.ru/newsdata/73976/v_set_popali_kadry_iz_ranney_versii_mass_effect_5",
-  "https://stopgame.ru/newsdata/73977/sostoyalsya_reliz_rasshirennoy_versii_arholosa"
+  "https://stopgame.ru/newsdata/73977/sostoyalsya_reliz_rasshirennoy_versii_arholosa",
+  "https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html",
   "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html",
   "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
@@ -842,7 +842,8 @@
   "https://vgtimes.ru/gaming-news/178469-gta-6-dobralas-do-16-bitnoy-super-nintendo-razrabotchik-pokazal-neveroyatnoe-tehnicheskoe-demo.html",
   "https://vgtimes.ru/gaming-news/178471-v-fanatskom-porte-gta-6-ustranili-zavisaniya-dlitelnostyu-do-6-sekund-v-vodka-0.9.0-otklyuchili-perezapis-kesha-na-disk.html",
   "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html",
-  "https://vgtimes.ru/movies-and-tv-series/178477-pokazan-pervyy-treyler-filma-the-legend-of-zelda-s-linkom-zeldoy-ganondorfom-impoy-i-korolem-hayrula.html"
+  "https://vgtimes.ru/movies-and-tv-series/178477-pokazan-pervyy-treyler-filma-the-legend-of-zelda-s-linkom-zeldoy-ganondorfom-impoy-i-korolem-hayrula.html",
+  "https://vgtimes.ru/tech-and-hardware/178479-dzheylbreyk-elnino-dlya-ps5-zapuskaetsya-cherez-brauzer-podderzhivaet-proshivki-14.22-i-14.23.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "ffd444e51ba1e7c3a64f0db7d65a5e89",
@@ -1347,8 +1348,6 @@
   "33d742280f406eb4369a7f08845f47ff"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900632",
-  "post-1900633",
   "post-1900636",
   "post-1900637",
   "post-1900638",
@@ -1846,7 +1845,9 @@
   "post-1902179",
   "post-1902180",
   "post-1902181",
-  "post-1902182"
+  "post-1902182",
+  "post-1902183",
+  "post-1902185"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YtUsidnuEmr6qPJ3MRaQWX",
