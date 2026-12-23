@@ -352,8 +352,6 @@
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html",
-  "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
   "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html",
   "https://vgtimes.ru/gaming-news/177660-v-gta-6-nashli-sposob-obehat-platu-za-proezd-i-sekonomit-5.html",
   "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html",
@@ -851,14 +849,11 @@
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
   "https://vgtimes.ru/gaming-news/178548-rtx-3080-ti-vyshla-iz-stroya-posle-vklyucheniya-dlss-5-v-neoficialnom-porte-gta-6.html",
   "https://vgtimes.ru/gaming-news/178547-platinumgames-priostanovila-project-g.g.-iz-za-slaboy-osnovy-i-smenila-prioritety.html",
-  "https://vgtimes.ru/gaming-news/178550-v-gta-6-pokazali-srazu-pyat-personazhey-marvel-mody-dlya-neoficialnogo-pk-porta-ustroili-haos-v-vays-siti.html"
+  "https://vgtimes.ru/gaming-news/178550-v-gta-6-pokazali-srazu-pyat-personazhey-marvel-mody-dlya-neoficialnogo-pk-porta-ustroili-haos-v-vays-siti.html",
+  "https://vgtimes.ru/gaming-news/178553-v-shutere-pigeon-agents-igroki-maskiruyutsya-pod-golubey-i-vychislyayut-shpionov-v-stae.html",
+  "https://vgtimes.ru/top-and-the-best/178552-vo-chto-poigrat-s-devushkoy-ili-parnem-na-odnom-pk-i-konsolyakh.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9d9fbe770f48e25bdde107416357e51a",
-  "4b106307ad482e62ac6f7e0779ed4e78",
-  "9e87c24af1ffdb10e56e2e62d82627ad",
-  "e471e89fe16a0a91a2480c1430264c9c",
-  "3c00fdfcda50fb3eea1febec610dc3a1",
   "2e3ab053603134d5c0fd421c62f03a40",
   "bc5cfaf4f9ce8ce821c9120587687875",
   "44140451994402c968fd5ebf859cffb4",
@@ -1353,12 +1348,14 @@
   "986ecb91501c3057e6ee117f48704f9e",
   "a04e5ef89cc375ff60af184778ae6bc3",
   "2b03a434454ef0ea27c3bfb2487ace6a",
-  "86fd150b0baf2ce6b5ee7089badcee80"
+  "86fd150b0baf2ce6b5ee7089badcee80",
+  "ae935ba4726053547fc1e839cbab4728",
+  "63be96fe84a4ed674ae99837832a38ee",
+  "f8fed3f85d91f6090422fbdf0fe3ac70",
+  "a2c8d4c9e68321831c60f74b0bdf8b79",
+  "d0bde425ffd8d84b4736b25a0c4ad3fc"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900865",
-  "post-1900868",
-  "post-1900870",
   "post-1900880",
   "post-1900881",
   "post-1900887",
@@ -1855,11 +1852,12 @@
   "post-1902411",
   "post-1902423",
   "post-1902433",
-  "post-1902434"
+  "post-1902434",
+  "post-1902435",
+  "post-1902436",
+  "post-1902441"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "W2Ln6Ng4kTWkTWngULWKi8",
-  "c3ZDLYJYowYJeBNaFbXCG3",
   "7WSzbHdR3m5tpdUee9PTha",
   "xKk9FRuZgaELAKQxhw7U6J",
   "FJqN77xzwGBtWc7A9AHJPS",
@@ -2357,7 +2355,9 @@
   "JQJcGdmhGrb25p6hsg9hWb",
   "zvwQsw75X23dKszzKq9kMf",
   "J7tncULdWWA4VUrXNtHrYE",
-  "R4era4QhF3Petgh2i2bRY3"
+  "R4era4QhF3Petgh2i2bRY3",
+  "tPGctXX8Jj3Yt5aHd8tXs8",
+  "pNA3TS6xJz7RfxKPQwboPB"
  ],
  "_meta": {
   "day": "2026-12-24",
