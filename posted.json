@@ -340,7 +340,6 @@
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177566-assassins-creed-valhalla-poluchila-skidku-90-v-steam-akciya-prodlitsya-do-17-dekabrya.html",
   "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177571-v-god-of-war-laufey-bogi-bolshe-ne-mogut-voskresat-istinnaya-smert-menyaet-zagrobnyy-mir.html",
   "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html",
@@ -839,11 +838,10 @@
   "https://vgtimes.ru/gaming-news/178465-v-stalker-shadow-of-chernobyl-dobavili-trassirovku-puti-dx12-i-dlss-ray-reconstruction-vyshel-neoficialnyy-mod.html",
   "https://vgtimes.ru/quizzes/944-test-po-gta-6-splaniruyte-ograblenie-i-uydite-krasivo.html",
   "https://vgtimes.ru/gaming-news/178467-gta-vi-zanyala-vtoroe-mesto-v-yaponskom-reytinge-igr-goda-po-versii-predstaviteley-igrovoy-industrii.html",
-  "https://vgtimes.ru/gaming-news/178469-gta-6-dobralas-do-16-bitnoy-super-nintendo-razrabotchik-pokazal-neveroyatnoe-tehnicheskoe-demo.html"
+  "https://vgtimes.ru/gaming-news/178469-gta-6-dobralas-do-16-bitnoy-super-nintendo-razrabotchik-pokazal-neveroyatnoe-tehnicheskoe-demo.html",
+  "https://vgtimes.ru/gaming-news/178471-v-fanatskom-porte-gta-6-ustranili-zavisaniya-dlitelnostyu-do-6-sekund-v-vodka-0.9.0-otklyuchili-perezapis-kesha-na-disk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0cf39a35643f384624261671a7852a11",
-  "bcaf307ca96d2f4adf489d995fe57c04",
   "5053dbb594b60b41a38e8bc95257fa61",
   "c08698ac89d2a485704be589ec8f7ad1",
   "874fe3fe905e0fd39bd49a51f4f46c85",
@@ -1341,11 +1339,11 @@
   "d76401cd15a551fecd3a4fbaa9d49de2",
   "9ffe0a6c95eb48941d6a2d3257ffab91",
   "43bb258019da0e9233848a225d1d60ff",
-  "a03ab3115e4bf426a9d3275b3b14d7f9"
+  "a03ab3115e4bf426a9d3275b3b14d7f9",
+  "539fcee7987bbdbb2683c90d433ab2ce",
+  "222f0c4045ed302495a1791c92fd248f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900382",
-  "post-1900384",
   "post-1900398",
   "post-1900570",
   "post-1900576",
@@ -1843,12 +1841,11 @@
   "post-1902108",
   "post-1902110",
   "post-1902111",
-  "post-1902113"
+  "post-1902113",
+  "post-1902118",
+  "post-1902122"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "WFJ5tkMXz2Dwc7xHaMZg67",
-  "rWTPfZPc2zHZ5dL2uTVHZS",
-  "GqvXw3wreWfhyN4rAtju6h",
   "9D4QNrEWyZdBwv4XtEGvjg",
   "PchcLovZeRJwp8CT4SRnie",
   "dwnkSoJ7kuRAYey9ztqq4H",
@@ -2345,7 +2342,10 @@
   "poqNGkQxuDZXoFv8scknUZ",
   "4kECzuW4HMH6HHHkzLcMAA",
   "VkpzjSdu7SDg54qPST9Mw",
-  "iwKHFNuKB6ifL75SMWpi4Q"
+  "iwKHFNuKB6ifL75SMWpi4Q",
+  "jM5zCm233yrsU88R7LcFvB",
+  "mpTrrdDCfuh5YPDe2dzmzg",
+  "KJ2U5KbUvmfnB43oxdJQVf"
  ],
  "_meta": {
   "day": "2026-12-23",
