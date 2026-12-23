@@ -853,7 +853,6 @@
   "https://vgtimes.ru/top-and-the-best/172494-igry-so-skrimerami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "28f8eb4e1e555db347242f453579e0ad",
   "c11be5a7c83e1077f11fa4b1de471b8c",
   "90100fb426d8b2b2700ee2b86887b0e8",
   "463c51a5e68825b3dc979e43d083a305",
@@ -1352,10 +1351,10 @@
   "bbf5d0ced478090bb5a2d759ceb7d7ec",
   "17b19db2c4488189f1d62ab0c91de097",
   "aa5c8cdca23ecce08f6b7623f20b21d8",
-  "7f90aecf72ea89e1055ce12d049fa839"
+  "7f90aecf72ea89e1055ce12d049fa839",
+  "a0faaa0b0c9806c2baeee761f2d61725"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900755",
   "post-1900761",
   "post-1900764",
   "post-1900765",
@@ -1854,7 +1853,8 @@
   "post-1902327",
   "post-1902329",
   "post-1902331",
-  "post-1902332"
+  "post-1902332",
+  "post-1902340"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
