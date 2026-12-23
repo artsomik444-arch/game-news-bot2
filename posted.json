@@ -854,11 +854,6 @@
   "https://vgtimes.ru/top-and-the-best/178552-vo-chto-poigrat-s-devushkoy-ili-parnem-na-odnom-pk-i-konsolyakh.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "2e3ab053603134d5c0fd421c62f03a40",
-  "bc5cfaf4f9ce8ce821c9120587687875",
-  "44140451994402c968fd5ebf859cffb4",
-  "2ba2bab624d12e1f402f728f3397d618",
-  "943b03a625995ca0a0b809ecb2bf2621",
   "2e1f3fb41a3eea0f1f77dbd305612fd3",
   "1ccecf100f89883eb5d7ea832eac33e0",
   "e74c17379cf15c6825e412cd949e5b84",
@@ -1353,12 +1348,14 @@
   "63be96fe84a4ed674ae99837832a38ee",
   "f8fed3f85d91f6090422fbdf0fe3ac70",
   "a2c8d4c9e68321831c60f74b0bdf8b79",
-  "d0bde425ffd8d84b4736b25a0c4ad3fc"
+  "d0bde425ffd8d84b4736b25a0c4ad3fc",
+  "6f0e4ff7741760e8917dd60ad67238f3",
+  "a88fce79feb4ce659f2dd42ffecfdc7a",
+  "59ca2a7cb93514b02610d878a718d07a",
+  "95b67fb85dccd4a02801b5dfb05754b0",
+  "1b17ac56ac9a7524d1b9effcde99c3c1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900880",
-  "post-1900881",
-  "post-1900887",
   "post-1900889",
   "post-1900890",
   "post-1900892",
@@ -1855,12 +1852,12 @@
   "post-1902434",
   "post-1902435",
   "post-1902436",
-  "post-1902441"
+  "post-1902441",
+  "post-1902442",
+  "post-1902444",
+  "post-1902447"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "7WSzbHdR3m5tpdUee9PTha",
-  "xKk9FRuZgaELAKQxhw7U6J",
-  "FJqN77xzwGBtWc7A9AHJPS",
   "sAPsFcandwbUn7eMGV6X9C",
   "HNhN7vff2cb9HZQzRYTi79",
   "BTTHKNhubUbZmGEUrgih8j",
@@ -2357,7 +2354,10 @@
   "J7tncULdWWA4VUrXNtHrYE",
   "R4era4QhF3Petgh2i2bRY3",
   "tPGctXX8Jj3Yt5aHd8tXs8",
-  "pNA3TS6xJz7RfxKPQwboPB"
+  "pNA3TS6xJz7RfxKPQwboPB",
+  "MSoxu8DJnFVDSPqzaE8iVe",
+  "n4XGFvkxz3vJNVX6gv8xSP",
+  "aeQFkXZRfSCHgeU3CMN5DA"
  ],
  "_meta": {
   "day": "2026-12-24",
