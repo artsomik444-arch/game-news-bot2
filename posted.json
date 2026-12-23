@@ -346,11 +346,10 @@
   "https://stopgame.ru/newsdata/73980/rasprodazhnyy_chart_steam_elden_ring_path_of_exile_2_baldur_s_gate_iii",
   "https://stopgame.ru/newsdata/73981/howlongtobeat_v_2026_m_igroki_chasche_vsego_prohodili_do_konca_re_requiem_007_first_light_i_pragmata",
   "https://stopgame.ru/newsdata/73982/playstation_udalila_rozhdestvenskiy_post_posle_kritiki_iz_za_otkaza_ot_vypuska_diskov",
-  "https://stopgame.ru/newsdata/73983/avtory_exodus_podelilis_statistikoy_igrokov_iz_demoversii"
+  "https://stopgame.ru/newsdata/73983/avtory_exodus_podelilis_statistikoy_igrokov_iz_demoversii",
+  "https://stopgame.ru/newsdata/73984/v_divinity_original_sin_ii_dobavili_podderzhku_krossgennogo_multipleera_na_ps_i_switch"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
-  "https://vgtimes.ru/gaming-news/177594-kollekcionnoe-izdanie-injustice-3-za-300-poluchit-figurku-betmena-i-supermena-a-takzhe-oblik-iz-batman-arkham-knight.html",
   "https://vgtimes.ru/gaming-news/177597-ledi-gaga-perevoplotilas-v-aureliyu-iz-the-witcher-4-rolik-sobral-16-mln-prosmotrov-no-fanaty-sporyat.html",
   "https://vgtimes.ru/gaming-news/177596-aktrisa-sygravshaya-mendi-v-gta-6-vpervye-uvidela-ee-igrovoy-obraz-nezadolgo-do-reliza-blagodarya-strimeru.html",
   "https://vgtimes.ru/gaming-news/177595-fanaty-gta-6-rasshifrovali-zhesty-shimpanze-i-nashli-v-nih-rikroll.html",
@@ -848,14 +847,11 @@
   "https://vgtimes.ru/top-and-the-best/95696-igry-pohozhie-na-atomic-heart.html",
   "https://vgtimes.ru/movies-and-tv-series/178489-novogodnyaya-nostalgiya-po-novomu-ves-film-odin-doma-peresozdali-v-stile-anime-s-pomoschyu-ii.html",
   "https://vgtimes.ru/gaming-news/178486-v-red-dead-redemption-2-igrovye-sutki-prohodyat-vtroe-bystree-chem-v-gta-6.html",
-  "https://vgtimes.ru/gaming-news/178480-v-lords-of-the-fallen-vtroe-bolshe-igrokov-chem-prodannyh-kopiy-9-mln-protiv-3-mln.html"
+  "https://vgtimes.ru/gaming-news/178480-v-lords-of-the-fallen-vtroe-bolshe-igrokov-chem-prodannyh-kopiy-9-mln-protiv-3-mln.html",
+  "https://vgtimes.ru/gaming-news/178493-fanat-sobral-v-brauzernom-kataloge-948-publikaciy-iz-snapmatic-v-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178494-pyat-populyarnyh-shuterov-stali-dostupny-po-snizhennym-cenam-sredi-nih-call-of-duty-i-battlefield-6.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5f959b01830b6c1d9cac09d905dea93b",
-  "0e0bcbee4cc59aada07f3166e4d9e38e",
-  "3e97d93c98dc781470b3c857d4ac870e",
-  "6db14e0c5640fe92d2c61b924362f85c",
-  "67197212bc905dcbdd73632f10333b09",
   "3e829b0388ad7de576d6eb25483d7fb6",
   "26146b99cf5dfaa30021d5063c0f2830",
   "ab734d9983fe145b2315cd510d9f3bcf",
@@ -1350,13 +1346,14 @@
   "78a0973c36d0f7e89188d5967c9e0206",
   "ba15334818664cedc63c915b14cf2ec7",
   "8716b8b46bd86743014027522379fead",
-  "ca783f8a77610fadbf338e02b57e2ec8"
+  "ca783f8a77610fadbf338e02b57e2ec8",
+  "5436a3d054b1dfcf71b813d65739d4bc",
+  "dbbbc0c323a48678d11dfbac7ef52159",
+  "a8d74e66a256a9d065745b3cff17475f",
+  "c5097068b29f9576eba5e23866e340a0",
+  "1af2cdb8abcf813545510b8d00393f9d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900691",
-  "post-1900694",
-  "post-1900700",
-  "post-1900701",
   "post-1900705",
   "post-1900709",
   "post-1900711",
@@ -1852,10 +1849,13 @@
   "post-1902229",
   "post-1902230",
   "post-1902231",
-  "post-1902235"
+  "post-1902235",
+  "post-1902237",
+  "post-1902241",
+  "post-1902242",
+  "post-1902243"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "ugGnNzwcZAXoZuSw9dZsLK",
   "weRpr2WMhnq4kWvavSifKZ",
   "Fn73daBYhxKQBJKfsVhPhN",
   "ofeXKEcx5xVi7suZedZTB9",
@@ -2354,7 +2354,8 @@
   "9ozyZxL2tZPbxBVUeiYjda",
   "qZZs6pesYSTXYfnLobnj76",
   "dH7u3wqvW8U7dMjmnJ9nv",
-  "agDCW48xC5Towa4yrJCS9f"
+  "agDCW48xC5Towa4yrJCS9f",
+  "CtWydcNRXnmXQDzXZoMLNg"
  ],
  "_meta": {
   "day": "2026-12-23",
