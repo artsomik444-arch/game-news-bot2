@@ -344,7 +344,6 @@
   "https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html",
   "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/177575-halyava-v-steam-startovala-besplatnaya-razdacha-dying-light-hellraid-i-dying-light-the-beast-action-hero-essentials.html",
   "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html",
@@ -843,11 +842,10 @@
   "https://vgtimes.ru/gaming-news/178471-v-fanatskom-porte-gta-6-ustranili-zavisaniya-dlitelnostyu-do-6-sekund-v-vodka-0.9.0-otklyuchili-perezapis-kesha-na-disk.html",
   "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html",
   "https://vgtimes.ru/movies-and-tv-series/178477-pokazan-pervyy-treyler-filma-the-legend-of-zelda-s-linkom-zeldoy-ganondorfom-impoy-i-korolem-hayrula.html",
-  "https://vgtimes.ru/tech-and-hardware/178479-dzheylbreyk-elnino-dlya-ps5-zapuskaetsya-cherez-brauzer-podderzhivaet-proshivki-14.22-i-14.23.html"
+  "https://vgtimes.ru/tech-and-hardware/178479-dzheylbreyk-elnino-dlya-ps5-zapuskaetsya-cherez-brauzer-podderzhivaet-proshivki-14.22-i-14.23.html",
+  "https://vgtimes.ru/gaming-news/178481-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-boevogo-meha-i-horror-c-reytingom-90.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ffd444e51ba1e7c3a64f0db7d65a5e89",
-  "e80452c2271057b72a3b4b9d838cb5e5",
   "50d23926c7dd0e1620ef738aeba805ac",
   "8627eb48b8991e8c5d9d871e57474329",
   "f5cee3a0b32c4f88268ac2d831ebbc54",
@@ -1345,16 +1343,11 @@
   "0e0f2f8ba4813ba982ed2645e2087c6c",
   "77db5ec7ed6baa373b046fd7b21b7276",
   "3ee723ce46daf280818f2715c6ee8785",
-  "33d742280f406eb4369a7f08845f47ff"
+  "33d742280f406eb4369a7f08845f47ff",
+  "a746fc6c8ee9458a6342bbbf20eae21e",
+  "083a0b30603df16fb10f86df6d7d9e4b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900636",
-  "post-1900637",
-  "post-1900638",
-  "post-1900641",
-  "post-1900643",
-  "post-1900647",
-  "post-1900648",
   "post-1900649",
   "post-1900650",
   "post-1900651",
@@ -1847,7 +1840,14 @@
   "post-1902181",
   "post-1902182",
   "post-1902183",
-  "post-1902185"
+  "post-1902185",
+  "post-1902186",
+  "post-1902188",
+  "post-1902191",
+  "post-1902192",
+  "post-1902194",
+  "post-1902195",
+  "post-1902196"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YtUsidnuEmr6qPJ3MRaQWX",
