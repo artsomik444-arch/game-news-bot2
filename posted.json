@@ -342,10 +342,11 @@
   "https://stopgame.ru/newsdata/73976/v_set_popali_kadry_iz_ranney_versii_mass_effect_5",
   "https://stopgame.ru/newsdata/73977/sostoyalsya_reliz_rasshirennoy_versii_arholosa",
   "https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
-  "https://stopgame.ru/newsdata/73979/2026_y_v_cifrah_gospodstvo_gta_vi_i_padenie_doli_konsoley"
+  "https://stopgame.ru/newsdata/73979/2026_y_v_cifrah_gospodstvo_gta_vi_i_padenie_doli_konsoley",
+  "https://stopgame.ru/newsdata/73980/rasprodazhnyy_chart_steam_elden_ring_path_of_exile_2_baldur_s_gate_iii",
+  "https://stopgame.ru/newsdata/73981/howlongtobeat_v_2026_m_igroki_chasche_vsego_prohodili_do_konca_re_requiem_007_first_light_i_pragmata"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177579-kongressmeny-ssha-schitayut-opasnym-chto-huang-ostaetsya-vo-glave-nvidia-posle-ego-priznaniya-o-postavkah-v-kitay.html",
   "https://vgtimes.ru/gaming-news/177583-posle-gta-vi-igrokam-povsyudu-mereschitsya-igra.html",
   "https://vgtimes.ru/gaming-news/177582-v-gta-vi-pokazali-kak-traktorom-s-navozorazbrasyvatelem-nakryvayut-plyazh-i-otdyhayuschih.html",
   "https://vgtimes.ru/gaming-news/177584-wuthering-waves-poluchit-russkuyu-lokalizaciyu-v-versii-4.1-anons-ot-kuro-games.html",
@@ -844,7 +845,8 @@
   "https://vgtimes.ru/tech-and-hardware/178479-dzheylbreyk-elnino-dlya-ps5-zapuskaetsya-cherez-brauzer-podderzhivaet-proshivki-14.22-i-14.23.html",
   "https://vgtimes.ru/gaming-news/178481-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-boevogo-meha-i-horror-c-reytingom-90.html",
   "https://vgtimes.ru/gaming-news/178484-gta-6-vozglavila-reyting-igr-s-luchshey-grafikoy-2026-goda-po-versii-digital-foundry.html",
-  "https://vgtimes.ru/gaming-news/178485-neoficialnyy-port-castlevania-lords-of-shadow-vyshel-na-android-s-dopolneniyami-i-podderzhkoy-geympada.html"
+  "https://vgtimes.ru/gaming-news/178485-neoficialnyy-port-castlevania-lords-of-shadow-vyshel-na-android-s-dopolneniyami-i-podderzhkoy-geympada.html",
+  "https://vgtimes.ru/gaming-news/178488-poyavilis-novye-podrobnosti-razrabotki-fanatskogo-remastera-gta-san-andreas-na-dvizhke-gta-5.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8627eb48b8991e8c5d9d871e57474329",
@@ -1349,13 +1351,6 @@
   "78a0973c36d0f7e89188d5967c9e0206"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900653",
-  "post-1900655",
-  "post-1900663",
-  "post-1900664",
-  "post-1900665",
-  "post-1900667",
-  "post-1900669",
   "post-1900670",
   "post-1900671",
   "post-1900673",
@@ -1848,11 +1843,16 @@
   "post-1902196",
   "post-1902198",
   "post-1902199",
-  "post-1902206"
+  "post-1902206",
+  "post-1902209",
+  "post-1902211",
+  "post-1902212",
+  "post-1902213",
+  "post-1902214",
+  "post-1902216",
+  "post-1902217"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "YtUsidnuEmr6qPJ3MRaQWX",
-  "aHB96JJfFQG8m49epoQg2W",
   "cmrwJdgEkH6BLpYqMqw9z7",
   "pgmrnoPYWvkViTCP9j47Cb",
   "ugGnNzwcZAXoZuSw9dZsLK",
@@ -2350,7 +2350,9 @@
   "yWwWApv2AxR3qhNn2hvUze",
   "NKi2mvixM6pbiHX9cUE5dF",
   "2XYCtUSBuwWEzmfzmAPjh4",
-  "9Cneov84CjAjP8x4q6FdK4"
+  "9Cneov84CjAjP8x4q6FdK4",
+  "9ozyZxL2tZPbxBVUeiYjda",
+  "qZZs6pesYSTXYfnLobnj76"
  ],
  "_meta": {
   "day": "2026-12-23",
