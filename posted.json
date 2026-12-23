@@ -352,9 +352,6 @@
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177647-v-zero-sievert-vyshel-kooperativ-s-obschimi-kvestami-i-progressom.html",
-  "https://vgtimes.ru/gaming-news/177649-emulyator-ps2-zapustili-vnutri-gta-vi-na-televizore-v-igre-zapustili-vice-city-stories.html",
-  "https://vgtimes.ru/tech-and-hardware/177650-besplatnaya-ace-music-v1-flash-obhodit-suno-v6-po-kachestvu-zapuskaetsya-s-8-gb-videopamyati.html",
   "https://vgtimes.ru/gaming-news/177652-doom-snes-recomp-vyshel-na-pc-s-60-fps-i-upravleniem-myshyu.html",
   "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html",
   "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
@@ -851,13 +848,12 @@
   "https://vgtimes.ru/gaming-news/178541-id-software-izuchala-perfect-dark-no-ogranichilas-koncept-artami-prototipov-igry-ne-bylo.html",
   "https://vgtimes.ru/gaming-news/178546-dlya-vodka-neoficialnogo-pk-porta-gta-vi-vyshla-versiya-0.9.1-posle-udaleniya-proekta-s-github.html",
   "https://vgtimes.ru/gaming-news/178545-vse-aktualnye-versii-proshivki-ps5-mozhno-vzlomat-razrabotchik-anonsiroval-clanker-na-25-dekabrya.html",
-  "https://vgtimes.ru/top-and-the-best/55488-besplatnye-igry-dlya-ps4-i-ps5.html"
+  "https://vgtimes.ru/top-and-the-best/55488-besplatnye-igry-dlya-ps4-i-ps5.html",
+  "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
+  "https://vgtimes.ru/gaming-news/178548-rtx-3080-ti-vyshla-iz-stroya-posle-vklyucheniya-dlss-5-v-neoficialnom-porte-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178547-platinumgames-priostanovila-project-g.g.-iz-za-slaboy-osnovy-i-smenila-prioritety.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b07f2130e045e8c00952058865d47971",
-  "5114c7c251ea25ca589abc3a956e0caa",
-  "9b698528c672c14727516178c5c9c75f",
-  "2fbd5b4b347fd38426b64cb4817bdd91",
   "d4f7650850b02e991c9fa629ed1de4da",
   "8cfc636473eff9cd8660455cb7f53b95",
   "815f09e7a479c3b6b50874c8129f5e45",
@@ -1353,13 +1349,13 @@
   "0c85cba22ec58c6a4be28de612b9d12c",
   "1699409730efdc97f5c672bbeab6fe70",
   "313542bee99ddcf5f57debb85a9b399d",
-  "8f5cdcfc539022d971a53bff86b3504d"
+  "8f5cdcfc539022d971a53bff86b3504d",
+  "fe99abd75b5b36503c7aa7aaf7f1bfc4",
+  "8232b9389fca550c41a16833258740cd",
+  "13fdefa9e2fb15233f793f28ff840dbb",
+  "e4f565b46634bd282d16abeb0cea7c3b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900848",
-  "post-1900851",
-  "post-1900853",
-  "post-1900855",
   "post-1900856",
   "post-1900860",
   "post-1900864",
@@ -1855,7 +1851,11 @@
   "post-1902382",
   "post-1902393",
   "post-1902395",
-  "post-1902398"
+  "post-1902398",
+  "post-1902400",
+  "post-1902404",
+  "post-1902405",
+  "post-1902411"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
@@ -2360,7 +2360,7 @@
   "R4era4QhF3Petgh2i2bRY3"
  ],
  "_meta": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "count": 0,
   "next_after": 1797150097.7415457
  }
