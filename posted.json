@@ -339,10 +339,10 @@
   "https://stopgame.ru/newsdata/73973/prodazhi_mortal_shell_ii_prevysili_million_kopiy",
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5",
   "https://stopgame.ru/newsdata/73975/remaster_shrek_2_code_violet_i_1348_ex_voto_popali_v_antireyting_metacritic_za_2026_god",
-  "https://stopgame.ru/newsdata/73976/v_set_popali_kadry_iz_ranney_versii_mass_effect_5"
+  "https://stopgame.ru/newsdata/73976/v_set_popali_kadry_iz_ranney_versii_mass_effect_5",
+  "https://stopgame.ru/newsdata/73977/sostoyalsya_reliz_rasshirennoy_versii_arholosa"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177571-v-god-of-war-laufey-bogi-bolshe-ne-mogut-voskresat-istinnaya-smert-menyaet-zagrobnyy-mir.html",
   "https://vgtimes.ru/guides/177570-kak-nayti-vse-chertezhi-i-resursy-v-subnautica-2-obnovlenie-tar-trek.html",
   "https://vgtimes.ru/gaming-news/177573-geralt-stanet-nastavnikom-ciri-v-the-witcher-4-dag-kokl-vpervye-ne-tolko-ozvuchit-geralta-no-i-sygraet-ego-v-zahvate-dvizheniy.html",
   "https://vgtimes.ru/articles/177572-god-za-barankoy-ot-lesnyh-specuchastkov-wrc-8-do-chestnyh-30-fps-v-gta-6.html",
@@ -841,13 +841,10 @@
   "https://vgtimes.ru/gaming-news/178467-gta-vi-zanyala-vtoroe-mesto-v-yaponskom-reytinge-igr-goda-po-versii-predstaviteley-igrovoy-industrii.html",
   "https://vgtimes.ru/gaming-news/178469-gta-6-dobralas-do-16-bitnoy-super-nintendo-razrabotchik-pokazal-neveroyatnoe-tehnicheskoe-demo.html",
   "https://vgtimes.ru/gaming-news/178471-v-fanatskom-porte-gta-6-ustranili-zavisaniya-dlitelnostyu-do-6-sekund-v-vodka-0.9.0-otklyuchili-perezapis-kesha-na-disk.html",
-  "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html"
+  "https://vgtimes.ru/gaming-news/178474-igroki-ne-mogut-zapustit-gta-6-i-drugie-igry-iz-za-masshtabnogo-sboya-xbox-live.html",
+  "https://vgtimes.ru/movies-and-tv-series/178477-pokazan-pervyy-treyler-filma-the-legend-of-zelda-s-linkom-zeldoy-ganondorfom-impoy-i-korolem-hayrula.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "09a122b7266821620c455f2c7cabc275",
-  "aa8e5c92ac2b4e1911941519088eb621",
-  "713037b494752c76b187ba05a066b0bc",
-  "95822bcfd0aed94d3ca728081f39101e",
   "ffd444e51ba1e7c3a64f0db7d65a5e89",
   "e80452c2271057b72a3b4b9d838cb5e5",
   "50d23926c7dd0e1620ef738aeba805ac",
@@ -1343,18 +1340,13 @@
   "f070ae87ecef03b0e60c48dc5181ff9c",
   "09196bf5c98e40e8df0e67c346e5b443",
   "09bf01e7a7ca20a930ffba0f42fea7bd",
-  "8126665fab48d88bdac5c1efe3489533"
+  "8126665fab48d88bdac5c1efe3489533",
+  "0e0f2f8ba4813ba982ed2645e2087c6c",
+  "77db5ec7ed6baa373b046fd7b21b7276",
+  "3ee723ce46daf280818f2715c6ee8785",
+  "33d742280f406eb4369a7f08845f47ff"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900617",
-  "post-1900618",
-  "post-1900620",
-  "post-1900623",
-  "post-1900627",
-  "post-1900628",
-  "post-1900629",
-  "post-1900630",
-  "post-1900631",
   "post-1900632",
   "post-1900633",
   "post-1900636",
@@ -1845,11 +1837,18 @@
   "post-1902167",
   "post-1902168",
   "post-1902172",
-  "post-1902173"
+  "post-1902173",
+  "post-1902174",
+  "post-1902175",
+  "post-1902176",
+  "post-1902177",
+  "post-1902178",
+  "post-1902179",
+  "post-1902180",
+  "post-1902181",
+  "post-1902182"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "dwnkSoJ7kuRAYey9ztqq4H",
-  "nh4eY4zeEnHA9hszfi7Sge",
   "YtUsidnuEmr6qPJ3MRaQWX",
   "aHB96JJfFQG8m49epoQg2W",
   "cmrwJdgEkH6BLpYqMqw9z7",
@@ -2347,7 +2346,9 @@
   "mpTrrdDCfuh5YPDe2dzmzg",
   "KJ2U5KbUvmfnB43oxdJQVf",
   "yWwWApv2AxR3qhNn2hvUze",
-  "NKi2mvixM6pbiHX9cUE5dF"
+  "NKi2mvixM6pbiHX9cUE5dF",
+  "2XYCtUSBuwWEzmfzmAPjh4",
+  "9Cneov84CjAjP8x4q6FdK4"
  ],
  "_meta": {
   "day": "2026-12-23",
