@@ -351,8 +351,6 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177618-saundtrek-gta-6-ot-justice-vyshel-v-albome-51-kompoziciya-s-the-weeknd-i-tame-impala.html",
-  "https://vgtimes.ru/gaming-news/177620-vyshla-novaya-versiya-neoficialnogo-pk-porta-the-legend-of-zelda-ocarina-of-time-remake-s-trassirovkoy-luchey-i-uluchshennoy-optimizaciey.html",
   "https://vgtimes.ru/gaming-news/177619-final-fantasy-xx-2-hd-remaster-final-fantasy-xii-the-zodiac-age-i-world-of-final-fantasy-vyshli-v-gog-bez-drm-i-so-skidkami-do-70.html",
   "https://vgtimes.ru/gaming-news/177622-absolyutno-nelepo-polzovatel-reddit-rasskazal-kak-poluchil-kradenuyu-ps5-pro-iz-magazina-sony-i-borolsya-za-ee-rabotu.html",
   "https://vgtimes.ru/gaming-news/177625-60-kadrov-v-4k-s-trassirovkoy-neoficialnyy-pk-port-gta-6-vodka-proverili-na-rtx-5090.html",
@@ -850,10 +848,11 @@
   "https://vgtimes.ru/top-and-the-best/166857-luchshie-mmo.html",
   "https://vgtimes.ru/gaming-news/178512-russkaya-ozvuchka-gta-6-poluchila-obnovlenie-v2.0-pereozvuchili-700-tysyach-replik-i-kat-sceny.html",
   "https://vgtimes.ru/cosplay/178513-kospley-na-viki-iz-gta-6-ot-thayse-kloppel-8-foto.html",
-  "https://vgtimes.ru/gaming-news/178511-deniel-fogel-sozdal-rekonstrukciyu-male-v-unreal-engine-5.9-s-pomoschyu-gpt-ada-za-chetyre-dnya.html"
+  "https://vgtimes.ru/gaming-news/178511-deniel-fogel-sozdal-rekonstrukciyu-male-v-unreal-engine-5.9-s-pomoschyu-gpt-ada-za-chetyre-dnya.html",
+  "https://vgtimes.ru/gaming-news/178515-red-dead-redemption-3-veroyatno-uzhe-davno-v-razrabotke-ey-predstoit-prevzoyti-gta-6.html",
+  "https://vgtimes.ru/news/178502-sony-prodaet-shtab-kvartiru-za-17-mlrd-no-ostanetsya-v-zdanii-do-pereezda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f3ebe5332bbe5319612260ca0c7abd97",
   "9710eeb4ac07308cdf1869336b88659c",
   "feb960cf82f5ea12de94dbd98d0a4c65",
   "44203823b62e127dbbfaff6efcc12208",
@@ -1352,11 +1351,10 @@
   "0b25f11e47c6f93e4c55cdba6025a664",
   "e3c99a90623364f343d1c17e1137b02e",
   "8985edcda863bdde1f9b8918dd68b7be",
-  "930ba05853a3b060f0b6488a35801f48"
+  "930ba05853a3b060f0b6488a35801f48",
+  "b65a4597b9488590c8b330eb1164a5ec"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900729",
-  "post-1900730",
   "post-1900736",
   "post-1900737",
   "post-1900740",
@@ -1854,10 +1852,11 @@
   "post-1902281",
   "post-1902285",
   "post-1902286",
-  "post-1902291"
+  "post-1902291",
+  "post-1902293",
+  "post-1902294"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "LPPhgEPmdqQw7yhuTfbnNP",
   "o3CatLf5NBaiJzoPcyzqVg",
   "bpvjXJ2J4VNqnyNQqtjtxK",
   "p5jCMub6s9Bc9LkWDUJWoi",
@@ -2356,7 +2355,8 @@
   "CtWydcNRXnmXQDzXZoMLNg",
   "HxSJfEa5vKPLLmy49umYQn",
   "KJQHtcw4eeLT3sVzKgVXzb",
-  "Xwj4WiHzkEbjQeyBgDA5H"
+  "Xwj4WiHzkEbjQeyBgDA5H",
+  "JQJcGdmhGrb25p6hsg9hWb"
  ],
  "_meta": {
   "day": "2026-12-23",
