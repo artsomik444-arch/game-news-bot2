@@ -351,10 +351,6 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177632-v-gta-6-semka-policeyskogo-mozhet-sprovocirovat-perestrelku-dazhe-esli-otoyti-podalshe.html",
-  "https://vgtimes.ru/gaming-news/177639-pk-igroki-ne-dozhdalis-gta-6-na-the-game-awards-no-sluhi-o-relize-v-nachale-2027-goda-eto-ne-horonit.html",
-  "https://vgtimes.ru/gaming-news/177643-kody-na-300-astritov-besplatnyy-meh-obolstitelnaya-vampirsha-i-podvodnyy-gorod-chto-pokazali-na-strime-wuthering-waves-40.html",
-  "https://vgtimes.ru/gaming-news/177615-igroki-probralis-za-lyusiey-v-vannuyu-v-gta-6-no-scena-bystro-zakonchilas.html",
   "https://vgtimes.ru/gaming-news/177616-path-of-exile-2-vyshla-iz-rannego-dostupa-dobavleny-klassy-ten-i-duelyant-s-novoy-mehanikoy-boya.html",
   "https://vgtimes.ru/gaming-news/177617-razrabotchik-god-of-war-nazval-gta-6-shedevrom-bez-kotorogo-mozhno-bylo-oboytis.html",
   "https://vgtimes.ru/gaming-news/177618-saundtrek-gta-6-ot-justice-vyshel-v-albome-51-kompoziciya-s-the-weeknd-i-tame-impala.html",
@@ -850,13 +846,13 @@
   "https://vgtimes.ru/top-and-the-best/52282-luchshie-kiberpank-igry.html",
   "https://vgtimes.ru/tech-and-hardware/178499-dzhensen-huang-zayavil-chto-nvidia-podgotovila-plan-na-sluchay-smeny-rukovodstva.html",
   "https://vgtimes.ru/gaming-news/178503-s-2027-goda-bungie-sosredotochitsya-na-destiny-i-nachnet-sozdavat-dlya-strazhey-postoyannyy-dom-za-predelami-destiny-2.html",
-  "https://vgtimes.ru/guides/178505-luchshie-otryady-v-silver-palace-besplatnyy-zolushka-reks-i-bannery.html"
+  "https://vgtimes.ru/guides/178505-luchshie-otryady-v-silver-palace-besplatnyy-zolushka-reks-i-bannery.html",
+  "https://vgtimes.ru/gaming-news/178508-take-two-udalila-vodka-i-2440-kopiy-s-github-proekt-prodolzhaet-obnovlyatsya-cherez-rezervnye-kanaly.html",
+  "https://vgtimes.ru/movies-and-tv-series/178510-mstiteli-doktor-dum-sobrali-108-mlrd-za-6-dney-rekordnyy-ponedelnik-v-ssha-s-471-mln.html",
+  "https://vgtimes.ru/top-and-the-best/166857-luchshie-mmo.html",
+  "https://vgtimes.ru/gaming-news/178512-russkaya-ozvuchka-gta-6-poluchila-obnovlenie-v2.0-pereozvuchili-700-tysyach-replik-i-kat-sceny.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "788e87bd9ad87d2c8346a1cbcc2a54d0",
-  "1c2c7760804dfe92f682250919e88cc6",
-  "9098cb940bf5c37f4cde3dabcbad515d",
-  "bf5aade685b2ea4f197b5ae2b5653219",
   "32b637687792681492653eed8205f7c5",
   "ee0a6e3e588630dedb2351a661ec4899",
   "abbfcbe18a80371b25cfe58a5cb583d0",
@@ -1352,10 +1348,13 @@
   "1204c8c88ddc93fd106ca1d031decdfe",
   "10a401fbdf878711aeadfa5af76e73eb",
   "ccb2de8ff1ee19c89c0017a3b247931d",
-  "b13d6d40d1d4ff4f71d58fee24d1f494"
+  "b13d6d40d1d4ff4f71d58fee24d1f494",
+  "1cd6111558b315aab01e640314a8459c",
+  "8688c3092b789317edbddbcbeccf6704",
+  "43234e410381c1f95336e8f880dabefe",
+  "feb420a11e584c8e5502257942264797"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900728",
   "post-1900729",
   "post-1900730",
   "post-1900736",
@@ -1854,7 +1853,8 @@
   "post-1902270",
   "post-1902281",
   "post-1902285",
-  "post-1902286"
+  "post-1902286",
+  "post-1902291"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "LPPhgEPmdqQw7yhuTfbnNP",
