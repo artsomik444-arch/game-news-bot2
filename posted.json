@@ -352,7 +352,6 @@
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177652-doom-snes-recomp-vyshel-na-pc-s-60-fps-i-upravleniem-myshyu.html",
   "https://vgtimes.ru/movies-and-tv-series/177654-tarantino-ne-naydet-v-gollivude-novogo-dzhima-brauna-ili-charlza-bronsona-takih-muzhchin-bolshe-net.html",
   "https://vgtimes.ru/guides/177658-recepty-petit-planet-vse-blyuda-ingredienty-i-sekretnye-recepty.html",
   "https://vgtimes.ru/gaming-news/177656-ramzes666-provel-v-dota-2-60-tysyach-chasov-eto-684-goda-zhizni.html",
@@ -851,7 +850,8 @@
   "https://vgtimes.ru/top-and-the-best/55488-besplatnye-igry-dlya-ps4-i-ps5.html",
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
   "https://vgtimes.ru/gaming-news/178548-rtx-3080-ti-vyshla-iz-stroya-posle-vklyucheniya-dlss-5-v-neoficialnom-porte-gta-6.html",
-  "https://vgtimes.ru/gaming-news/178547-platinumgames-priostanovila-project-g.g.-iz-za-slaboy-osnovy-i-smenila-prioritety.html"
+  "https://vgtimes.ru/gaming-news/178547-platinumgames-priostanovila-project-g.g.-iz-za-slaboy-osnovy-i-smenila-prioritety.html",
+  "https://vgtimes.ru/gaming-news/178550-v-gta-6-pokazali-srazu-pyat-personazhey-marvel-mody-dlya-neoficialnogo-pk-porta-ustroili-haos-v-vays-siti.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "9d9fbe770f48e25bdde107416357e51a",
@@ -1356,8 +1356,6 @@
   "86fd150b0baf2ce6b5ee7089badcee80"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900860",
-  "post-1900864",
   "post-1900865",
   "post-1900868",
   "post-1900870",
@@ -1855,7 +1853,9 @@
   "post-1902404",
   "post-1902405",
   "post-1902411",
-  "post-1902423"
+  "post-1902423",
+  "post-1902433",
+  "post-1902434"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
