@@ -345,11 +345,10 @@
   "https://stopgame.ru/newsdata/73979/2026_y_v_cifrah_gospodstvo_gta_vi_i_padenie_doli_konsoley",
   "https://stopgame.ru/newsdata/73980/rasprodazhnyy_chart_steam_elden_ring_path_of_exile_2_baldur_s_gate_iii",
   "https://stopgame.ru/newsdata/73981/howlongtobeat_v_2026_m_igroki_chasche_vsego_prohodili_do_konca_re_requiem_007_first_light_i_pragmata",
-  "https://stopgame.ru/newsdata/73982/playstation_udalila_rozhdestvenskiy_post_posle_kritiki_iz_za_otkaza_ot_vypuska_diskov"
+  "https://stopgame.ru/newsdata/73982/playstation_udalila_rozhdestvenskiy_post_posle_kritiki_iz_za_otkaza_ot_vypuska_diskov",
+  "https://stopgame.ru/newsdata/73983/avtory_exodus_podelilis_statistikoy_igrokov_iz_demoversii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177591-retrofold-zapuskaet-igry-ps1-bez-bios.html",
-  "https://vgtimes.ru/gaming-news/177590-v-hollow-knight-silksong-vyshlo-besplatnoe-dopolnenie-sea-of-sorrow-s-novymi-lokaciyami-i-bossami.html",
   "https://vgtimes.ru/tech-and-hardware/152377-massovye-zhaloby-na-rabotu-zarubezhnyh-servisov-spisok-saytov-s-pereboyami-v-aprele-2026.html",
   "https://vgtimes.ru/gaming-news/177594-kollekcionnoe-izdanie-injustice-3-za-300-poluchit-figurku-betmena-i-supermena-a-takzhe-oblik-iz-batman-arkham-knight.html",
   "https://vgtimes.ru/gaming-news/177597-ledi-gaga-perevoplotilas-v-aureliyu-iz-the-witcher-4-rolik-sobral-16-mln-prosmotrov-no-fanaty-sporyat.html",
@@ -847,12 +846,11 @@
   "https://vgtimes.ru/gaming-news/178488-poyavilis-novye-podrobnosti-razrabotki-fanatskogo-remastera-gta-san-andreas-na-dvizhke-gta-5.html",
   "https://vgtimes.ru/free/178490-dungeon-clawler-razdayut-besplatno-v-epic-games-do-23-dekabrya-kartochnyy-rogalik-s-avtomatom-kleshney.html",
   "https://vgtimes.ru/top-and-the-best/95696-igry-pohozhie-na-atomic-heart.html",
-  "https://vgtimes.ru/movies-and-tv-series/178489-novogodnyaya-nostalgiya-po-novomu-ves-film-odin-doma-peresozdali-v-stile-anime-s-pomoschyu-ii.html"
+  "https://vgtimes.ru/movies-and-tv-series/178489-novogodnyaya-nostalgiya-po-novomu-ves-film-odin-doma-peresozdali-v-stile-anime-s-pomoschyu-ii.html",
+  "https://vgtimes.ru/gaming-news/178486-v-red-dead-redemption-2-igrovye-sutki-prohodyat-vtroe-bystree-chem-v-gta-6.html",
+  "https://vgtimes.ru/gaming-news/178480-v-lords-of-the-fallen-vtroe-bolshe-igrokov-chem-prodannyh-kopiy-9-mln-protiv-3-mln.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8627eb48b8991e8c5d9d871e57474329",
-  "f5cee3a0b32c4f88268ac2d831ebbc54",
-  "aa814383399f754d5b52b9d7e923e1ee",
   "5f959b01830b6c1d9cac09d905dea93b",
   "0e0bcbee4cc59aada07f3166e4d9e38e",
   "3e97d93c98dc781470b3c857d4ac870e",
@@ -1349,11 +1347,12 @@
   "33d742280f406eb4369a7f08845f47ff",
   "a746fc6c8ee9458a6342bbbf20eae21e",
   "083a0b30603df16fb10f86df6d7d9e4b",
-  "78a0973c36d0f7e89188d5967c9e0206"
+  "78a0973c36d0f7e89188d5967c9e0206",
+  "ba15334818664cedc63c915b14cf2ec7",
+  "8716b8b46bd86743014027522379fead",
+  "ca783f8a77610fadbf338e02b57e2ec8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900689",
-  "post-1900690",
   "post-1900691",
   "post-1900694",
   "post-1900700",
@@ -1851,11 +1850,11 @@
   "post-1902225",
   "post-1902228",
   "post-1902229",
-  "post-1902230"
+  "post-1902230",
+  "post-1902231",
+  "post-1902235"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "cmrwJdgEkH6BLpYqMqw9z7",
-  "pgmrnoPYWvkViTCP9j47Cb",
   "ugGnNzwcZAXoZuSw9dZsLK",
   "weRpr2WMhnq4kWvavSifKZ",
   "Fn73daBYhxKQBJKfsVhPhN",
@@ -2353,7 +2352,9 @@
   "2XYCtUSBuwWEzmfzmAPjh4",
   "9Cneov84CjAjP8x4q6FdK4",
   "9ozyZxL2tZPbxBVUeiYjda",
-  "qZZs6pesYSTXYfnLobnj76"
+  "qZZs6pesYSTXYfnLobnj76",
+  "dH7u3wqvW8U7dMjmnJ9nv",
+  "agDCW48xC5Towa4yrJCS9f"
  ],
  "_meta": {
   "day": "2026-12-23",
