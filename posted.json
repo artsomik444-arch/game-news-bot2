@@ -854,8 +854,6 @@
   "https://vgtimes.ru/gaming-news/178547-platinumgames-priostanovila-project-g.g.-iz-za-slaboy-osnovy-i-smenila-prioritety.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d4f7650850b02e991c9fa629ed1de4da",
-  "8cfc636473eff9cd8660455cb7f53b95",
   "815f09e7a479c3b6b50874c8129f5e45",
   "fbdcd2289b9ac1c6b966070e022c6233",
   "9d9fbe770f48e25bdde107416357e51a",
@@ -1353,10 +1351,11 @@
   "fe99abd75b5b36503c7aa7aaf7f1bfc4",
   "8232b9389fca550c41a16833258740cd",
   "13fdefa9e2fb15233f793f28ff840dbb",
-  "e4f565b46634bd282d16abeb0cea7c3b"
+  "e4f565b46634bd282d16abeb0cea7c3b",
+  "986ecb91501c3057e6ee117f48704f9e",
+  "a04e5ef89cc375ff60af184778ae6bc3"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900856",
   "post-1900860",
   "post-1900864",
   "post-1900865",
@@ -1855,7 +1854,8 @@
   "post-1902400",
   "post-1902404",
   "post-1902405",
-  "post-1902411"
+  "post-1902411",
+  "post-1902423"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
