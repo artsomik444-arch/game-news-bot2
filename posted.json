@@ -351,7 +351,6 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html",
   "https://vgtimes.ru/gaming-news/177675-veteran-naughty-dog-rockstar-osvaivaet-podhod-kotoryy-ego-komanda-ispolzuet-davno.html",
   "https://vgtimes.ru/guides/177634-ostrova-snov-v-pokopia-vse-kukly-legendarnye-pokemony-i-kak-otkryt.html",
   "https://vgtimes.ru/cheats/177635-kody-dlya-road-to-area-51-roblox.html",
@@ -850,10 +849,10 @@
   "https://vgtimes.ru/gaming-news/178527-tizer-klipa-trevisa-skotta-s-aktrisoy-lusii-vyshel-za-den-do-premery-23-dekabrya.html",
   "https://vgtimes.ru/top-and-the-best/92129-top-igr-pohozhih-na-vedmak-3-dikaya-ohota.-ubiycy-chudovisch-na-lyuboy-vkus-razmer-i-cvet.html",
   "https://vgtimes.ru/movies-and-tv-series/178530-klint-istvud-umer-na-svoem-rancho-v-karmele-emu-bylo-96-let.html",
-  "https://vgtimes.ru/top-and-the-best/172494-igry-so-skrimerami.html"
+  "https://vgtimes.ru/top-and-the-best/172494-igry-so-skrimerami.html",
+  "https://vgtimes.ru/gaming-news/178532-v-tomb-raider-legacy-of-atlantis-akrobatika-lary-zapolnyaet-shkalu-fokusa-kotoraya-pozvolyaet-zamedlyat-vremya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c11be5a7c83e1077f11fa4b1de471b8c",
   "90100fb426d8b2b2700ee2b86887b0e8",
   "463c51a5e68825b3dc979e43d083a305",
   "179cf6a7e421b7fae95b5fad7a37025e",
@@ -1352,15 +1351,10 @@
   "17b19db2c4488189f1d62ab0c91de097",
   "aa5c8cdca23ecce08f6b7623f20b21d8",
   "7f90aecf72ea89e1055ce12d049fa839",
-  "a0faaa0b0c9806c2baeee761f2d61725"
+  "a0faaa0b0c9806c2baeee761f2d61725",
+  "fe0a7e5f0ab59301a47a3e7d7436c0fa"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900761",
-  "post-1900764",
-  "post-1900765",
-  "post-1900766",
-  "post-1900768",
-  "post-1900773",
   "post-1900775",
   "post-1900776",
   "post-1900780",
@@ -1854,7 +1848,13 @@
   "post-1902329",
   "post-1902331",
   "post-1902332",
-  "post-1902340"
+  "post-1902340",
+  "post-1902342",
+  "post-1902343",
+  "post-1902344",
+  "post-1902346",
+  "post-1902347",
+  "post-1902351"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "W2Ln6Ng4kTWkTWngULWKi8",
