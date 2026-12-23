@@ -337,7 +337,8 @@
   "https://stopgame.ru/newsdata/73971/devolver_digital_izdast_srednevekovyy_zombi_vyzhivach_god_save_birmingham",
   "https://stopgame.ru/newsdata/73972/sostoyalsya_reliz_mobilnyh_versiy_restory",
   "https://stopgame.ru/newsdata/73973/prodazhi_mortal_shell_ii_prevysili_million_kopiy",
-  "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5"
+  "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5",
+  "https://stopgame.ru/newsdata/73975/remaster_shrek_2_code_violet_i_1348_ex_voto_popali_v_antireyting_metacritic_za_2026_god"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/gaming-news/177569-exodus-mozhet-zanyat-mesto-otmenennoy-mass-effect-igra-vyydet-7-aprelya-2027-goda.html",
@@ -842,8 +843,6 @@
   "https://vgtimes.ru/gaming-news/178471-v-fanatskom-porte-gta-6-ustranili-zavisaniya-dlitelnostyu-do-6-sekund-v-vodka-0.9.0-otklyuchili-perezapis-kesha-na-disk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "c08698ac89d2a485704be589ec8f7ad1",
-  "874fe3fe905e0fd39bd49a51f4f46c85",
   "0a61194061ee6cce0e7d65cc077e78e9",
   "3a47ff9a28e0da4491cdcd4f7aead3e8",
   "86098594df5be4d1c7a7359b7f8653b8",
@@ -1341,12 +1340,11 @@
   "a03ab3115e4bf426a9d3275b3b14d7f9",
   "539fcee7987bbdbb2683c90d433ab2ce",
   "222f0c4045ed302495a1791c92fd248f",
-  "90b99ac8e443511e22fa69284e852604"
+  "90b99ac8e443511e22fa69284e852604",
+  "8fd9bf9f9db9efe8153a5bfc28fe3af8",
+  "98d232306bc9294e4c0baa655b6f3ab6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900583",
-  "post-1900586",
-  "post-1900587",
   "post-1900591",
   "post-1900592",
   "post-1900595",
@@ -1843,10 +1841,12 @@
   "post-1902130",
   "post-1902132",
   "post-1902136",
-  "post-1902139"
+  "post-1902139",
+  "post-1902144",
+  "post-1902145",
+  "post-1902146"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "9D4QNrEWyZdBwv4XtEGvjg",
   "PchcLovZeRJwp8CT4SRnie",
   "dwnkSoJ7kuRAYey9ztqq4H",
   "nh4eY4zeEnHA9hszfi7Sge",
@@ -2345,7 +2345,8 @@
   "iwKHFNuKB6ifL75SMWpi4Q",
   "jM5zCm233yrsU88R7LcFvB",
   "mpTrrdDCfuh5YPDe2dzmzg",
-  "KJ2U5KbUvmfnB43oxdJQVf"
+  "KJ2U5KbUvmfnB43oxdJQVf",
+  "yWwWApv2AxR3qhNn2hvUze"
  ],
  "_meta": {
   "day": "2026-12-23",
