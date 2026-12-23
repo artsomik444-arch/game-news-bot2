@@ -351,7 +351,6 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177662-v-hogwarts-legacy-vyshel-mod-na-rp-servery-dlya-512-igrokov-poka-s-bagami.html",
   "https://vgtimes.ru/news/177664-rkn-planiruet-zablokirovat-92-vpn-v-rossii-k-2030-godu.html",
   "https://vgtimes.ru/gaming-news/177669-izmeneniya-v-sisteme-mod_storage-v-project-zomboid-42.23-mogut-narushit-rabotu-modov.html",
   "https://vgtimes.ru/tech-and-hardware/177671-v-repozitoriyah-baidu-nashli-upominanie-klastera-na-6-144-uskoritelya-nvidia-b300-ego-udalili-cherez-3-minuty.html",
@@ -850,7 +849,8 @@
   "https://vgtimes.ru/gaming-news/178518-fanaty-sobrali-kartu-gta-6-po-kadram-do-reliza.html",
   "https://vgtimes.ru/top-and-the-best/121077-igry-kak-kingdom-come-deliverance.html",
   "https://vgtimes.ru/gaming-news/178523-rockstar-reshila-vernut-niko-bellika-v-gta-6-uzhe-vo-vremya-raboty-nad-syuzhetnoy-liniey-dzhordzhio.html",
-  "https://vgtimes.ru/gaming-news/178527-tizer-klipa-trevisa-skotta-s-aktrisoy-lusii-vyshel-za-den-do-premery-23-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/178527-tizer-klipa-trevisa-skotta-s-aktrisoy-lusii-vyshel-za-den-do-premery-23-dekabrya.html",
+  "https://vgtimes.ru/top-and-the-best/92129-top-igr-pohozhih-na-vedmak-3-dikaya-ohota.-ubiycy-chudovisch-na-lyuboy-vkus-razmer-i-cvet.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "44203823b62e127dbbfaff6efcc12208",
@@ -1355,9 +1355,6 @@
   "17b19db2c4488189f1d62ab0c91de097"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900746",
-  "post-1900747",
-  "post-1900748",
   "post-1900750",
   "post-1900751",
   "post-1900753",
@@ -1854,7 +1851,10 @@
   "post-1902303",
   "post-1902305",
   "post-1902310",
-  "post-1902316"
+  "post-1902316",
+  "post-1902325",
+  "post-1902326",
+  "post-1902327"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "p5jCMub6s9Bc9LkWDUJWoi",
