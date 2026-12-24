@@ -359,7 +359,6 @@
   "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177703-patch-dlya-neoficialnogo-porta-gta-6-obedinil-nvidia-reflex-2-i-generaciyu-kadrov.html",
   "https://vgtimes.ru/gaming-news/177704-racers-paradise-dlya-forza-horizon-6-stoit-2999-na-50-dorozhe-dlc-predyduschih-chastey.html",
   "https://vgtimes.ru/gaming-news/177705-kommentator-cnn-svyazal-gta-6-so-strelboy-v-mecheti-dokazatelstv-ne-predstavili.html",
   "https://vgtimes.ru/movies-and-tv-series/177708-zhiteli-arkticheskogo-poseleniya-vidyat-odinakovye-koshmary-a-burya-otrezaet-ih-ot-mira.html",
@@ -858,7 +857,8 @@
   "https://vgtimes.ru/movies-and-tv-series/178572-dyuna-3-vyydet-v-rossii-24-dekabrya-kinoteatr-otkryl-prodazhu-biletov-ne-dozhidayas-14-yanvarya.html",
   "https://vgtimes.ru/gaming-news/178576-nastoyaschiy-monstr-igrovoy-industrii-sozdatel-devil-may-cry-vyskazalsya-o-gta-6-posle-lichnogo-prohozhdeniya.html",
   "https://vgtimes.ru/gaming-news/178577-steamos-3.10-zapuskaet-igry-na-geforce-rtx-4060-bez-drayverov-nvidia.html",
-  "https://vgtimes.ru/gaming-news/178578-v-santasfactory-bolshuyu-chast-koda-napisala-neyroset-a-grafiku-i-muzyku-sozdali-lyudi.html"
+  "https://vgtimes.ru/gaming-news/178578-v-santasfactory-bolshuyu-chast-koda-napisala-neyroset-a-grafiku-i-muzyku-sozdali-lyudi.html",
+  "https://vgtimes.ru/gaming-news/178580-v-afterzero-the-last-drive-vnedorozhnik-old-grizzly-mozhno-uluchshat-i-osnaschat-kryukom-koshkoy-i-emi-ustroystvom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "84b06da7d386bd08896c69d9d82aef72",
@@ -1363,10 +1363,6 @@
   "7f18e5b5f1fc6a3607a29e8b5434655b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901020",
-  "post-1901023",
-  "post-1901024",
-  "post-1901027",
   "post-1901034",
   "post-1901043",
   "post-1901044",
@@ -1862,11 +1858,13 @@
   "post-1902576",
   "post-1902580",
   "post-1902583",
-  "post-1902588"
+  "post-1902588",
+  "post-1902589",
+  "post-1902591",
+  "post-1902592",
+  "post-1902595"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "BTTHKNhubUbZmGEUrgih8j",
-  "bbEAL8pR7Rdr97oRceZGMH",
   "fyPyj6eCcXnQ8iFYMcmiP3",
   "PedMhHQ25ZnmvYp4hDpMrg",
   "tTeAxYauzeZGThAjytpVcF",
@@ -2364,7 +2362,9 @@
   "n4XGFvkxz3vJNVX6gv8xSP",
   "aeQFkXZRfSCHgeU3CMN5DA",
   "kd3KoH3BNmF7eFKhRdPzbh",
-  "Lv6aJ8VU5qCEq8eToebW4D"
+  "Lv6aJ8VU5qCEq8eToebW4D",
+  "s3UKxDGxbSguF3d9kFiUTC",
+  "tmQkQcyczFRx5NjHVuwAd"
  ],
  "_meta": {
   "day": "2026-12-24",
