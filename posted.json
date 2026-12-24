@@ -351,12 +351,11 @@
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy",
   "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer",
   "https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
-  "https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg"
+  "https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
+  "https://stopgame.ru/newsdata/73989/igry_s_luchshey_grafikoy_v_2026_godu_po_versii_digital_foundry",
+  "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/177677-kak-zayti-v-bios-na-pk-i-noutbuke-klavishi-obnovlenie-i-sbros.html",
-  "https://vgtimes.ru/gaming-news/177676-v-steam-mozhno-zabrat-v-svoyu-biblioteku-5-besplatnyh-igr.html",
-  "https://vgtimes.ru/cosplay/177679-kospley-na-mendi-iz-gta-6-ot-nikawuw-3-foto.html",
   "https://vgtimes.ru/gaming-news/177693-uzdoom-dostig-versii-5.0-prodolzhiv-razvitie-posle-raskola-komandy-gzdoom.html",
   "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html",
   "https://vgtimes.ru/gaming-news/177685-007-first-light-prodala-bolee-5-millionov-kopiy.html",
@@ -853,10 +852,12 @@
   "https://vgtimes.ru/gaming-news/178561-v-gta-vi-dobavili-voyny-band-nemesis-i-10-tysyach-npc-mod-vyshel-v-alfe.html",
   "https://vgtimes.ru/movies-and-tv-series/178559-mstiteli-sudnyy-den-mogut-stat-samym-dorogim-filmom-v-istorii.html",
   "https://vgtimes.ru/guides/178556-kvest-s-nlo-v-gta-6-kak-nayti-mashinu-s-migayuschimi-farami-proyti-son-s-kodom-i-zabrat-nagradu.html",
-  "https://vgtimes.ru/movies-and-tv-series/178563-dokumentalnyy-serial-o-sozdanii-garri-pottera-vyydet-28-dekabrya-na-hbo-max.html"
+  "https://vgtimes.ru/movies-and-tv-series/178563-dokumentalnyy-serial-o-sozdanii-garri-pottera-vyydet-28-dekabrya-na-hbo-max.html",
+  "https://vgtimes.ru/articles/178440-itogi-goda-na-vgtimes-vyberite-luchshie-igry-2026.html",
+  "https://vgtimes.ru/movies-and-tv-series/178566-klint-istvud-biografiya-filmy-i-roli.html",
+  "https://vgtimes.ru/gaming-news/178567-besplatnaya-beta-zero-ops-covert-warfare-stala-dostupna-na-ps5-bez-podpiski-ps-plus.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "38682a9b7b15bf87f0fe870492b5fa68",
   "0aa3f514fa4dbf4e91fb4207e3c087aa",
   "80093f06769ac95692fd6a79cef92b0c",
   "1e99a6a23b49b9a90fbf4a1be2a16d29",
@@ -1355,18 +1356,10 @@
   "0fc156b8292a312ae40adb5911e4bb6e",
   "d34ed5516ac608659af33a59c93a7890",
   "aa8c125e86a2abc00625db9b1cb650f9",
-  "f4633ae16798d65ffc1ceee0c89f2700"
+  "f4633ae16798d65ffc1ceee0c89f2700",
+  "3f838170c6ca47fdc3d36bf09275f469"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900962",
-  "post-1900964",
-  "post-1900966",
-  "post-1900969",
-  "post-1900970",
-  "post-1900973",
-  "post-1900974",
-  "post-1900975",
-  "post-1900977",
   "post-1900978",
   "post-1900979",
   "post-1900980",
@@ -1857,10 +1850,18 @@
   "post-1902505",
   "post-1902506",
   "post-1902512",
-  "post-1902519"
+  "post-1902519",
+  "post-1902522",
+  "post-1902528",
+  "post-1902531",
+  "post-1902534",
+  "post-1902535",
+  "post-1902538",
+  "post-1902540",
+  "post-1902542",
+  "post-1902543"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "sAPsFcandwbUn7eMGV6X9C",
   "HNhN7vff2cb9HZQzRYTi79",
   "BTTHKNhubUbZmGEUrgih8j",
   "bbEAL8pR7Rdr97oRceZGMH",
@@ -2359,7 +2360,8 @@
   "pNA3TS6xJz7RfxKPQwboPB",
   "MSoxu8DJnFVDSPqzaE8iVe",
   "n4XGFvkxz3vJNVX6gv8xSP",
-  "aeQFkXZRfSCHgeU3CMN5DA"
+  "aeQFkXZRfSCHgeU3CMN5DA",
+  "kd3KoH3BNmF7eFKhRdPzbh"
  ],
  "_meta": {
   "day": "2026-12-24",
