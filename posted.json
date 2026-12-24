@@ -363,7 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177725-figurka-famm-sul-iz-pukey-goddess-shot-trick-vyydet-tirazhom-vsego-88-ekzemplyarov.html",
   "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html",
   "https://vgtimes.ru/gaming-news/177732-v-neoficialnyh-portah-gta-6-ultranastroyka-teney-ot-prozrachnyh-obektov-snizhaet-razreshenie-vdvoe.html",
   "https://vgtimes.ru/gaming-news/177731-back-4-blood-2-potrebuet-internet-dazhe-v-odinochke-oflayn-rezhima-ne-budet.html",
@@ -862,12 +861,10 @@
   "https://vgtimes.ru/gaming-news/178597-hanter-obedinil-ganzu-krasnuyu-liniyu-i-chetvertyy-reyh-sozdav-novoreyh-novyy-treyler-metro-2039.html",
   "https://vgtimes.ru/news/178598-vodka-0.9.2-dlya-gta-6-dobavila-nastroyki-dualsense-adaptivnye-triggery-i-vyvod-zvuka-na-dinamik-kontrollera.html",
   "https://vgtimes.ru/top-and-the-best/146722-top-luchshih-strategiy-v-realnom-vremeni-dlya-slabyh-pc-i-noutbukov.html",
-  "https://vgtimes.ru/news/176627-startoval-vtoroy-raund-pera-vgtimes-napishite-o-svoem-igrovom-2026-gode-i-zaberite-do-5-000-rubley.html"
+  "https://vgtimes.ru/news/176627-startoval-vtoroy-raund-pera-vgtimes-napishite-o-svoem-igrovom-2026-gode-i-zaberite-do-5-000-rubley.html",
+  "https://vgtimes.ru/movies-and-tv-series/178603-mstiteli-doktor-dum-film-marvel-s-samoy-nizkoy-ocenkoy-kritikov-nesmotrya-na-11-mlrd-sborov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d2a2ed733e3bede22359d5bea4e1709c",
-  "5dedba066332090d490cb985aaa4f98a",
-  "98d45e4d0957eee892a46293dbff4aa4",
   "91c426158471319581be075b0d9b14b0",
   "0122d623ecfdb7b52ae0ae36dab40c8a",
   "125eba88c3da99784bd8d050d2e51fe5",
@@ -1364,12 +1361,12 @@
   "b2ae49fc9b812bc4f7cd6df9dde6f0d4",
   "01693538fa7e9019e9031aedd09e3a1a",
   "d1b2998c95e1a4e956b3b1b9f44f7c5d",
-  "ddad2951c44ad937aca26d491545ccb9"
+  "ddad2951c44ad937aca26d491545ccb9",
+  "0b7da1131708578d8439bab60760e3ed",
+  "024cf813c3ca004c0bfca5275511786e",
+  "ac36e58a5ba5693b9c88ccfba8b1b39b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901109",
-  "post-1901110",
-  "post-1901111",
   "post-1901113",
   "post-1901114",
   "post-1901117",
@@ -1866,7 +1863,10 @@
   "post-1902678",
   "post-1902679",
   "post-1902682",
-  "post-1902690"
+  "post-1902690",
+  "post-1902692",
+  "post-1902693",
+  "post-1902695"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
