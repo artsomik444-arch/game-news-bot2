@@ -356,7 +356,6 @@
   "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177693-uzdoom-dostig-versii-5.0-prodolzhiv-razvitie-posle-raskola-komandy-gzdoom.html",
   "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html",
   "https://vgtimes.ru/gaming-news/177685-007-first-light-prodala-bolee-5-millionov-kopiy.html",
   "https://vgtimes.ru/movies-and-tv-series/177688-dyunu-chast-tretya-i-mstiteley-sudnyy-den-pokazhut-v-rossii-s-14-yanvarya.html",
@@ -855,10 +854,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178563-dokumentalnyy-serial-o-sozdanii-garri-pottera-vyydet-28-dekabrya-na-hbo-max.html",
   "https://vgtimes.ru/articles/178440-itogi-goda-na-vgtimes-vyberite-luchshie-igry-2026.html",
   "https://vgtimes.ru/movies-and-tv-series/178566-klint-istvud-biografiya-filmy-i-roli.html",
-  "https://vgtimes.ru/gaming-news/178567-besplatnaya-beta-zero-ops-covert-warfare-stala-dostupna-na-ps5-bez-podpiski-ps-plus.html"
+  "https://vgtimes.ru/gaming-news/178567-besplatnaya-beta-zero-ops-covert-warfare-stala-dostupna-na-ps5-bez-podpiski-ps-plus.html",
+  "https://vgtimes.ru/movies-and-tv-series/178565-anime-po-sekiro-polnostyu-narisovali-vruchnuyu-v-2d-premera-sostoitsya-6-yanvarya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0aa3f514fa4dbf4e91fb4207e3c087aa",
   "80093f06769ac95692fd6a79cef92b0c",
   "1e99a6a23b49b9a90fbf4a1be2a16d29",
   "84b06da7d386bd08896c69d9d82aef72",
@@ -1357,13 +1356,10 @@
   "d34ed5516ac608659af33a59c93a7890",
   "aa8c125e86a2abc00625db9b1cb650f9",
   "f4633ae16798d65ffc1ceee0c89f2700",
-  "3f838170c6ca47fdc3d36bf09275f469"
+  "3f838170c6ca47fdc3d36bf09275f469",
+  "f1e8cef33adcf2331cb0d3c4ac590d88"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900978",
-  "post-1900979",
-  "post-1900980",
-  "post-1900982",
   "post-1900986",
   "post-1900988",
   "post-1900989",
@@ -1859,7 +1855,11 @@
   "post-1902538",
   "post-1902540",
   "post-1902542",
-  "post-1902543"
+  "post-1902543",
+  "post-1902549",
+  "post-1902552",
+  "post-1902553",
+  "post-1902556"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "HNhN7vff2cb9HZQzRYTi79",
