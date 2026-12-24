@@ -353,7 +353,6 @@
   "https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html",
   "https://vgtimes.ru/gaming-news/177667-aktery-lyusii-i-dzheysona-iz-gta-6-obmenyalis-poceluem-i-lyublyu-tebya-na-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177668-vo-vremya-100-chasovogo-prohozhdeniya-gta-6-rob-nelson-ne-uspeval-sdelat-vse-chto-hotel.html",
   "https://vgtimes.ru/gaming-news/177673-v-mayami-pomilovali-sviney-nazvannyh-v-chest-geroev-gta-6-im-ne-grozyat-zvezdy-rozyska.html",
@@ -852,7 +851,8 @@
   "https://vgtimes.ru/gaming-news/178553-v-shutere-pigeon-agents-igroki-maskiruyutsya-pod-golubey-i-vychislyayut-shpionov-v-stae.html",
   "https://vgtimes.ru/top-and-the-best/178552-vo-chto-poigrat-s-devushkoy-ili-parnem-na-odnom-pk-i-konsolyakh.html",
   "https://vgtimes.ru/gaming-news/178554-dlya-silent-hill-4-the-room-vyshla-vtoraya-russkaya-ozvuchka-za-polgoda-raskryt-spisok-akterov.html",
-  "https://vgtimes.ru/gaming-news/178555-capcom-ubrala-denuvo-iz-resident-evil-requiem-pochti-cherez-10-mesyacev-posle-reliza-eto-tretya-igra-za-nedelyu-bez-zaschity.html"
+  "https://vgtimes.ru/gaming-news/178555-capcom-ubrala-denuvo-iz-resident-evil-requiem-pochti-cherez-10-mesyacev-posle-reliza-eto-tretya-igra-za-nedelyu-bez-zaschity.html",
+  "https://vgtimes.ru/gaming-news/178561-v-gta-vi-dobavili-voyny-band-nemesis-i-10-tysyach-npc-mod-vyshel-v-alfe.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "15819bb7efa115d85c95c3339472de2a",
@@ -1357,15 +1357,6 @@
   "0fc156b8292a312ae40adb5911e4bb6e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900930",
-  "post-1900931",
-  "post-1900934",
-  "post-1900936",
-  "post-1900937",
-  "post-1900942",
-  "post-1900945",
-  "post-1900951",
-  "post-1900956",
   "post-1900957",
   "post-1900962",
   "post-1900964",
@@ -1856,7 +1847,16 @@
   "post-1902483",
   "post-1902486",
   "post-1902487",
-  "post-1902489"
+  "post-1902489",
+  "post-1902491",
+  "post-1902492",
+  "post-1902497",
+  "post-1902499",
+  "post-1902502",
+  "post-1902504",
+  "post-1902505",
+  "post-1902506",
+  "post-1902512"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "sAPsFcandwbUn7eMGV6X9C",
