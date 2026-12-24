@@ -353,12 +353,11 @@
   "https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
   "https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
   "https://stopgame.ru/newsdata/73989/igry_s_luchshey_grafikoy_v_2026_godu_po_versii_digital_foundry",
-  "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii"
+  "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii",
+  "https://stopgame.ru/newsdata/73991/avtor_bloodstained_the_scarlet_engagement_pokazal_klyuchevoy_art_ot_hudozhnicy_castlevania",
+  "https://stopgame.ru/newsdata/73992/anime_serial_sekiro_no_defeat_vyydet_6_yanvarya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177694-iz-za-dostizheniya-ts-ass-drug-money-igroki-gta-6-na-xbox-poluchayut-ogranicheniya-akkauntov.html",
-  "https://vgtimes.ru/gaming-news/177685-007-first-light-prodala-bolee-5-millionov-kopiy.html",
-  "https://vgtimes.ru/movies-and-tv-series/177688-dyunu-chast-tretya-i-mstiteley-sudnyy-den-pokazhut-v-rossii-s-14-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177689-v-gta-6-nashli-bag-s-samokatami-on-zamenyaet-glyuk-s-kachelyami-i-rabotaet-vezde.html",
   "https://vgtimes.ru/gaming-news/177691-igroki-trebuyut-ot-valve-prinyat-mery-iz-za-klona-dear-passengers-v-steam.html",
   "https://vgtimes.ru/cheats/177695-kody-dlya-fish-it-v-roblox.html",
@@ -855,10 +854,12 @@
   "https://vgtimes.ru/articles/178440-itogi-goda-na-vgtimes-vyberite-luchshie-igry-2026.html",
   "https://vgtimes.ru/movies-and-tv-series/178566-klint-istvud-biografiya-filmy-i-roli.html",
   "https://vgtimes.ru/gaming-news/178567-besplatnaya-beta-zero-ops-covert-warfare-stala-dostupna-na-ps5-bez-podpiski-ps-plus.html",
-  "https://vgtimes.ru/movies-and-tv-series/178565-anime-po-sekiro-polnostyu-narisovali-vruchnuyu-v-2d-premera-sostoitsya-6-yanvarya-2027-goda.html"
+  "https://vgtimes.ru/movies-and-tv-series/178565-anime-po-sekiro-polnostyu-narisovali-vruchnuyu-v-2d-premera-sostoitsya-6-yanvarya-2027-goda.html",
+  "https://vgtimes.ru/gaming-news/178568-v-gta-6-igroki-ispolzuyut-naparnika-chtoby-vytaskivat-bankomaty-bez-pogoni.html",
+  "https://vgtimes.ru/gaming-news/178570-vgtimes-predlagaet-vybrat-luchshie-igry-2026-goda-startovalo-bolshoe-chitatelskoe-golosovanie.html",
+  "https://vgtimes.ru/gaming-news/178571-v-egs-nachalas-vosmaya-prazdnichnaya-razdacha-daryat-simulyator-antikvarnoy-lavki-s-reytingom-85-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "80093f06769ac95692fd6a79cef92b0c",
   "1e99a6a23b49b9a90fbf4a1be2a16d29",
   "84b06da7d386bd08896c69d9d82aef72",
   "7d6eff729ee65828bc5baa0fe5df3538",
@@ -1357,18 +1358,10 @@
   "aa8c125e86a2abc00625db9b1cb650f9",
   "f4633ae16798d65ffc1ceee0c89f2700",
   "3f838170c6ca47fdc3d36bf09275f469",
-  "f1e8cef33adcf2331cb0d3c4ac590d88"
+  "f1e8cef33adcf2331cb0d3c4ac590d88",
+  "dc48b4bc071aaf21dcb724110dc270a2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900986",
-  "post-1900988",
-  "post-1900989",
-  "post-1900993",
-  "post-1900994",
-  "post-1900999",
-  "post-1901005",
-  "post-1901006",
-  "post-1901010",
   "post-1901011",
   "post-1901015",
   "post-1901016",
@@ -1859,10 +1852,18 @@
   "post-1902549",
   "post-1902552",
   "post-1902553",
-  "post-1902556"
+  "post-1902556",
+  "post-1902561",
+  "post-1902562",
+  "post-1902568",
+  "post-1902569",
+  "post-1902571",
+  "post-1902572",
+  "post-1902573",
+  "post-1902574",
+  "post-1902575"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "HNhN7vff2cb9HZQzRYTi79",
   "BTTHKNhubUbZmGEUrgih8j",
   "bbEAL8pR7Rdr97oRceZGMH",
   "fyPyj6eCcXnQ8iFYMcmiP3",
@@ -2361,7 +2362,8 @@
   "MSoxu8DJnFVDSPqzaE8iVe",
   "n4XGFvkxz3vJNVX6gv8xSP",
   "aeQFkXZRfSCHgeU3CMN5DA",
-  "kd3KoH3BNmF7eFKhRdPzbh"
+  "kd3KoH3BNmF7eFKhRdPzbh",
+  "Lv6aJ8VU5qCEq8eToebW4D"
  ],
  "_meta": {
   "day": "2026-12-24",
