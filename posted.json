@@ -363,8 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177744-qa-komanda-capcom-zayavila-chto-rannyaya-versiya-pragmata-neinteresna-i-potrebovala-vernut-potrachennoe-na-razrabotku-vremya.html",
-  "https://vgtimes.ru/guides/177746-kak-smenit-region-v-app-store-v-2026-godu-na-ssha-turciyu-i-obratno.html",
   "https://vgtimes.ru/news/177747-mobilnyy-trafik-k-zarubezhnym-resursam-sverh-50-gb-mogut-sdelat-platnym.html",
   "https://vgtimes.ru/gaming-news/177748-sotrudniki-scooter-bros.-v-gta-6-pronikayut-na-shtrafstoyanki-i-derutsya-chtoby-dostavit-mashinu.html",
   "https://vgtimes.ru/video/177750-super-metroid-rebirth-poluchila-dinamicheskoe-osveschenie-i-3d-effekty-v-obnovlenii-1.5.8.html",
@@ -862,10 +860,11 @@
   "https://vgtimes.ru/guides/178611-v-gta-6-opyat-slomali-ekonomiku-odna-lestnica-prevraschaet-lyubuyu-sumku-v-450-000.html",
   "https://vgtimes.ru/gaming-news/178612-lego-the-incredibles-snyali-s-prodazhi-vo-vremya-rasprodazhi-so-skidkoy-95.html",
   "https://vgtimes.ru/guides/178614-skreschivanie-cvetov-v-petit-planet-tablica-gibridov-i-shemy.html",
-  "https://vgtimes.ru/gaming-news/178616-fanaty-prizvali-boykotirovat-love-and-deepspace-posle-otmeny-valko.html"
+  "https://vgtimes.ru/gaming-news/178616-fanaty-prizvali-boykotirovat-love-and-deepspace-posle-otmeny-valko.html",
+  "https://vgtimes.ru/news/178615-putin-smozhet-otklyuchat-internet-i-blokirovat-servisy-gosduma-prinyala-zakonoproekt.html",
+  "https://vgtimes.ru/gaming-news/178618-jurassic-park-survival-zaderzhivaetsya-iz-za-eksperimentov-saber-hochet-porazit-igrokov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8968a54061d65b2eeef4907ef025a911",
   "bad5e874d9cc806d2a1c0c496c50990d",
   "04d5429e1cfad7cf2ed97688d06fb432",
   "f7fd5b2bc40041677e3df299a3a6dd99",
@@ -1364,10 +1363,10 @@
   "cacae96c29ccdf0b7a6c1aa04bf4e94f",
   "4edd68be06cca3f35f225909b412c974",
   "9e4edb1fda14e52bb0ad6aa990ed64a3",
-  "f044cdf9b48299be30ef7110184fcdbc"
+  "f044cdf9b48299be30ef7110184fcdbc",
+  "5d2b0024d986e440cbe5c094ae9d93d3"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901140",
   "post-1901143",
   "post-1901144",
   "post-1901146",
@@ -1866,7 +1865,8 @@
   "post-1902716",
   "post-1902717",
   "post-1902719",
-  "post-1902720"
+  "post-1902720",
+  "post-1902721"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
