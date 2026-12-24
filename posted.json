@@ -363,9 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177727-gpt-6.3-astra-pomogla-sozdat-brauzernuyu-igru-pro-cheloveka-pauka-s-muzykoy-i-raskachivaniem-na-pautine.html",
-  "https://vgtimes.ru/gaming-news/177732-v-neoficialnyh-portah-gta-6-ultranastroyka-teney-ot-prozrachnyh-obektov-snizhaet-razreshenie-vdvoe.html",
-  "https://vgtimes.ru/gaming-news/177731-back-4-blood-2-potrebuet-internet-dazhe-v-odinochke-oflayn-rezhima-ne-budet.html",
   "https://vgtimes.ru/movies-and-tv-series/177729-dzho-karnahan-napisal-variant-scenariya-plohih-parney-5-s-pomoschyu-ii.html",
   "https://vgtimes.ru/gaming-news/177735-v-tales-of-the-abyss-reprise-upravlyaemym-personazhem-budet-tolko-lyuk.html",
   "https://vgtimes.ru/gaming-news/177738-iskrennyaya-lyubov-v-centre-gta-6-buntarskiy-postupok-v-razobschennom-i-ozloblennom-mire-schitaet-glava-rockstar-north.html",
@@ -862,12 +859,12 @@
   "https://vgtimes.ru/news/178598-vodka-0.9.2-dlya-gta-6-dobavila-nastroyki-dualsense-adaptivnye-triggery-i-vyvod-zvuka-na-dinamik-kontrollera.html",
   "https://vgtimes.ru/top-and-the-best/146722-top-luchshih-strategiy-v-realnom-vremeni-dlya-slabyh-pc-i-noutbukov.html",
   "https://vgtimes.ru/news/176627-startoval-vtoroy-raund-pera-vgtimes-napishite-o-svoem-igrovom-2026-gode-i-zaberite-do-5-000-rubley.html",
-  "https://vgtimes.ru/movies-and-tv-series/178603-mstiteli-doktor-dum-film-marvel-s-samoy-nizkoy-ocenkoy-kritikov-nesmotrya-na-11-mlrd-sborov.html"
+  "https://vgtimes.ru/movies-and-tv-series/178603-mstiteli-doktor-dum-film-marvel-s-samoy-nizkoy-ocenkoy-kritikov-nesmotrya-na-11-mlrd-sborov.html",
+  "https://vgtimes.ru/movies-and-tv-series/178604-shlem-kanga-sredi-trofeev-duma-namekaet-na-gibel-zavoevatelya-v-mstitelyah-sudnyy-den.html",
+  "https://vgtimes.ru/top-and-the-best/43101-samye-strashnye-personazhi-igr.html",
+  "https://vgtimes.ru/gaming-news/178606-saber-interactive-hochet-vzyatsya-za-mass-effect-no-peregovorov-s-ea-poka-net.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "91c426158471319581be075b0d9b14b0",
-  "0122d623ecfdb7b52ae0ae36dab40c8a",
-  "125eba88c3da99784bd8d050d2e51fe5",
   "9afefa34c16525a99689786313b7d425",
   "176d75a7a4db243bee2a7627c7453497",
   "7a38866208c7a6bcd187df0991a3ee45",
@@ -1364,10 +1361,12 @@
   "ddad2951c44ad937aca26d491545ccb9",
   "0b7da1131708578d8439bab60760e3ed",
   "024cf813c3ca004c0bfca5275511786e",
-  "ac36e58a5ba5693b9c88ccfba8b1b39b"
+  "ac36e58a5ba5693b9c88ccfba8b1b39b",
+  "ee1f8650b9c345a855ad4f3e7d4617e2",
+  "72d9ea0c719eb98b82e1fac96bdd88a3",
+  "86c8a6eb51b9b1a10109f116354e235e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901113",
   "post-1901114",
   "post-1901117",
   "post-1901121",
@@ -1866,7 +1865,8 @@
   "post-1902690",
   "post-1902692",
   "post-1902693",
-  "post-1902695"
+  "post-1902695",
+  "post-1902696"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
