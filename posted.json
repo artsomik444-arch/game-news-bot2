@@ -363,8 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177713-linux-s-kde-plasma-zarabotal-na-nintendo-switch-2.html",
-  "https://vgtimes.ru/gaming-news/177714-insayder-nameknul-chto-fanatov-devil-may-cry-zhdut-novosti-ne-menee-vazhnye-chem-anons-novoy-ace-attorney.html",
   "https://vgtimes.ru/gaming-news/177716-grafika-the-witcher-4-dolzhna-sootvetstvovat-treyleru.html",
   "https://vgtimes.ru/articles/177447-realizm-v-igrah-na-primere-gta-6.html",
   "https://vgtimes.ru/gaming-news/177718-v-gta-6-mozhno-ograbit-yuvelirnyy-magazin-bez-napadeniya-na-npc-igrok-ispolzuet-navoz-i-traktor.html",
@@ -862,7 +860,9 @@
   "https://vgtimes.ru/gaming-news/178583-v-gta-6-nashli-sposob-zaregistrirovat-mashiny-gallo-obychnaya-registraciya-ne-rabotaet.html",
   "https://vgtimes.ru/gaming-news/178584-v-google-play-mozhno-besplatno-skachat-mobilnuyu-gonku-s-otkrytym-mirom-midnight-run.html",
   "https://vgtimes.ru/gaming-news/178586-na-semi-migayuschih-vyveskah-v-vays-siti-iz-gta-6-spryatali-slovo-consume.html",
-  "https://vgtimes.ru/gaming-news/178588-kara-delevin-provela-v-gta-6-uzhe-55-chasov-i-vozit-ps5-v-poezdki.html"
+  "https://vgtimes.ru/gaming-news/178588-kara-delevin-provela-v-gta-6-uzhe-55-chasov-i-vozit-ps5-v-poezdki.html",
+  "https://vgtimes.ru/gaming-news/178590-v-brotato-priostanovili-novye-mody-iz-za-vredonosnyh-.dll-sozdannyh-s-pomoschyu-ii.html",
+  "https://vgtimes.ru/gaming-news/178589-npc-v-gta-6-reagiruyut-na-masku-i-shlyapu-igroka-ohrannik-srazu-sprashivaet-chto-proishodit.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "b3e9af16e49cb79197f2c0a896e0943b",
@@ -1367,8 +1367,6 @@
   "1993193212f50f20fa515de67a0d1a4a"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901073",
-  "post-1901084",
   "post-1901091",
   "post-1901098",
   "post-1901103",
@@ -1866,7 +1864,9 @@
   "post-1902632",
   "post-1902635",
   "post-1902636",
-  "post-1902638"
+  "post-1902638",
+  "post-1902643",
+  "post-1902649"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "7avotTyyCeBWe7cAQmxWpQ",
