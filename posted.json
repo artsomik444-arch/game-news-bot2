@@ -356,10 +356,12 @@
   "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii",
   "https://stopgame.ru/newsdata/73991/avtor_bloodstained_the_scarlet_engagement_pokazal_klyuchevoy_art_ot_hudozhnicy_castlevania",
   "https://stopgame.ru/newsdata/73992/anime_serial_sekiro_no_defeat_vyydet_6_yanvarya",
-  "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov"
+  "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov",
+  "https://stopgame.ru/newsdata/73994/22_mln_bitv_i_2_7_mln_pokrasok_yunitov_v_statistike_warhammer_40_000_dawn_of_war_iv",
+  "https://stopgame.ru/newsdata/73995/gta_vi_resident_evil_requiem_i_zelda_ocarina_of_time_vozglavili_spisok_igr_goda_ot_game_informer",
+  "https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177704-racers-paradise-dlya-forza-horizon-6-stoit-2999-na-50-dorozhe-dlc-predyduschih-chastey.html",
   "https://vgtimes.ru/gaming-news/177705-kommentator-cnn-svyazal-gta-6-so-strelboy-v-mecheti-dokazatelstv-ne-predstavili.html",
   "https://vgtimes.ru/movies-and-tv-series/177708-zhiteli-arkticheskogo-poseleniya-vidyat-odinakovye-koshmary-a-burya-otrezaet-ih-ot-mira.html",
   "https://vgtimes.ru/articles/177701-s-kakim-ii-v-igrah-miryatsya-igroki.html",
@@ -858,13 +860,10 @@
   "https://vgtimes.ru/gaming-news/178576-nastoyaschiy-monstr-igrovoy-industrii-sozdatel-devil-may-cry-vyskazalsya-o-gta-6-posle-lichnogo-prohozhdeniya.html",
   "https://vgtimes.ru/gaming-news/178577-steamos-3.10-zapuskaet-igry-na-geforce-rtx-4060-bez-drayverov-nvidia.html",
   "https://vgtimes.ru/gaming-news/178578-v-santasfactory-bolshuyu-chast-koda-napisala-neyroset-a-grafiku-i-muzyku-sozdali-lyudi.html",
-  "https://vgtimes.ru/gaming-news/178580-v-afterzero-the-last-drive-vnedorozhnik-old-grizzly-mozhno-uluchshat-i-osnaschat-kryukom-koshkoy-i-emi-ustroystvom.html"
+  "https://vgtimes.ru/gaming-news/178580-v-afterzero-the-last-drive-vnedorozhnik-old-grizzly-mozhno-uluchshat-i-osnaschat-kryukom-koshkoy-i-emi-ustroystvom.html",
+  "https://vgtimes.ru/movies-and-tv-series/178581-tom-holland-vernetsya-kak-chelovek-pauk-v-mstitelyah-sekretnye-voyny.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "84b06da7d386bd08896c69d9d82aef72",
-  "7d6eff729ee65828bc5baa0fe5df3538",
-  "29cbdbdf8a112771402b546bf77577a4",
-  "946a13ef612267eb9d3c9b3bfcb1d9ef",
   "77f61b27b8bb75f5155b216e1e1fa231",
   "fd322385d1005f2a5fd9ebf63f8b5889",
   "dabfb68447a270d9b04af80ee6b9adbb",
@@ -1360,11 +1359,13 @@
   "3f838170c6ca47fdc3d36bf09275f469",
   "f1e8cef33adcf2331cb0d3c4ac590d88",
   "dc48b4bc071aaf21dcb724110dc270a2",
-  "7f18e5b5f1fc6a3607a29e8b5434655b"
+  "7f18e5b5f1fc6a3607a29e8b5434655b",
+  "317f6e0058a13a941c9bd95c6c90f48f",
+  "079eba64fa8c268710da32322836f64f",
+  "66937952b113b56fabc0fbe2997b1459",
+  "9ddff34f55ce1de15c601042e007d976"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901034",
-  "post-1901043",
   "post-1901044",
   "post-1901049",
   "post-1901050",
@@ -1862,10 +1863,11 @@
   "post-1902589",
   "post-1902591",
   "post-1902592",
-  "post-1902595"
+  "post-1902595",
+  "post-1902605",
+  "post-1902606"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "fyPyj6eCcXnQ8iFYMcmiP3",
   "PedMhHQ25ZnmvYp4hDpMrg",
   "tTeAxYauzeZGThAjytpVcF",
   "7avotTyyCeBWe7cAQmxWpQ",
@@ -2364,7 +2366,8 @@
   "kd3KoH3BNmF7eFKhRdPzbh",
   "Lv6aJ8VU5qCEq8eToebW4D",
   "s3UKxDGxbSguF3d9kFiUTC",
-  "tmQkQcyczFRx5NjHVuwAd"
+  "tmQkQcyczFRx5NjHVuwAd",
+  "UTGkMfQpjbSoqArAgaG79L"
  ],
  "_meta": {
   "day": "2026-12-24",
