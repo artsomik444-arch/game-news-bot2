@@ -360,10 +360,10 @@
   "https://stopgame.ru/newsdata/73994/22_mln_bitv_i_2_7_mln_pokrasok_yunitov_v_statistike_warhammer_40_000_dawn_of_war_iv",
   "https://stopgame.ru/newsdata/73995/gta_vi_resident_evil_requiem_i_zelda_ocarina_of_time_vozglavili_spisok_igr_goda_ot_game_informer",
   "https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga",
-  "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
+  "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat",
+  "https://stopgame.ru/newsdata/73998/lego_the_incredibles_vnezapno_ischezla_iz_steam_pryamo_vo_vremya_rasprodazhi"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/177795-gta-6-spustya-mesyac.html",
   "https://vgtimes.ru/gaming-news/177790-remeyk-bioshock-sohranit-osnovnuyu-istoriyu-no-dopolnit-ee-novymi-detalyami-lora-i-syuzheta.html",
   "https://vgtimes.ru/tech-and-hardware/177792-issledovatel-zapisal-video-netflix-v-4k-s-pomoschyu-klyuchey-hdcp-naydennyh-v-proshivkah-monitorov.html",
   "https://vgtimes.ru/cheats/177794-pukey-goddess-shot-trick-vse-koncovki-i-dostizheniya.html",
@@ -862,12 +862,10 @@
   "https://vgtimes.ru/tech-and-hardware/178623-u-74-proverennyh-rossiyskih-saytov-nashli-obrascheniya-k-zarubezhnym-ip-adresam-takoy-trafik-mozhet-rashodovat-limit.html",
   "https://vgtimes.ru/gaming-news/178625-v-gta-6-nashli-ritualnyy-krug-i-zapis-taynoy-ceremonii-obschestva-citizens.html",
   "https://vgtimes.ru/gaming-news/178627-razrabotchik-larp-zakroet-dostup-k-ishodnomu-kodu-posle-finalnoy-sborki-i-pokinet-soobschestvo.html",
-  "https://vgtimes.ru/gaming-news/178628-sbor-vseh-trofeev-v-gta-6-zanimaet-okolo-200-chasov-platinu-poluchili-tolko-01-igrokov.html"
+  "https://vgtimes.ru/gaming-news/178628-sbor-vseh-trofeev-v-gta-6-zanimaet-okolo-200-chasov-platinu-poluchili-tolko-01-igrokov.html",
+  "https://vgtimes.ru/game-reviews/178629-obzor-expelled-from-paradise-the-stellar-angel.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6f307f6f5db6186158dadc150e4fa442",
-  "4a08ec7deea744fab5ddf8ef3416cf54",
-  "c0b7e00a307d99dad40439eadbd72ec9",
   "a0da40546c14ad45f420e1755124fb3b",
   "d821aa36800b5e1e96ff96f34b2bd5b6",
   "4316f0b03766a305d4237fb12fde51a4",
@@ -1364,7 +1362,10 @@
   "7867f412be6cdc4a4e07f32d5feeae10",
   "8ef67333b2772a75bef365435fd9252b",
   "e31a156c49cdf54bb34efa3fba0ae2eb",
-  "600f12211ed05e058e2227565600f658"
+  "600f12211ed05e058e2227565600f658",
+  "b1370e4c385f3ddbd661edd2e0b49392",
+  "7d83c485838cc0b64f4c14fadc29b18d",
+  "4d4bd724768387473b8c442ca0d0c759"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1901205",
@@ -1869,7 +1870,6 @@
   "post-1902764"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "5snd6YWfyThADLCxxqYjnW",
   "yo3j9a4nzVpAxmhNsKbCye",
   "rbvKmm7MhdyBY9UXmS9mZM",
   "PPmqbBRMhticEL3zBk2bFg",
@@ -2368,7 +2368,8 @@
   "gMmoeSB9UfhVbiRZnpNQem",
   "XDyXx7GqDsaasJqAPXc8Ed",
   "5kpBtVxT2VgwxLwwB3WxsE",
-  "BEvx7ABNrSJirMPHwxf2dC"
+  "BEvx7ABNrSJirMPHwxf2dC",
+  "s2L3u9KthrWdUHt4KKLMgD"
  ],
  "_meta": {
   "day": "2026-12-25",
