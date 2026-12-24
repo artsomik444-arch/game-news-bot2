@@ -355,11 +355,10 @@
   "https://stopgame.ru/newsdata/73989/igry_s_luchshey_grafikoy_v_2026_godu_po_versii_digital_foundry",
   "https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii",
   "https://stopgame.ru/newsdata/73991/avtor_bloodstained_the_scarlet_engagement_pokazal_klyuchevoy_art_ot_hudozhnicy_castlevania",
-  "https://stopgame.ru/newsdata/73992/anime_serial_sekiro_no_defeat_vyydet_6_yanvarya"
+  "https://stopgame.ru/newsdata/73992/anime_serial_sekiro_no_defeat_vyydet_6_yanvarya",
+  "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177689-v-gta-6-nashli-bag-s-samokatami-on-zamenyaet-glyuk-s-kachelyami-i-rabotaet-vezde.html",
-  "https://vgtimes.ru/gaming-news/177691-igroki-trebuyut-ot-valve-prinyat-mery-iz-za-klona-dear-passengers-v-steam.html",
   "https://vgtimes.ru/cheats/177695-kody-dlya-fish-it-v-roblox.html",
   "https://vgtimes.ru/gaming-news/177698-larpcity-vypustil-versiyu-1.3.1-dlya-pc-i-linux-za-den-do-zhaloby-take-two.html",
   "https://vgtimes.ru/gaming-news/177699-remeyk-max-payne-mogut-otlozhit-do-2028-goda-reshenie-zavisit-ot-rockstar.html",
@@ -857,10 +856,11 @@
   "https://vgtimes.ru/movies-and-tv-series/178565-anime-po-sekiro-polnostyu-narisovali-vruchnuyu-v-2d-premera-sostoitsya-6-yanvarya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/178568-v-gta-6-igroki-ispolzuyut-naparnika-chtoby-vytaskivat-bankomaty-bez-pogoni.html",
   "https://vgtimes.ru/gaming-news/178570-vgtimes-predlagaet-vybrat-luchshie-igry-2026-goda-startovalo-bolshoe-chitatelskoe-golosovanie.html",
-  "https://vgtimes.ru/gaming-news/178571-v-egs-nachalas-vosmaya-prazdnichnaya-razdacha-daryat-simulyator-antikvarnoy-lavki-s-reytingom-85-v-steam.html"
+  "https://vgtimes.ru/gaming-news/178571-v-egs-nachalas-vosmaya-prazdnichnaya-razdacha-daryat-simulyator-antikvarnoy-lavki-s-reytingom-85-v-steam.html",
+  "https://vgtimes.ru/movies-and-tv-series/178574-novyy-nosferatu-ili-slishkom-zhestokiy-koshmar-kritiki-vynesli-verdikt-horroru-oboroten-ot-roberta-eggersa.html",
+  "https://vgtimes.ru/movies-and-tv-series/178572-dyuna-3-vyydet-v-rossii-24-dekabrya-kinoteatr-otkryl-prodazhu-biletov-ne-dozhidayas-14-yanvarya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1e99a6a23b49b9a90fbf4a1be2a16d29",
   "84b06da7d386bd08896c69d9d82aef72",
   "7d6eff729ee65828bc5baa0fe5df3538",
   "29cbdbdf8a112771402b546bf77577a4",
@@ -1359,10 +1359,10 @@
   "f4633ae16798d65ffc1ceee0c89f2700",
   "3f838170c6ca47fdc3d36bf09275f469",
   "f1e8cef33adcf2331cb0d3c4ac590d88",
-  "dc48b4bc071aaf21dcb724110dc270a2"
+  "dc48b4bc071aaf21dcb724110dc270a2",
+  "7f18e5b5f1fc6a3607a29e8b5434655b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901011",
   "post-1901015",
   "post-1901016",
   "post-1901019",
@@ -1861,7 +1861,8 @@
   "post-1902572",
   "post-1902573",
   "post-1902574",
-  "post-1902575"
+  "post-1902575",
+  "post-1902576"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "BTTHKNhubUbZmGEUrgih8j",
