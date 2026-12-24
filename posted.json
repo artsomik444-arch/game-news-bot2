@@ -865,9 +865,6 @@
   "https://vgtimes.ru/tech-and-hardware/178623-u-74-proverennyh-rossiyskih-saytov-nashli-obrascheniya-k-zarubezhnym-ip-adresam-takoy-trafik-mozhet-rashodovat-limit.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b0b880c3b8fda79664c4162ef49acb48",
-  "bedeedb27093ac2c362e5d1900eac011",
-  "d99859f2397635c17ffd61e267d9213e",
   "297e9e5780aa2e49337a6c6d2afc14e6",
   "3e36075bdec7fb72f8e3c08bd0e36d20",
   "ed9772cf89de853877844ce223b67d7d",
@@ -1364,12 +1361,12 @@
   "5d2b0024d986e440cbe5c094ae9d93d3",
   "51570975915bf6f5f4fe5bb35049d8f1",
   "84d85c3a9b5375b813885a0f778e653e",
-  "6ef99d651ff4f15f0dcf65fa4f078fe5"
+  "6ef99d651ff4f15f0dcf65fa4f078fe5",
+  "df9a82802536b9c6342c66d7fb217938",
+  "be1ec4bac478ffdd09d6896d9ccd57ee",
+  "838919f8970b8037ec1767aedc40079f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901152",
-  "post-1901154",
-  "post-1901157",
   "post-1901164",
   "post-1901166",
   "post-1901167",
@@ -1866,7 +1863,10 @@
   "post-1902725",
   "post-1902727",
   "post-1902729",
-  "post-1902730"
+  "post-1902730",
+  "post-1902731",
+  "post-1902734",
+  "post-1902735"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
@@ -2371,7 +2371,7 @@
   "BEvx7ABNrSJirMPHwxf2dC"
  ],
  "_meta": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "count": 0,
   "next_after": 1797150097.7415457
  }
