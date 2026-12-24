@@ -363,7 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177751-god-of-war-laufey-popala-v-top-10-predzakazov.html",
   "https://vgtimes.ru/gaming-news/177753-v-gta-6-sputnik-mozhet-vremenno-uyti-esli-igrok-vedet-sebya-ryadom-s-nim-zhestoko.html",
   "https://vgtimes.ru/cheats/177754-kody-dlya-chop-a-tree-and-grow-an-egg-roblox.html",
   "https://vgtimes.ru/articles/177795-gta-6-spustya-mesyac.html",
@@ -862,11 +861,10 @@
   "https://vgtimes.ru/gaming-news/178618-jurassic-park-survival-zaderzhivaetsya-iz-za-eksperimentov-saber-hochet-porazit-igrokov.html",
   "https://vgtimes.ru/gaming-news/178620-vyshla-novaya-versiya-neoficialnogo-pk-porta-gta-6-tequila-060-maksimalnaya-trassirovka-luchey-menshe-statterov-i-vyshe-proizvoditelnost.html",
   "https://vgtimes.ru/gaming-news/178622-akter-sygravshiy-dzheysona-v-gta-6-okazalsya-sovsem-ne-pohozh-na-svoego-geroya-rasskazala-kollega-po-semkam.html",
-  "https://vgtimes.ru/tech-and-hardware/178623-u-74-proverennyh-rossiyskih-saytov-nashli-obrascheniya-k-zarubezhnym-ip-adresam-takoy-trafik-mozhet-rashodovat-limit.html"
+  "https://vgtimes.ru/tech-and-hardware/178623-u-74-proverennyh-rossiyskih-saytov-nashli-obrascheniya-k-zarubezhnym-ip-adresam-takoy-trafik-mozhet-rashodovat-limit.html",
+  "https://vgtimes.ru/gaming-news/178625-v-gta-6-nashli-ritualnyy-krug-i-zapis-taynoy-ceremonii-obschestva-citizens.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "297e9e5780aa2e49337a6c6d2afc14e6",
-  "3e36075bdec7fb72f8e3c08bd0e36d20",
   "ed9772cf89de853877844ce223b67d7d",
   "c9041d07a720ff541a71086ef537cf92",
   "6f307f6f5db6186158dadc150e4fa442",
@@ -1364,17 +1362,11 @@
   "6ef99d651ff4f15f0dcf65fa4f078fe5",
   "df9a82802536b9c6342c66d7fb217938",
   "be1ec4bac478ffdd09d6896d9ccd57ee",
-  "838919f8970b8037ec1767aedc40079f"
+  "838919f8970b8037ec1767aedc40079f",
+  "7867f412be6cdc4a4e07f32d5feeae10",
+  "8ef67333b2772a75bef365435fd9252b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901164",
-  "post-1901166",
-  "post-1901167",
-  "post-1901169",
-  "post-1901171",
-  "post-1901172",
-  "post-1901173",
-  "post-1901176",
   "post-1901177",
   "post-1901179",
   "post-1901181",
@@ -1866,7 +1858,15 @@
   "post-1902730",
   "post-1902731",
   "post-1902734",
-  "post-1902735"
+  "post-1902735",
+  "post-1902736",
+  "post-1902737",
+  "post-1902740",
+  "post-1902743",
+  "post-1902744",
+  "post-1902746",
+  "post-1902747",
+  "post-1902750"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
