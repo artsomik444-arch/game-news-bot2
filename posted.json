@@ -363,7 +363,6 @@
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177729-dzho-karnahan-napisal-variant-scenariya-plohih-parney-5-s-pomoschyu-ii.html",
   "https://vgtimes.ru/gaming-news/177735-v-tales-of-the-abyss-reprise-upravlyaemym-personazhem-budet-tolko-lyuk.html",
   "https://vgtimes.ru/gaming-news/177738-iskrennyaya-lyubov-v-centre-gta-6-buntarskiy-postupok-v-razobschennom-i-ozloblennom-mire-schitaet-glava-rockstar-north.html",
   "https://vgtimes.ru/gaming-news/177739-doch-geri-plashe-zayavila-chto-ego-obraz-poyavilsya-v-gta-6-rockstar-ne-podtverdila-otsylku.html",
@@ -862,11 +861,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178603-mstiteli-doktor-dum-film-marvel-s-samoy-nizkoy-ocenkoy-kritikov-nesmotrya-na-11-mlrd-sborov.html",
   "https://vgtimes.ru/movies-and-tv-series/178604-shlem-kanga-sredi-trofeev-duma-namekaet-na-gibel-zavoevatelya-v-mstitelyah-sudnyy-den.html",
   "https://vgtimes.ru/top-and-the-best/43101-samye-strashnye-personazhi-igr.html",
-  "https://vgtimes.ru/gaming-news/178606-saber-interactive-hochet-vzyatsya-za-mass-effect-no-peregovorov-s-ea-poka-net.html"
+  "https://vgtimes.ru/gaming-news/178606-saber-interactive-hochet-vzyatsya-za-mass-effect-no-peregovorov-s-ea-poka-net.html",
+  "https://vgtimes.ru/gaming-news/178607-modern-warfare-4-poluchila-samye-vysokie-ocenki-serii-za-desyatiletie-activision.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9afefa34c16525a99689786313b7d425",
-  "176d75a7a4db243bee2a7627c7453497",
   "7a38866208c7a6bcd187df0991a3ee45",
   "3725bb52e2997789af5a41191520143c",
   "733e0e7b827c1f3fbc419e1247c3bf5f",
@@ -1364,10 +1362,11 @@
   "ac36e58a5ba5693b9c88ccfba8b1b39b",
   "ee1f8650b9c345a855ad4f3e7d4617e2",
   "72d9ea0c719eb98b82e1fac96bdd88a3",
-  "86c8a6eb51b9b1a10109f116354e235e"
+  "86c8a6eb51b9b1a10109f116354e235e",
+  "af82d5db2792faecb9789ee9a8210326",
+  "b0030419f47e8e85a9f7f647ba1e1f22"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901114",
   "post-1901117",
   "post-1901121",
   "post-1901128",
@@ -1866,7 +1865,8 @@
   "post-1902692",
   "post-1902693",
   "post-1902695",
-  "post-1902696"
+  "post-1902696",
+  "post-1902697"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5snd6YWfyThADLCxxqYjnW",
