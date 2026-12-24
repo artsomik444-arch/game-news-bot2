@@ -349,10 +349,10 @@
   "https://stopgame.ru/newsdata/73983/avtory_exodus_podelilis_statistikoy_igrokov_iz_demoversii",
   "https://stopgame.ru/newsdata/73984/v_divinity_original_sin_ii_dobavili_podderzhku_krossgennogo_multipleera_na_ps_i_switch",
   "https://stopgame.ru/newsdata/73985/tirazh_detektivnoy_advenchury_the_roottrees_are_dead_perevalil_za_500_tysyach_kopiy",
-  "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer"
+  "https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer",
+  "https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177660-v-gta-6-nashli-sposob-obehat-platu-za-proezd-i-sekonomit-5.html",
   "https://vgtimes.ru/gaming-news/177666-cs2.c-na-c-i-cuda-dostig-944-606-fps-na-odnoy-nvidia-rtx-pro-6000-blackwell.html",
   "https://vgtimes.ru/gaming-news/177667-aktery-lyusii-i-dzheysona-iz-gta-6-obmenyalis-poceluem-i-lyublyu-tebya-na-the-game-awards.html",
   "https://vgtimes.ru/gaming-news/177668-vo-vremya-100-chasovogo-prohozhdeniya-gta-6-rob-nelson-ne-uspeval-sdelat-vse-chto-hotel.html",
@@ -851,7 +851,8 @@
   "https://vgtimes.ru/gaming-news/178550-v-gta-6-pokazali-srazu-pyat-personazhey-marvel-mody-dlya-neoficialnogo-pk-porta-ustroili-haos-v-vays-siti.html",
   "https://vgtimes.ru/gaming-news/178553-v-shutere-pigeon-agents-igroki-maskiruyutsya-pod-golubey-i-vychislyayut-shpionov-v-stae.html",
   "https://vgtimes.ru/top-and-the-best/178552-vo-chto-poigrat-s-devushkoy-ili-parnem-na-odnom-pk-i-konsolyakh.html",
-  "https://vgtimes.ru/gaming-news/178554-dlya-silent-hill-4-the-room-vyshla-vtoraya-russkaya-ozvuchka-za-polgoda-raskryt-spisok-akterov.html"
+  "https://vgtimes.ru/gaming-news/178554-dlya-silent-hill-4-the-room-vyshla-vtoraya-russkaya-ozvuchka-za-polgoda-raskryt-spisok-akterov.html",
+  "https://vgtimes.ru/gaming-news/178555-capcom-ubrala-denuvo-iz-resident-evil-requiem-pochti-cherez-10-mesyacev-posle-reliza-eto-tretya-igra-za-nedelyu-bez-zaschity.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e74c17379cf15c6825e412cd949e5b84",
@@ -1356,13 +1357,6 @@
   "1e7af0e5202f4d83eb5e069ee03178c7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1900921",
-  "post-1900922",
-  "post-1900923",
-  "post-1900926",
-  "post-1900927",
-  "post-1900928",
-  "post-1900929",
   "post-1900930",
   "post-1900931",
   "post-1900934",
@@ -1855,7 +1849,14 @@
   "post-1902468",
   "post-1902469",
   "post-1902470",
-  "post-1902471"
+  "post-1902471",
+  "post-1902477",
+  "post-1902480",
+  "post-1902481",
+  "post-1902483",
+  "post-1902486",
+  "post-1902487",
+  "post-1902489"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "sAPsFcandwbUn7eMGV6X9C",
