@@ -376,11 +376,10 @@
   "https://stopgame.ru/newsdata/74010/gta_vi_vnov_priznali_igroy_goda_v_etot_raz_po_versii_zhurnala_edge",
   "https://stopgame.ru/newsdata/74011/vozvraschenie_kontenta_v_destiny_2_sluzhit_ne_dlya_spaseniya_franshizy_zayavili_v_bungie",
   "https://stopgame.ru/newsdata/74012/persona_4_revival_dobavili_v_zhelaemoe_2_mln_igrokov",
-  "https://stopgame.ru/newsdata/74013/skoro_avtory_parasite_mutant_raskroyut_tochnuyu_datu_reliza"
+  "https://stopgame.ru/newsdata/74013/skoro_avtory_parasite_mutant_raskroyut_tochnuyu_datu_reliza",
+  "https://stopgame.ru/newsdata/74014/novye_podrobnosti_crossfire_odinochnogo_shutera_ot_vyhodcev_iz_naughty_dog"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html",
-  "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html",
   "https://vgtimes.ru/video/177853-telegram-nachal-generirovat-subtitry-k-video-funkciya-rabotaet-bez-interneta-i-podpiski.html",
   "https://vgtimes.ru/gaming-news/177854-pervuyu-popytku-sozdat-remeyk-bioshock-svernuli-posle-smerti-veduschego-razrabotchika-teper-igru-zhdut-v-nachale-2028-goda.html",
   "https://vgtimes.ru/movies-and-tv-series/177856-menni-l.-peres-igrala-lyusiyu-v-seriale-cbs-do-gta-6-no-eto-ne-ta-zhe-geroinya.html",
@@ -878,11 +877,11 @@
   "https://vgtimes.ru/gaming-news/178685-openpr06-0.16.1-menyaet-strelbu-pyat-variantov-vystrela-dlya-hunter-rifle-i-leech-gun.html",
   "https://vgtimes.ru/gaming-news/178686-besplatnyy-remeyk-lego-racers-poluchil-chetyre-novye-trassy-i-bitvu-s-bossom-segunom.html",
   "https://vgtimes.ru/gaming-news/178688-v-highguard-ne-uspeli-dobavit-vedmu-oniks-umeyuschuyu-teleportirovatsya-i-rezhim-blic-bez-reydov.html",
-  "https://vgtimes.ru/news/178689-spotify-otklyuchaet-premium-rossiyanam-oformivshim-podpisku-cherez-drugie-strany.html"
+  "https://vgtimes.ru/news/178689-spotify-otklyuchaet-premium-rossiyanam-oformivshim-podpisku-cherez-drugie-strany.html",
+  "https://vgtimes.ru/movies-and-tv-series/178693-vyshel-vtoroy-epizod-astartes-ii-terminatory-srazhayutsya-s-genokradami-na-kosmicheskom-skitalce.html",
+  "https://vgtimes.ru/gaming-news/178692-igroki-proveli-v-gta-6-po-200-chasov-i-zhaluyutsya-chto-posle-finala-nechego-delat.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1af6df829f75d7b016b5b3b2e56a4da4",
-  "c85d8fc22a36d81db7430a287bf52d16",
   "7b7c1785aed541261bc47c69bf462de6",
   "e2cc5af47782523241458b92ce94fb58",
   "afafc27e0655f8dadb7ce000a3ebeee8",
@@ -1380,12 +1379,11 @@
   "2354b04474c204fec7c51f1602d8e2a0",
   "a13b10e934a658252105c48a0880084a",
   "53a49667503ae2e0a82e902b676226db",
-  "1da4d3cf9ec992424e2ce2c382e77e10"
+  "1da4d3cf9ec992424e2ce2c382e77e10",
+  "f6041409c3e6bfbec3505456b24cfc96",
+  "224bb3e52a22a4e682eabf97fc20ad0c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901561",
-  "post-1901580",
-  "post-1901588",
   "post-1901589",
   "post-1901596",
   "post-1901599",
@@ -1882,7 +1880,10 @@
   "post-1902980",
   "post-1902982",
   "post-1902984",
-  "post-1902985"
+  "post-1902985",
+  "post-1902999",
+  "post-1903000",
+  "post-1903002"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YVVaYWNAG8MVMQueGWzwbi",
