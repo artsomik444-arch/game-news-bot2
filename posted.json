@@ -371,7 +371,8 @@
   "https://stopgame.ru/newsdata/74006/v_fatal_fury_city_of_the_wolves_mogut_dobavit_odnogo_iz_geroev_metal_slug",
   "https://stopgame.ru/newsdata/74005/u_brotato_otklyuchili_podderzhku_masterskoy_steam_iz_za_naplyva_ii_modov_s_virusami",
   "https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y",
-  "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt"
+  "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt",
+  "https://stopgame.ru/newsdata/74009/sozdateli_ill_pozdravili_igrokov_s_nastupayuschimi_prazdnikami_v_novom_trailere"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/cosplay/177846-kospley-na-morrigan-iz-dragon-age-ot-lada-lyumos-12-foto.html",
@@ -876,7 +877,6 @@
   "https://vgtimes.ru/gaming-news/178682-v-gta-6-mozhno-navsegda-poteryat-standartnuyu-prichesku-lusii-kak-ee-sohranit.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cbb5f866ddc2eda2fae241474f406eab",
   "920dd2ef35c15d4c36e6b041f8307fce",
   "30b7d96d8a03943030c518ccfb7a3b05",
   "3efb78f3c6f062396792a2ecd9f2c819",
@@ -1375,11 +1375,10 @@
   "b8c308b6d9847b560b6510f22e06d4ec",
   "615a9e500a0f16d605d2a8cabeb0468a",
   "19e7b7923c927ffa37de292725f0a022",
-  "d41f0fc15976c6826c7d919d4af2e363"
+  "d41f0fc15976c6826c7d919d4af2e363",
+  "e29637d9e2e81f4661a6f549faa302c7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901522",
-  "post-1901526",
   "post-1901527",
   "post-1901533",
   "post-1901535",
@@ -1877,7 +1876,9 @@
   "post-1902944",
   "post-1902946",
   "post-1902947",
-  "post-1902967"
+  "post-1902967",
+  "post-1902970",
+  "post-1902971"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YVVaYWNAG8MVMQueGWzwbi",
