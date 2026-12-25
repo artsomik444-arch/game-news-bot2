@@ -374,8 +374,6 @@
   "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177825-half-life-2-raising-the-bar-vyydet-15-iyunya-2027-goda-s-materialami-o-nezavershennom-tretem-epizode.html",
-  "https://vgtimes.ru/movies-and-tv-series/177829-vyshel-pervyy-treyler-filma-vlastelin-kolec-ohota-na-golluma.html",
   "https://vgtimes.ru/gaming-news/177830-pyat-populyarnyh-igr-mozhno-kupit-deshevle-black-myth-wukong-the-first-berserker-khazan-i-drugie.html",
   "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html",
   "https://vgtimes.ru/tech-and-hardware/177828-asus-pokazhet-videokarty-novogo-pokoleniya-na-ces-2027-vozmozhen-anons-rtx-5080-s-24-gb-gddr7.html",
@@ -873,11 +871,11 @@
   "https://vgtimes.ru/gaming-news/178661-v-neoficialnom-porte-twisted-metal-vernuli-tri-vyrezannyh-mashiny-i-shest-specialnyh-atak.html",
   "https://vgtimes.ru/gaming-news/178664-fanatskiy-pk-port-gta-6-uskorili-na-29-na-videokartah-amd-s-8-gb-pamyati.html",
   "https://vgtimes.ru/gaming-news/178663-modder-vosstanovil-vyrezannoe-menyu-povtora-missiy-v-gta-6.html",
-  "https://vgtimes.ru/gaming-news/178662-v-steam-srazu-pyat-igrystali-navsegda-besplatnymi-est-takticheskaya-fenteziynaya-rpg.html"
+  "https://vgtimes.ru/gaming-news/178662-v-steam-srazu-pyat-igrystali-navsegda-besplatnymi-est-takticheskaya-fenteziynaya-rpg.html",
+  "https://vgtimes.ru/movies-and-tv-series/178666-v-gta-6-mozhno-brosat-sobachi-ekskrementy-v-npc-i-otbivatsya-imi-esli-v-otvet-napadut.html",
+  "https://vgtimes.ru/gaming-news/178669-cepochka-dzheylbreyka-ps5-podderzhivaet-proshivki-do-14.40-versiya-14.42-ne-v-spiske.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1f5a9db227085fa8e1b74e98b3a3b4c9",
-  "f08b1bdd45d56aa55d3633d41c21b458",
   "cbb5f866ddc2eda2fae241474f406eab",
   "920dd2ef35c15d4c36e6b041f8307fce",
   "30b7d96d8a03943030c518ccfb7a3b05",
@@ -1375,17 +1373,11 @@
   "2d31d004b4fcd137399e740be816ed40",
   "b6379b139cd08ea9d3eee0400dff0941",
   "b8c308b6d9847b560b6510f22e06d4ec",
-  "615a9e500a0f16d605d2a8cabeb0468a"
+  "615a9e500a0f16d605d2a8cabeb0468a",
+  "19e7b7923c927ffa37de292725f0a022",
+  "d41f0fc15976c6826c7d919d4af2e363"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901461",
-  "post-1901464",
-  "post-1901466",
-  "post-1901467",
-  "post-1901469",
-  "post-1901476",
-  "post-1901478",
-  "post-1901479",
   "post-1901496",
   "post-1901504",
   "post-1901513",
@@ -1877,7 +1869,15 @@
   "post-1902897",
   "post-1902898",
   "post-1902900",
-  "post-1902906"
+  "post-1902906",
+  "post-1902911",
+  "post-1902919",
+  "post-1902922",
+  "post-1902923",
+  "post-1902924",
+  "post-1902925",
+  "post-1902930",
+  "post-1902933"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "rmRTDPv5FBQD53ugNNxMo6",
