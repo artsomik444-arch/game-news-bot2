@@ -374,10 +374,10 @@
   "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt",
   "https://stopgame.ru/newsdata/74009/sozdateli_ill_pozdravili_igrokov_s_nastupayuschimi_prazdnikami_v_novom_trailere",
   "https://stopgame.ru/newsdata/74010/gta_vi_vnov_priznali_igroy_goda_v_etot_raz_po_versii_zhurnala_edge",
-  "https://stopgame.ru/newsdata/74011/vozvraschenie_kontenta_v_destiny_2_sluzhit_ne_dlya_spaseniya_franshizy_zayavili_v_bungie"
+  "https://stopgame.ru/newsdata/74011/vozvraschenie_kontenta_v_destiny_2_sluzhit_ne_dlya_spaseniya_franshizy_zayavili_v_bungie",
+  "https://stopgame.ru/newsdata/74012/persona_4_revival_dobavili_v_zhelaemoe_2_mln_igrokov"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177845-v-kat-scene-gta-6-mashina-vzryvaetsya-no-personazhi-vedut-sebya-budto-nichego-ne-proishodit.html",
   "https://vgtimes.ru/gaming-news/177848-v-frostpunk-2-the-surge-vetryaki-prevraschayut-smertonosnye-buri-v-energiyu.html",
   "https://vgtimes.ru/gaming-news/177847-dlya-domashnego-interneta-mogut-vvesti-otdelnye-tarify-dlya-rossiyskih-i-zarubezhnyh-resursov.html",
   "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html",
@@ -876,11 +876,10 @@
   "https://vgtimes.ru/gaming-news/178678-padenie-lorderona-mozhno-budet-perezhit-v-mount-blade-2-moddery-pokazali-kampaniyu-s-artasom-i-chumoy.html",
   "https://vgtimes.ru/video/178681-fanatskiy-port-zelda-a-link-to-the-past-vyshel-na-pc-igra-zapuskaetsya-bez-emulyacii.html",
   "https://vgtimes.ru/gaming-news/178682-v-gta-6-mozhno-navsegda-poteryat-standartnuyu-prichesku-lusii-kak-ee-sohranit.html",
-  "https://vgtimes.ru/gaming-news/178685-openpr06-0.16.1-menyaet-strelbu-pyat-variantov-vystrela-dlya-hunter-rifle-i-leech-gun.html"
+  "https://vgtimes.ru/gaming-news/178685-openpr06-0.16.1-menyaet-strelbu-pyat-variantov-vystrela-dlya-hunter-rifle-i-leech-gun.html",
+  "https://vgtimes.ru/gaming-news/178686-besplatnyy-remeyk-lego-racers-poluchil-chetyre-novye-trassy-i-bitvu-s-bossom-segunom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "77c6fb259c6d21676e3670d787682512",
-  "bfcf9eb7c5bfb65f28216d268beeb29c",
   "fed0ad0c997e26f8dcb51b30b820bb29",
   "087f1b807acf603800266693e13cb2ce",
   "10f391f41e4f39d9dd7af1a6a51b3682",
@@ -1378,11 +1377,11 @@
   "d80f4a55b2439ca781b2007a7bb29488",
   "6eef1f299417c2243dafb96f2efdd976",
   "bdc9047e0256b03571b817137a580a55",
-  "e5059f7d2ee0c25f865c56762ef1620c"
+  "e5059f7d2ee0c25f865c56762ef1620c",
+  "54ea98ac9fdab2a7a43c1a4fbca7e124",
+  "ad5208633c37daa4b3bf69885af2ba5e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901533",
-  "post-1901535",
   "post-1901557",
   "post-1901561",
   "post-1901580",
@@ -1880,7 +1879,9 @@
   "post-1902967",
   "post-1902970",
   "post-1902971",
-  "post-1902980"
+  "post-1902980",
+  "post-1902982",
+  "post-1902984"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YVVaYWNAG8MVMQueGWzwbi",
