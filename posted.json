@@ -365,12 +365,10 @@
   "https://stopgame.ru/newsdata/73999/v_fable_net_ogranicheniy_po_chislu_suprugov_no_razvod_vletit_v_kopeechku",
   "https://stopgame.ru/newsdata/74000/avtory_piratskogo_vyzhivacha_windrose_pokazali_screenshots_novogo_bioma",
   "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
-  "https://stopgame.ru/newsdata/74002/ekshen_platformer_elta_defy_all_gods_ushel_na_zoloto"
+  "https://stopgame.ru/newsdata/74002/ekshen_platformer_elta_defy_all_gods_ushel_na_zoloto",
+  "https://stopgame.ru/newsdata/74003/avtory_provalnogo_stels_ekshena_thick_as_thieves_vylozhili_ishodnyy_kod_igry"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html",
-  "https://vgtimes.ru/gaming-news/177813-zriteli-povliyayut-na-hod-pokaza-divinity-larian-provedet-interaktivnuyu-demonstraciyu-na-pax-east.html",
-  "https://vgtimes.ru/gaming-news/177811-v-jurassic-world-evolution-3-ispravili-rastyagivanie-tekstury-pancirya-u-arhelonov-i-peresechenie-chelyustey-u-barbaridaktiley.html",
   "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html",
   "https://vgtimes.ru/gaming-news/177815-vedmak-4-vyydet-v-2028-godu-razrabotchiki-hotyat-prevzoyti-cyberpunk-2077-i-gta-6.html",
   "https://vgtimes.ru/gaming-news/177816-v-the-elder-scrolls-vi-sentinel-korabli-zamenyat-poseleniya-a-galeony-stanut-plavuchimi-bazami.html",
@@ -867,11 +865,12 @@
   "https://vgtimes.ru/gaming-news/178642-superkary-vertolety-i-lodki-v-gta-6-obnaruzhili-sotni-otsutstvuyuschih-modeley-transporta.html",
   "https://vgtimes.ru/gaming-news/178644-parasite-mutant-rpg-horror-v-duhe-parasite-eve-poluchila-odobrenie-steam-i-sony-novyy-rolik-pokazal-geympley-i-naryady-geroini.html",
   "https://vgtimes.ru/gaming-news/178645-fallout-new-vegas-peredelali-v-klassicheskuyu-rpg-s-vidom-sverhu-predstavlen-novyy-mod.html",
-  "https://vgtimes.ru/gaming-news/178649-modder-dobavil-sneg-v-gta-6-padayuschiy-sneg-i-sledy-shin-uzhe-rabotayut-v-leonide.html"
+  "https://vgtimes.ru/gaming-news/178649-modder-dobavil-sneg-v-gta-6-padayuschiy-sneg-i-sledy-shin-uzhe-rabotayut-v-leonide.html",
+  "https://vgtimes.ru/gaming-news/178648-razrabotchikov-igr-v-rf-mogut-obyazat-vnedrit-sorm-i-hranit-dannye-v-rossii.html",
+  "https://vgtimes.ru/gaming-news/178651-bungie-vernet-reydy-i-kampanii-iz-forsaken-i-red-war-v-destiny-2-rabota-nachnetsya-v-fevrale-2027.html",
+  "https://vgtimes.ru/gaming-news/178650-raskryta-devyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-nelineynuyu-rpg-v-duhe-90-h-s-reytingom-87-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "87ac4bdb69317567bbe6bc92e5845ee4",
-  "9a2c5b6f42cb98a0cb12d8ae62acda84",
   "e5cbf895db9d090aff4276338c20456e",
   "7e7dd52091c3f15e961912e3d3847cda",
   "a361ad80364b09f5295bdf6a86198034",
@@ -1369,10 +1368,11 @@
   "2e685665bcd496e0c2617ca36e425651",
   "8f627636ea5c71eb070a0061f84a3d08",
   "088ea2a44fc7edac10c0c630acb5d6e0",
-  "b2372d254b04afed12d37beb114139b0"
+  "b2372d254b04afed12d37beb114139b0",
+  "d0a0393dbb6934f0e600050210fc34df",
+  "e314f0a541b10303ef7c12d079862857"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901351",
   "post-1901355",
   "post-1901357",
   "post-1901362",
@@ -1871,10 +1871,10 @@
   "post-1902837",
   "post-1902838",
   "post-1902840",
-  "post-1902841"
+  "post-1902841",
+  "post-1902861"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "rbvKmm7MhdyBY9UXmS9mZM",
   "PPmqbBRMhticEL3zBk2bFg",
   "dwSNSaqkVP9QgrfdGCsZkj",
   "q6W2YX6sg9omFRcKFKaoVD",
@@ -2373,7 +2373,8 @@
   "5kpBtVxT2VgwxLwwB3WxsE",
   "BEvx7ABNrSJirMPHwxf2dC",
   "s2L3u9KthrWdUHt4KKLMgD",
-  "GxtkfXc9u9X6ezysZxkc88"
+  "GxtkfXc9u9X6ezysZxkc88",
+  "D22z45ud6zRs9moFR6GV2d"
  ],
  "_meta": {
   "day": "2026-12-25",
