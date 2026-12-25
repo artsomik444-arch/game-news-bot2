@@ -367,12 +367,11 @@
   "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
   "https://stopgame.ru/newsdata/74002/ekshen_platformer_elta_defy_all_gods_ushel_na_zoloto",
   "https://stopgame.ru/newsdata/74003/avtory_provalnogo_stels_ekshena_thick_as_thieves_vylozhili_ishodnyy_kod_igry",
-  "https://stopgame.ru/newsdata/74004/novye_podrobnosti_sacred_last_pixel_of_ancaria"
+  "https://stopgame.ru/newsdata/74004/novye_podrobnosti_sacred_last_pixel_of_ancaria",
+  "https://stopgame.ru/newsdata/74006/v_fatal_fury_city_of_the_wolves_mogut_dobavit_odnogo_iz_geroev_metal_slug",
+  "https://stopgame.ru/newsdata/74005/u_brotato_otklyuchili_podderzhku_masterskoy_steam_iz_za_naplyva_ii_modov_s_virusami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html",
-  "https://vgtimes.ru/gaming-news/177815-vedmak-4-vyydet-v-2028-godu-razrabotchiki-hotyat-prevzoyti-cyberpunk-2077-i-gta-6.html",
-  "https://vgtimes.ru/gaming-news/177816-v-the-elder-scrolls-vi-sentinel-korabli-zamenyat-poseleniya-a-galeony-stanut-plavuchimi-bazami.html",
   "https://vgtimes.ru/movies-and-tv-series/177818-vyshel-treyler-vtorogo-sezona-vashego-druzhelyubnogo-soseda-cheloveka-pauka-piteru-parkeru-predstoit-bitva-s-simbiotom.html",
   "https://vgtimes.ru/gaming-news/177820-final-fantasy-7-revelation-potrebuet-250-gb-na-ssd-na-50-gb-bolshe-chem-obeschali.html",
   "https://vgtimes.ru/gaming-news/177823-v-gta-6-nashli-samyy-vonyuchiy-sposob-zarabotat-dengi-bez-oruzhiya-i-perestrelok.html",
@@ -869,10 +868,12 @@
   "https://vgtimes.ru/gaming-news/178649-modder-dobavil-sneg-v-gta-6-padayuschiy-sneg-i-sledy-shin-uzhe-rabotayut-v-leonide.html",
   "https://vgtimes.ru/gaming-news/178648-razrabotchikov-igr-v-rf-mogut-obyazat-vnedrit-sorm-i-hranit-dannye-v-rossii.html",
   "https://vgtimes.ru/gaming-news/178651-bungie-vernet-reydy-i-kampanii-iz-forsaken-i-red-war-v-destiny-2-rabota-nachnetsya-v-fevrale-2027.html",
-  "https://vgtimes.ru/gaming-news/178650-raskryta-devyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-nelineynuyu-rpg-v-duhe-90-h-s-reytingom-87-v-steam.html"
+  "https://vgtimes.ru/gaming-news/178650-raskryta-devyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-nelineynuyu-rpg-v-duhe-90-h-s-reytingom-87-v-steam.html",
+  "https://vgtimes.ru/gaming-news/178655-pyat-populyarnyh-igr-dostupny-po-snizhennym-cenam-diablo-4-borderlands-4-i-resident-evil-requiem-podesheveli.html",
+  "https://vgtimes.ru/gaming-news/178657-na-pk-vyshla-demoversiya-fanatskogo-remastera-pervoy-fallout-s-uluchshennoy-grafikoy.html",
+  "https://vgtimes.ru/gaming-news/178654-posle-izmeny-geroy-fable-mozhet-lishitsya-poloviny-zolota-pri-razvode.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e5cbf895db9d090aff4276338c20456e",
   "7e7dd52091c3f15e961912e3d3847cda",
   "a361ad80364b09f5295bdf6a86198034",
   "da8e965d233b4a404d8dce749c128cee",
@@ -1371,10 +1372,10 @@
   "088ea2a44fc7edac10c0c630acb5d6e0",
   "b2372d254b04afed12d37beb114139b0",
   "d0a0393dbb6934f0e600050210fc34df",
-  "e314f0a541b10303ef7c12d079862857"
+  "e314f0a541b10303ef7c12d079862857",
+  "4bfeda6467a95b65b799be15076a8d95"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901399",
   "post-1901412",
   "post-1901419",
   "post-1901420",
@@ -1873,7 +1874,8 @@
   "post-1902868",
   "post-1902870",
   "post-1902871",
-  "post-1902872"
+  "post-1902872",
+  "post-1902882"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "dwSNSaqkVP9QgrfdGCsZkj",
