@@ -381,8 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/142241-remeyk-resident-evil-4-poluchil-prodvinutyy-rezhim-ot-pervogo-lica-blagodarya-modu.html",
-  "https://vgtimes.ru/gaming-news/177904-v-gta-6-nashli-otsylku-k-fraze-si-dzheya-chert-opyat-za-staroe-iz-san-andreas.html",
   "https://vgtimes.ru/gaming-news/177906-donkey-kong-bananza-zapustili-na-modificirovannoy-switch-1-ponadobilis-razgon-i-szhatie-pamyati.html",
   "https://vgtimes.ru/movies-and-tv-series/177909-treyler-narnii-plemyannik-charodeya-zvuchit-pod-led-zeppelin-aslana-ozvuchila-meril-strip.html",
   "https://vgtimes.ru/video-game-previews/177925-prevyu-gold-gold-adventure-gold.html",
@@ -880,10 +878,11 @@
   "https://vgtimes.ru/gaming-news/178698-v-path-of-exile-2-razdayut-korobku-zavoevateli-reklasta-sobravshim-vsyu-kollekciyu-dadut-dve-midnight-pact.html",
   "https://vgtimes.ru/gaming-news/178699-v-wonderpaws-mozhno-prevratitsya-v-zhivotnoe-volshebnoe-zele-menyaet-formu-personazha.html",
   "https://vgtimes.ru/movies-and-tv-series/178702-premera-garri-pottera-na-hbo-max-zvuk-byl-a-izobrazhenie-rassypalos-na-pikseli.html",
-  "https://vgtimes.ru/gaming-news/178703-calico-besplatno-razdayut-v-epic-games-store-na-android-simulyator-koshachego-kafe.html"
+  "https://vgtimes.ru/gaming-news/178703-calico-besplatno-razdayut-v-epic-games-store-na-android-simulyator-koshachego-kafe.html",
+  "https://vgtimes.ru/gaming-news/178707-vodka-continued-1.0.2-vyshel-posle-zakrytiya-vodka-422-fps-na-rtx-4070-super-v-versii-1.0.0.html",
+  "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3bbc258754b65f9f16c50c566f83a6f4",
   "a2b7d0568cd8f9e450cf140f8b40941c",
   "631b79d34f98841cf65347ec01566da9",
   "3d755e91f2d54685369b2f8d5a841b9f",
@@ -1382,16 +1381,10 @@
   "45fb19ba8813828e14240476d7ec8e3e",
   "b4470337752f6859ddec76805fe9960d",
   "a0707642076174eeb87d30d81b8d853a",
-  "32e793d2c819f08c9e553c4e86646c00"
+  "32e793d2c819f08c9e553c4e86646c00",
+  "bf3f593a50534e97af3c052aaa5da653"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901673",
-  "post-1901674",
-  "post-1901675",
-  "post-1901676",
-  "post-1901677",
-  "post-1901678",
-  "post-1901679",
   "post-1901680",
   "post-1901681",
   "post-1901682",
@@ -1884,7 +1877,14 @@
   "post-1903040",
   "post-1903041",
   "post-1903043",
-  "post-1903044"
+  "post-1903044",
+  "post-1903053",
+  "post-1903054",
+  "post-1903058",
+  "post-1903059",
+  "post-1903068",
+  "post-1903069",
+  "post-1903071"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YVVaYWNAG8MVMQueGWzwbi",
