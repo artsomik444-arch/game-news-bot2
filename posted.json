@@ -370,7 +370,8 @@
   "https://stopgame.ru/newsdata/74004/novye_podrobnosti_sacred_last_pixel_of_ancaria",
   "https://stopgame.ru/newsdata/74006/v_fatal_fury_city_of_the_wolves_mogut_dobavit_odnogo_iz_geroev_metal_slug",
   "https://stopgame.ru/newsdata/74005/u_brotato_otklyuchili_podderzhku_masterskoy_steam_iz_za_naplyva_ii_modov_s_virusami",
-  "https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y"
+  "https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y",
+  "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/gaming-news/177820-final-fantasy-7-revelation-potrebuet-250-gb-na-ssd-na-50-gb-bolshe-chem-obeschali.html",
@@ -875,8 +876,6 @@
   "https://vgtimes.ru/gaming-news/178661-v-neoficialnom-porte-twisted-metal-vernuli-tri-vyrezannyh-mashiny-i-shest-specialnyh-atak.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a93bbf024a04672ed452f1cc7b873a83",
-  "52e733f864ff9d8065442039f02408e2",
   "217be08f2ee9fdd555c6d88dd418c34c",
   "7d39cf80a7829b21317c01bb2bc90838",
   "1f5a9db227085fa8e1b74e98b3a3b4c9",
@@ -1374,13 +1373,11 @@
   "24138b44d167d4caf3c3deec36846bb9",
   "e3e4ff64294d22563f8d94a452e4976f",
   "94ba34907fd5c1c208c6e3f538873c5f",
-  "e1203b40cce2a86f109465fa0e368f32"
+  "e1203b40cce2a86f109465fa0e368f32",
+  "2d31d004b4fcd137399e740be816ed40",
+  "b6379b139cd08ea9d3eee0400dff0941"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901421",
-  "post-1901422",
-  "post-1901426",
-  "post-1901441",
   "post-1901461",
   "post-1901464",
   "post-1901466",
@@ -1876,10 +1873,13 @@
   "post-1902882",
   "post-1902889",
   "post-1902890",
-  "post-1902892"
+  "post-1902892",
+  "post-1902897",
+  "post-1902898",
+  "post-1902900",
+  "post-1902906"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "yrgV2oLxbyMhuXLSZyWmXF",
   "XGESjzmfch2Uy5YBknK3Tn",
   "rmRTDPv5FBQD53ugNNxMo6",
   "rpYMNub2i6SNoQdS8ANcyf",
@@ -2378,7 +2378,8 @@
   "D22z45ud6zRs9moFR6GV2d",
   "M79NBL7s79dRWmu2kGsC6n",
   "xyiJLDEEHxqbXwNQUVhqaN",
-  "GnDe7SgX4N2aBsEDhaxCTW"
+  "GnDe7SgX4N2aBsEDhaxCTW",
+  "BwdqUfnQwt8voV4L8SLv3h"
  ],
  "_meta": {
   "day": "2026-12-25",
