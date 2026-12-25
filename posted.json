@@ -379,7 +379,6 @@
   "https://stopgame.ru/newsdata/74013/skoro_avtory_parasite_mutant_raskroyut_tochnuyu_datu_reliza"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177847-dlya-domashnego-interneta-mogut-vvesti-otdelnye-tarify-dlya-rossiyskih-i-zarubezhnyh-resursov.html",
   "https://vgtimes.ru/gaming-news/177851-epic-games-zayavila-chto-elementy-gta-6-mozhno-vossozdat-s-pomoschyu-ii.html",
   "https://vgtimes.ru/tech-and-hardware/177852-rastenie-obvilos-vokrug-ventilyatora-ps5-vladelec-poshutil-o-gta-6.html",
   "https://vgtimes.ru/video/177853-telegram-nachal-generirovat-subtitry-k-video-funkciya-rabotaet-bez-interneta-i-podpiski.html",
@@ -878,12 +877,10 @@
   "https://vgtimes.ru/gaming-news/178682-v-gta-6-mozhno-navsegda-poteryat-standartnuyu-prichesku-lusii-kak-ee-sohranit.html",
   "https://vgtimes.ru/gaming-news/178685-openpr06-0.16.1-menyaet-strelbu-pyat-variantov-vystrela-dlya-hunter-rifle-i-leech-gun.html",
   "https://vgtimes.ru/gaming-news/178686-besplatnyy-remeyk-lego-racers-poluchil-chetyre-novye-trassy-i-bitvu-s-bossom-segunom.html",
-  "https://vgtimes.ru/gaming-news/178688-v-highguard-ne-uspeli-dobavit-vedmu-oniks-umeyuschuyu-teleportirovatsya-i-rezhim-blic-bez-reydov.html"
+  "https://vgtimes.ru/gaming-news/178688-v-highguard-ne-uspeli-dobavit-vedmu-oniks-umeyuschuyu-teleportirovatsya-i-rezhim-blic-bez-reydov.html",
+  "https://vgtimes.ru/news/178689-spotify-otklyuchaet-premium-rossiyanam-oformivshim-podpisku-cherez-drugie-strany.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "40a7aed379cda5483d7ad1052e79feaa",
-  "2b2d452a264a009f11bb055be760c624",
-  "b700b923140cb4938ade74c725d6b879",
   "1af6df829f75d7b016b5b3b2e56a4da4",
   "c85d8fc22a36d81db7430a287bf52d16",
   "7b7c1785aed541261bc47c69bf462de6",
@@ -1380,7 +1377,10 @@
   "ccc91d1bc4823972fc1715320f2041a4",
   "d5af7db248515342ee5f47013978806b",
   "c0d5db5c78ab126eb9ca6bd99458dfea",
-  "2354b04474c204fec7c51f1602d8e2a0"
+  "2354b04474c204fec7c51f1602d8e2a0",
+  "a13b10e934a658252105c48a0880084a",
+  "53a49667503ae2e0a82e902b676226db",
+  "1da4d3cf9ec992424e2ce2c382e77e10"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1901561",
