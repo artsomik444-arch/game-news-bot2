@@ -374,8 +374,6 @@
   "https://stopgame.ru/newsdata/74008/simulyator_lavochnika_probably_stolen_poluchil_rozhdestvenskiy_apdeyt"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177827-zhitel-floridy-hotel-povtorit-prestupleniya-iz-gta-6-iz-za-opyaneniya-on-ne-ponimal-gde-igra-a-gde-realnost.html",
-  "https://vgtimes.ru/tech-and-hardware/177828-asus-pokazhet-videokarty-novogo-pokoleniya-na-ces-2027-vozmozhen-anons-rtx-5080-s-24-gb-gddr7.html",
   "https://vgtimes.ru/tech-and-hardware/177832-sony-zapatentovala-ii-shumopodavlenie-dlya-trassirovki-luchey-bez-nakopleniya-dannyh-mezhdu-kadrami.html",
   "https://vgtimes.ru/gaming-news/177835-racers-paradise-dlya-forza-horizon-6-vyydet-21-yanvarya.html",
   "https://vgtimes.ru/gaming-news/177840-neoficialnyy-pk-port-gta-6-prevzoshel-versii-dlya-ps5-pro-i-xbox-series-x-po-proizvoditelnosti.html",
@@ -873,7 +871,9 @@
   "https://vgtimes.ru/gaming-news/178662-v-steam-srazu-pyat-igrystali-navsegda-besplatnymi-est-takticheskaya-fenteziynaya-rpg.html",
   "https://vgtimes.ru/movies-and-tv-series/178666-v-gta-6-mozhno-brosat-sobachi-ekskrementy-v-npc-i-otbivatsya-imi-esli-v-otvet-napadut.html",
   "https://vgtimes.ru/gaming-news/178669-cepochka-dzheylbreyka-ps5-podderzhivaet-proshivki-do-14.40-versiya-14.42-ne-v-spiske.html",
-  "https://vgtimes.ru/gaming-news/178672-neoficialnye-pk-porty-gta-6-za-mesyac-uskorilis-vdvoe-chetyre-sborki-sravnili-na-rtx-5080.html"
+  "https://vgtimes.ru/gaming-news/178672-neoficialnye-pk-porty-gta-6-za-mesyac-uskorilis-vdvoe-chetyre-sborki-sravnili-na-rtx-5080.html",
+  "https://vgtimes.ru/gaming-news/178673-v-rockstar-ne-schitali-sebya-liderami-zhanra-tehnicheskiy-direktor-my-prosto-staralis-derzhatsya-vperedi.html",
+  "https://vgtimes.ru/gaming-news/178671-v-zeverland-poyavyatsya-zombi-s-ognemetami-i-zarazhennye-s-policeyskimi-schitami-ranniy-dostup-startuet-17-fevralya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "cbb5f866ddc2eda2fae241474f406eab",
@@ -1378,7 +1378,6 @@
   "d41f0fc15976c6826c7d919d4af2e363"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901496",
   "post-1901504",
   "post-1901513",
   "post-1901518",
@@ -1877,7 +1876,8 @@
   "post-1902924",
   "post-1902925",
   "post-1902930",
-  "post-1902933"
+  "post-1902933",
+  "post-1902944"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "rmRTDPv5FBQD53ugNNxMo6",
