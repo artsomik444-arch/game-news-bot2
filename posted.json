@@ -366,7 +366,8 @@
   "https://stopgame.ru/newsdata/74000/avtory_piratskogo_vyzhivacha_windrose_pokazali_screenshots_novogo_bioma",
   "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
   "https://stopgame.ru/newsdata/74002/ekshen_platformer_elta_defy_all_gods_ushel_na_zoloto",
-  "https://stopgame.ru/newsdata/74003/avtory_provalnogo_stels_ekshena_thick_as_thieves_vylozhili_ishodnyy_kod_igry"
+  "https://stopgame.ru/newsdata/74003/avtory_provalnogo_stels_ekshena_thick_as_thieves_vylozhili_ishodnyy_kod_igry",
+  "https://stopgame.ru/newsdata/74004/novye_podrobnosti_sacred_last_pixel_of_ancaria"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/gaming-news/177814-razrabotchik-gta-6-larp-ne-stanet-uhudshat-grafiku-radi-slabyh-pk-on-hochet-dobitsya-kachestva-konsolnoy-versii.html",
@@ -1373,10 +1374,6 @@
   "e314f0a541b10303ef7c12d079862857"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901357",
-  "post-1901362",
-  "post-1901388",
-  "post-1901398",
   "post-1901399",
   "post-1901412",
   "post-1901419",
@@ -1872,10 +1869,13 @@
   "post-1902840",
   "post-1902841",
   "post-1902861",
-  "post-1902865"
+  "post-1902865",
+  "post-1902868",
+  "post-1902870",
+  "post-1902871",
+  "post-1902872"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "PPmqbBRMhticEL3zBk2bFg",
   "dwSNSaqkVP9QgrfdGCsZkj",
   "q6W2YX6sg9omFRcKFKaoVD",
   "yrgV2oLxbyMhuXLSZyWmXF",
@@ -2374,7 +2374,8 @@
   "BEvx7ABNrSJirMPHwxf2dC",
   "s2L3u9KthrWdUHt4KKLMgD",
   "GxtkfXc9u9X6ezysZxkc88",
-  "D22z45ud6zRs9moFR6GV2d"
+  "D22z45ud6zRs9moFR6GV2d",
+  "M79NBL7s79dRWmu2kGsC6n"
  ],
  "_meta": {
   "day": "2026-12-25",
