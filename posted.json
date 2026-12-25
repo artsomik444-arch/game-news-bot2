@@ -362,11 +362,10 @@
   "https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga",
   "https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat",
   "https://stopgame.ru/newsdata/73998/lego_the_incredibles_vnezapno_ischezla_iz_steam_pryamo_vo_vremya_rasprodazhi",
-  "https://stopgame.ru/newsdata/73999/v_fable_net_ogranicheniy_po_chislu_suprugov_no_razvod_vletit_v_kopeechku"
+  "https://stopgame.ru/newsdata/73999/v_fable_net_ogranicheniy_po_chislu_suprugov_no_razvod_vletit_v_kopeechku",
+  "https://stopgame.ru/newsdata/74000/avtory_piratskogo_vyzhivacha_windrose_pokazali_screenshots_novogo_bioma"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177806-geardox-sam-nastraivaet-dos-igry-i-puskaet-ii-agentov-v-otladchik.html",
-  "https://vgtimes.ru/gaming-news/177805-vyshla-versiya-0.7.1-vodka-port-gta-vi-poluchil-podderzhku-radeon-i-linux-a-takzhe-tehnologiyu-frame-warp.html",
   "https://vgtimes.ru/gaming-news/177809-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-odna-iz-nih-poluchila-97-polozhitelnyh-otzyvov.html",
   "https://vgtimes.ru/gaming-news/177808-igrok-gta-6-ustroil-safari-na-plyazhe-tolpa-tigrov-i-drugih-zhivotnyh-popala-na-video.html",
   "https://vgtimes.ru/gaming-news/177813-zriteli-povliyayut-na-hod-pokaza-divinity-larian-provedet-interaktivnuyu-demonstraciyu-na-pax-east.html",
@@ -864,11 +863,11 @@
   "https://vgtimes.ru/articles/178636-kogda-vyydet-gta-7-i-vyydet-li-voobsche.html",
   "https://vgtimes.ru/gaming-news/178638-avtor-neoficialnogo-pk-porta-gta-6-vodka-obyavil-o-zakrytii-proekta-razrabotka-i-rasprostranenie-prekraschayutsya.html",
   "https://vgtimes.ru/gaming-news/178640-resident-evil-requiem-sravnili-s-denuvo-i-bez-nee-naskolko-vyros-fps-posle-udaleniya-zaschity.html",
-  "https://vgtimes.ru/gaming-news/178642-superkary-vertolety-i-lodki-v-gta-6-obnaruzhili-sotni-otsutstvuyuschih-modeley-transporta.html"
+  "https://vgtimes.ru/gaming-news/178642-superkary-vertolety-i-lodki-v-gta-6-obnaruzhili-sotni-otsutstvuyuschih-modeley-transporta.html",
+  "https://vgtimes.ru/gaming-news/178644-parasite-mutant-rpg-horror-v-duhe-parasite-eve-poluchila-odobrenie-steam-i-sony-novyy-rolik-pokazal-geympley-i-naryady-geroini.html",
+  "https://vgtimes.ru/gaming-news/178645-fallout-new-vegas-peredelali-v-klassicheskuyu-rpg-s-vidom-sverhu-predstavlen-novyy-mod.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a319073425b96c67c415c2e91bef076c",
-  "539e8aae754768885454231dda852d2a",
   "87ac4bdb69317567bbe6bc92e5845ee4",
   "9a2c5b6f42cb98a0cb12d8ae62acda84",
   "e5cbf895db9d090aff4276338c20456e",
@@ -1366,13 +1365,11 @@
   "833d314635891f642d896f3e6c2b8b37",
   "15d0e9dd6e8bfb2d6259e694e5450c19",
   "2e685665bcd496e0c2617ca36e425651",
-  "8f627636ea5c71eb070a0061f84a3d08"
+  "8f627636ea5c71eb070a0061f84a3d08",
+  "088ea2a44fc7edac10c0c630acb5d6e0",
+  "b2372d254b04afed12d37beb114139b0"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901336",
-  "post-1901340",
-  "post-1901341",
-  "post-1901348",
   "post-1901351",
   "post-1901355",
   "post-1901357",
@@ -1868,7 +1865,11 @@
   "post-1902817",
   "post-1902819",
   "post-1902824",
-  "post-1902825"
+  "post-1902825",
+  "post-1902837",
+  "post-1902838",
+  "post-1902840",
+  "post-1902841"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "rbvKmm7MhdyBY9UXmS9mZM",
