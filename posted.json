@@ -883,7 +883,6 @@
   "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a2b7d0568cd8f9e450cf140f8b40941c",
   "631b79d34f98841cf65347ec01566da9",
   "3d755e91f2d54685369b2f8d5a841b9f",
   "259c2a52513d31ccc43251d73669332b",
@@ -1382,15 +1381,10 @@
   "b4470337752f6859ddec76805fe9960d",
   "a0707642076174eeb87d30d81b8d853a",
   "32e793d2c819f08c9e553c4e86646c00",
-  "bf3f593a50534e97af3c052aaa5da653"
+  "bf3f593a50534e97af3c052aaa5da653",
+  "9ba5fefc2496b6615b2c2321f4ae62f9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901680",
-  "post-1901681",
-  "post-1901682",
-  "post-1901683",
-  "post-1901686",
-  "post-1901687",
   "post-1901688",
   "post-1901689",
   "post-1901694",
@@ -1884,7 +1878,13 @@
   "post-1903059",
   "post-1903068",
   "post-1903069",
-  "post-1903071"
+  "post-1903071",
+  "post-1903077",
+  "post-1903082",
+  "post-1903083",
+  "post-1903084",
+  "post-1903087",
+  "post-1903091"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YVVaYWNAG8MVMQueGWzwbi",
