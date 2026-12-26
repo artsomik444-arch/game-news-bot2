@@ -885,7 +885,6 @@
   "https://vgtimes.ru/gaming-news/178758-novyy-vzlom-crimson-desert-enhanced-ne-trebuet-otklyuchat-zaschitu-windows.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "922cd1d2fddfde1acffcde94dc318a88",
   "71e2a99ca25aff1d04df01d5ceaa9f13",
   "76b207a1e8a89cf1036ae393247bdb92",
   "9747b5e77ede95ff632b123f7cd3d1e0",
@@ -1384,14 +1383,10 @@
   "401a15bbd0d7c5537b88cba6a838f835",
   "ae3d1550c757b135634b0b53f2807c8b",
   "79ae181abbbe6d9186104c8cd93908d4",
-  "28a663fd07b598230bdc56c10b7a9f9e"
+  "28a663fd07b598230bdc56c10b7a9f9e",
+  "3a733d94b47c6c3aef28e2e80d09ad6b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901864",
-  "post-1901865",
-  "post-1901866",
-  "post-1901867",
-  "post-1901868",
   "post-1901869",
   "post-1901871",
   "post-1901872",
@@ -1886,7 +1881,12 @@
   "post-1903285",
   "post-1903287",
   "post-1903291",
-  "post-1903298"
+  "post-1903298",
+  "post-1903299",
+  "post-1903300",
+  "post-1903302",
+  "post-1903303",
+  "post-1903306"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
