@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/177905-radioupravlyaemaya-mashina-iz-rocket-league-ezdit-po-stenam-i-delaet-dvoynoy-pryzhok.html",
   "https://vgtimes.ru/tech-and-hardware/177908-geforce-rtx-3070-ti-vernut-s-chipami-ot-rtx-3080-ti-ih-nashli-v-zapasah-2022-goda.html",
   "https://vgtimes.ru/gaming-news/177912-neyroset-za-45-minut-sozdala-svoy-dead-space-igra-besplatnaya-i-zapuskaetsya-pryamo-v-brauzere.html",
   "https://vgtimes.ru/movies-and-tv-series/177914-vyshel-treyler-rogue-trooper-animacionnogo-filma-rezhissera-varkrafta-na-unreal-engine-5.html",
@@ -880,7 +879,8 @@
   "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html",
   "https://vgtimes.ru/tech-and-hardware/178710-dlya-ps5-zayavlena-podderzhka-dzheylbreyka-na-aktualnoy-proshivke-14.42-no-vzlom-poka-ne-podtverdili.html",
   "https://vgtimes.ru/gaming-news/178711-indi-razrabotchiki-v-yaponii-platyat-nalogi-s-dohodov-kotorye-ne-smogli-poluchit-iz-za-otkaza-bankov.html",
-  "https://vgtimes.ru/gaming-news/178712-v-gta-san-andreas-teper-mozhno-igrat-s-druzyami-pryamo-cherez-brauzer-ili-telegram.html"
+  "https://vgtimes.ru/gaming-news/178712-v-gta-san-andreas-teper-mozhno-igrat-s-druzyami-pryamo-cherez-brauzer-ili-telegram.html",
+  "https://vgtimes.ru/gaming-news/178715-mgba-0.11.0-pozvolyaet-zapuskat-igry-s-glavnogo-ekrana-3ds-i-vita.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "259c2a52513d31ccc43251d73669332b",
@@ -1385,7 +1385,6 @@
   "927c94d02c536118d2e22ccd437cc61c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901707",
   "post-1901709",
   "post-1901711",
   "post-1901715",
@@ -1884,10 +1883,10 @@
   "post-1903115",
   "post-1903116",
   "post-1903119",
-  "post-1903120"
+  "post-1903120",
+  "post-1903129"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "xVeZJwpJHhuvDSTskKjJXo",
   "8SZSmUgDy5VaYvJvpaLW4J",
   "2u4b4b7ZPQgrYf36djdsAM",
   "r4own8tumtkkedVccUc7sc",
@@ -2386,7 +2385,8 @@
   "FUpvZbA8at32eSgs7viH2U",
   "maFTi53na3C2aLdgUAXiLh",
   "PFubDjoWmuQRk2D2rufn5a",
-  "vr9e3uWKk8DnRM9WSMTqrE"
+  "vr9e3uWKk8DnRM9WSMTqrE",
+  "DyfgLjveMzdGF3mtL9paFU"
  ],
  "_meta": {
   "day": "2026-12-26",
