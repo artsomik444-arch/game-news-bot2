@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177924-fanatskie-versii-gta-6-dlya-pk-mogut-uskorit-oficialnyy-reliz-igry.html",
   "https://vgtimes.ru/gaming-news/177927-mayami-hit-zarabotal-okolo-5-millionov-dollarov-za-vecher-posvyaschennyy-gta-vi.html",
   "https://vgtimes.ru/gaming-news/177930-neoficialnyy-pk-port-gta-6-project-kovak-oboshel-vodka-v-reytinge-no-igroki-osparivayut-rezultaty.html",
   "https://vgtimes.ru/gaming-news/177920-v-reanimal-vyshlo-dlc-red-flags-igroki-snova-sygrayut-za-uznicu-i-soldatku-v-zabroshennom-ofise.html",
@@ -880,7 +879,8 @@
   "https://vgtimes.ru/gaming-news/178723-raskryta-desyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-aaa-shuter-ot-avtorov-dishonored-i-prey.html",
   "https://vgtimes.ru/free/178727-do-12-yanvarya-v-steam-mozhno-besplatno-zabrat-i-missed-the-apocalypse-posle-igra-stanet-platnoy.html",
   "https://vgtimes.ru/gaming-news/178721-memoria-stala-dostupna-besplatno-v-gog-do-28-dekabrya-kvest-o-dvuh-geroyah-chi-sudby-razdeleny-pyatyu-vekami.html",
-  "https://vgtimes.ru/gaming-news/178730-v-fable-mozhno-budet-zavesti-skolko-ugodno-romanov-no-izmeny-obernutsya-shantazhom-i-razvodami.html"
+  "https://vgtimes.ru/gaming-news/178730-v-fable-mozhno-budet-zavesti-skolko-ugodno-romanov-no-izmeny-obernutsya-shantazhom-i-razvodami.html",
+  "https://vgtimes.ru/gaming-news/178732-v-world-of-warcraft-midnight-i-wow-forever-razdayut-prazdnichnye-podarki-do-2-yanvarya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "5c23972dda840899f151e3341eace98e",
@@ -1385,9 +1385,6 @@
   "4360159093c2c2ae517a2ce845022326"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901791",
-  "post-1901792",
-  "post-1901797",
   "post-1901799",
   "post-1901800",
   "post-1901802",
@@ -1884,10 +1881,12 @@
   "post-1903168",
   "post-1903170",
   "post-1903172",
-  "post-1903173"
+  "post-1903173",
+  "post-1903177",
+  "post-1903182",
+  "post-1903183"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "YJUcQarjMwZxATbxNd3a6T",
   "PULgwNpCGqYeJch9AjFzV5",
   "DDXvUEFEbsgHxCCfKCEyQU",
   "wjidn9prFgzagyvUToDwPg",
@@ -2386,7 +2385,8 @@
   "DyfgLjveMzdGF3mtL9paFU",
   "L2CymnFN9Ye8NQM75EMAJP",
   "hp3fxY4x6G3naotqJgmodF",
-  "DdWALrGkQisfvxrMjAKbLR"
+  "DdWALrGkQisfvxrMjAKbLR",
+  "PTYmT5FspR4rYB6P8ejPQd"
  ],
  "_meta": {
   "day": "2026-12-26",
