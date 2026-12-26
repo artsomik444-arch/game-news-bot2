@@ -381,8 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html",
-  "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
   "https://vgtimes.ru/gaming-news/177943-jackbox-partyverse-vyydet-bez-konsoli-telefony-zamenyat-kontrollery.html",
   "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html",
   "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html",
@@ -880,7 +878,9 @@
   "https://vgtimes.ru/movies-and-tv-series/178737-serial-garri-potter-poluchil-86-na-rotten-tomatoes-no-the-independent-postavila-emu-2-iz-5.html",
   "https://vgtimes.ru/gaming-news/178743-mod-dlya-neoficialnogo-porta-gta-6-pozvolyaet-begat-po-okeanu-so-skorostyu-do-500-kmch.html",
   "https://vgtimes.ru/movies-and-tv-series/178742-eva-grin-sygraet-ofeliyu-v-tretem-sezone-uensdey-premera-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/178744-prodavec-gamestop-otgovoril-ot-ps5-pro-za-1400-i-nazval-gta-6-skuchnoy.html"
+  "https://vgtimes.ru/gaming-news/178744-prodavec-gamestop-otgovoril-ot-ps5-pro-za-1400-i-nazval-gta-6-skuchnoy.html",
+  "https://vgtimes.ru/gaming-news/178747-v-gta-6-obnaruzhili-postarevshih-klonov-dzheysona-i-lusii.html",
+  "https://vgtimes.ru/tech-and-hardware/178746-neushade-obeschaet-trassirovku-puti-pri-60-fps-na-rtx-4070-dvizhok-ispolzuet-neyroseti-s-10-tysyachami-parametrov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "6a982882d5d496cfde68f8ed25ef9539",
@@ -1385,7 +1385,6 @@
   "21d4c6b0f171333bab11f6d488fb21a4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901829",
   "post-1901830",
   "post-1901840",
   "post-1901842",
@@ -1884,7 +1883,8 @@
   "post-1903225",
   "post-1903232",
   "post-1903234",
-  "post-1903239"
+  "post-1903239",
+  "post-1903244"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
