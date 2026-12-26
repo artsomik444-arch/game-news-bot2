@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177906-donkey-kong-bananza-zapustili-na-modificirovannoy-switch-1-ponadobilis-razgon-i-szhatie-pamyati.html",
   "https://vgtimes.ru/movies-and-tv-series/177909-treyler-narnii-plemyannik-charodeya-zvuchit-pod-led-zeppelin-aslana-ozvuchila-meril-strip.html",
   "https://vgtimes.ru/video-game-previews/177925-prevyu-gold-gold-adventure-gold.html",
   "https://vgtimes.ru/tech-and-hardware/177905-radioupravlyaemaya-mashina-iz-rocket-league-ezdit-po-stenam-i-delaet-dvoynoy-pryzhok.html",
@@ -880,7 +879,8 @@
   "https://vgtimes.ru/movies-and-tv-series/178702-premera-garri-pottera-na-hbo-max-zvuk-byl-a-izobrazhenie-rassypalos-na-pikseli.html",
   "https://vgtimes.ru/gaming-news/178703-calico-besplatno-razdayut-v-epic-games-store-na-android-simulyator-koshachego-kafe.html",
   "https://vgtimes.ru/gaming-news/178707-vodka-continued-1.0.2-vyshel-posle-zakrytiya-vodka-422-fps-na-rtx-4070-super-v-versii-1.0.0.html",
-  "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html"
+  "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html",
+  "https://vgtimes.ru/tech-and-hardware/178710-dlya-ps5-zayavlena-podderzhka-dzheylbreyka-na-aktualnoy-proshivke-14.42-no-vzlom-poka-ne-podtverdili.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "631b79d34f98841cf65347ec01566da9",
@@ -1385,10 +1385,6 @@
   "9ba5fefc2496b6615b2c2321f4ae62f9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901688",
-  "post-1901689",
-  "post-1901694",
-  "post-1901695",
   "post-1901699",
   "post-1901703",
   "post-1901704",
@@ -1884,10 +1880,13 @@
   "post-1903083",
   "post-1903084",
   "post-1903087",
-  "post-1903091"
+  "post-1903091",
+  "post-1903092",
+  "post-1903094",
+  "post-1903095",
+  "post-1903101"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "YVVaYWNAG8MVMQueGWzwbi",
   "xVeZJwpJHhuvDSTskKjJXo",
   "8SZSmUgDy5VaYvJvpaLW4J",
   "2u4b4b7ZPQgrYf36djdsAM",
@@ -2386,7 +2385,8 @@
   "ZndzgQvRWXchEs5veq2bgc",
   "FUpvZbA8at32eSgs7viH2U",
   "maFTi53na3C2aLdgUAXiLh",
-  "PFubDjoWmuQRk2D2rufn5a"
+  "PFubDjoWmuQRk2D2rufn5a",
+  "vr9e3uWKk8DnRM9WSMTqrE"
  ],
  "_meta": {
   "day": "2026-12-26",
