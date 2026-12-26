@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177938-v-tainted-grail-a-king-foretold-zaklinaniya-sobirayut-iz-komponentov-reliz-vesnoy-2027-goda.html",
   "https://vgtimes.ru/articles/177937-moy-igrovoy-2026-y.html",
   "https://vgtimes.ru/gaming-news/177941-v-gta-6-uprostili-animacii-sluchaynyh-vstrech-chtoby-oni-ne-vyglyadeli-chuzherodno-na-fone-ostalnoy-igry.html",
   "https://vgtimes.ru/gaming-news/177945-neoficialnaya-gta-vice-city-stories-vyshla-na-pc-besplatno-posle-vnimaniya-yuristov-rockstar-treylery-udalili.html",
@@ -880,11 +879,10 @@
   "https://vgtimes.ru/gaming-news/178738-take-two-podala-zayavku-na-sixm-vozmozhnyy-analog-fivem-dlya-gta-vi.html",
   "https://vgtimes.ru/gaming-news/178740-mafia-ii-teper-mozhno-zapustit-v-brauzere-rabotaet-v-1080p-i-60-fps.html",
   "https://vgtimes.ru/movies-and-tv-series/178737-serial-garri-potter-poluchil-86-na-rotten-tomatoes-no-the-independent-postavila-emu-2-iz-5.html",
-  "https://vgtimes.ru/gaming-news/178743-mod-dlya-neoficialnogo-porta-gta-6-pozvolyaet-begat-po-okeanu-so-skorostyu-do-500-kmch.html"
+  "https://vgtimes.ru/gaming-news/178743-mod-dlya-neoficialnogo-porta-gta-6-pozvolyaet-begat-po-okeanu-so-skorostyu-do-500-kmch.html",
+  "https://vgtimes.ru/movies-and-tv-series/178742-eva-grin-sygraet-ofeliyu-v-tretem-sezone-uensdey-premera-v-2027-godu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "36b37ba1fee0ff40cd2c89882b3592fc",
-  "103e25a3e325333cb2f5bede3d6c22cb",
   "6a982882d5d496cfde68f8ed25ef9539",
   "4cf0483df54fa57c44fc391b99b90bc3",
   "85abb289484861200ab6d4f0e5ef0087",
@@ -1382,11 +1380,11 @@
   "3f1bdc9a2bd4d4f8c0a62c80e03ac270",
   "e1c86bf07690ac61e72baedf7fe43926",
   "0a3e4d7b872652dd6f3cf4a65c4403c7",
-  "9245be09293a17a7afe90a5e8e919737"
+  "9245be09293a17a7afe90a5e8e919737",
+  "803a052061641f6fea6a5fade7e34741",
+  "21d4c6b0f171333bab11f6d488fb21a4"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901827",
-  "post-1901828",
   "post-1901829",
   "post-1901830",
   "post-1901840",
@@ -1884,7 +1882,9 @@
   "post-1903221",
   "post-1903223",
   "post-1903225",
-  "post-1903232"
+  "post-1903232",
+  "post-1903234",
+  "post-1903239"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
