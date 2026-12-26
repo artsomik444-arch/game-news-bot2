@@ -382,10 +382,10 @@
   "https://stopgame.ru/newsdata/74016/v_fortnite_dobavyat_geroev_iz_vlastelina_kolec",
   "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa",
   "https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god",
-  "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi"
+  "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi",
+  "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/177963-gta-vi-zapustili-na-iphone-18-pro-cherez-emulyator-igra-vydaet-68-kadrov-v-sekundu.html",
   "https://vgtimes.ru/gaming-news/177965-posle-preduprezhdeniya-nihon-falcom-o-piratstve-propal-fanatskiy-arhiv-towadb.html",
   "https://vgtimes.ru/gaming-news/177967-take-two-trebuet-udalit-12-repozitoriev-s-portami-gta-6-i-bolee-1600-forkov-na-github.html",
   "https://vgtimes.ru/news/177969-huang-priznalsya-v-svyazyah-s-inostrankami-no-ne-nazval-dat-kongress-ischet-protivorechiya-v-ego-pokazaniyah.html",
@@ -884,11 +884,10 @@
   "https://vgtimes.ru/gaming-news/178761-halyava-v-egs-razdayut-kooperativnyy-horror-pro-podrostkov-v-lesu.html",
   "https://vgtimes.ru/guides/178763-modifikatory-2-sezona-v-escape-from-tarkov-spisok-i-kakie-vybrat.html",
   "https://vgtimes.ru/gaming-news/178762-v-ananta-pokazali-hakerskuyu-mehaniku-v-duhe-watch-dogs-reliz-15-yanvarya-2027-goda.html",
-  "https://vgtimes.ru/tech-and-hardware/178765-portativnaya-xbox-series-s-s-amoled-ekranom-i-dvumya-ssd-rabotaet-chas-v-gta-6-ot-akkumulyatora.html"
+  "https://vgtimes.ru/tech-and-hardware/178765-portativnaya-xbox-series-s-s-amoled-ekranom-i-dvumya-ssd-rabotaet-chas-v-gta-6-ot-akkumulyatora.html",
+  "https://vgtimes.ru/gaming-news/178766-saundtrek-gta-6-nabral-1-mlrd-proslushivaniy-na-spotify.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ec74bf9fc146d03ad0c20349d9c27462",
-  "624cd521f55eb17782498b434f823012",
   "4cecd5ff3333ad040115f17266bcfbeb",
   "3182e7e1ba8bc1e98d6ca44d05c0e40b",
   "d9d6a26c8f6e4b17d9a271a40695424a",
@@ -1386,11 +1385,11 @@
   "1bd7efcbd6a8ee08aa079a4b38c1aa52",
   "61f7f92d0263cbeabbb2d1ace1181b9c",
   "3450b41588af2eaa7cdf6531a3a0da1f",
-  "1f7c4d650d0c551045657dc8274c0416"
+  "1f7c4d650d0c551045657dc8274c0416",
+  "439fd720a74e7009b1f04c805886b462",
+  "058f9d732027fb60c6d5d420224ffdfc"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901890",
-  "post-1901898",
   "post-1901900",
   "post-1901901",
   "post-1901903",
@@ -1888,7 +1887,9 @@
   "post-1903328",
   "post-1903333",
   "post-1903334",
-  "post-1903335"
+  "post-1903335",
+  "post-1903345",
+  "post-1903347"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
@@ -2393,7 +2394,7 @@
   "eSVaHBCmx7XEACKG8mgjDX"
  ],
  "_meta": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "count": 0,
   "next_after": 1797150097.7415457
  }
