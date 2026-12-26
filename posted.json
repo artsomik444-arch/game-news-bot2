@@ -885,10 +885,6 @@
   "https://vgtimes.ru/gaming-news/178755-neoficialnyy-pk-port-gta-6-vipt-poluchil-trassirovku-puti-s-vosemyu-otskokami-sveta.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a89d16ffa6ffb55a8b96bf020103a4f4",
-  "17999c0f6c23b9915ba023ddb4e9d4d6",
-  "7c7663a4b84e3ca62d223442f950b6d1",
-  "b41e00e283a8dc5b957b58b234bea9a1",
   "e579bedc6cbd774642e0ef8eb2160dd5",
   "e9e94c0bd4c8c4bd3708e1b99fa225fc",
   "7fb3a1d75833657db0b33c2b7bd59ca6",
@@ -1384,11 +1380,13 @@
   "c76690ea169ffb23a1fe430bcb2fcfe0",
   "3251dd117593775b715892c114a2ab0d",
   "8b297ff404d0fb7d0ece09cfecfcb801",
-  "ffd4c552a19f626d77d2edf4b45f912c"
+  "ffd4c552a19f626d77d2edf4b45f912c",
+  "a94a7c879e33a9d283b42848d4036974",
+  "f2d5d32b05d18c2c2345611b0a8915d0",
+  "2a30ae573452651e4dfdedfe9f9a91d8",
+  "b4e4e859f40bfce7e03cddfa6231fda1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901853",
-  "post-1901856",
   "post-1901858",
   "post-1901862",
   "post-1901864",
@@ -1886,7 +1884,9 @@
   "post-1903270",
   "post-1903276",
   "post-1903277",
-  "post-1903279"
+  "post-1903279",
+  "post-1903285",
+  "post-1903287"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
