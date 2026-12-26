@@ -388,7 +388,6 @@
   "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177980-v-warrants-a-ready-or-not-story-detektiv-rassleduet-delo-v-odinochku.html",
   "https://vgtimes.ru/gaming-news/177975-v-payday-aces-high-dobavili-besplatnoe-ograblenie-coup-de-grce-i-vypustili-patch-1.3.html",
   "https://vgtimes.ru/gaming-news/177981-pragmata-prodala-tri-milliona-kopiy-vtoroy-million-razoshelsya-za-16-dney-posle-reliza.html",
   "https://vgtimes.ru/free/177984-nochnaya-dostavka-pisem-mertvym-v-courier-of-the-dead-stanovitsya-vse-opasnee.html",
@@ -887,11 +886,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178768-dzhoan-rouling-pohvalila-paapu-essedu-za-rol-sneypa-i-nazvala-ego-vzglyad-na-personazha-blestyaschim.html",
   "https://vgtimes.ru/gaming-news/178771-v-roblox-vernulos-sobytie-giftsplosion-spustya-desyat-let-besplatnye-podarki-do-31-dekabrya.html",
   "https://vgtimes.ru/gaming-news/178772-mod-dlya-gta-v-dobavil-detalnuyu-deformaciyu-avtomobiley.html",
-  "https://vgtimes.ru/gaming-news/178773-v-hronikah-mirtany-arholos-2.0-novye-repliki-ozvuchili-neyrosetyu-a-starye-zapisi-sohranili.html"
+  "https://vgtimes.ru/gaming-news/178773-v-hronikah-mirtany-arholos-2.0-novye-repliki-ozvuchili-neyrosetyu-a-starye-zapisi-sohranili.html",
+  "https://vgtimes.ru/gaming-news/178775-v-gta-iv-vyshel-mod-co-op-iv-teper-v-syuzhet-i-mini-igry-mozhno-igrat-vdvoem-na-odnom-ekrane.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0ef39aafc35c3e81530978ff49b2b132",
-  "c0f9722491c05e8afac7e738c80868ca",
   "f5f66e5b60e53b6f8b61967378711e26",
   "c534c86cc8cd64687269d79cb8c098b8",
   "7ea0bee96e80e37b2633470af9b77e28",
@@ -1389,11 +1387,11 @@
   "c0c292164d921a50270e26298c74112e",
   "3c494ae3eb60cf6f3c51e046016c8eab",
   "437660b98c8e7ed7345a0be3738b5241",
-  "a1be1d9d7c05a724cb45fccaeb9a6904"
+  "a1be1d9d7c05a724cb45fccaeb9a6904",
+  "3f541ba5fd809298137f2ec8e9c307c0",
+  "458ab4473200b55acd5e00e13d35187d"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901927",
-  "post-1901928",
   "post-1901929",
   "post-1901930",
   "post-1901932",
@@ -1891,7 +1889,9 @@
   "post-1903378",
   "post-1903383",
   "post-1903384",
-  "post-1903387"
+  "post-1903387",
+  "post-1903395",
+  "post-1903397"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
