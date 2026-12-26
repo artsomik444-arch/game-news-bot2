@@ -383,8 +383,6 @@
   "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177954-gta-6-poluchila-vosem-nominaciy-na-new-york-game-awards-2027-vklyuchaya-igru-goda-i-akterskie-roli.html",
-  "https://vgtimes.ru/gaming-news/177955-kitayskie-platformy-zapretili-strimy-gta-vi-iz-za-otsutstviya-licenzii.html",
   "https://vgtimes.ru/gaming-news/177957-watch-dogs-legion-poluchit-directors-cut-s-novym-kontentom-v-pervoy-polovine-2027-goda.html",
   "https://vgtimes.ru/gaming-news/177958-soldaty-v-defilade-sami-evakuiruyut-ranenyh-na-nosilkah.html",
   "https://vgtimes.ru/gaming-news/177960-v-besplatnyh-igrah-roblox-nelzya-otklyuchit-reklamu-razrabotchiki-poluchat-70-dohoda.html",
@@ -882,10 +880,11 @@
   "https://vgtimes.ru/gaming-news/178752-v-ishodnikah-sonic-2-nashli-testovogo-naparnika-tanuki-do-poyavleniya-teylza.html",
   "https://vgtimes.ru/gaming-news/178753-besplatnaya-demoversiya-ashfield-hollow-stala-dostupna.html",
   "https://vgtimes.ru/gaming-news/178755-neoficialnyy-pk-port-gta-6-vipt-poluchil-trassirovku-puti-s-vosemyu-otskokami-sveta.html",
-  "https://vgtimes.ru/gaming-news/178758-novyy-vzlom-crimson-desert-enhanced-ne-trebuet-otklyuchat-zaschitu-windows.html"
+  "https://vgtimes.ru/gaming-news/178758-novyy-vzlom-crimson-desert-enhanced-ne-trebuet-otklyuchat-zaschitu-windows.html",
+  "https://vgtimes.ru/gaming-news/178760-victory-bogdy-dobavil-podderzhku-dlss-i-trassirovki-luchey-dlya-rtx-gtx-rabotayut-bez-nih.html",
+  "https://vgtimes.ru/gaming-news/178761-halyava-v-egs-razdayut-kooperativnyy-horror-pro-podrostkov-v-lesu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9747b5e77ede95ff632b123f7cd3d1e0",
   "043c8caf16645c7d2fc451f83b8dd16b",
   "4d3674f15d8ed6eaebc9e794904a8f42",
   "9c2a7ddf055b67a099ac4e8344d2a45e",
@@ -1384,11 +1383,10 @@
   "28a663fd07b598230bdc56c10b7a9f9e",
   "3a733d94b47c6c3aef28e2e80d09ad6b",
   "3f602a0726f0832b757e78014875c2a3",
-  "b6f6cbfeebd43e494c9fe8df54909b9b"
+  "b6f6cbfeebd43e494c9fe8df54909b9b",
+  "3429a209ea98f4fe8be4f1a5d319e45f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901874",
-  "post-1901875",
   "post-1901877",
   "post-1901878",
   "post-1901879",
@@ -1886,7 +1884,9 @@
   "post-1903306",
   "post-1903310",
   "post-1903312",
-  "post-1903314"
+  "post-1903314",
+  "post-1903316",
+  "post-1903317"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
