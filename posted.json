@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177932-v-steam-mozhno-besplatno-skachat-sbox-ot-sozdateley-garrys-mod-ranshe-igra-stoila-465-rubley.html",
   "https://vgtimes.ru/gaming-news/177761-dostizhenie-v-gta-6-s-nenormativnoy-leksikoy-vyzvalo-massovye-blokirovki-na-xbox.html",
   "https://vgtimes.ru/gaming-news/177939-vampire-survivors-poluchit-krossover-s-terraria.html",
   "https://vgtimes.ru/gaming-news/177938-v-tainted-grail-a-king-foretold-zaklinaniya-sobirayut-iz-komponentov-reliz-vesnoy-2027-goda.html",
@@ -880,7 +879,8 @@
   "https://vgtimes.ru/gaming-news/178732-v-world-of-warcraft-midnight-i-wow-forever-razdayut-prazdnichnye-podarki-do-2-yanvarya.html",
   "https://vgtimes.ru/cheats/178734-kody-dlya-stand-out-v-roblox.html",
   "https://vgtimes.ru/gaming-news/178733-terraria-unbound-perenosit-igru-v-polnocennoe-3d-s-osyu-z-teper-mozhno-proyti-do-lunnogo-lorda.html",
-  "https://vgtimes.ru/gaming-news/178738-take-two-podala-zayavku-na-sixm-vozmozhnyy-analog-fivem-dlya-gta-vi.html"
+  "https://vgtimes.ru/gaming-news/178738-take-two-podala-zayavku-na-sixm-vozmozhnyy-analog-fivem-dlya-gta-vi.html",
+  "https://vgtimes.ru/gaming-news/178740-mafia-ii-teper-mozhno-zapustit-v-brauzere-rabotaet-v-1080p-i-60-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "eb5ef907505754a69e856123cbabf3ad",
@@ -1385,9 +1385,6 @@
   "ffc53e40107d7fe4448f8aea58c39f15"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901813",
-  "post-1901814",
-  "post-1901820",
   "post-1901821",
   "post-1901822",
   "post-1901824",
@@ -1884,7 +1881,10 @@
   "post-1903197",
   "post-1903203",
   "post-1903205",
-  "post-1903207"
+  "post-1903207",
+  "post-1903209",
+  "post-1903210",
+  "post-1903214"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "wjidn9prFgzagyvUToDwPg",
