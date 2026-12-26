@@ -383,11 +383,10 @@
   "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa",
   "https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god",
   "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi",
-  "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012"
+  "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012",
+  "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/177969-huang-priznalsya-v-svyazyah-s-inostrankami-no-ne-nazval-dat-kongress-ischet-protivorechiya-v-ego-pokazaniyah.html",
-  "https://vgtimes.ru/cheats/177976-kody-dlya-grow-wings.html",
   "https://vgtimes.ru/cheats/177978-kody-dlya-build-an-ai.html",
   "https://vgtimes.ru/movies-and-tv-series/177982-ocenki-mstiteley-doktor-dum-49-na-rotten-tomatoes-i-hudshiy-rezultat-sredi-filmov-o-mstitelyah.html",
   "https://vgtimes.ru/gaming-news/177980-v-warrants-a-ready-or-not-story-detektiv-rassleduet-delo-v-odinochku.html",
@@ -885,7 +884,9 @@
   "https://vgtimes.ru/tech-and-hardware/178765-portativnaya-xbox-series-s-s-amoled-ekranom-i-dvumya-ssd-rabotaet-chas-v-gta-6-ot-akkumulyatora.html",
   "https://vgtimes.ru/gaming-news/178766-saundtrek-gta-6-nabral-1-mlrd-proslushivaniy-na-spotify.html",
   "https://vgtimes.ru/gaming-news/178767-v-steam-vyshla-publichnaya-demoversiya-remeyka-thorny-times-est-russkiy-i-tri-polnocennyh-scenariya.html",
-  "https://vgtimes.ru/guides/178770-giftsplosion-v-roblox-kak-poluchit-besplatnye-novogodnie-podarki.html"
+  "https://vgtimes.ru/guides/178770-giftsplosion-v-roblox-kak-poluchit-besplatnye-novogodnie-podarki.html",
+  "https://vgtimes.ru/movies-and-tv-series/178768-dzhoan-rouling-pohvalila-paapu-essedu-za-rol-sneypa-i-nazvala-ego-vzglyad-na-personazha-blestyaschim.html",
+  "https://vgtimes.ru/gaming-news/178771-v-roblox-vernulos-sobytie-giftsplosion-spustya-desyat-let-besplatnye-podarki-do-31-dekabrya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c3e1eaba1bea3d33842ad954a14759db",
@@ -1390,7 +1391,6 @@
   "c0c292164d921a50270e26298c74112e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901904",
   "post-1901913",
   "post-1901914",
   "post-1901915",
@@ -1889,7 +1889,8 @@
   "post-1903347",
   "post-1903356",
   "post-1903360",
-  "post-1903361"
+  "post-1903361",
+  "post-1903365"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
