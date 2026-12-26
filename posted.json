@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177920-v-reanimal-vyshlo-dlc-red-flags-igroki-snova-sygrayut-za-uznicu-i-soldatku-v-zabroshennom-ofise.html",
   "https://vgtimes.ru/gaming-news/177932-v-steam-mozhno-besplatno-skachat-sbox-ot-sozdateley-garrys-mod-ranshe-igra-stoila-465-rubley.html",
   "https://vgtimes.ru/gaming-news/177761-dostizhenie-v-gta-6-s-nenormativnoy-leksikoy-vyzvalo-massovye-blokirovki-na-xbox.html",
   "https://vgtimes.ru/gaming-news/177939-vampire-survivors-poluchit-krossover-s-terraria.html",
@@ -880,11 +879,10 @@
   "https://vgtimes.ru/gaming-news/178730-v-fable-mozhno-budet-zavesti-skolko-ugodno-romanov-no-izmeny-obernutsya-shantazhom-i-razvodami.html",
   "https://vgtimes.ru/gaming-news/178732-v-world-of-warcraft-midnight-i-wow-forever-razdayut-prazdnichnye-podarki-do-2-yanvarya.html",
   "https://vgtimes.ru/cheats/178734-kody-dlya-stand-out-v-roblox.html",
-  "https://vgtimes.ru/gaming-news/178733-terraria-unbound-perenosit-igru-v-polnocennoe-3d-s-osyu-z-teper-mozhno-proyti-do-lunnogo-lorda.html"
+  "https://vgtimes.ru/gaming-news/178733-terraria-unbound-perenosit-igru-v-polnocennoe-3d-s-osyu-z-teper-mozhno-proyti-do-lunnogo-lorda.html",
+  "https://vgtimes.ru/gaming-news/178738-take-two-podala-zayavku-na-sixm-vozmozhnyy-analog-fivem-dlya-gta-vi.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5c23972dda840899f151e3341eace98e",
-  "804626e8be63e7492e43bcbff871037a",
   "c49c054f27f4f81b5bc02cea4a338293",
   "0e4cd87868f3205f3ffaab56df05c39b",
   "d056b781d4f040d1f4eda4aa17ba62e6",
@@ -1382,7 +1380,9 @@
   "659b3eb312ce96806a1a1419ec5bf369",
   "be44996ada13ed35dcc6ec22f79bafe9",
   "2e6e487c3a5514c86eac2bf0ce1321b9",
-  "4360159093c2c2ae517a2ce845022326"
+  "4360159093c2c2ae517a2ce845022326",
+  "f6576a2c15e3e5c21005ac941e9f8f57",
+  "a115ea3016a0fced42936d2fac97156d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1901800",
@@ -1887,8 +1887,6 @@
   "post-1903186"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "PULgwNpCGqYeJch9AjFzV5",
-  "DDXvUEFEbsgHxCCfKCEyQU",
   "wjidn9prFgzagyvUToDwPg",
   "UcHJJ9BmJHXyF46iNtSkse",
   "YmiTkCM5qr65Rum5Ejc9sU",
@@ -2386,7 +2384,9 @@
   "L2CymnFN9Ye8NQM75EMAJP",
   "hp3fxY4x6G3naotqJgmodF",
   "DdWALrGkQisfvxrMjAKbLR",
-  "PTYmT5FspR4rYB6P8ejPQd"
+  "PTYmT5FspR4rYB6P8ejPQd",
+  "9NRNoZXmcwAfhbmGA2d8Z5",
+  "jzbcxaFqXJpE3KkZrujh6D"
  ],
  "_meta": {
   "day": "2026-12-26",
