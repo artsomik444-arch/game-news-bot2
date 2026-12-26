@@ -384,8 +384,6 @@
   "https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177957-watch-dogs-legion-poluchit-directors-cut-s-novym-kontentom-v-pervoy-polovine-2027-goda.html",
-  "https://vgtimes.ru/gaming-news/177958-soldaty-v-defilade-sami-evakuiruyut-ranenyh-na-nosilkah.html",
   "https://vgtimes.ru/gaming-news/177960-v-besplatnyh-igrah-roblox-nelzya-otklyuchit-reklamu-razrabotchiki-poluchat-70-dohoda.html",
   "https://vgtimes.ru/tech-and-hardware/177963-gta-vi-zapustili-na-iphone-18-pro-cherez-emulyator-igra-vydaet-68-kadrov-v-sekundu.html",
   "https://vgtimes.ru/gaming-news/177965-posle-preduprezhdeniya-nihon-falcom-o-piratstve-propal-fanatskiy-arhiv-towadb.html",
@@ -883,7 +881,9 @@
   "https://vgtimes.ru/gaming-news/178755-neoficialnyy-pk-port-gta-6-vipt-poluchil-trassirovku-puti-s-vosemyu-otskokami-sveta.html",
   "https://vgtimes.ru/gaming-news/178758-novyy-vzlom-crimson-desert-enhanced-ne-trebuet-otklyuchat-zaschitu-windows.html",
   "https://vgtimes.ru/gaming-news/178760-victory-bogdy-dobavil-podderzhku-dlss-i-trassirovki-luchey-dlya-rtx-gtx-rabotayut-bez-nih.html",
-  "https://vgtimes.ru/gaming-news/178761-halyava-v-egs-razdayut-kooperativnyy-horror-pro-podrostkov-v-lesu.html"
+  "https://vgtimes.ru/gaming-news/178761-halyava-v-egs-razdayut-kooperativnyy-horror-pro-podrostkov-v-lesu.html",
+  "https://vgtimes.ru/guides/178763-modifikatory-2-sezona-v-escape-from-tarkov-spisok-i-kakie-vybrat.html",
+  "https://vgtimes.ru/gaming-news/178762-v-ananta-pokazali-hakerskuyu-mehaniku-v-duhe-watch-dogs-reliz-15-yanvarya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "9c2a7ddf055b67a099ac4e8344d2a45e",
@@ -1388,7 +1388,6 @@
   "61f7f92d0263cbeabbb2d1ace1181b9c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901885",
   "post-1901886",
   "post-1901888",
   "post-1901889",
@@ -1887,7 +1886,8 @@
   "post-1903317",
   "post-1903319",
   "post-1903320",
-  "post-1903321"
+  "post-1903321",
+  "post-1903328"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
