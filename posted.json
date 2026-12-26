@@ -384,10 +384,10 @@
   "https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god",
   "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi",
   "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012",
-  "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods"
+  "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
+  "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177982-ocenki-mstiteley-doktor-dum-49-na-rotten-tomatoes-i-hudshiy-rezultat-sredi-filmov-o-mstitelyah.html",
   "https://vgtimes.ru/gaming-news/177980-v-warrants-a-ready-or-not-story-detektiv-rassleduet-delo-v-odinochku.html",
   "https://vgtimes.ru/gaming-news/177975-v-payday-aces-high-dobavili-besplatnoe-ograblenie-coup-de-grce-i-vypustili-patch-1.3.html",
   "https://vgtimes.ru/gaming-news/177981-pragmata-prodala-tri-milliona-kopiy-vtoroy-million-razoshelsya-za-16-dney-posle-reliza.html",
@@ -886,10 +886,10 @@
   "https://vgtimes.ru/guides/178770-giftsplosion-v-roblox-kak-poluchit-besplatnye-novogodnie-podarki.html",
   "https://vgtimes.ru/movies-and-tv-series/178768-dzhoan-rouling-pohvalila-paapu-essedu-za-rol-sneypa-i-nazvala-ego-vzglyad-na-personazha-blestyaschim.html",
   "https://vgtimes.ru/gaming-news/178771-v-roblox-vernulos-sobytie-giftsplosion-spustya-desyat-let-besplatnye-podarki-do-31-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/178772-mod-dlya-gta-v-dobavil-detalnuyu-deformaciyu-avtomobiley.html"
+  "https://vgtimes.ru/gaming-news/178772-mod-dlya-gta-v-dobavil-detalnuyu-deformaciyu-avtomobiley.html",
+  "https://vgtimes.ru/gaming-news/178773-v-hronikah-mirtany-arholos-2.0-novye-repliki-ozvuchili-neyrosetyu-a-starye-zapisi-sohranili.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4c1b7b51abe3695f24bd01e8dd191e60",
   "0ef39aafc35c3e81530978ff49b2b132",
   "c0f9722491c05e8afac7e738c80868ca",
   "f5f66e5b60e53b6f8b61967378711e26",
@@ -1388,13 +1388,10 @@
   "3244cdbaac2ad47b9add4be31459e98e",
   "c0c292164d921a50270e26298c74112e",
   "3c494ae3eb60cf6f3c51e046016c8eab",
-  "437660b98c8e7ed7345a0be3738b5241"
+  "437660b98c8e7ed7345a0be3738b5241",
+  "a1be1d9d7c05a724cb45fccaeb9a6904"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901915",
-  "post-1901919",
-  "post-1901922",
-  "post-1901926",
   "post-1901927",
   "post-1901928",
   "post-1901929",
@@ -1890,7 +1887,11 @@
   "post-1903361",
   "post-1903365",
   "post-1903370",
-  "post-1903372"
+  "post-1903372",
+  "post-1903378",
+  "post-1903383",
+  "post-1903384",
+  "post-1903387"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
