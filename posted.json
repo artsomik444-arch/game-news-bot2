@@ -381,7 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177909-treyler-narnii-plemyannik-charodeya-zvuchit-pod-led-zeppelin-aslana-ozvuchila-meril-strip.html",
   "https://vgtimes.ru/video-game-previews/177925-prevyu-gold-gold-adventure-gold.html",
   "https://vgtimes.ru/tech-and-hardware/177905-radioupravlyaemaya-mashina-iz-rocket-league-ezdit-po-stenam-i-delaet-dvoynoy-pryzhok.html",
   "https://vgtimes.ru/tech-and-hardware/177908-geforce-rtx-3070-ti-vernut-s-chipami-ot-rtx-3080-ti-ih-nashli-v-zapasah-2022-goda.html",
@@ -880,11 +879,10 @@
   "https://vgtimes.ru/gaming-news/178703-calico-besplatno-razdayut-v-epic-games-store-na-android-simulyator-koshachego-kafe.html",
   "https://vgtimes.ru/gaming-news/178707-vodka-continued-1.0.2-vyshel-posle-zakrytiya-vodka-422-fps-na-rtx-4070-super-v-versii-1.0.0.html",
   "https://vgtimes.ru/quizzes/946-test-rozhdestvo-v-hogvartse-kakoy-fakultet-vyberet-dlya-vas-shlyapa.html",
-  "https://vgtimes.ru/tech-and-hardware/178710-dlya-ps5-zayavlena-podderzhka-dzheylbreyka-na-aktualnoy-proshivke-14.42-no-vzlom-poka-ne-podtverdili.html"
+  "https://vgtimes.ru/tech-and-hardware/178710-dlya-ps5-zayavlena-podderzhka-dzheylbreyka-na-aktualnoy-proshivke-14.42-no-vzlom-poka-ne-podtverdili.html",
+  "https://vgtimes.ru/gaming-news/178711-indi-razrabotchiki-v-yaponii-platyat-nalogi-s-dohodov-kotorye-ne-smogli-poluchit-iz-za-otkaza-bankov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "631b79d34f98841cf65347ec01566da9",
-  "3d755e91f2d54685369b2f8d5a841b9f",
   "259c2a52513d31ccc43251d73669332b",
   "4161d3e3257ce743a415146341227ba9",
   "ab358a50408bc37e723e2f8ccc46c7c8",
@@ -1382,7 +1380,9 @@
   "a0707642076174eeb87d30d81b8d853a",
   "32e793d2c819f08c9e553c4e86646c00",
   "bf3f593a50534e97af3c052aaa5da653",
-  "9ba5fefc2496b6615b2c2321f4ae62f9"
+  "9ba5fefc2496b6615b2c2321f4ae62f9",
+  "58bfce9159d8bd743b87efa2488b500a",
+  "927c94d02c536118d2e22ccd437cc61c"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1901699",
