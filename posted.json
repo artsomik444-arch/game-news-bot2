@@ -386,8 +386,6 @@
   "https://stopgame.ru/newsdata/74020/esche_odna_rekompilyaciya_vyshel_fanatskiy_pk_port_twisted_metal_2012"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177965-posle-preduprezhdeniya-nihon-falcom-o-piratstve-propal-fanatskiy-arhiv-towadb.html",
-  "https://vgtimes.ru/gaming-news/177967-take-two-trebuet-udalit-12-repozitoriev-s-portami-gta-6-i-bolee-1600-forkov-na-github.html",
   "https://vgtimes.ru/news/177969-huang-priznalsya-v-svyazyah-s-inostrankami-no-ne-nazval-dat-kongress-ischet-protivorechiya-v-ego-pokazaniyah.html",
   "https://vgtimes.ru/cheats/177976-kody-dlya-grow-wings.html",
   "https://vgtimes.ru/cheats/177978-kody-dlya-build-an-ai.html",
@@ -885,12 +883,11 @@
   "https://vgtimes.ru/guides/178763-modifikatory-2-sezona-v-escape-from-tarkov-spisok-i-kakie-vybrat.html",
   "https://vgtimes.ru/gaming-news/178762-v-ananta-pokazali-hakerskuyu-mehaniku-v-duhe-watch-dogs-reliz-15-yanvarya-2027-goda.html",
   "https://vgtimes.ru/tech-and-hardware/178765-portativnaya-xbox-series-s-s-amoled-ekranom-i-dvumya-ssd-rabotaet-chas-v-gta-6-ot-akkumulyatora.html",
-  "https://vgtimes.ru/gaming-news/178766-saundtrek-gta-6-nabral-1-mlrd-proslushivaniy-na-spotify.html"
+  "https://vgtimes.ru/gaming-news/178766-saundtrek-gta-6-nabral-1-mlrd-proslushivaniy-na-spotify.html",
+  "https://vgtimes.ru/gaming-news/178767-v-steam-vyshla-publichnaya-demoversiya-remeyka-thorny-times-est-russkiy-i-tri-polnocennyh-scenariya.html",
+  "https://vgtimes.ru/guides/178770-giftsplosion-v-roblox-kak-poluchit-besplatnye-novogodnie-podarki.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4cecd5ff3333ad040115f17266bcfbeb",
-  "3182e7e1ba8bc1e98d6ca44d05c0e40b",
-  "d9d6a26c8f6e4b17d9a271a40695424a",
   "c3e1eaba1bea3d33842ad954a14759db",
   "a56499bb2280ab4468a97f79a8d49843",
   "4c1b7b51abe3695f24bd01e8dd191e60",
@@ -1387,12 +1384,12 @@
   "3450b41588af2eaa7cdf6531a3a0da1f",
   "1f7c4d650d0c551045657dc8274c0416",
   "439fd720a74e7009b1f04c805886b462",
-  "058f9d732027fb60c6d5d420224ffdfc"
+  "058f9d732027fb60c6d5d420224ffdfc",
+  "8398d17ebc1cfb7d0295f2e947d3c4f7",
+  "3244cdbaac2ad47b9add4be31459e98e",
+  "c0c292164d921a50270e26298c74112e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901900",
-  "post-1901901",
-  "post-1901903",
   "post-1901904",
   "post-1901913",
   "post-1901914",
@@ -1889,7 +1886,10 @@
   "post-1903334",
   "post-1903335",
   "post-1903345",
-  "post-1903347"
+  "post-1903347",
+  "post-1903356",
+  "post-1903360",
+  "post-1903361"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UcHJJ9BmJHXyF46iNtSkse",
