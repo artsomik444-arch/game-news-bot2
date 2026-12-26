@@ -381,9 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177921-nintendo-posvyatit-15-minut-metroid-ravenous-direct-7-yanvarya-igra-vyydet-cherez-tri-nedeli.html",
-  "https://vgtimes.ru/gaming-news/177917-soulshale-zapuskaet-servery-minecraft-v-brauzere-start-za-polsekundy-i-59-mb-ram.html",
-  "https://vgtimes.ru/gaming-news/173773-testovuyu-sborku-duskbloods-zapustili-na-pc-do-reliza-igra-ostaetsya-eksklyuzivom-dlya-switch-2.html",
   "https://vgtimes.ru/gaming-news/177924-fanatskie-versii-gta-6-dlya-pk-mogut-uskorit-oficialnyy-reliz-igry.html",
   "https://vgtimes.ru/gaming-news/177927-mayami-hit-zarabotal-okolo-5-millionov-dollarov-za-vecher-posvyaschennyy-gta-vi.html",
   "https://vgtimes.ru/gaming-news/177930-neoficialnyy-pk-port-gta-6-project-kovak-oboshel-vodka-v-reytinge-no-igroki-osparivayut-rezultaty.html",
@@ -880,12 +877,12 @@
   "https://vgtimes.ru/movies-and-tv-series/178716-v-seti-poyavilis-otzyvy-o-seriale-garri-potter-za-chto-hvalyat-i-rugayut-shou.html",
   "https://vgtimes.ru/gaming-news/178718-fallout-new-vegas-hotyat-prevratit-v-kopiyu-nastoyaschego-las-vegasa-kartu-uvelichat-v-700-raz.html",
   "https://vgtimes.ru/gaming-news/178724-mod-uskoryaet-zapusk-gta-vi-s-42-do-135-sekundy-na-kompyutere-s-20-modami.html",
-  "https://vgtimes.ru/gaming-news/178723-raskryta-desyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-aaa-shuter-ot-avtorov-dishonored-i-prey.html"
+  "https://vgtimes.ru/gaming-news/178723-raskryta-desyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-aaa-shuter-ot-avtorov-dishonored-i-prey.html",
+  "https://vgtimes.ru/free/178727-do-12-yanvarya-v-steam-mozhno-besplatno-zabrat-i-missed-the-apocalypse-posle-igra-stanet-platnoy.html",
+  "https://vgtimes.ru/gaming-news/178721-memoria-stala-dostupna-besplatno-v-gog-do-28-dekabrya-kvest-o-dvuh-geroyah-chi-sudby-razdeleny-pyatyu-vekami.html",
+  "https://vgtimes.ru/gaming-news/178730-v-fable-mozhno-budet-zavesti-skolko-ugodno-romanov-no-izmeny-obernutsya-shantazhom-i-razvodami.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e07986c0768d757bbaa299e1259e3b1b",
-  "3b6a6ec83de3faecd89680d61e0317e6",
-  "898df21edba6605053918343951076a7",
   "5c23972dda840899f151e3341eace98e",
   "804626e8be63e7492e43bcbff871037a",
   "c49c054f27f4f81b5bc02cea4a338293",
@@ -1382,13 +1379,12 @@
   "0c5e46c37ece53bdea0459ebe230a8c7",
   "e2c40bf6b085a4b223a206bc46ff8ade",
   "d6768b3a68918145d1d37b436747d70a",
-  "659b3eb312ce96806a1a1419ec5bf369"
+  "659b3eb312ce96806a1a1419ec5bf369",
+  "be44996ada13ed35dcc6ec22f79bafe9",
+  "2e6e487c3a5514c86eac2bf0ce1321b9",
+  "4360159093c2c2ae517a2ce845022326"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901777",
-  "post-1901783",
-  "post-1901788",
-  "post-1901789",
   "post-1901791",
   "post-1901792",
   "post-1901797",
@@ -1884,7 +1880,11 @@
   "post-1903162",
   "post-1903163",
   "post-1903165",
-  "post-1903166"
+  "post-1903166",
+  "post-1903168",
+  "post-1903170",
+  "post-1903172",
+  "post-1903173"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "YJUcQarjMwZxATbxNd3a6T",
