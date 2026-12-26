@@ -883,10 +883,6 @@
   "https://vgtimes.ru/gaming-news/178743-mod-dlya-neoficialnogo-porta-gta-6-pozvolyaet-begat-po-okeanu-so-skorostyu-do-500-kmch.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9190a3d0de0336f5d7ee57a4fc388cb3",
-  "8f37fcf6b4a0267edb1e591762470c31",
-  "684d85647c589fd617375e9029ac0b03",
-  "12f76bbd49cb34f6d7fb67d2a48637f2",
   "36b37ba1fee0ff40cd2c89882b3592fc",
   "103e25a3e325333cb2f5bede3d6c22cb",
   "6a982882d5d496cfde68f8ed25ef9539",
@@ -1382,10 +1378,13 @@
   "f5789e086b18d40ccdc70bc4358693ad",
   "ffc53e40107d7fe4448f8aea58c39f15",
   "525288bdbe5d9d2c3313da4c25c663fb",
-  "41499a4f55a38093fcdfc17d6486d810"
+  "41499a4f55a38093fcdfc17d6486d810",
+  "3f1bdc9a2bd4d4f8c0a62c80e03ac270",
+  "e1c86bf07690ac61e72baedf7fe43926",
+  "0a3e4d7b872652dd6f3cf4a65c4403c7",
+  "9245be09293a17a7afe90a5e8e919737"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901826",
   "post-1901827",
   "post-1901828",
   "post-1901829",
@@ -1884,10 +1883,10 @@
   "post-1903217",
   "post-1903221",
   "post-1903223",
-  "post-1903225"
+  "post-1903225",
+  "post-1903232"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "wjidn9prFgzagyvUToDwPg",
   "UcHJJ9BmJHXyF46iNtSkse",
   "YmiTkCM5qr65Rum5Ejc9sU",
   "Grao6hFs8K8ByhaLvG8FJX",
@@ -2386,7 +2385,8 @@
   "DdWALrGkQisfvxrMjAKbLR",
   "PTYmT5FspR4rYB6P8ejPQd",
   "9NRNoZXmcwAfhbmGA2d8Z5",
-  "jzbcxaFqXJpE3KkZrujh6D"
+  "jzbcxaFqXJpE3KkZrujh6D",
+  "eSVaHBCmx7XEACKG8mgjDX"
  ],
  "_meta": {
   "day": "2026-12-26",
