@@ -383,7 +383,6 @@
   "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177946-street-fighter-v-vernulas-v-set-posle-mesyaca-prostoya-iz-za-uyazvimosti-php.html",
   "https://vgtimes.ru/gaming-news/177950-pesnya-iz-gta-6-spustya-10-let-vernulas-v-billboard-hot-100-karli-rey-dzhepsen-ispolnit-ee-v-novogodnem-efire.html",
   "https://vgtimes.ru/gaming-news/177951-byvshiy-rukovoditel-total-war-vozglavit-ubisoft-i-zaymetsya-beyond-good-evil.html",
   "https://vgtimes.ru/movies-and-tv-series/177952-rezhisser-vervulfa-predlozhil-umenshit-yaichki-teylor-dzhonsona-s-pomoschyu-speceffektov.html",
@@ -882,11 +881,10 @@
   "https://vgtimes.ru/gaming-news/178744-prodavec-gamestop-otgovoril-ot-ps5-pro-za-1400-i-nazval-gta-6-skuchnoy.html",
   "https://vgtimes.ru/gaming-news/178747-v-gta-6-obnaruzhili-postarevshih-klonov-dzheysona-i-lusii.html",
   "https://vgtimes.ru/tech-and-hardware/178746-neushade-obeschaet-trassirovku-puti-pri-60-fps-na-rtx-4070-dvizhok-ispolzuet-neyroseti-s-10-tysyachami-parametrov.html",
-  "https://vgtimes.ru/gaming-news/178750-v-gta-vi-pokazali-los-santos-iz-gta-v-mod-zapustili-na-neoficialnom-pk-porte.html"
+  "https://vgtimes.ru/gaming-news/178750-v-gta-vi-pokazali-los-santos-iz-gta-v-mod-zapustili-na-neoficialnom-pk-porte.html",
+  "https://vgtimes.ru/gaming-news/178752-v-ishodnikah-sonic-2-nashli-testovogo-naparnika-tanuki-do-poyavleniya-teylza.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4cf0483df54fa57c44fc391b99b90bc3",
-  "85abb289484861200ab6d4f0e5ef0087",
   "b0c1527957f5d6d3bbd9bca369c180e3",
   "6d5e87b70e7c73286f6ddf9b77d412f5",
   "a89d16ffa6ffb55a8b96bf020103a4f4",
@@ -1384,7 +1382,9 @@
   "9245be09293a17a7afe90a5e8e919737",
   "803a052061641f6fea6a5fade7e34741",
   "21d4c6b0f171333bab11f6d488fb21a4",
-  "9e37dbbb7ac423a8e068dffb69ae340e"
+  "9e37dbbb7ac423a8e068dffb69ae340e",
+  "c76690ea169ffb23a1fe430bcb2fcfe0",
+  "3251dd117593775b715892c114a2ab0d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1901840",
