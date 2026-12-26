@@ -381,8 +381,6 @@
   "https://stopgame.ru/newsdata/74015/geympleynyy_trailer_avtomobilnogo_vyzhivacha_afterzero_the_last_drive"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/177914-vyshel-treyler-rogue-trooper-animacionnogo-filma-rezhissera-varkrafta-na-unreal-engine-5.html",
-  "https://vgtimes.ru/news/177918-telegram-bot-userbox-prodavavshiy-dannye-millionov-rossiyan-zakryli.html",
   "https://vgtimes.ru/gaming-news/177921-nintendo-posvyatit-15-minut-metroid-ravenous-direct-7-yanvarya-igra-vyydet-cherez-tri-nedeli.html",
   "https://vgtimes.ru/gaming-news/177917-soulshale-zapuskaet-servery-minecraft-v-brauzere-start-za-polsekundy-i-59-mb-ram.html",
   "https://vgtimes.ru/gaming-news/173773-testovuyu-sborku-duskbloods-zapustili-na-pc-do-reliza-igra-ostaetsya-eksklyuzivom-dlya-switch-2.html",
@@ -880,7 +878,9 @@
   "https://vgtimes.ru/gaming-news/178712-v-gta-san-andreas-teper-mozhno-igrat-s-druzyami-pryamo-cherez-brauzer-ili-telegram.html",
   "https://vgtimes.ru/gaming-news/178715-mgba-0.11.0-pozvolyaet-zapuskat-igry-s-glavnogo-ekrana-3ds-i-vita.html",
   "https://vgtimes.ru/movies-and-tv-series/178716-v-seti-poyavilis-otzyvy-o-seriale-garri-potter-za-chto-hvalyat-i-rugayut-shou.html",
-  "https://vgtimes.ru/gaming-news/178718-fallout-new-vegas-hotyat-prevratit-v-kopiyu-nastoyaschego-las-vegasa-kartu-uvelichat-v-700-raz.html"
+  "https://vgtimes.ru/gaming-news/178718-fallout-new-vegas-hotyat-prevratit-v-kopiyu-nastoyaschego-las-vegasa-kartu-uvelichat-v-700-raz.html",
+  "https://vgtimes.ru/gaming-news/178724-mod-uskoryaet-zapusk-gta-vi-s-42-do-135-sekundy-na-kompyutere-s-20-modami.html",
+  "https://vgtimes.ru/gaming-news/178723-raskryta-desyataya-prazdnichnaya-igra-v-egs-besplatno-otdayut-aaa-shuter-ot-avtorov-dishonored-i-prey.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e07986c0768d757bbaa299e1259e3b1b",
@@ -1385,13 +1385,6 @@
   "659b3eb312ce96806a1a1419ec5bf369"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901756",
-  "post-1901758",
-  "post-1901766",
-  "post-1901767",
-  "post-1901771",
-  "post-1901775",
-  "post-1901776",
   "post-1901777",
   "post-1901783",
   "post-1901788",
@@ -1884,11 +1877,16 @@
   "post-1903146",
   "post-1903150",
   "post-1903152",
-  "post-1903154"
+  "post-1903154",
+  "post-1903157",
+  "post-1903159",
+  "post-1903160",
+  "post-1903162",
+  "post-1903163",
+  "post-1903165",
+  "post-1903166"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "2u4b4b7ZPQgrYf36djdsAM",
-  "r4own8tumtkkedVccUc7sc",
   "YJUcQarjMwZxATbxNd3a6T",
   "PULgwNpCGqYeJch9AjFzV5",
   "DDXvUEFEbsgHxCCfKCEyQU",
@@ -2386,7 +2384,9 @@
   "PFubDjoWmuQRk2D2rufn5a",
   "vr9e3uWKk8DnRM9WSMTqrE",
   "DyfgLjveMzdGF3mtL9paFU",
-  "L2CymnFN9Ye8NQM75EMAJP"
+  "L2CymnFN9Ye8NQM75EMAJP",
+  "hp3fxY4x6G3naotqJgmodF",
+  "DdWALrGkQisfvxrMjAKbLR"
  ],
  "_meta": {
   "day": "2026-12-26",
