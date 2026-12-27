@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/177990-liga-conquerors-of-wraeclast-v-poe-2-armiya-kreposti-i-komandiry-gayd.html",
   "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html",
   "https://vgtimes.ru/gaming-news/177991-dlya-igry-v-stranger-than-heaven-pri-1080p-i-60-fps-na-vysokih-nastroykah-ponadobitsya-rtx-4070.html",
   "https://vgtimes.ru/gaming-news/177992-modder-pokazal-gotovye-animacii-neoficialnoy-versii-hot-coffee-dlya-gta-vi.html",
@@ -888,10 +887,10 @@
   "https://vgtimes.ru/tech-and-hardware/178776-novye-bloki-pitaniya-dlya-kluba-v-yemene-sokratyat-rashod-topliva-generatorov-kazhdyy-vatt-vazhen.html",
   "https://vgtimes.ru/top-and-the-best/55381-luchshie-igry-s-zimney-atmosferoy-chast-2-bolee-20-igr-pro-holoda-i-sneg.html",
   "https://vgtimes.ru/gaming-news/178777-dlya-heroes-iii-vypustili-besplatnyy-3d-renderer-s-trassirovkoy-luchey-i-dlss.html",
-  "https://vgtimes.ru/gaming-news/178779-trassirovka-puti-v-gta-6-snizhaet-fps-na-40-modder-pokazal-bolee-realistichnoe-osveschenie-no-fps-upal-na-40.html"
+  "https://vgtimes.ru/gaming-news/178779-trassirovka-puti-v-gta-6-snizhaet-fps-na-40-modder-pokazal-bolee-realistichnoe-osveschenie-no-fps-upal-na-40.html",
+  "https://vgtimes.ru/gaming-news/178781-v-faylah-gta-6-nashli-skrytuyu-nastroyku-dlya-smyagcheniya-vinetirovaniya-rockstar-mozhet-vklyuchit-ee-bez-obnovleniya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "7ea0bee96e80e37b2633470af9b77e28",
   "dd95b08e7c0d4bd2543ba918f89b3f18",
   "ba5d2147a025ad787efb5ff057adf73e",
   "e72c05a06fe3a7f8594acf5812fa34b6",
@@ -1390,10 +1389,10 @@
   "3f541ba5fd809298137f2ec8e9c307c0",
   "458ab4473200b55acd5e00e13d35187d",
   "ba103a5a8f196efc6868ce42362efa0e",
-  "492f58854b322ae96206e1d430238a9c"
+  "492f58854b322ae96206e1d430238a9c",
+  "ec7ee2187049d87a8577b06436bc0163"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901991",
   "post-1901996",
   "post-1901999",
   "post-1902000",
@@ -1892,7 +1891,8 @@
   "post-1903415",
   "post-1903417",
   "post-1903420",
-  "post-1903423"
+  "post-1903423",
+  "post-1903429"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "Grao6hFs8K8ByhaLvG8FJX",
