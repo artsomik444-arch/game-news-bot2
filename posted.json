@@ -389,8 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178031-r.e.p.o.-vyydet-iz-rannego-dostupa-v-2027-godu-sleduyuschim-i-poslednim-obnovleniem-stanet-versiya-1.0.html",
-  "https://vgtimes.ru/gaming-news/178035-pyat-igr-vklyuchaya-silent-hill-f-i-doom-eternal-mozhno-po-snizhennym-cenam-ceny-nachinayutsya-ot-38-rubley.html",
   "https://vgtimes.ru/gaming-news/178037-the-elder-scrolls-arena-teper-rabotaet-bez-dosbox-na-shesti-platformah-port-vyshel-na-unity-6.html",
   "https://vgtimes.ru/guides/178033-luchshiy-bild-caricy-v-genshin-impact-oruzhie-artefakty-i-otryady.html",
   "https://vgtimes.ru/gaming-news/178039-mod-sdelal-caricu-goloy-v-genshin-impact.html",
@@ -888,10 +886,11 @@
   "https://vgtimes.ru/gaming-news/178824-akter-gta-6-nazval-igry-pustoy-tratoy-vremeni-igroki-obvinili-ego-v-licemerii.html",
   "https://vgtimes.ru/gaming-news/178827-polzovatel-soobschil-chto-port-mevlock-dlya-uncharted-3-vydal-120-fps-v-4k.html",
   "https://vgtimes.ru/tech-and-hardware/178828-bez-dannyh-v-chestnom-znake-sbor-na-smartfon-vyrastet-pochti-vdvoe-do-496-rubley.html",
-  "https://vgtimes.ru/gaming-news/178829-intergalactic-the-heretic-prophet-mozhno-proyti-ot-nachala-do-konca-idet-finalnaya-polirovka.html"
+  "https://vgtimes.ru/gaming-news/178829-intergalactic-the-heretic-prophet-mozhno-proyti-ot-nachala-do-konca-idet-finalnaya-polirovka.html",
+  "https://vgtimes.ru/guides/178832-untar-v-escape-from-tarkov-pravila-mirotvorcev-raciya-i-kvesty.html",
+  "https://vgtimes.ru/cosplay/178817-luchshiy-kospley-dekabrya-2026-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6cfea86fec61f61b2de222a7e2b97532",
   "266f4e0c6db3befa45896c738ae8c06a",
   "fe909de6c769ae65d6174d083ccbc8f3",
   "f9af474e85f79ef178aa529434c53291",
@@ -1390,17 +1389,10 @@
   "df3bd4b58570f8fa24a08a67adee54cb",
   "364aa5d5b0bbeae37fc19e241f26c3a9",
   "70a66b5805be80561739888007b09131",
-  "a8d4c5ff20fe3e34ab897894aba2aafe"
+  "a8d4c5ff20fe3e34ab897894aba2aafe",
+  "c09ee760220a75d5f0b229376385372b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902162",
-  "post-1902163",
-  "post-1902164",
-  "post-1902166",
-  "post-1902167",
-  "post-1902168",
-  "post-1902172",
-  "post-1902173",
   "post-1902174",
   "post-1902175",
   "post-1902176",
@@ -1892,7 +1884,15 @@
   "post-1903638",
   "post-1903643",
   "post-1903646",
-  "post-1903648"
+  "post-1903648",
+  "post-1903652",
+  "post-1903656",
+  "post-1903657",
+  "post-1903660",
+  "post-1903661",
+  "post-1903662",
+  "post-1903663",
+  "post-1903665"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UHcqVXiJwxrNVti3YrdhCC",
