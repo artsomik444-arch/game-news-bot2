@@ -389,8 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/free/177984-nochnaya-dostavka-pisem-mertvym-v-courier-of-the-dead-stanovitsya-vse-opasnee.html",
-  "https://vgtimes.ru/gaming-news/177989-makiyazh-lyusii-v-gta-vi-portitsya-ot-dozhdya-kupaniya-i-dolgoy-noski-a-steret-ego-mozhno-u-rakoviny.html",
   "https://vgtimes.ru/guides/177990-liga-conquerors-of-wraeclast-v-poe-2-armiya-kreposti-i-komandiry-gayd.html",
   "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html",
   "https://vgtimes.ru/gaming-news/177991-dlya-igry-v-stranger-than-heaven-pri-1080p-i-60-fps-na-vysokih-nastroykah-ponadobitsya-rtx-4070.html",
@@ -888,7 +886,9 @@
   "https://vgtimes.ru/gaming-news/178773-v-hronikah-mirtany-arholos-2.0-novye-repliki-ozvuchili-neyrosetyu-a-starye-zapisi-sohranili.html",
   "https://vgtimes.ru/gaming-news/178775-v-gta-iv-vyshel-mod-co-op-iv-teper-v-syuzhet-i-mini-igry-mozhno-igrat-vdvoem-na-odnom-ekrane.html",
   "https://vgtimes.ru/tech-and-hardware/178776-novye-bloki-pitaniya-dlya-kluba-v-yemene-sokratyat-rashod-topliva-generatorov-kazhdyy-vatt-vazhen.html",
-  "https://vgtimes.ru/top-and-the-best/55381-luchshie-igry-s-zimney-atmosferoy-chast-2-bolee-20-igr-pro-holoda-i-sneg.html"
+  "https://vgtimes.ru/top-and-the-best/55381-luchshie-igry-s-zimney-atmosferoy-chast-2-bolee-20-igr-pro-holoda-i-sneg.html",
+  "https://vgtimes.ru/gaming-news/178777-dlya-heroes-iii-vypustili-besplatnyy-3d-renderer-s-trassirovkoy-luchey-i-dlss.html",
+  "https://vgtimes.ru/gaming-news/178779-trassirovka-puti-v-gta-6-snizhaet-fps-na-40-modder-pokazal-bolee-realistichnoe-osveschenie-no-fps-upal-na-40.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "7ea0bee96e80e37b2633470af9b77e28",
@@ -1393,11 +1393,6 @@
   "492f58854b322ae96206e1d430238a9c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901958",
-  "post-1901970",
-  "post-1901982",
-  "post-1901985",
-  "post-1901986",
   "post-1901991",
   "post-1901996",
   "post-1901999",
@@ -1892,7 +1887,12 @@
   "post-1903403",
   "post-1903407",
   "post-1903409",
-  "post-1903412"
+  "post-1903412",
+  "post-1903414",
+  "post-1903415",
+  "post-1903417",
+  "post-1903420",
+  "post-1903423"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "Grao6hFs8K8ByhaLvG8FJX",
