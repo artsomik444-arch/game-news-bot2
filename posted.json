@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178012-v-neoficialnom-pk-porte-gta-6-pokazali-mod-s-geroinyami-umamusume-vmesto-dzheysona-i-lyusii.html",
   "https://vgtimes.ru/gaming-news/178014-ii-sozdal-svoyu-forza-za-48-chasov-v-gonku-s-trassoy-na-24-km-mozhno-igrat-pryamo-v-brauzere.html",
   "https://vgtimes.ru/gaming-news/178019-vedmaka-4-dobavili-v-spiski-zhelaemogo-2-mln-raz-za-pyat-dney-pervyy-million-nabralsya-za-sutki.html",
   "https://vgtimes.ru/gaming-news/178023-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-polnocennuyu-ozvuchku.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/gaming-news/178805-hurry-curry-besplatnaya-kooperativnaya-igra-pro-gotovku.html",
   "https://vgtimes.ru/movies-and-tv-series/178807-mstiteli-sudnyy-den-sobrali-5197-mln-v-ssha-i-kanade-za-nedelyu.html",
   "https://vgtimes.ru/gaming-news/178808-v-escape-from-tarkov-poyavilis-boss-povodyr-i-bunker-end-of-the-line-uzhe-vstrechali.html",
-  "https://vgtimes.ru/gaming-news/178810-v-fortnite-31-dekabrya-poyavitsya-kolco-vsevlastiya-s-ego-pomoschyu-mozhno-budet-stat-nevidimym.html"
+  "https://vgtimes.ru/gaming-news/178810-v-fortnite-31-dekabrya-poyavitsya-kolco-vsevlastiya-s-ego-pomoschyu-mozhno-budet-stat-nevidimym.html",
+  "https://vgtimes.ru/gaming-news/178816-beta-port-jak-x-combat-racing-vyshel-na-pc-igra-bez-pomoschi-ii-kak-i-vsya-trilogiya-do-nee.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "fcd0e526d8aadfaf3f78d62a2439467b",
@@ -1393,11 +1393,6 @@
   "624547a73b0c82f48740125f1ed75b66"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902049",
-  "post-1902054",
-  "post-1902055",
-  "post-1902059",
-  "post-1902064",
   "post-1902065",
   "post-1902071",
   "post-1902075",
@@ -1892,7 +1887,12 @@
   "post-1903506",
   "post-1903508",
   "post-1903512",
-  "post-1903514"
+  "post-1903514",
+  "post-1903538",
+  "post-1903539",
+  "post-1903540",
+  "post-1903542",
+  "post-1903543"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UHcqVXiJwxrNVti3YrdhCC",
