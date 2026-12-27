@@ -389,8 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178006-ea-i-savvy-games-group-obedinyatsya-v-savvy-entertainment-upravlyat-budet-endryu-uilson.html",
-  "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
   "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html",
   "https://vgtimes.ru/gaming-news/178009-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-simulyator-avtomobiley-s-otkrytym-mirom-i-fayting-na-20-igrokov.html",
   "https://vgtimes.ru/guides/178011-prohozhdenie-aktov-5-i-6-v-path-of-exile-2-1.0-vse-lokacii-bossy-i-nagrady.html",
@@ -888,10 +886,11 @@
   "https://vgtimes.ru/articles/178796-kak-ya-oblozhku-dlya-igry-sorry-my-king-risoval.html",
   "https://vgtimes.ru/gaming-news/178798-pevica-bit-vystupaet-v-mire-gde-muzyku-zapretili-unbeatable-besplatna-v-epic-do-27-dekabrya.html",
   "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html",
-  "https://vgtimes.ru/gaming-news/178802-v-brauzernoy-t-day-cherepashatam-prihoditsya-perezhit-vysadku-v-stile-d-day-chtoby-dobratsya-do-okeana.html"
+  "https://vgtimes.ru/gaming-news/178802-v-brauzernoy-t-day-cherepashatam-prihoditsya-perezhit-vysadku-v-stile-d-day-chtoby-dobratsya-do-okeana.html",
+  "https://vgtimes.ru/gaming-news/178803-vyshla-demoversiya-remeyka-need-for-speed-underground-2-na-unreal-engine-5.html",
+  "https://vgtimes.ru/gaming-news/178805-hurry-curry-besplatnaya-kooperativnaya-igra-pro-gotovku.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e72c05a06fe3a7f8594acf5812fa34b6",
   "5577ef674c1cd2652cb880f2935516bd",
   "10ab73f658da71763e17a59190593a1c",
   "e9653db47920f2745119f690c257538f",
@@ -1390,10 +1389,10 @@
   "492f58854b322ae96206e1d430238a9c",
   "ec7ee2187049d87a8577b06436bc0163",
   "251c0b3b694a5130183ba49d898bae61",
-  "bf91b4277cc3900f58659cc35680b0d7"
+  "bf91b4277cc3900f58659cc35680b0d7",
+  "4a916926a99a62f0faeb0b8e405b2ab5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902046",
   "post-1902048",
   "post-1902049",
   "post-1902054",
@@ -1892,10 +1891,10 @@
   "post-1903499",
   "post-1903501",
   "post-1903506",
-  "post-1903508"
+  "post-1903508",
+  "post-1903512"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "JwgXECTfkui6vY7jNagChX",
   "V4Z2CtcTCwbsjUeU8Q75bL",
   "UHcqVXiJwxrNVti3YrdhCC",
   "s3UPd4MiK8FejbJfvWt8Mc",
@@ -2394,7 +2393,8 @@
   "SGrZtqFhwWFBw96MszS92F",
   "BssUQFDhJW9FAKAYheT223",
   "Q9rZNRs6PKzr6CnRspB6q",
-  "W9xb6VXBLDVsn9BsAYafpK"
+  "W9xb6VXBLDVsn9BsAYafpK",
+  "TFipsEJb4DnPsY26RZCGdh"
  ],
  "_meta": {
   "day": "2026-12-27",
