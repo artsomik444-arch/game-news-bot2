@@ -389,8 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html",
-  "https://vgtimes.ru/gaming-news/178009-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-simulyator-avtomobiley-s-otkrytym-mirom-i-fayting-na-20-igrokov.html",
   "https://vgtimes.ru/guides/178011-prohozhdenie-aktov-5-i-6-v-path-of-exile-2-1.0-vse-lokacii-bossy-i-nagrady.html",
   "https://vgtimes.ru/gaming-news/178012-v-neoficialnom-pk-porte-gta-6-pokazali-mod-s-geroinyami-umamusume-vmesto-dzheysona-i-lyusii.html",
   "https://vgtimes.ru/gaming-news/178014-ii-sozdal-svoyu-forza-za-48-chasov-v-gonku-s-trassoy-na-24-km-mozhno-igrat-pryamo-v-brauzere.html",
@@ -888,11 +886,11 @@
   "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html",
   "https://vgtimes.ru/gaming-news/178802-v-brauzernoy-t-day-cherepashatam-prihoditsya-perezhit-vysadku-v-stile-d-day-chtoby-dobratsya-do-okeana.html",
   "https://vgtimes.ru/gaming-news/178803-vyshla-demoversiya-remeyka-need-for-speed-underground-2-na-unreal-engine-5.html",
-  "https://vgtimes.ru/gaming-news/178805-hurry-curry-besplatnaya-kooperativnaya-igra-pro-gotovku.html"
+  "https://vgtimes.ru/gaming-news/178805-hurry-curry-besplatnaya-kooperativnaya-igra-pro-gotovku.html",
+  "https://vgtimes.ru/movies-and-tv-series/178807-mstiteli-sudnyy-den-sobrali-5197-mln-v-ssha-i-kanade-za-nedelyu.html",
+  "https://vgtimes.ru/gaming-news/178808-v-escape-from-tarkov-poyavilis-boss-povodyr-i-bunker-end-of-the-line-uzhe-vstrechali.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5577ef674c1cd2652cb880f2935516bd",
-  "10ab73f658da71763e17a59190593a1c",
   "e9653db47920f2745119f690c257538f",
   "d486940aa85bfb7f04e6fed9a8b275de",
   "da1ecbe8e1faad5178949ef703238f84",
@@ -1390,7 +1388,9 @@
   "ec7ee2187049d87a8577b06436bc0163",
   "251c0b3b694a5130183ba49d898bae61",
   "bf91b4277cc3900f58659cc35680b0d7",
-  "4a916926a99a62f0faeb0b8e405b2ab5"
+  "4a916926a99a62f0faeb0b8e405b2ab5",
+  "e12cf02f3b2dc84f757c77a10984fb99",
+  "b86fc272cdca931d622ff278d954236d"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902048",
