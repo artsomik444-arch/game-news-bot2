@@ -891,8 +891,6 @@
   "https://vgtimes.ru/top-and-the-best/55381-luchshie-igry-s-zimney-atmosferoy-chast-2-bolee-20-igr-pro-holoda-i-sneg.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f5f66e5b60e53b6f8b61967378711e26",
-  "c534c86cc8cd64687269d79cb8c098b8",
   "7ea0bee96e80e37b2633470af9b77e28",
   "dd95b08e7c0d4bd2543ba918f89b3f18",
   "ba5d2147a025ad787efb5ff057adf73e",
@@ -1390,12 +1388,11 @@
   "437660b98c8e7ed7345a0be3738b5241",
   "a1be1d9d7c05a724cb45fccaeb9a6904",
   "3f541ba5fd809298137f2ec8e9c307c0",
-  "458ab4473200b55acd5e00e13d35187d"
+  "458ab4473200b55acd5e00e13d35187d",
+  "ba103a5a8f196efc6868ce42362efa0e",
+  "492f58854b322ae96206e1d430238a9c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901932",
-  "post-1901934",
-  "post-1901937",
   "post-1901958",
   "post-1901970",
   "post-1901982",
@@ -1892,10 +1889,12 @@
   "post-1903395",
   "post-1903397",
   "post-1903400",
-  "post-1903403"
+  "post-1903403",
+  "post-1903407",
+  "post-1903409",
+  "post-1903412"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "YmiTkCM5qr65Rum5Ejc9sU",
   "Grao6hFs8K8ByhaLvG8FJX",
   "STmCw3iSpVNDp3dhm9fsmb",
   "qcP42GU8Cp4suLkwMsp69V",
@@ -2394,7 +2393,8 @@
   "9NRNoZXmcwAfhbmGA2d8Z5",
   "jzbcxaFqXJpE3KkZrujh6D",
   "eSVaHBCmx7XEACKG8mgjDX",
-  "junXe44YHpgaS8d3WSnMSg"
+  "junXe44YHpgaS8d3WSnMSg",
+  "oKXSB6oTATsjyxkjoYZY5G"
  ],
  "_meta": {
   "day": "2026-12-27",
