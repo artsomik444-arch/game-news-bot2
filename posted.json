@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/177988-v-gran-turismo-vpervye-proshel-zhenskiy-turnir-14-letnyaya-simadzu-pobedila-startovav-s-poul-pozicii.html",
   "https://vgtimes.ru/gaming-news/177991-dlya-igry-v-stranger-than-heaven-pri-1080p-i-60-fps-na-vysokih-nastroykah-ponadobitsya-rtx-4070.html",
   "https://vgtimes.ru/gaming-news/177992-modder-pokazal-gotovye-animacii-neoficialnoy-versii-hot-coffee-dlya-gta-vi.html",
   "https://vgtimes.ru/gaming-news/177993-starglade-poluchila-obnovlenie-desyat-novyh-geroev-skiny-i-vtoraya-karta.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/top-and-the-best/55381-luchshie-igry-s-zimney-atmosferoy-chast-2-bolee-20-igr-pro-holoda-i-sneg.html",
   "https://vgtimes.ru/gaming-news/178777-dlya-heroes-iii-vypustili-besplatnyy-3d-renderer-s-trassirovkoy-luchey-i-dlss.html",
   "https://vgtimes.ru/gaming-news/178779-trassirovka-puti-v-gta-6-snizhaet-fps-na-40-modder-pokazal-bolee-realistichnoe-osveschenie-no-fps-upal-na-40.html",
-  "https://vgtimes.ru/gaming-news/178781-v-faylah-gta-6-nashli-skrytuyu-nastroyku-dlya-smyagcheniya-vinetirovaniya-rockstar-mozhet-vklyuchit-ee-bez-obnovleniya.html"
+  "https://vgtimes.ru/gaming-news/178781-v-faylah-gta-6-nashli-skrytuyu-nastroyku-dlya-smyagcheniya-vinetirovaniya-rockstar-mozhet-vklyuchit-ee-bez-obnovleniya.html",
+  "https://vgtimes.ru/gaming-news/178783-peterburg-v-stile-gta-dostupen-v-brauzere.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "dd95b08e7c0d4bd2543ba918f89b3f18",
@@ -1393,9 +1393,6 @@
   "ec7ee2187049d87a8577b06436bc0163"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1901996",
-  "post-1901999",
-  "post-1902000",
   "post-1902002",
   "post-1902004",
   "post-1902005",
@@ -1892,11 +1889,12 @@
   "post-1903417",
   "post-1903420",
   "post-1903423",
-  "post-1903429"
+  "post-1903429",
+  "post-1903434",
+  "post-1903436",
+  "post-1903438"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "Grao6hFs8K8ByhaLvG8FJX",
-  "STmCw3iSpVNDp3dhm9fsmb",
   "qcP42GU8Cp4suLkwMsp69V",
   "awPqMBFQWXe8dEiz7czLcE",
   "VeN3SDHUHbivdD5y4LVNR3",
@@ -2394,7 +2392,9 @@
   "jzbcxaFqXJpE3KkZrujh6D",
   "eSVaHBCmx7XEACKG8mgjDX",
   "junXe44YHpgaS8d3WSnMSg",
-  "oKXSB6oTATsjyxkjoYZY5G"
+  "oKXSB6oTATsjyxkjoYZY5G",
+  "isaM8x6uEAHhtzLEaFF63",
+  "G82f5Vf7y2P4nZ8AD6WR78"
  ],
  "_meta": {
   "day": "2026-12-27",
