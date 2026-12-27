@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178023-glavnyy-geroy-remeyka-kotor-vpervye-poluchit-polnocennuyu-ozvuchku.html",
   "https://vgtimes.ru/gaming-news/178024-neoficialnyy-pk-port-gta-6-zapustili-na-gtx-1060-i-gtx-1050-ti-i-pokazali-kak-videokarty-2016-goda-spravilis-s-igroy.html",
   "https://vgtimes.ru/gaming-news/178020-v-dokev-skeytbordy-ispolzuyut-v-boyu-a-v-gorodskih-lokaciyah-igrayut-v-yutnori-i-darts-reliz-v-2028.html",
   "https://vgtimes.ru/gaming-news/178027-squadron-42-vyydet-30-iyunya-2027-v-igre-snimalis-hemill-oldman-kavill-i-serkis.html",
@@ -888,11 +887,10 @@
   "https://vgtimes.ru/gaming-news/178810-v-fortnite-31-dekabrya-poyavitsya-kolco-vsevlastiya-s-ego-pomoschyu-mozhno-budet-stat-nevidimym.html",
   "https://vgtimes.ru/gaming-news/178816-beta-port-jak-x-combat-racing-vyshel-na-pc-igra-bez-pomoschi-ii-kak-i-vsya-trilogiya-do-nee.html",
   "https://vgtimes.ru/gaming-news/178818-vrachi-trebuyut-ubrat-nasilie-iz-bolnic-v-gta-6-91-medikov-stalkivalis-s-ugrozami-ili-napadeniyami-na-rabote.html",
-  "https://vgtimes.ru/gaming-news/178821-final-fantasy-x-recomp-vyshla-nativnyy-pk-port-s-60-fps-i-hd-teksturami-uluchshennymi-neyrosetyami.html"
+  "https://vgtimes.ru/gaming-news/178821-final-fantasy-x-recomp-vyshla-nativnyy-pk-port-s-60-fps-i-hd-teksturami-uluchshennymi-neyrosetyami.html",
+  "https://vgtimes.ru/gaming-news/178823-vo-vzlomannoy-helldivers-2-poyavilsya-setevoy-kooperativ-bez-lokalnyh-serverov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6a8b85f1fce4c47c6c3b0a0be96ec2d0",
-  "54617b1c8bdb2b9ab43309e9f5c26567",
   "8ad783f2f0ffcff4ec7f030e3e1c1d87",
   "d6e94f3052dc3809e35fe7ac85b775c4",
   "1d44f3c35f5fc293cbdcc3ac5373038b",
@@ -1390,15 +1388,11 @@
   "afd6088155c9062f89d0e7e4ae284810",
   "a5e49f62463507a59f0d86a05b761be7",
   "247e245f6648d11990ad84784e722bee",
-  "ff212296a81950b7d65e0c213552ddeb"
+  "ff212296a81950b7d65e0c213552ddeb",
+  "179be8529dd7f644f2785efa521f23f6",
+  "3c130e56b0661fc98e72924bcbeceaee"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902130",
-  "post-1902132",
-  "post-1902136",
-  "post-1902139",
-  "post-1902144",
-  "post-1902145",
   "post-1902146",
   "post-1902148",
   "post-1902149",
@@ -1892,7 +1886,13 @@
   "post-1903596",
   "post-1903597",
   "post-1903601",
-  "post-1903602"
+  "post-1903602",
+  "post-1903603",
+  "post-1903604",
+  "post-1903607",
+  "post-1903608",
+  "post-1903611",
+  "post-1903613"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UHcqVXiJwxrNVti3YrdhCC",
