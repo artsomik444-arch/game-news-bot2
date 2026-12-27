@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178002-igroki-izbivayut-parikmahershu-v-gta-6-radi-ochkov-kotoryh-net-v-prodazhe.html",
   "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html",
   "https://vgtimes.ru/gaming-news/178006-ea-i-savvy-games-group-obedinyatsya-v-savvy-entertainment-upravlyat-budet-endryu-uilson.html",
   "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
@@ -888,10 +887,10 @@
   "https://vgtimes.ru/gaming-news/178789-v-escape-from-tarkov-arena-dobavili-dve-lokacii-boi-teper-na-dvuh-etazhah.html",
   "https://vgtimes.ru/gaming-news/178795-silent-hill-shattered-memories-vyshla-na-pk-s-podderzhkoy-4k-i-chastotoy-do-240-fps.html",
   "https://vgtimes.ru/articles/178796-kak-ya-oblozhku-dlya-igry-sorry-my-king-risoval.html",
-  "https://vgtimes.ru/gaming-news/178798-pevica-bit-vystupaet-v-mire-gde-muzyku-zapretili-unbeatable-besplatna-v-epic-do-27-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/178798-pevica-bit-vystupaet-v-mire-gde-muzyku-zapretili-unbeatable-besplatna-v-epic-do-27-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "dd95b08e7c0d4bd2543ba918f89b3f18",
   "ba5d2147a025ad787efb5ff057adf73e",
   "e72c05a06fe3a7f8594acf5812fa34b6",
   "5577ef674c1cd2652cb880f2935516bd",
@@ -1390,13 +1389,10 @@
   "458ab4473200b55acd5e00e13d35187d",
   "ba103a5a8f196efc6868ce42362efa0e",
   "492f58854b322ae96206e1d430238a9c",
-  "ec7ee2187049d87a8577b06436bc0163"
+  "ec7ee2187049d87a8577b06436bc0163",
+  "251c0b3b694a5130183ba49d898bae61"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902009",
-  "post-1902011",
-  "post-1902012",
-  "post-1902028",
   "post-1902029",
   "post-1902030",
   "post-1902033",
@@ -1892,10 +1888,13 @@
   "post-1903451",
   "post-1903458",
   "post-1903470",
-  "post-1903476"
+  "post-1903476",
+  "post-1903490",
+  "post-1903491",
+  "post-1903492",
+  "post-1903493"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "8JZmcbhKdZi9Di7rEi8P3X",
   "vDXpsc8Q2Ldz5eNraqLgoJ",
   "TzEeqSsbpMy8VqHBaUaTkK",
   "JwgXECTfkui6vY7jNagChX",
@@ -2394,7 +2393,8 @@
   "G82f5Vf7y2P4nZ8AD6WR78",
   "EEgmkvg5M2CaTMsoxC7pqY",
   "riXUCrmwz6SMwCzk6X7BGZ",
-  "SGrZtqFhwWFBw96MszS92F"
+  "SGrZtqFhwWFBw96MszS92F",
+  "BssUQFDhJW9FAKAYheT223"
  ],
  "_meta": {
   "day": "2026-12-27",
