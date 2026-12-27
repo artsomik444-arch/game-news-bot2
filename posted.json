@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178003-v-gta-6-superkar-ugnali-pogruzchikom-ne-vklyuchiv-treker-policiya-ne-vmeshalas-hotya-byla-ryadom.html",
   "https://vgtimes.ru/gaming-news/178006-ea-i-savvy-games-group-obedinyatsya-v-savvy-entertainment-upravlyat-budet-endryu-uilson.html",
   "https://vgtimes.ru/gaming-news/177996-ii-uzhe-sozdaet-igrovye-miry-pokazany-vyzhivach-s-tornado-stimpank-s-robopsom-i-horror-ot-pervogo-lica.html",
   "https://vgtimes.ru/video-game-previews/178007-pirate-twist-preview.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/gaming-news/178795-silent-hill-shattered-memories-vyshla-na-pk-s-podderzhkoy-4k-i-chastotoy-do-240-fps.html",
   "https://vgtimes.ru/articles/178796-kak-ya-oblozhku-dlya-igry-sorry-my-king-risoval.html",
   "https://vgtimes.ru/gaming-news/178798-pevica-bit-vystupaet-v-mire-gde-muzyku-zapretili-unbeatable-besplatna-v-epic-do-27-dekabrya.html",
-  "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html"
+  "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html",
+  "https://vgtimes.ru/gaming-news/178802-v-brauzernoy-t-day-cherepashatam-prihoditsya-perezhit-vysadku-v-stile-d-day-chtoby-dobratsya-do-okeana.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e72c05a06fe3a7f8594acf5812fa34b6",
@@ -1393,8 +1393,6 @@
   "bf91b4277cc3900f58659cc35680b0d7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902036",
-  "post-1902041",
   "post-1902046",
   "post-1902048",
   "post-1902049",
@@ -1892,11 +1890,11 @@
   "post-1903494",
   "post-1903498",
   "post-1903499",
-  "post-1903501"
+  "post-1903501",
+  "post-1903506",
+  "post-1903508"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "vDXpsc8Q2Ldz5eNraqLgoJ",
-  "TzEeqSsbpMy8VqHBaUaTkK",
   "JwgXECTfkui6vY7jNagChX",
   "V4Z2CtcTCwbsjUeU8Q75bL",
   "UHcqVXiJwxrNVti3YrdhCC",
@@ -2394,7 +2392,9 @@
   "EEgmkvg5M2CaTMsoxC7pqY",
   "riXUCrmwz6SMwCzk6X7BGZ",
   "SGrZtqFhwWFBw96MszS92F",
-  "BssUQFDhJW9FAKAYheT223"
+  "BssUQFDhJW9FAKAYheT223",
+  "Q9rZNRs6PKzr6CnRspB6q",
+  "W9xb6VXBLDVsn9BsAYafpK"
  ],
  "_meta": {
   "day": "2026-12-27",
