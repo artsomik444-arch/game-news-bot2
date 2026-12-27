@@ -891,9 +891,6 @@
   "https://vgtimes.ru/gaming-news/178816-beta-port-jak-x-combat-racing-vyshel-na-pc-igra-bez-pomoschi-ii-kak-i-vsya-trilogiya-do-nee.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5a75eada9d75f8d1632a61502d4704ea",
-  "fc61a4fd15d2076bd12d529b5be9bfd4",
-  "d5dd028cfe29758a9ee1ad73245b2c78",
   "c1288e1cbdec80f8ee44ff2608b31e3a",
   "edb0760a49c456bb7d8b7a5e383a4f35",
   "67e3565ead6e8f95866894ae5a26513e",
@@ -1390,10 +1387,12 @@
   "95e18052af3cacb9250754bf1016afd1",
   "d182ae86d119ddadc4e42fbe10a4f03c",
   "d35b934acc3c5f861c54da604255ebe3",
-  "39549edf0cb3014e2d55234b0f132c66"
+  "39549edf0cb3014e2d55234b0f132c66",
+  "f3dbd13bfbaab45fc566fc557f55f110",
+  "957138e3a79382a55e927d462282eef6",
+  "058813a651609932733880302d4d044b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902089",
   "post-1902095",
   "post-1902099",
   "post-1902102",
@@ -1892,7 +1891,8 @@
   "post-1903545",
   "post-1903547",
   "post-1903555",
-  "post-1903559"
+  "post-1903559",
+  "post-1903571"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UHcqVXiJwxrNVti3YrdhCC",
