@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178020-v-dokev-skeytbordy-ispolzuyut-v-boyu-a-v-gorodskih-lokaciyah-igrayut-v-yutnori-i-darts-reliz-v-2028.html",
   "https://vgtimes.ru/gaming-news/178027-squadron-42-vyydet-30-iyunya-2027-v-igre-snimalis-hemill-oldman-kavill-i-serkis.html",
   "https://vgtimes.ru/movies-and-tv-series/178015-novyy-chuzhoy-bez-ripli-i-weyland-sebastyan-vanichek-snimet-samostoyatelnyy-film-obscura.html",
   "https://vgtimes.ru/gaming-news/178028-gta-6-vyglyadit-ubeditelnee-the-matrix-awakens-digital-foundry-sravnila-grafiku-na-xbox-series-x.html",
@@ -888,11 +887,10 @@
   "https://vgtimes.ru/gaming-news/178818-vrachi-trebuyut-ubrat-nasilie-iz-bolnic-v-gta-6-91-medikov-stalkivalis-s-ugrozami-ili-napadeniyami-na-rabote.html",
   "https://vgtimes.ru/gaming-news/178821-final-fantasy-x-recomp-vyshla-nativnyy-pk-port-s-60-fps-i-hd-teksturami-uluchshennymi-neyrosetyami.html",
   "https://vgtimes.ru/gaming-news/178823-vo-vzlomannoy-helldivers-2-poyavilsya-setevoy-kooperativ-bez-lokalnyh-serverov.html",
-  "https://vgtimes.ru/news/178822-v-gta-6-maslkar-dominator-gt-okazalsya-ekonomichnee-malolitrazhki-akane.html"
+  "https://vgtimes.ru/news/178822-v-gta-6-maslkar-dominator-gt-okazalsya-ekonomichnee-malolitrazhki-akane.html",
+  "https://vgtimes.ru/gaming-news/178824-akter-gta-6-nazval-igry-pustoy-tratoy-vremeni-igroki-obvinili-ego-v-licemerii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8ad783f2f0ffcff4ec7f030e3e1c1d87",
-  "d6e94f3052dc3809e35fe7ac85b775c4",
   "1d44f3c35f5fc293cbdcc3ac5373038b",
   "a64019109757d0f995d106309db24905",
   "072872db396bd1a51dcadb57f266a9ee",
@@ -1390,10 +1388,11 @@
   "247e245f6648d11990ad84784e722bee",
   "ff212296a81950b7d65e0c213552ddeb",
   "179be8529dd7f644f2785efa521f23f6",
-  "3c130e56b0661fc98e72924bcbeceaee"
+  "3c130e56b0661fc98e72924bcbeceaee",
+  "b25455ec00796a21407a28ba58d12cf9",
+  "48968d4d618c49a09ab5ba1210e61558"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902153",
   "post-1902154",
   "post-1902155",
   "post-1902156",
@@ -1892,7 +1891,8 @@
   "post-1903613",
   "post-1903614",
   "post-1903616",
-  "post-1903620"
+  "post-1903620",
+  "post-1903626"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UHcqVXiJwxrNVti3YrdhCC",
