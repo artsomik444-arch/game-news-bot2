@@ -891,7 +891,6 @@
   "https://vgtimes.ru/gaming-news/178799-neoficialnuyu-pk-versiyu-gta-6-ot-cnf-zapustili-na-rtx-5090-igra-vydaet-pochti-60-fps-v-4k.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "ba5d2147a025ad787efb5ff057adf73e",
   "e72c05a06fe3a7f8594acf5812fa34b6",
   "5577ef674c1cd2652cb880f2935516bd",
   "10ab73f658da71763e17a59190593a1c",
@@ -1390,13 +1389,10 @@
   "ba103a5a8f196efc6868ce42362efa0e",
   "492f58854b322ae96206e1d430238a9c",
   "ec7ee2187049d87a8577b06436bc0163",
-  "251c0b3b694a5130183ba49d898bae61"
+  "251c0b3b694a5130183ba49d898bae61",
+  "bf91b4277cc3900f58659cc35680b0d7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902029",
-  "post-1902030",
-  "post-1902033",
-  "post-1902034",
   "post-1902036",
   "post-1902041",
   "post-1902046",
@@ -1892,7 +1888,11 @@
   "post-1903490",
   "post-1903491",
   "post-1903492",
-  "post-1903493"
+  "post-1903493",
+  "post-1903494",
+  "post-1903498",
+  "post-1903499",
+  "post-1903501"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "vDXpsc8Q2Ldz5eNraqLgoJ",
