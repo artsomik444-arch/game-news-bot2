@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/top-and-the-best/133649-luchshie-korolevskie-bitvy.html",
   "https://vgtimes.ru/movies-and-tv-series/177999-v-set-utekla-scena-posle-titrov-mstiteley-doktor-dum-chto-pokazali-v-rolike.html",
   "https://vgtimes.ru/gaming-news/178000-novuyu-igru-pro-dzheymsa-bonda-teper-mozhno-proyti-besplatno-007-first-light-i-esche-desyatki-igr-popolnili-servis-amazon.html",
   "https://vgtimes.ru/gaming-news/178002-igroki-izbivayut-parikmahershu-v-gta-6-radi-ochkov-kotoryh-net-v-prodazhe.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/gaming-news/178785-devushka-erlinga-holanda-podarila-emu-portret-v-stile-gta-6-futbolist-pokazal-ego-v-tvittere.html",
   "https://vgtimes.ru/tech-and-hardware/178792-prodazhi-steam-deck-upali-vchetvero-v-2026-godu-iz-za-rosta-cen-i-pereboev-s-postavkami.html",
   "https://vgtimes.ru/gaming-news/178791-v-gta-6-snova-rabotaet-glitch-ostavlyayuschiy-dzheysona-bez-odezhdy-nuzhny-kombinezon-bronya-i-vzryv.html",
-  "https://vgtimes.ru/gaming-news/178789-v-escape-from-tarkov-arena-dobavili-dve-lokacii-boi-teper-na-dvuh-etazhah.html"
+  "https://vgtimes.ru/gaming-news/178789-v-escape-from-tarkov-arena-dobavili-dve-lokacii-boi-teper-na-dvuh-etazhah.html",
+  "https://vgtimes.ru/gaming-news/178795-silent-hill-shattered-memories-vyshla-na-pk-s-podderzhkoy-4k-i-chastotoy-do-240-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "dd95b08e7c0d4bd2543ba918f89b3f18",
@@ -1393,7 +1393,6 @@
   "ec7ee2187049d87a8577b06436bc0163"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902006",
   "post-1902008",
   "post-1902009",
   "post-1902011",
@@ -1892,11 +1891,10 @@
   "post-1903438",
   "post-1903447",
   "post-1903451",
-  "post-1903458"
+  "post-1903458",
+  "post-1903470"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "awPqMBFQWXe8dEiz7czLcE",
-  "VeN3SDHUHbivdD5y4LVNR3",
   "8JZmcbhKdZi9Di7rEi8P3X",
   "vDXpsc8Q2Ldz5eNraqLgoJ",
   "TzEeqSsbpMy8VqHBaUaTkK",
@@ -2394,7 +2392,9 @@
   "oKXSB6oTATsjyxkjoYZY5G",
   "isaM8x6uEAHhtzLEaFF63",
   "G82f5Vf7y2P4nZ8AD6WR78",
-  "EEgmkvg5M2CaTMsoxC7pqY"
+  "EEgmkvg5M2CaTMsoxC7pqY",
+  "riXUCrmwz6SMwCzk6X7BGZ",
+  "SGrZtqFhwWFBw96MszS92F"
  ],
  "_meta": {
   "day": "2026-12-27",
