@@ -891,9 +891,6 @@
   "https://vgtimes.ru/gaming-news/178810-v-fortnite-31-dekabrya-poyavitsya-kolco-vsevlastiya-s-ego-pomoschyu-mozhno-budet-stat-nevidimym.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "45f72c00a4aaf6d76d1cd4b200f1d9e7",
-  "44c166f625e3ccf8f3e19a6cb99ab157",
-  "ef286e1c3525110f659b76f3095f198e",
   "13cd5bf1eac0aa136a563e2473c0be77",
   "545f7798ac613de3d22f42fc9aeed688",
   "fcd0e526d8aadfaf3f78d62a2439467b",
@@ -1390,7 +1387,10 @@
   "b86fc272cdca931d622ff278d954236d",
   "e20164b4f6b4170c4fb66e48a99813f0",
   "620be2dc5b3eef5e937e347257df93d1",
-  "0e2d08faf86a5747442b5c32d5f79305"
+  "0e2d08faf86a5747442b5c32d5f79305",
+  "7b9d79314037dee31480d47343a9b818",
+  "d499c0730d3f9f3ba29eb56aa97f0dbc",
+  "736f9c5332ede7381c10a47d841d01e2"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902049",
@@ -1895,7 +1895,6 @@
   "post-1903514"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "V4Z2CtcTCwbsjUeU8Q75bL",
   "UHcqVXiJwxrNVti3YrdhCC",
   "s3UPd4MiK8FejbJfvWt8Mc",
   "cmU2eJ56eFSRAuseoWgYD4",
@@ -2394,7 +2393,8 @@
   "BssUQFDhJW9FAKAYheT223",
   "Q9rZNRs6PKzr6CnRspB6q",
   "W9xb6VXBLDVsn9BsAYafpK",
-  "TFipsEJb4DnPsY26RZCGdh"
+  "TFipsEJb4DnPsY26RZCGdh",
+  "dzxUbcNQXvETYS9An2D6nc"
  ],
  "_meta": {
   "day": "2026-12-27",
