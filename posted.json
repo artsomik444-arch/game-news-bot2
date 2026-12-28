@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178054-spidranner-proshel-gta-6-za-21-chas-38-minut-rekord-any-na-ps5.html",
   "https://vgtimes.ru/gaming-news/178055-entoni-maki-poluchil-gta-6-za-neskolko-mesyacev-do-reliza-kollega-ne-poveril.html",
   "https://vgtimes.ru/gaming-news/178056-v-gta-6-mozhno-brosit-raulya-i-ne-provalit-missiyu-igra-dobavit-unikalnye-repliki.html",
   "https://vgtimes.ru/gaming-news/178057-sleduyuschaya-igra-sandfall-interactive-mozhet-nazyvatsya-midnight.html",
@@ -888,10 +887,10 @@
   "https://vgtimes.ru/gaming-news/178841-neoficialnyy-android-port-ender-lilies-rabotaet-na-snapdragon-no-vyletaet-na-mali.html",
   "https://vgtimes.ru/articles/178815-na-novinki-prihoditsya-lish-10-igrovogo-vremeni-v-steam-pochemu-my-vybiraem-starye-igry.html",
   "https://vgtimes.ru/gaming-news/178843-neoficialnyy-port-ghost-of-yotei-vyshel-na-pk-avtoru-hvatilo-videokarty-s-8-gb-pamyati.html",
-  "https://vgtimes.ru/movies-and-tv-series/178844-kto-sygral-latveriyskih-vedm-v-mstitelyah-doktor-dum.html"
+  "https://vgtimes.ru/movies-and-tv-series/178844-kto-sygral-latveriyskih-vedm-v-mstitelyah-doktor-dum.html",
+  "https://vgtimes.ru/gaming-news/178846-final-fantasy-vi-v-trehmernoy-grafike-s-osvescheniem.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "79e789bd7f24bd6b4bb266d48e0eda95",
   "a17deaab6d45f5e1fac8e03c57d7ea64",
   "eb7e9aa376166ff6e6dbb403d7712d00",
   "ce2497ec1a157a6f47b7121a6a889065",
@@ -1390,7 +1389,8 @@
   "71bc2b0ba011cf8b528f13b40648068d",
   "0df3b98f24ae628ed93787c668372c06",
   "d142aa5605c57bf7a2fdc5c9846c65d4",
-  "1e90fb54860cdbb158a18ce8ad983cf1"
+  "1e90fb54860cdbb158a18ce8ad983cf1",
+  "dd516c90057544f26d16fc92fa2159a9"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902199",
@@ -1895,7 +1895,6 @@
   "post-1903738"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "BFaZYYD97FVQyGMKWztwXJ",
   "mvx3ULbr6xPZdygLzPwiKP",
   "4GwFTy4SLcry7JHL6BLXBH",
   "7z8grzjq7cyJkBTM5zNdMK",
@@ -2394,7 +2393,8 @@
   "dzxUbcNQXvETYS9An2D6nc",
   "Mx9MYgXzbJBFaxjiLDkwvB",
   "HrvXouR5RJseEfgYSgTuFi",
-  "JENGwJ4azp7ZpYgCU8hZoK"
+  "JENGwJ4azp7ZpYgCU8hZoK",
+  "QG9bWP6PeeFsnNvwhsSjSh"
  ],
  "_meta": {
   "day": "2026-12-28",
