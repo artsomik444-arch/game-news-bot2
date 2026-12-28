@@ -892,8 +892,6 @@
   "https://vgtimes.ru/gaming-news/178814-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9ab99ce1493f92811e0ff7f45124325a",
-  "d8dc03fd8197b473f3ea012c965ab8c2",
   "195331557cfeda5d27a13630ea5926ca",
   "bfc077038b051adf19176b065c3e27eb",
   "5622d1c1d76af9d7f12d014cc22db8eb",
@@ -1391,10 +1389,11 @@
   "f4db909efd2cd405dfc7b4cea55e2c33",
   "4efc0d6ef70acfc98f74fde370c73cc5",
   "038b8a5437fcf7df5d26a149fb0159a0",
-  "f6b627a92dcc81939c9a0bf3acb423ec"
+  "f6b627a92dcc81939c9a0bf3acb423ec",
+  "52e8e5200747869d0c6051d31536e40e",
+  "ac8aa529bd0b4c941fe20344d74137a1"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902243",
   "post-1902250",
   "post-1902251",
   "post-1902252",
@@ -1893,7 +1892,8 @@
   "post-1903822",
   "post-1903831",
   "post-1903859",
-  "post-1903862"
+  "post-1903862",
+  "post-1903865"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
