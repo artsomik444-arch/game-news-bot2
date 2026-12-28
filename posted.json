@@ -390,8 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178084-v-gta-6-igrok-ispolzoval-policiyu-chtoby-otkryt-dver-magazina-vzorval-bombu-i-dozhdalsya-kopov.html",
-  "https://vgtimes.ru/gaming-news/178086-nexus-mods-zapustil-hab-dlya-modov-gta-6-do-vyhoda-igry-na-pk.html",
   "https://vgtimes.ru/gaming-news/178087-gpt-63-astra-pomogla-sozdat-brauzernye-gonochnye-igry-v-duhe-need-for-speed-i-cyberpunk-2077.html",
   "https://vgtimes.ru/gaming-news/178089-rockstar-vypustila-otkrovennuyu-pesnyu-real-dimez-i-raskryla-kakoy-variant-teksta-vybral-dzheyson-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/178091-gta-6-prevraschayut-v-igru-pro-cheloveka-pauka-pokazan-neobychnyy-mod-dlya-neoficialnogo-pk-porta.html",
@@ -889,10 +887,11 @@
   "https://vgtimes.ru/articles/178877-podozhdite-etu-igru-sdelali-v-kyrgyzstane-kak-ya-delal-orda-war-75-dney.html",
   "https://vgtimes.ru/gaming-news/178879-doja-cat-obvinila-square-enix-v-moshennichestve-no-sama-popalas-na-fishing.html",
   "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html",
-  "https://vgtimes.ru/movies-and-tv-series/178883-kritiku-ne-hvatilo-v-ubit-dzheki-vdohnoveniya-yumora-i-napryazheniya.html"
+  "https://vgtimes.ru/movies-and-tv-series/178883-kritiku-ne-hvatilo-v-ubit-dzheki-vdohnoveniya-yumora-i-napryazheniya.html",
+  "https://vgtimes.ru/gaming-news/178882-sbox-stala-besplatnoy-garri-nyuman-nazval-ee-gmod-2-i-dobavil-podderzhku-faylov-garrys-mod.html",
+  "https://vgtimes.ru/guides/178885-reks-v-silver-palace-gayd-bild-motiv-implanty-otryad-i-kombo.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "81490610317ba085b376ac58bfcd7b77",
   "8ed24d2a0812a17900a4d7114ebe24b1",
   "23bb660da1431c3adc204c7c488938dc",
   "a099eaacd0af3b40b425934e3e2dbe88",
@@ -1391,17 +1390,10 @@
   "c5e8a0dd1cef80567b4eba8ebcb79ea0",
   "93e18295a7d40036b6b7514c6d69809f",
   "a87dbf076b218b3351fa8473905023a4",
-  "51d09d97f6ed0eb63b0765e8a06dd8c7"
+  "51d09d97f6ed0eb63b0765e8a06dd8c7",
+  "ad56b873b36b13318379d993755f015c"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902300",
-  "post-1902303",
-  "post-1902305",
-  "post-1902310",
-  "post-1902316",
-  "post-1902325",
-  "post-1902326",
-  "post-1902327",
   "post-1902329",
   "post-1902331",
   "post-1902332",
@@ -1893,7 +1885,15 @@
   "post-1903905",
   "post-1903906",
   "post-1903907",
-  "post-1903908"
+  "post-1903908",
+  "post-1903909",
+  "post-1903910",
+  "post-1903911",
+  "post-1903912",
+  "post-1903914",
+  "post-1903915",
+  "post-1903916",
+  "post-1903918"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
