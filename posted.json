@@ -390,8 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178080-paapa-essiedu-v-roli-sneypa-poluchil-aplodismenty-na-premere-seriala-garri-potter.html",
-  "https://vgtimes.ru/news/178079-fadeev-vpn-nuzhen-tolko-aytishnikam-a-na-saytah-dostupnyh-cherez-anonimayzery-publikuyut-propagandu-vraga.html",
   "https://vgtimes.ru/video/178081-v-aion-2-startoval-vtoroy-sezon-vyshel-rolik-s-novym-oruzhiem-i-nachalos-sobytie-twitch-drops.html",
   "https://vgtimes.ru/gaming-news/178082-v-arknights-endfield-mikrofrizy-ischezli-posle-otkata-na-drayver-nvidia-ot-yanvarya-2026-goda.html",
   "https://vgtimes.ru/gaming-news/178083-dlya-neoficialnogo-pk-porta-gta-6-vypustili-masshtabnyy-mod-s-pokupkoy-i-obustroystvom-nedvizhimosti.html",
@@ -889,7 +887,9 @@
   "https://vgtimes.ru/gaming-news/178814-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html",
   "https://vgtimes.ru/gaming-news/178872-tequila-0.8.0-dobavil-podderzhku-amd-radeon-i-intel-arc-ona-poka-eksperimentalnaya.html",
   "https://vgtimes.ru/cheats/178873-kody-dlya-practical-basketball-v-roblox.html",
-  "https://vgtimes.ru/cheats/178874-kody-dlya-siren-invasion-v-roblox.html"
+  "https://vgtimes.ru/cheats/178874-kody-dlya-siren-invasion-v-roblox.html",
+  "https://vgtimes.ru/gaming-news/178875-3d-remeyk-pervoy-gta-poluchil-fiziku-pokachivaniya-grudi-modder-vosstanovil-ishodniki.html",
+  "https://vgtimes.ru/news/178876-issledovatel-anthropic-zayavil-chto-claude-sleduet-razreshit-ubivat-lyudey-v-nekotoryh-obstoyatelstvah.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "321eecb9630b5d4a9c1a686ff0e003a5",
@@ -1394,7 +1394,6 @@
   "ffd5c3a1a9bdbf60e53d76cdd656fd7f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902252",
   "post-1902256",
   "post-1902263",
   "post-1902264",
@@ -1893,7 +1892,8 @@
   "post-1903862",
   "post-1903865",
   "post-1903881",
-  "post-1903892"
+  "post-1903892",
+  "post-1903895"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
