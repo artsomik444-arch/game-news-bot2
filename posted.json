@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/top-and-the-best/76072-luchshie-besplatnye-igry-Android-iOS.html",
   "https://vgtimes.ru/gaming-news/178084-v-gta-6-igrok-ispolzoval-policiyu-chtoby-otkryt-dver-magazina-vzorval-bombu-i-dozhdalsya-kopov.html",
   "https://vgtimes.ru/gaming-news/178086-nexus-mods-zapustil-hab-dlya-modov-gta-6-do-vyhoda-igry-na-pk.html",
   "https://vgtimes.ru/gaming-news/178087-gpt-63-astra-pomogla-sozdat-brauzernye-gonochnye-igry-v-duhe-need-for-speed-i-cyberpunk-2077.html",
@@ -889,10 +888,10 @@
   "https://vgtimes.ru/news/178876-issledovatel-anthropic-zayavil-chto-claude-sleduet-razreshit-ubivat-lyudey-v-nekotoryh-obstoyatelstvah.html",
   "https://vgtimes.ru/articles/178877-podozhdite-etu-igru-sdelali-v-kyrgyzstane-kak-ya-delal-orda-war-75-dney.html",
   "https://vgtimes.ru/gaming-news/178879-doja-cat-obvinila-square-enix-v-moshennichestve-no-sama-popalas-na-fishing.html",
-  "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html"
+  "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html",
+  "https://vgtimes.ru/movies-and-tv-series/178883-kritiku-ne-hvatilo-v-ubit-dzheki-vdohnoveniya-yumora-i-napryazheniya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "916b1ced32bc3fb8f8c3cd63a04d8fb3",
   "81490610317ba085b376ac58bfcd7b77",
   "8ed24d2a0812a17900a4d7114ebe24b1",
   "23bb660da1431c3adc204c7c488938dc",
@@ -1391,11 +1390,10 @@
   "ffd5c3a1a9bdbf60e53d76cdd656fd7f",
   "c5e8a0dd1cef80567b4eba8ebcb79ea0",
   "93e18295a7d40036b6b7514c6d69809f",
-  "a87dbf076b218b3351fa8473905023a4"
+  "a87dbf076b218b3351fa8473905023a4",
+  "51d09d97f6ed0eb63b0765e8a06dd8c7"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902293",
-  "post-1902294",
   "post-1902300",
   "post-1902303",
   "post-1902305",
@@ -1893,7 +1891,9 @@
   "post-1903903",
   "post-1903904",
   "post-1903905",
-  "post-1903906"
+  "post-1903906",
+  "post-1903907",
+  "post-1903908"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
