@@ -390,8 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178101-v-gta-6-tank-stal-lichnym-transportom-ego-mozhno-zaregistrirovat-i-vyzyvat-po-knopke.html",
-  "https://vgtimes.ru/video/178107-machlator-zapuskaet-igry-s-macos-na-android-bez-emulyacii.html",
   "https://vgtimes.ru/gaming-news/178103-halyava-raskryta-sleduyuschaya-prazdnichnaya-razdacha-v-epic-games-store.html",
   "https://vgtimes.ru/movies-and-tv-series/178108-v-rossiyskih-kinoteatrah-pokazhut-pervye-dve-serii-seriala-garri-potter-ot-hbo.html",
   "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html",
@@ -889,7 +887,9 @@
   "https://vgtimes.ru/tech-and-hardware/178893-entuziast-zastavil-gtx-1080-ti-rabotat-s-doom-the-dark-ages-i-poluchil-bolshe-60-fps.html",
   "https://vgtimes.ru/gaming-news/178896-v-dead-rising-poyavilsya-lokalnyy-kooperativ-na-dvoih-spustya-20-let-posle-reliza.html",
   "https://vgtimes.ru/gaming-news/178898-na-vzlomannoy-nintendo-switch-2-zapustili-igry-iz-steam-dark-souls-3-idet-pochti-v-30-fps.html",
-  "https://vgtimes.ru/gaming-news/178900-vyshla-vodka-continued-113-dlya-neoficialnogo-pk-porta-gta-6-eksperimentalnyy-nativnyy-renderer-i-do-509-fps-na-rtx-4070-super.html"
+  "https://vgtimes.ru/gaming-news/178900-vyshla-vodka-continued-113-dlya-neoficialnogo-pk-porta-gta-6-eksperimentalnyy-nativnyy-renderer-i-do-509-fps-na-rtx-4070-super.html",
+  "https://vgtimes.ru/gaming-news/178902-tak-budet-zvuchat-russkaya-ozvuchka-v-vedmake-3-ballady-proshlogo-gamesvoice-prodemonstrirovala-lokalizaciyu-dlya-dlc.html",
+  "https://vgtimes.ru/gaming-news/178904-v-gta-6-nashli-obstavlennye-doma-servisa-cribcrash-analoga-airbnb-no-snyat-ih-nelzya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "c18fe84082004ce0745f93f13d62e87a",
@@ -1394,8 +1394,6 @@
   "9ae0b0f6a18ac961c274a1cf9e8ed553"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902352",
-  "post-1902353",
   "post-1902355",
   "post-1902356",
   "post-1902357",
@@ -1893,7 +1891,9 @@
   "post-1903937",
   "post-1903940",
   "post-1903951",
-  "post-1903956"
+  "post-1903956",
+  "post-1903976",
+  "post-1903978"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
