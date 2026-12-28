@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cheats/178067-kody-dlya-kingshot.html",
   "https://vgtimes.ru/cheats/178071-kody-dlya-river-hunter.html",
   "https://vgtimes.ru/gaming-news/178064-v-gta-6-personazhi-kak-iz-zhizni-igroki-sporyat-o-realizme-dialogov-i-tipazhey.html",
   "https://vgtimes.ru/gaming-news/178072-v-gta-6-geroi-nachinayut-i-zakanchivayut-ni-s-chem-bogatstvo-ne-nagrada-za-prestupleniya.html",
@@ -889,10 +888,10 @@
   "https://vgtimes.ru/gaming-news/178853-hideaki-icuno-nadeetsya-anonsirovat-novuyu-ekshen-igru-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/178859-v-sandwake-do-16-igrokov-mogut-igrat-za-peschanyh-chervey-i-ornitoptery.html",
   "https://vgtimes.ru/news/178862-chast-fanatov-grozit-otkazatsya-ot-dolphin-iz-za-ii-agenta-claude-v-obnovlenii-2612.html",
-  "https://vgtimes.ru/gaming-news/178860-v-gta-6-v-bachkah-unitazov-mozhno-nayti-narkotiki-i-ukrasheniya-kryshku-mozhno-snyat-ili-prostrelit.html"
+  "https://vgtimes.ru/gaming-news/178860-v-gta-6-v-bachkah-unitazov-mozhno-nayti-narkotiki-i-ukrasheniya-kryshku-mozhno-snyat-ili-prostrelit.html",
+  "https://vgtimes.ru/gaming-news/178863-fanatskiy-port-ratchet-clank-3-dobavil-trassirovku-luchey-i-14-tysyach-tekstur-vyshla-beta-versiya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "eb7e9aa376166ff6e6dbb403d7712d00",
   "ce2497ec1a157a6f47b7121a6a889065",
   "dd8440082510ee176c5afa28129eb477",
   "adeb4b1e324d4ae78249fc6e669abac9",
@@ -1391,7 +1390,8 @@
   "d142aa5605c57bf7a2fdc5c9846c65d4",
   "1e90fb54860cdbb158a18ce8ad983cf1",
   "dd516c90057544f26d16fc92fa2159a9",
-  "44a8c1cd78e6d43b12ad67fd7388e141"
+  "44a8c1cd78e6d43b12ad67fd7388e141",
+  "ef63aa5a8a767eed2151ea341dca9458"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902231",
@@ -1896,8 +1896,6 @@
   "post-1903797"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "WtHDNrWnmj8U88XpVSVNMm",
-  "tBNYZXkMBgkJfXiD4r4cwM",
   "CmUUE2e5Tuz2yKzvhKRRoG",
   "xeRiUiovdZruJqqFCeosue",
   "o4WXPNkJkYifgQcETTq7me",
@@ -2395,7 +2393,9 @@
   "W7EV2sFAtjZ6A2rrbKLDh7",
   "mNGZCuJMDe3KuyKf5zkqZc",
   "5wXVp3MYx9ie4Un7WTzKEm",
-  "fWHMjfbzYrDJ7H9iSxzBKi"
+  "fWHMjfbzYrDJ7H9iSxzBKi",
+  "vW8CNSf4q3HKRo8roiezfB",
+  "UeD9J2FHzsfK3Tdcr9CRcB"
  ],
  "_meta": {
   "day": "2026-12-28",
