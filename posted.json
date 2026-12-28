@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178043-zriteli-twitch-zvonili-geroyu-gta-6-i-otpravlyali-ego-na-ograblenie-mod-ne-menyal-kod-igry.html",
   "https://vgtimes.ru/gaming-news/178042-gothic-1-remake-razoshlas-tirazhom-v-million-kopiy-za-polgoda-polovinu-prodali-za-pervuyu-nedelyu.html",
   "https://vgtimes.ru/gaming-news/178046-besplatnoe-izdanie-marathon-pozvolit-igrat-s-druzyami-i-pereyti-v-polnuyu-versiyu-bez-poter.html",
   "https://vgtimes.ru/cosplay/178051-kospley-na-shedouhart-iz-igry-baldurs-gate-3-ot-fishy-cosplay-4-foto.html",
@@ -888,12 +887,10 @@
   "https://vgtimes.ru/cosplay/178817-luchshiy-kospley-dekabrya-2026-goda.html",
   "https://vgtimes.ru/gaming-news/178834-remeyk-resident-evil-4-teper-mozhno-proyti-vdvoem-kooperativnyy-mod-vyshel-iz-bety-i-poluchil-istoriyu-ady.html",
   "https://vgtimes.ru/gaming-news/178835-issledovatel-prizval-zablokirovat-domen-nikkelauncher.com.html",
-  "https://vgtimes.ru/gaming-news/178836-gta-6-sozdali-bez-generativnogo-ii-sem-barlou-nazval-eto-triumfom-chelovecheskogo-truda.html"
+  "https://vgtimes.ru/gaming-news/178836-gta-6-sozdali-bez-generativnogo-ii-sem-barlou-nazval-eto-triumfom-chelovecheskogo-truda.html",
+  "https://vgtimes.ru/gaming-news/178837-electric-callboy-vysmeyali-heyterov-gta-6-sravnivshih-ee-s-simulyatorom-otnosheniy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f9af474e85f79ef178aa529434c53291",
-  "aebabece8cf771d65632be016838545e",
-  "bc1d52885bc1d139921c2c30c331ba53",
   "2876a4dbcfd1387ce94d3458228d60fd",
   "75b6ef61ae6732d487584107a721a893",
   "b09596f124dc50b8dbd103f75d7b7d1b",
@@ -1390,7 +1387,10 @@
   "a8d4c5ff20fe3e34ab897894aba2aafe",
   "c09ee760220a75d5f0b229376385372b",
   "3ea734fe32e1c2f04ad06c316befbab8",
-  "da9f9dc6f99e7b5a77d321fa405d4477"
+  "da9f9dc6f99e7b5a77d321fa405d4477",
+  "afa9e6227afef4c4d08c9621c517ec9b",
+  "38b5bbed678177c65f686c1a067b7ef3",
+  "5540d2f0ebe7a8e3ea1e033431d22f29"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902180",
@@ -1895,7 +1895,6 @@
   "post-1903691"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "UHcqVXiJwxrNVti3YrdhCC",
   "s3UPd4MiK8FejbJfvWt8Mc",
   "cmU2eJ56eFSRAuseoWgYD4",
   "BFaZYYD97FVQyGMKWztwXJ",
@@ -2394,7 +2393,8 @@
   "Q9rZNRs6PKzr6CnRspB6q",
   "W9xb6VXBLDVsn9BsAYafpK",
   "TFipsEJb4DnPsY26RZCGdh",
-  "dzxUbcNQXvETYS9An2D6nc"
+  "dzxUbcNQXvETYS9An2D6nc",
+  "Mx9MYgXzbJBFaxjiLDkwvB"
  ],
  "_meta": {
   "day": "2026-12-28",
