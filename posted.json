@@ -390,9 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178103-halyava-raskryta-sleduyuschaya-prazdnichnaya-razdacha-v-epic-games-store.html",
-  "https://vgtimes.ru/movies-and-tv-series/178108-v-rossiyskih-kinoteatrah-pokazhut-pervye-dve-serii-seriala-garri-potter-ot-hbo.html",
-  "https://vgtimes.ru/video/178109-besplatnyy-filtr-dlya-mpc-hc-uvelichivaet-chastotu-kadrov-video-do-10-raz-s-pomoschyu-gpu.html",
   "https://vgtimes.ru/gaming-news/178106-grand-theft-auto-vi-pokazala-krupneyshiy-start-prodazh-videoigry-v-istorii-ssha-v-denezhnom-vyrazhenii.html",
   "https://vgtimes.ru/gaming-news/178102-persona-4-revival-trebuet-rtx-3070-ti-dlya-1080p-vdvoe-moschnee-chem-persona-3-reload.html",
   "https://vgtimes.ru/gaming-news/178114-dlya-neoficialnogo-pk-porta-gta-6-vyshli-mody-s-plastikoy-dlya-lusii-i-tancami-iz-fortnite.html",
@@ -889,12 +886,12 @@
   "https://vgtimes.ru/gaming-news/178898-na-vzlomannoy-nintendo-switch-2-zapustili-igry-iz-steam-dark-souls-3-idet-pochti-v-30-fps.html",
   "https://vgtimes.ru/gaming-news/178900-vyshla-vodka-continued-113-dlya-neoficialnogo-pk-porta-gta-6-eksperimentalnyy-nativnyy-renderer-i-do-509-fps-na-rtx-4070-super.html",
   "https://vgtimes.ru/gaming-news/178902-tak-budet-zvuchat-russkaya-ozvuchka-v-vedmake-3-ballady-proshlogo-gamesvoice-prodemonstrirovala-lokalizaciyu-dlya-dlc.html",
-  "https://vgtimes.ru/gaming-news/178904-v-gta-6-nashli-obstavlennye-doma-servisa-cribcrash-analoga-airbnb-no-snyat-ih-nelzya.html"
+  "https://vgtimes.ru/gaming-news/178904-v-gta-6-nashli-obstavlennye-doma-servisa-cribcrash-analoga-airbnb-no-snyat-ih-nelzya.html",
+  "https://vgtimes.ru/gaming-news/178905-mod-perenes-los-santos-iz-gta-5-v-gta-6-s-novym-osvescheniem-i-grafikoy.html",
+  "https://vgtimes.ru/tech-and-hardware/178906-semnyy-keys-realme-17-ultra-ohlazhdaet-processor-i-korpus-po-dvum-kanalam-snizhenie-do-85-c.html",
+  "https://vgtimes.ru/gaming-news/178907-fanat-pokazal-gta-4-na-ps2-liberti-siti-vossozdayut-na-staroy-konsoli.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "a8b28bbfa9a5cfbb346d8ba463e5ed1c",
-  "1b860e29ce39a477d2211ee1e8ed370a",
-  "14744b255c4215fca09636402ede646c",
   "1a25974f39c4971980df371c5d6c5795",
   "abf86fb02bf2a3b760d4c793a88da759",
   "1616f499ef755169fe3b3f57d16cd3b1",
@@ -1391,14 +1388,12 @@
   "a81f469edf1fe68645d9e23799457fb9",
   "fd6e8ee2ff5c7efddb0f74a7eb1fc7e7",
   "be966a22b2c98d2c670efec91acf7d83",
-  "f19ef75be2cd116a05081a8184fdbb9d"
+  "f19ef75be2cd116a05081a8184fdbb9d",
+  "09f6375ff290b31b7bbdcfabf1e407dc",
+  "f4891b8ee74ec1f0f87448a2987554b8",
+  "f0af33d194aadbe5a61e49f03c7ae37b"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902369",
-  "post-1902370",
-  "post-1902371",
-  "post-1902372",
-  "post-1902373",
   "post-1902374",
   "post-1902375",
   "post-1902376",
@@ -1893,7 +1888,12 @@
   "post-1903985",
   "post-1903986",
   "post-1903988",
-  "post-1903990"
+  "post-1903990",
+  "post-1903993",
+  "post-1903994",
+  "post-1903995",
+  "post-1903997",
+  "post-1904001"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
