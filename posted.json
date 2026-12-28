@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178057-sleduyuschaya-igra-sandfall-interactive-mozhet-nazyvatsya-midnight.html",
   "https://vgtimes.ru/gaming-news/178060-peticiya-s-trebovaniem-kastrirovat-tima-suini-nabrala-24-tysyachi-podpisey-do-pereimenovaniya.html",
   "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html",
   "https://vgtimes.ru/gaming-news/178062-sovremennaya-call-of-duty-stoit-500-mln-bez-reklamy-ocenka-soosnovatelya-infinity-ward.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/movies-and-tv-series/178844-kto-sygral-latveriyskih-vedm-v-mstitelyah-doktor-dum.html",
   "https://vgtimes.ru/gaming-news/178846-final-fantasy-vi-v-trehmernoy-grafike-s-osvescheniem.html",
   "https://vgtimes.ru/gaming-news/178847-v-gta-6-nashli-kameru-sledivshuyu-za-nomerom-dzheysona-i-lyusii.html",
-  "https://vgtimes.ru/gaming-news/178848-free-fire-i-free-fire-max-vmeste-nabrali-2829-mln-zagruzok-i-vozglavili-reyting-2026-goda.html"
+  "https://vgtimes.ru/gaming-news/178848-free-fire-i-free-fire-max-vmeste-nabrali-2829-mln-zagruzok-i-vozglavili-reyting-2026-goda.html",
+  "https://vgtimes.ru/gaming-news/178849-v-egs-nachalas-dvenadcataya-prazdnichnaya-razdacha-daryat-golovolomku-s-reytingom-93-v-steam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "a17deaab6d45f5e1fac8e03c57d7ea64",
@@ -1393,9 +1393,6 @@
   "dd516c90057544f26d16fc92fa2159a9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902212",
-  "post-1902213",
-  "post-1902214",
   "post-1902216",
   "post-1902217",
   "post-1902218",
@@ -1892,11 +1889,12 @@
   "post-1903744",
   "post-1903745",
   "post-1903746",
-  "post-1903749"
+  "post-1903749",
+  "post-1903765",
+  "post-1903766",
+  "post-1903768"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "mvx3ULbr6xPZdygLzPwiKP",
-  "4GwFTy4SLcry7JHL6BLXBH",
   "7z8grzjq7cyJkBTM5zNdMK",
   "Ncby3bUhYXB7mkxNJccE95",
   "WtHDNrWnmj8U88XpVSVNMm",
@@ -2394,7 +2392,9 @@
   "Mx9MYgXzbJBFaxjiLDkwvB",
   "HrvXouR5RJseEfgYSgTuFi",
   "JENGwJ4azp7ZpYgCU8hZoK",
-  "QG9bWP6PeeFsnNvwhsSjSh"
+  "QG9bWP6PeeFsnNvwhsSjSh",
+  "W7EV2sFAtjZ6A2rrbKLDh7",
+  "mNGZCuJMDe3KuyKf5zkqZc"
  ],
  "_meta": {
   "day": "2026-12-28",
