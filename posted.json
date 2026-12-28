@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/152373-sboy-interneta-v-rossii-segodnya-chto-izvestno-o-prichinah-i-kogda-pochinyat.html",
   "https://vgtimes.ru/gaming-news/178062-sovremennaya-call-of-duty-stoit-500-mln-bez-reklamy-ocenka-soosnovatelya-infinity-ward.html",
   "https://vgtimes.ru/gaming-news/178063-v-gta-6-ostalnye-shtaty-mogut-okazatsya-na-alyaske-shutka-avtora-posta-o-geografii-igry.html",
   "https://vgtimes.ru/cheats/178066-kody-dlya-link-start.html",
@@ -889,7 +888,8 @@
   "https://vgtimes.ru/gaming-news/178847-v-gta-6-nashli-kameru-sledivshuyu-za-nomerom-dzheysona-i-lyusii.html",
   "https://vgtimes.ru/gaming-news/178848-free-fire-i-free-fire-max-vmeste-nabrali-2829-mln-zagruzok-i-vozglavili-reyting-2026-goda.html",
   "https://vgtimes.ru/gaming-news/178849-v-egs-nachalas-dvenadcataya-prazdnichnaya-razdacha-daryat-golovolomku-s-reytingom-93-v-steam.html",
-  "https://vgtimes.ru/gaming-news/178852-cyberarena-stanet-platnoy-29-dekabrya-uspeyte-zabrat-besplatno-v-steam.html"
+  "https://vgtimes.ru/gaming-news/178852-cyberarena-stanet-platnoy-29-dekabrya-uspeyte-zabrat-besplatno-v-steam.html",
+  "https://vgtimes.ru/gaming-news/178853-hideaki-icuno-nadeetsya-anonsirovat-novuyu-ekshen-igru-v-2027-godu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "a17deaab6d45f5e1fac8e03c57d7ea64",
@@ -1394,10 +1394,6 @@
   "dd516c90057544f26d16fc92fa2159a9"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902222",
-  "post-1902225",
-  "post-1902228",
-  "post-1902229",
   "post-1902230",
   "post-1902231",
   "post-1902235",
@@ -1893,7 +1889,11 @@
   "post-1903772",
   "post-1903774",
   "post-1903784",
-  "post-1903785"
+  "post-1903785",
+  "post-1903789",
+  "post-1903790",
+  "post-1903792",
+  "post-1903793"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "Ncby3bUhYXB7mkxNJccE95",
