@@ -389,7 +389,6 @@
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178050-rivals-iz-roblox-debyutiruet-na-kibersportivnom-turnire-32-igroka-srazyatsya-za-250-tys.-na-esports-nations-cup-2027.html",
   "https://vgtimes.ru/gaming-news/178053-artur-morgan-ograbil-food-mart-v-gta-6-ispolzuya-mehaniki-iz-rdr2.html",
   "https://vgtimes.ru/gaming-news/178054-spidranner-proshel-gta-6-za-21-chas-38-minut-rekord-any-na-ps5.html",
   "https://vgtimes.ru/gaming-news/178055-entoni-maki-poluchil-gta-6-za-neskolko-mesyacev-do-reliza-kollega-ne-poveril.html",
@@ -888,7 +887,8 @@
   "https://vgtimes.ru/gaming-news/178837-electric-callboy-vysmeyali-heyterov-gta-6-sravnivshih-ee-s-simulyatorom-otnosheniy.html",
   "https://vgtimes.ru/gaming-news/178839-sunwright-1.2.0-uvelichila-skorost-peremescheniya-v-26-raza-i-uluchshila-ii-protivnikov.html",
   "https://vgtimes.ru/gaming-news/178841-neoficialnyy-android-port-ender-lilies-rabotaet-na-snapdragon-no-vyletaet-na-mali.html",
-  "https://vgtimes.ru/articles/178815-na-novinki-prihoditsya-lish-10-igrovogo-vremeni-v-steam-pochemu-my-vybiraem-starye-igry.html"
+  "https://vgtimes.ru/articles/178815-na-novinki-prihoditsya-lish-10-igrovogo-vremeni-v-steam-pochemu-my-vybiraem-starye-igry.html",
+  "https://vgtimes.ru/gaming-news/178843-neoficialnyy-port-ghost-of-yotei-vyshel-na-pk-avtoru-hvatilo-videokarty-s-8-gb-pamyati.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "8e29aa310fc46aa251d8f9d86a58f00e",
@@ -1393,8 +1393,6 @@
   "0df3b98f24ae628ed93787c668372c06"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902192",
-  "post-1902194",
   "post-1902195",
   "post-1902196",
   "post-1902198",
@@ -1892,7 +1890,9 @@
   "post-1903708",
   "post-1903712",
   "post-1903713",
-  "post-1903716"
+  "post-1903716",
+  "post-1903719",
+  "post-1903723"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "s3UPd4MiK8FejbJfvWt8Mc",
