@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178076-v-blackfrost-kostry-pridetsya-skladyvat-vruchnuyu-a-posle-smerti-personazh-budet-poluchat-novye-strahi-ranniy-dostup-nachnetsya-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/178075-gta-razvivalas-30-let-bez-perezapuskov-rockstar-uluchshala-formulu-a-ne-menyala-ee-s-nulya.html",
   "https://vgtimes.ru/gaming-news/178077-igrok-v-gta-6-ustroil-boynyu-oboydya-zapret-na-oruzhie.html",
   "https://vgtimes.ru/movies-and-tv-series/178080-paapa-essiedu-v-roli-sneypa-poluchil-aplodismenty-na-premere-seriala-garri-potter.html",
@@ -889,11 +888,10 @@
   "https://vgtimes.ru/cosplay/178864-kospley-na-dzheyn-dou-iz-zenless-zone-zero-ot-lada-lyumos-8-foto.html",
   "https://vgtimes.ru/movies-and-tv-series/178866-skrudzh-s-dzhonni-deppom-vyshel-v-besplatnyh-kinoteatrah-zriteli-dali-89-na-rotten-tomatoes.html",
   "https://vgtimes.ru/gaming-news/178869-the-long-drive-pereshla-na-godot-vyshlo-obnovlenie-s-novym-menyu-grafikoy-i-transportom.html",
-  "https://vgtimes.ru/gaming-news/178814-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html"
+  "https://vgtimes.ru/gaming-news/178814-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html",
+  "https://vgtimes.ru/gaming-news/178872-tequila-0.8.0-dobavil-podderzhku-amd-radeon-i-intel-arc-ona-poka-eksperimentalnaya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cbf25157bac5b298632b3803a52b5360",
-  "052a8927efb3e0e9b1bcacf50076b379",
   "3e6b3ea3db0f5bfceac227301635fc6b",
   "faf80a2a81fdcf94f6f49d3dabb57453",
   "1455e0a927bd5c7807600d5ff145d7ff",
@@ -1391,10 +1389,11 @@
   "dd6ef3dca19be76c8b75a98a544f036f",
   "24727d0d040719a7bbf2c5e3911a0070",
   "4029e125cb798fb4a86de52db3aeebbb",
-  "d7e4edf9af409286604903e84f312822"
+  "d7e4edf9af409286604903e84f312822",
+  "a168effd16187272d8a0cf5e010accc7",
+  "4fddff20b5a4954d2a0976cfbe09bbba"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902250",
   "post-1902251",
   "post-1902252",
   "post-1902256",
@@ -1893,7 +1892,8 @@
   "post-1903831",
   "post-1903859",
   "post-1903862",
-  "post-1903865"
+  "post-1903865",
+  "post-1903881"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
