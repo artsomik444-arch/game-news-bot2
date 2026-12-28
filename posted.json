@@ -390,8 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178072-v-gta-6-geroi-nachinayut-i-zakanchivayut-ni-s-chem-bogatstvo-ne-nagrada-za-prestupleniya.html",
-  "https://vgtimes.ru/movies-and-tv-series/178074-mstiteli-sudnyy-den-poluchil-50-na-rotten-tomatoes-i-stal-chetvertym-s-konca-filmom-marvel-po-ocenkam-kritikov.html",
   "https://vgtimes.ru/gaming-news/178076-v-blackfrost-kostry-pridetsya-skladyvat-vruchnuyu-a-posle-smerti-personazh-budet-poluchat-novye-strahi-ranniy-dostup-nachnetsya-v-2027-godu.html",
   "https://vgtimes.ru/gaming-news/178075-gta-razvivalas-30-let-bez-perezapuskov-rockstar-uluchshala-formulu-a-ne-menyala-ee-s-nulya.html",
   "https://vgtimes.ru/gaming-news/178077-igrok-v-gta-6-ustroil-boynyu-oboydya-zapret-na-oruzhie.html",
@@ -889,11 +887,11 @@
   "https://vgtimes.ru/gaming-news/178860-v-gta-6-v-bachkah-unitazov-mozhno-nayti-narkotiki-i-ukrasheniya-kryshku-mozhno-snyat-ili-prostrelit.html",
   "https://vgtimes.ru/gaming-news/178863-fanatskiy-port-ratchet-clank-3-dobavil-trassirovku-luchey-i-14-tysyach-tekstur-vyshla-beta-versiya.html",
   "https://vgtimes.ru/cosplay/178864-kospley-na-dzheyn-dou-iz-zenless-zone-zero-ot-lada-lyumos-8-foto.html",
-  "https://vgtimes.ru/movies-and-tv-series/178866-skrudzh-s-dzhonni-deppom-vyshel-v-besplatnyh-kinoteatrah-zriteli-dali-89-na-rotten-tomatoes.html"
+  "https://vgtimes.ru/movies-and-tv-series/178866-skrudzh-s-dzhonni-deppom-vyshel-v-besplatnyh-kinoteatrah-zriteli-dali-89-na-rotten-tomatoes.html",
+  "https://vgtimes.ru/gaming-news/178869-the-long-drive-pereshla-na-godot-vyshlo-obnovlenie-s-novym-menyu-grafikoy-i-transportom.html",
+  "https://vgtimes.ru/gaming-news/178814-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8c715187126b072be91b1f525beeac3e",
-  "aa00611abe62bad6c0277e4ec6ab3cb7",
   "9ab99ce1493f92811e0ff7f45124325a",
   "d8dc03fd8197b473f3ea012c965ab8c2",
   "195331557cfeda5d27a13630ea5926ca",
@@ -1391,7 +1389,9 @@
   "c794cf2d725f24c0c03ac6a02298be12",
   "aea81f84184689ae138312efda5649f6",
   "f4db909efd2cd405dfc7b4cea55e2c33",
-  "4efc0d6ef70acfc98f74fde370c73cc5"
+  "4efc0d6ef70acfc98f74fde370c73cc5",
+  "038b8a5437fcf7df5d26a149fb0159a0",
+  "f6b627a92dcc81939c9a0bf3acb423ec"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902241",
