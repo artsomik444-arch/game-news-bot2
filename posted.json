@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178092-tom-hardi-zaderzhivaet-semki-gangsterlenda-uvlekshis-gta-vi.html",
   "https://vgtimes.ru/gaming-news/178095-v-steam-navsegda-besplatnymi-stali-srazu-3-igry-sredi-nih-vyzhivanie-v-mire-zombi-i-simulyator-yaponskogo-drifta.html",
   "https://vgtimes.ru/movies-and-tv-series/178098-dyuna-chast-tretya-i-mstiteli-doktor-dum-poyavyatsya-v-rossiyskih-kinoteatrah-14-yanvarya.html",
   "https://vgtimes.ru/gaming-news/178099-kultovaya-strategiya-o-vtoroy-mirovoy-vozvraschaetsya-vyshel-treyler-i-obyavlena-data-vyhoda-company-of-heroes-definitive-edition.html",
@@ -889,13 +888,10 @@
   "https://vgtimes.ru/guides/178885-reks-v-silver-palace-gayd-bild-motiv-implanty-otryad-i-kombo.html",
   "https://vgtimes.ru/gaming-news/178887-v-redaktore-astra-xo-dlya-gta-6-mozhno-importirovat-3d-modeli-i-stavit-lazery-na-mashiny.html",
   "https://vgtimes.ru/news/178888-claude-desktop-bez-sprosa-proveryal-kompyutery-polzovateley-test-uzhe-otklyuchili.html",
-  "https://vgtimes.ru/tech-and-hardware/178889-seagate-zamenit-unichtozhennyy-kollekcionnyy-ssd-cyberpunk-2077-posle-skandala-on-stoit-1000.html"
+  "https://vgtimes.ru/tech-and-hardware/178889-seagate-zamenit-unichtozhennyy-kollekcionnyy-ssd-cyberpunk-2077-posle-skandala-on-stoit-1000.html",
+  "https://vgtimes.ru/gaming-news/178892-sony-mozhet-prodavat-playstation-6-sebe-v-ubytok-chtoby-uderzhat-samyh-aktivnyh-igrokov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "db7e5814e2b334d804231d49fd228ba3",
-  "f0ab5f4f3ef32526bd2bf177a20432a2",
-  "47b59cc1dcfd0a95a4ed822edf4fbc0f",
-  "fd443d73e981efc5c3982fd601585e44",
   "7553237b1bc8459e82e5809dc7267108",
   "a70eaea7a4b32a6055e704318e82a6d5",
   "96fbb119058f3d7903261b3143a4ffa5",
@@ -1391,17 +1387,13 @@
   "59faf066ecdeea7f005ddd0ca2a5f392",
   "4a23c0a75785f484d1275c88ce96b5d7",
   "7f8e5011469e0ec19adff7b7c5b6bb02",
-  "898971fe5b45fb17b78b28ee6e1c1dbe"
+  "898971fe5b45fb17b78b28ee6e1c1dbe",
+  "4c5422cc050f8cf6f56344463ea67bc5",
+  "81caecfb175b30a3accd81657d86af6a",
+  "ee1ead254674649cb17a04f2afcabebf",
+  "16c423c1909fc6f2ed8da220cdec1090"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902329",
-  "post-1902331",
-  "post-1902332",
-  "post-1902340",
-  "post-1902342",
-  "post-1902343",
-  "post-1902344",
-  "post-1902346",
   "post-1902347",
   "post-1902351",
   "post-1902352",
@@ -1893,7 +1885,15 @@
   "post-1903914",
   "post-1903915",
   "post-1903916",
-  "post-1903918"
+  "post-1903918",
+  "post-1903921",
+  "post-1903922",
+  "post-1903923",
+  "post-1903925",
+  "post-1903927",
+  "post-1903931",
+  "post-1903937",
+  "post-1903940"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CmUUE2e5Tuz2yKzvhKRRoG",
