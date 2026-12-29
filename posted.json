@@ -895,8 +895,6 @@
   "https://vgtimes.ru/gaming-news/178939-v-ever-fables-devochke-pridetsya-pozhertvovat-detstvom-chtoby-spasti-zhivotnyh.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "debb204854c42f33783e5643a04e87b8",
-  "dbe0e743ffea2c23da33ad7a2f21ca2c",
   "6f8faaa0d23278375ea08a58135532a1",
   "056856d9fdc28863c41864cc548b8d3c",
   "6c84ca19af96f3b942c34e4a7a34d049",
@@ -1394,13 +1392,11 @@
   "1544248f7b97c3737c8f95683ad89831",
   "e50bf70d220feed1f5d7dedb82abcc09",
   "ba1db3b12773b5af631d2ca6650362af",
-  "330f0acdbcea323f31ec57cb325f9b40"
+  "330f0acdbcea323f31ec57cb325f9b40",
+  "343338498e83040503e63a82ba245a3c",
+  "f47e9e94a51f319a2937f427a72456ad"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902505",
-  "post-1902506",
-  "post-1902512",
-  "post-1902519",
   "post-1902522",
   "post-1902528",
   "post-1902531",
@@ -1896,7 +1892,11 @@
   "post-1904122",
   "post-1904123",
   "post-1904129",
-  "post-1904131"
+  "post-1904131",
+  "post-1904140",
+  "post-1904142",
+  "post-1904143",
+  "post-1904144"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "bjJxuWuQSRNfSopwa7xWNi",
