@@ -393,8 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178155-modder-zapustil-claude-i-codex-cherez-telefon-v-gta-vi-eto-vaybkoding.html",
-  "https://vgtimes.ru/gaming-news/178157-aion-2-podnyalas-na-chetvertoe-mesto-v-steam-vo-vtorom-sezone-dobavili-klass-brawler-i-ekspediciyu.html",
   "https://vgtimes.ru/gaming-news/178159-v-kitayskih-studiyah-v-afrike-rabotnikov-zastavlyali-est-syrye-yayca-i-tabletki-za-nevypolnenie-zadaniy-v-delta-force.html",
   "https://vgtimes.ru/gaming-news/178160-si-dzhey-i-big-smouk-rasstrelyali-velikana-v-skyrim-fanatskiy-rolik-s-grouv-strit-pokoril-set.html",
   "https://vgtimes.ru/gaming-news/178161-korobki-s-kartochkami-gta-6-za-100-vystavili-na-ebay-za-599-perekupschiki-poyavilis-srazu-posle-rasprodazhi.html",
@@ -892,10 +890,11 @@
   "https://vgtimes.ru/movies-and-tv-series/178955-serial-garri-potter-pobil-rekord-premer-hbo-max-46-8-mln-zriteley-za-tri-dnya.html",
   "https://vgtimes.ru/gaming-news/178952-v-roskoshnom-otele-gta-6-nelzya-begat-put-do-sportzala-vdvoe-dolshe.html",
   "https://vgtimes.ru/gaming-news/178956-polnaya-russkaya-ii-ozvuchka-baldurs-gate-3-vyshla-besplatno-vse-tri-akta-154-tys.-replik.html",
-  "https://vgtimes.ru/gaming-news/178957-dvoe-igrokov-otsudili-u-valve-dengi-za-dorogie-igry-v-steam-chto-proizoshlo.html"
+  "https://vgtimes.ru/gaming-news/178957-dvoe-igrokov-otsudili-u-valve-dengi-za-dorogie-igry-v-steam-chto-proizoshlo.html",
+  "https://vgtimes.ru/gaming-news/178958-secondseat-sozdaet-vtoroe-rabochee-mesto-na-odnom-pk-s-obschey-videokartoy-no-bez-podderzhki-geympadov.html",
+  "https://vgtimes.ru/gaming-news/178960-v-otladochnom-menyu-gta-6-nashli-pereklyuchatel-zheltogo-filtra-igrokam-on-poka-nedostupen.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6c84ca19af96f3b942c34e4a7a34d049",
   "b4a68ed1acc7367c09405448a087fdb2",
   "fb810257433da34ee7faa8660b46d8f6",
   "e94f5f256b5e8c52b5c0b1b6558c2d26",
@@ -1394,7 +1393,8 @@
   "343338498e83040503e63a82ba245a3c",
   "f47e9e94a51f319a2937f427a72456ad",
   "baebcbe1dc3581f403a1320129c43d8d",
-  "6c9fd17008fc77631c531d84683a2729"
+  "6c9fd17008fc77631c531d84683a2729",
+  "c8498f0c3bc27eccaab308a5dd29da67"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902569",
@@ -1899,7 +1899,6 @@
   "post-1904186"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "bjJxuWuQSRNfSopwa7xWNi",
   "gCuHdZmEvgERptKFVoooXS",
   "GdN4Fqnk8mjoxhkCEMmLod",
   "APBHi86dLJw3Nfart7BuuC",
@@ -2398,7 +2397,8 @@
   "LJiSQAy7bUM2eCpXMB9um7",
   "jf46J2rnFjPUrQAmy2EZmj",
   "p6wf3zHLJcMG4WUF8wmsXc",
-  "DiSddaGcrB9FPgbP6LuiaU"
+  "DiSddaGcrB9FPgbP6LuiaU",
+  "wb8kEAKD5CMttUAXB2AeFW"
  ],
  "_meta": {
   "day": "2026-12-29",
