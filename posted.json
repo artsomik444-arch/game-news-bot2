@@ -393,8 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/free/178145-v-steam-besplatno-otdayut-pyat-igr-sredi-nih-horror-i-kooperativnyy-ekshen.html",
-  "https://vgtimes.ru/gaming-news/178147-tayron-iz-gta-6-sokraschaet-chislo-pogibshih-v-gorode-nesmotrya-na-torgovlyu-krekom.html",
   "https://vgtimes.ru/gaming-news/178149-issledovanie-mira-v-vedmake-4-vdohnovleno-red-dead-redemption-2.html",
   "https://vgtimes.ru/gaming-news/178150-epic-vernet-dengi-za-palworld-no-ostavit-igru-pokupatelyam-iz-za-sboya-s-kostyumom-depresso-v-fortnite.html",
   "https://vgtimes.ru/gaming-news/178153-shest-dopolneniy-bethesda-poyavilis-v-xbox-game-pass-dva-dostupny-tolko-na-konsolyah.html",
@@ -892,10 +890,11 @@
   "https://vgtimes.ru/tech-and-hardware/178942-rtx-4080-razblokirovali-do-9984-yader-prirost-263-bez-pereproshivki-bios.html",
   "https://vgtimes.ru/gaming-news/178945-kod-gta-6-perenesli-na-c-no-igra-ne-otobrazhaetsya-podderzhka-grafiki-poka-ne-realizovana.html",
   "https://vgtimes.ru/gaming-news/178946-pokazana-neoficialnaya-cifrovaya-figurka-lusii-iz-gta-6.html",
-  "https://vgtimes.ru/gaming-news/178951-neoficialnyy-port-assassins-creed-mirage-dlya-android-trebuet-12-gb-ozu-i-snapdragon-8-gen-3.html"
+  "https://vgtimes.ru/gaming-news/178951-neoficialnyy-port-assassins-creed-mirage-dlya-android-trebuet-12-gb-ozu-i-snapdragon-8-gen-3.html",
+  "https://vgtimes.ru/gaming-news/178948-v-gta-6-nashli-koll-centr-moshennikov-s-kabinkami-i-doskoy-s-fotografiyami-zhertv.html",
+  "https://vgtimes.ru/movies-and-tv-series/178949-fanat-potratil-2000-na-ii-film-po-istrebitelyu-demonov-sony-zablokirovala-ego-spustya-dva-dnya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "056856d9fdc28863c41864cc548b8d3c",
   "6c84ca19af96f3b942c34e4a7a34d049",
   "b4a68ed1acc7367c09405448a087fdb2",
   "fb810257433da34ee7faa8660b46d8f6",
@@ -1394,12 +1393,10 @@
   "330f0acdbcea323f31ec57cb325f9b40",
   "343338498e83040503e63a82ba245a3c",
   "f47e9e94a51f319a2937f427a72456ad",
-  "baebcbe1dc3581f403a1320129c43d8d"
+  "baebcbe1dc3581f403a1320129c43d8d",
+  "6c9fd17008fc77631c531d84683a2729"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902549",
-  "post-1902552",
-  "post-1902553",
   "post-1902556",
   "post-1902561",
   "post-1902562",
@@ -1896,7 +1893,10 @@
   "post-1904161",
   "post-1904162",
   "post-1904163",
-  "post-1904164"
+  "post-1904164",
+  "post-1904169",
+  "post-1904171",
+  "post-1904173"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "bjJxuWuQSRNfSopwa7xWNi",
