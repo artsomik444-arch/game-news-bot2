@@ -393,9 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/news/178174-oplachivat-chatgpt-netflix-i-spotify-stanet-slozhnee-es-zapretil-operacii-s-posrednikami.html",
-  "https://vgtimes.ru/movies-and-tv-series/178175-robert-dauni-mladshiy-spas-mstiteley-doktor-dum-zriteli-ocenili-film-vyshe-kritikov.html",
-  "https://vgtimes.ru/gaming-news/178176-entuziast-pokazal-sobstvennuyu-igru-pro-drevniy-rim-s-otkrytym-mirom-kotoruyu-sozdaet-s-pomoschyu-ii.html",
   "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html",
   "https://vgtimes.ru/gaming-news/178181-v-it-takes-another-two-ne-budet-russkogo-yazyka-hazelight-raskryla-spisok-lokalizaciy.html",
   "https://vgtimes.ru/gaming-news/178180-v-gta-6-nashli-sposob-zavodit-zapertye-mashiny-bez-key-cloner-s-pomoschyu-sboya-na-zapravke.html",
@@ -892,10 +889,12 @@
   "https://vgtimes.ru/tech-and-hardware/178973-pohozhe-na-reklamu-zubnoy-pasty-microsoft-peredelala-legendarnye-oboi-windows-xp-i-polzovateli-v-shoke.html",
   "https://vgtimes.ru/gaming-news/178972-nazvany-luchshie-neoficialnye-pk-porty-gta-6-dlya-videokart-s-8-gb-videopamyati.html",
   "https://vgtimes.ru/gaming-news/178974-moya-bespoleznaya-specialnost-uchenyy-v-odinochku-delaet-igru-gde-anime-devushku-mozhno-priblizhat-do-beskonechnosti-dazhe-rassmatrivat-palcy.html",
-  "https://vgtimes.ru/gaming-news/178975-the-elder-scrolls-vi-ne-stanet-esche-odnoy-skyrim-bethesda-menyaet-podhod-s-kazhdoy-chastyu.html"
+  "https://vgtimes.ru/gaming-news/178975-the-elder-scrolls-vi-ne-stanet-esche-odnoy-skyrim-bethesda-menyaet-podhod-s-kazhdoy-chastyu.html",
+  "https://vgtimes.ru/gaming-news/178976-claude-bolshe-ne-pomozhet-perenesti-gta-6-s-ps5-na-pk-anthropic-uzhestochila-pravila-avtorskih-prav.html",
+  "https://vgtimes.ru/guides/178978-defilade-dlya-novichkov-s-chego-nachat-baza-okopy-ranenye-i-frakcii.html",
+  "https://vgtimes.ru/gaming-news/178980-armsx2-pozvolyaet-vyvesti-karty-i-inventar-iz-87-igr-ps2-na-vtoroy-ekran-ne-zanimaya-osnovnoy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "fbb10f99f91b1d5b316ab8f07f41aa8c",
   "23dc6e88dad920f139e95b75cc5cbe71",
   "7b2b5d579851bb4dfe3120e07d361875",
   "46f051352a17dfbf6b652b6237832031",
@@ -1394,19 +1393,10 @@
   "ca6f3f1c94ad3846772d62c14a86f5d3",
   "2bb064bd0089bdb4d5c19d3903814722",
   "5b54bc149614d6eb0ddee9f4725dd792",
-  "9a3678b0abdd70f28a34d99ac2b72c93"
+  "9a3678b0abdd70f28a34d99ac2b72c93",
+  "96c8175d5d57889922180fb44295bdff"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902606",
-  "post-1902608",
-  "post-1902610",
-  "post-1902615",
-  "post-1902618",
-  "post-1902619",
-  "post-1902620",
-  "post-1902623",
-  "post-1902625",
-  "post-1902626",
   "post-1902627",
   "post-1902630",
   "post-1902631",
@@ -1896,7 +1886,17 @@
   "post-1904234",
   "post-1904239",
   "post-1904240",
-  "post-1904241"
+  "post-1904241",
+  "post-1904242",
+  "post-1904243",
+  "post-1904245",
+  "post-1904246",
+  "post-1904247",
+  "post-1904248",
+  "post-1904249",
+  "post-1904250",
+  "post-1904251",
+  "post-1904252"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "gCuHdZmEvgERptKFVoooXS",
