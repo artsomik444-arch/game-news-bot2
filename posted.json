@@ -393,7 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178166-v-gta-6-nashli-sposob-udvaivat-dengi-s-sumkoy-i-lestnicey-rockstar-uzhe-zakryvala-pohozhiy-eksployt.html",
   "https://vgtimes.ru/top-and-the-best/40274-igry-pohozhie-na-gta-na-android-i-ios.html",
   "https://vgtimes.ru/gaming-news/178171-call-of-juarez-the-cartel-vypustili-ranshe-sroka-hotya-komanda-ne-schitala-igru-gotovoy.html",
   "https://vgtimes.ru/gaming-news/178173-neoficialnaya-sborka-gta-vi-sokratila-potreblenie-videopamyati-na-42-posle-pererabotki-trassirovki-luchey.html",
@@ -892,11 +891,10 @@
   "https://vgtimes.ru/gaming-news/178963-four-swords-adventures-reunited-pozvolyaet-igrat-vchetverom-na-wii-u-bez-gba-i-kabeley.html",
   "https://vgtimes.ru/news/178964-akter-dzhordzh-entoni-richardson-podal-v-sud-na-rockstar-iz-za-ispolzovaniya-ego-vneshnosti-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/178967-daniel-vavra-pokazal-prototip-the-elder-slop-vii-sloptinel-i-predlozhil-vybrat-o-kom-budet-igra.html",
-  "https://vgtimes.ru/video/178969-gta-6-proverili-specialisty-dorozhnyy-inzhener-konstruktor-i-yadershchik-razobrali-leonidu.html"
+  "https://vgtimes.ru/video/178969-gta-6-proverili-specialisty-dorozhnyy-inzhener-konstruktor-i-yadershchik-razobrali-leonidu.html",
+  "https://vgtimes.ru/gaming-news/178970-v-gta-6-nashli-redkiy-pegassi-vitello-s-pyatnami-kraski-i-besplatnuyu-masku-v-odnom-meste.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "5026cfd10d67969be94099380a3bcbd7",
-  "be79cf50b59207bb585903b36bc66daa",
   "3fe9f4451824956e9a2a3224467be9b9",
   "9c8f849820fc42babf3a96c909e1272b",
   "fbb10f99f91b1d5b316ab8f07f41aa8c",
@@ -1394,11 +1392,11 @@
   "78458be6637b25dcfc32a67f65d5f097",
   "fc038beeb437c3648b6a7053791b2495",
   "74b75a8a5ad8e45ef6e20a2aa2f12402",
-  "4bc473fc44fc040413a1761908e77103"
+  "4bc473fc44fc040413a1761908e77103",
+  "ca6f3f1c94ad3846772d62c14a86f5d3",
+  "2bb064bd0089bdb4d5c19d3903814722"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902583",
-  "post-1902588",
   "post-1902589",
   "post-1902591",
   "post-1902592",
@@ -1896,7 +1894,9 @@
   "post-1904207",
   "post-1904208",
   "post-1904209",
-  "post-1904212"
+  "post-1904212",
+  "post-1904225",
+  "post-1904228"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "gCuHdZmEvgERptKFVoooXS",
