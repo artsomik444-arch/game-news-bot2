@@ -390,7 +390,6 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178116-until-dawn-2-ushla-na-zoloto-reliz-na-ps5-sostoitsya-28-yanvarya-2027-goda.html",
   "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html",
   "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html",
   "https://vgtimes.ru/guides/178124-silver-palace-gayd-dlya-novichkov-reroll-luchshie-personazhi-i-ozareniya.html",
@@ -889,7 +888,8 @@
   "https://vgtimes.ru/gaming-news/178907-fanat-pokazal-gta-4-na-ps2-liberti-siti-vossozdayut-na-staroy-konsoli.html",
   "https://vgtimes.ru/movies-and-tv-series/178913-v-rassvete-zhatvy-pokazali-50-e-golodnye-igry-tributov-vdvoe-bolshe-a-heymitch-brosaet-vyzov-kapitoliyu.html",
   "https://vgtimes.ru/gaming-news/178914-avtor-modifikaciy-visf-i-bbc-mods-dlya-gta-6-prekratil-ih-razrabotku-posle-trebovaniya-take-two.html",
-  "https://vgtimes.ru/gaming-news/178915-oficialnyy-treyler-the-witcher-4-s-russkimi-subtitrami-okazalsya-zablokirovan-v-rossii.html"
+  "https://vgtimes.ru/gaming-news/178915-oficialnyy-treyler-the-witcher-4-s-russkimi-subtitrami-okazalsya-zablokirovan-v-rossii.html",
+  "https://vgtimes.ru/game-reviews/178910-obzor-slay-the-goblinz.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "abf86fb02bf2a3b760d4c793a88da759",
@@ -1896,8 +1896,6 @@
   "post-1904037"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "xeRiUiovdZruJqqFCeosue",
-  "o4WXPNkJkYifgQcETTq7me",
   "xCyH7otxkxmfKYpChBLUXM",
   "biny3q8A9DQt8R56Xzejhd",
   "zR4W4G6wB3XEbRYy3YTnw",
@@ -2395,7 +2393,9 @@
   "fWHMjfbzYrDJ7H9iSxzBKi",
   "vW8CNSf4q3HKRo8roiezfB",
   "UeD9J2FHzsfK3Tdcr9CRcB",
-  "XkjDNiVqBiHvi5AJeDByuh"
+  "XkjDNiVqBiHvi5AJeDByuh",
+  "W7bcDE35s8NaDkayRuYmGM",
+  "hYaehQim3AbP6HFXgKk6AZ"
  ],
  "_meta": {
   "day": "2026-12-29",
