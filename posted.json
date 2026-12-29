@@ -393,7 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178179-dlya-nindzya-bleyd-vyshel-fanatskiy-port-na-pk-s-trassirovkoy-puti-i-razresheniem-do-51202880.html",
   "https://vgtimes.ru/gaming-news/178181-v-it-takes-another-two-ne-budet-russkogo-yazyka-hazelight-raskryla-spisok-lokalizaciy.html",
   "https://vgtimes.ru/gaming-news/178180-v-gta-6-nashli-sposob-zavodit-zapertye-mashiny-bez-key-cloner-s-pomoschyu-sboya-na-zapravke.html",
   "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
@@ -892,10 +891,10 @@
   "https://vgtimes.ru/gaming-news/178975-the-elder-scrolls-vi-ne-stanet-esche-odnoy-skyrim-bethesda-menyaet-podhod-s-kazhdoy-chastyu.html",
   "https://vgtimes.ru/gaming-news/178976-claude-bolshe-ne-pomozhet-perenesti-gta-6-s-ps5-na-pk-anthropic-uzhestochila-pravila-avtorskih-prav.html",
   "https://vgtimes.ru/guides/178978-defilade-dlya-novichkov-s-chego-nachat-baza-okopy-ranenye-i-frakcii.html",
-  "https://vgtimes.ru/gaming-news/178980-armsx2-pozvolyaet-vyvesti-karty-i-inventar-iz-87-igr-ps2-na-vtoroy-ekran-ne-zanimaya-osnovnoy.html"
+  "https://vgtimes.ru/gaming-news/178980-armsx2-pozvolyaet-vyvesti-karty-i-inventar-iz-87-igr-ps2-na-vtoroy-ekran-ne-zanimaya-osnovnoy.html",
+  "https://vgtimes.ru/gaming-news/178981-k3xpc-zapuskaet-killzone-3-na-pc-bez-emulyatora-polnaya-kampaniya-kooperativ-i-4k.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "23dc6e88dad920f139e95b75cc5cbe71",
   "7b2b5d579851bb4dfe3120e07d361875",
   "46f051352a17dfbf6b652b6237832031",
   "083dec14e7e90bd4944a492f359393ca",
@@ -1394,19 +1393,10 @@
   "2bb064bd0089bdb4d5c19d3903814722",
   "5b54bc149614d6eb0ddee9f4725dd792",
   "9a3678b0abdd70f28a34d99ac2b72c93",
-  "96c8175d5d57889922180fb44295bdff"
+  "96c8175d5d57889922180fb44295bdff",
+  "cd64a93bb845e30e32e1d4b69378fa46"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902627",
-  "post-1902630",
-  "post-1902631",
-  "post-1902632",
-  "post-1902635",
-  "post-1902636",
-  "post-1902638",
-  "post-1902643",
-  "post-1902649",
-  "post-1902657",
   "post-1902662",
   "post-1902670",
   "post-1902678",
@@ -1896,7 +1886,17 @@
   "post-1904249",
   "post-1904250",
   "post-1904251",
-  "post-1904252"
+  "post-1904252",
+  "post-1904253",
+  "post-1904255",
+  "post-1904256",
+  "post-1904258",
+  "post-1904259",
+  "post-1904260",
+  "post-1904261",
+  "post-1904262",
+  "post-1904263",
+  "post-1904264"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "gCuHdZmEvgERptKFVoooXS",
