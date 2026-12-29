@@ -387,10 +387,10 @@
   "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
   "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
   "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5",
-  "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go"
+  "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go",
+  "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178120-v-steam-startovala-masshtabnaya-zimnyaya-rasprodazha.html",
   "https://vgtimes.ru/gaming-news/178121-fanaty-gta-6-schitayut-chto-lyusiya-chasche-dzheysona-stanovitsya-zhertvoy-nasiliya.html",
   "https://vgtimes.ru/guides/178124-silver-palace-gayd-dlya-novichkov-reroll-luchshie-personazhi-i-ozareniya.html",
   "https://vgtimes.ru/gaming-news/178123-v-lords-of-the-fallen-ii-dobivanie-daet-neuyazvimost-i-pozvolyaet-vosstanovit-zdorove.html",
@@ -889,10 +889,10 @@
   "https://vgtimes.ru/movies-and-tv-series/178913-v-rassvete-zhatvy-pokazali-50-e-golodnye-igry-tributov-vdvoe-bolshe-a-heymitch-brosaet-vyzov-kapitoliyu.html",
   "https://vgtimes.ru/gaming-news/178914-avtor-modifikaciy-visf-i-bbc-mods-dlya-gta-6-prekratil-ih-razrabotku-posle-trebovaniya-take-two.html",
   "https://vgtimes.ru/gaming-news/178915-oficialnyy-treyler-the-witcher-4-s-russkimi-subtitrami-okazalsya-zablokirovan-v-rossii.html",
-  "https://vgtimes.ru/game-reviews/178910-obzor-slay-the-goblinz.html"
+  "https://vgtimes.ru/game-reviews/178910-obzor-slay-the-goblinz.html",
+  "https://vgtimes.ru/gaming-news/178916-dlya-medal-of-honor-allied-assault-gotovyat-fanatskiy-remaster-i-vot-kak-izmenilas-grafika.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "abf86fb02bf2a3b760d4c793a88da759",
   "1616f499ef755169fe3b3f57d16cd3b1",
   "926e099f25f8295715e8ce1083d63dec",
   "6193277964f34ac1836854f5d390ccf2",
@@ -1391,13 +1391,10 @@
   "09f6375ff290b31b7bbdcfabf1e407dc",
   "f4891b8ee74ec1f0f87448a2987554b8",
   "f0af33d194aadbe5a61e49f03c7ae37b",
-  "6b0dcd968c5a7b0ee304dbb25b7f85f9"
+  "6b0dcd968c5a7b0ee304dbb25b7f85f9",
+  "904164d3c768f1d7811b639bbd0b2d09"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902435",
-  "post-1902436",
-  "post-1902441",
-  "post-1902442",
   "post-1902444",
   "post-1902447",
   "post-1902454",
@@ -1893,7 +1890,11 @@
   "post-1904029",
   "post-1904031",
   "post-1904035",
-  "post-1904037"
+  "post-1904037",
+  "post-1904041",
+  "post-1904044",
+  "post-1904051",
+  "post-1904055"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "xCyH7otxkxmfKYpChBLUXM",
