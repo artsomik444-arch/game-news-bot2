@@ -393,9 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
-  "https://vgtimes.ru/gaming-news/178182-posle-sceny-s-trenirovkoy-v-gta-6-igrok-vpervye-za-mnogo-let-shodil-v-sportzal.html",
-  "https://vgtimes.ru/gaming-news/178185-sikvel-007-first-light-zapuschen-v-razrabotku-io-interactive-i-amazon-mgm-studios-prodolzhat-istoriyu-bonda.html",
   "https://vgtimes.ru/gaming-news/178188-halyava-dlya-steam-besplatno-razdayut-kosmicheskiy-vyzhivach-breathedge-dostupno-30-tysyach-klyuchey.html",
   "https://vgtimes.ru/top-and-the-best/93813-igry-pohozhie-na-call-of-duty.html",
   "https://vgtimes.ru/gaming-news/178194-podpischiki-rassylki-rockstar-poluchat-v-gta-online-beluyu-prazdnichnuyu-shapku-s-olenem.html",
@@ -892,7 +889,10 @@
   "https://vgtimes.ru/gaming-news/178980-armsx2-pozvolyaet-vyvesti-karty-i-inventar-iz-87-igr-ps2-na-vtoroy-ekran-ne-zanimaya-osnovnoy.html",
   "https://vgtimes.ru/gaming-news/178981-k3xpc-zapuskaet-killzone-3-na-pc-bez-emulyatora-polnaya-kampaniya-kooperativ-i-4k.html",
   "https://vgtimes.ru/gaming-news/178984-aktivnaya-podderzhka-tekken-8-mozhet-zavershitsya-posle-vyhoda-yudziro-hanmy-v-2027-godu.html",
-  "https://vgtimes.ru/tech-and-hardware/178982-asrock-pokazhet-na-ces-2027-moderniziruemyy-pk-so-steamos-i-radeon-rx-9060-xt-16-gb.html"
+  "https://vgtimes.ru/tech-and-hardware/178982-asrock-pokazhet-na-ces-2027-moderniziruemyy-pk-so-steamos-i-radeon-rx-9060-xt-16-gb.html",
+  "https://vgtimes.ru/gaming-news/178987-tequila-isklyuchili-iz-reytinga-portwatch-posle-togo-kak-razrabotchik-poluchil-10-000-komissiy-ot-torgovli-tokenom.html",
+  "https://vgtimes.ru/gaming-news/178986-project-tournament-poluchil-pervuyu-beta-versiyu-remeyk-unreal-tournament-mozhno-zapustit-v-brauzere-na-unreal-engine-5.html",
+  "https://vgtimes.ru/tech-and-hardware/178988-tehnik-tri-mesyaca-vynosil-pamyat-sk-hynix-v-botinkah-uscherb-120-tysyach.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "46f051352a17dfbf6b652b6237832031",
@@ -1397,7 +1397,6 @@
   "c41d6601c5327a1a433c12b09179c2be"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902662",
   "post-1902670",
   "post-1902678",
   "post-1902679",
@@ -1896,7 +1895,8 @@
   "post-1904261",
   "post-1904262",
   "post-1904263",
-  "post-1904264"
+  "post-1904264",
+  "post-1904269"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "gCuHdZmEvgERptKFVoooXS",
