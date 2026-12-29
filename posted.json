@@ -393,7 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/quizzes/942-test-kakoy-vy-prohozhiy-iz-gta-6.html",
   "https://vgtimes.ru/news/178174-oplachivat-chatgpt-netflix-i-spotify-stanet-slozhnee-es-zapretil-operacii-s-posrednikami.html",
   "https://vgtimes.ru/movies-and-tv-series/178175-robert-dauni-mladshiy-spas-mstiteley-doktor-dum-zriteli-ocenili-film-vyshe-kritikov.html",
   "https://vgtimes.ru/gaming-news/178176-entuziast-pokazal-sobstvennuyu-igru-pro-drevniy-rim-s-otkrytym-mirom-kotoruyu-sozdaet-s-pomoschyu-ii.html",
@@ -892,7 +891,8 @@
   "https://vgtimes.ru/gaming-news/178970-v-gta-6-nashli-redkiy-pegassi-vitello-s-pyatnami-kraski-i-besplatnuyu-masku-v-odnom-meste.html",
   "https://vgtimes.ru/tech-and-hardware/178973-pohozhe-na-reklamu-zubnoy-pasty-microsoft-peredelala-legendarnye-oboi-windows-xp-i-polzovateli-v-shoke.html",
   "https://vgtimes.ru/gaming-news/178972-nazvany-luchshie-neoficialnye-pk-porty-gta-6-dlya-videokart-s-8-gb-videopamyati.html",
-  "https://vgtimes.ru/gaming-news/178974-moya-bespoleznaya-specialnost-uchenyy-v-odinochku-delaet-igru-gde-anime-devushku-mozhno-priblizhat-do-beskonechnosti-dazhe-rassmatrivat-palcy.html"
+  "https://vgtimes.ru/gaming-news/178974-moya-bespoleznaya-specialnost-uchenyy-v-odinochku-delaet-igru-gde-anime-devushku-mozhno-priblizhat-do-beskonechnosti-dazhe-rassmatrivat-palcy.html",
+  "https://vgtimes.ru/gaming-news/178975-the-elder-scrolls-vi-ne-stanet-esche-odnoy-skyrim-bethesda-menyaet-podhod-s-kazhdoy-chastyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "fbb10f99f91b1d5b316ab8f07f41aa8c",
@@ -1397,9 +1397,6 @@
   "9a3678b0abdd70f28a34d99ac2b72c93"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902592",
-  "post-1902595",
-  "post-1902605",
   "post-1902606",
   "post-1902608",
   "post-1902610",
@@ -1896,7 +1893,10 @@
   "post-1904225",
   "post-1904228",
   "post-1904233",
-  "post-1904234"
+  "post-1904234",
+  "post-1904239",
+  "post-1904240",
+  "post-1904241"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "gCuHdZmEvgERptKFVoooXS",
