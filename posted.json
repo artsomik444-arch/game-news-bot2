@@ -396,8 +396,6 @@
   "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/178032-vozvraschenie-bioshock-chto-raduet-a-chto-net.html",
-  "https://vgtimes.ru/gaming-news/178248-v-fallout-76-testiruyut-ubezhischa-s-boyami-protiv-the-drifter-i-broney-m35-secret-service-v-nagradah.html",
   "https://vgtimes.ru/top-and-the-best/88741-igry-pohozhie-na-skyrim.html",
   "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html",
   "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html",
@@ -895,11 +893,11 @@
   "https://vgtimes.ru/gaming-news/179029-warhammer-40000-dark-heresy-vyydet-25-fevralya-2027-goda-owlcat-games-perenesla-reliz-s-yanvarya.html",
   "https://vgtimes.ru/gaming-news/179039-grand-theft-auto-vi-sobrala-352-nagrady-igra-goda-i-zanyala-trete-mesto-v-istorii.html",
   "https://vgtimes.ru/gaming-news/179038-v-halo-mcc-na-pk-soobschili-ob-atake-s-udalennym-vypolneniem-koda-postradali-tri-igroka.html",
-  "https://vgtimes.ru/gaming-news/179041-rockstar-zaplatila-50-tys.-piarschiku-chtoby-tot-razduval-skandal-vokrug-pervoy-gta-i-eto-pomoglo-igre-privlech-vnimanie.html"
+  "https://vgtimes.ru/gaming-news/179041-rockstar-zaplatila-50-tys.-piarschiku-chtoby-tot-razduval-skandal-vokrug-pervoy-gta-i-eto-pomoglo-igre-privlech-vnimanie.html",
+  "https://vgtimes.ru/tech-and-hardware/179040-playstation-razreshila-ispolzovat-dannye-igrokov-dlya-obucheniya-ii.html",
+  "https://vgtimes.ru/gaming-news/179045-soglasno-modeli-zarazhennye-gribkom-muravi-mogut-ostavatsya-na-listyah-do-413-dney-posle-smerti.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "95439cfe8c8cc26c31b0f9603fb33c38",
-  "433a693416189f3269333592844791e6",
   "24312ca9965b3ba0c9d3647fa08deadc",
   "151e4f4aea314d0530eabd010205e9b7",
   "ad6f4c9c532e8b55ffb6c6aed3b6efb2",
@@ -1397,12 +1395,11 @@
   "27f0fc884c864ffa90a759655f3da50f",
   "9276d96aabfd10bfb492affa88085834",
   "368f6a64d28c92a1f0f3b5c2f807c141",
-  "1dd9d608cf7d24de502b31f5314ebc8e"
+  "1dd9d608cf7d24de502b31f5314ebc8e",
+  "d3eddc8223fc4e463ed7e91c2a8ada82",
+  "b5bf005d66ee68445390d79dadb57501"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902923",
-  "post-1902924",
-  "post-1902925",
   "post-1902930",
   "post-1902933",
   "post-1902944",
@@ -1899,7 +1896,10 @@
   "post-1904536",
   "post-1904538",
   "post-1904539",
-  "post-1904540"
+  "post-1904540",
+  "post-1904544",
+  "post-1904545",
+  "post-1904546"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "swPuUefnp8ekbDYtweJjTo",
