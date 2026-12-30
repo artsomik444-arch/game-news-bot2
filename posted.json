@@ -393,7 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178213-fallout-3-prevratili-v-poshagovuyu-izometricheskuyu-rpg-v-duhe-pervoy-chasti.html",
   "https://vgtimes.ru/gaming-news/178214-pk-versiyu-ace-combat-8-wings-of-theve-vzlomali-i-slili-v-set-igra-byla-zaschischena-denuvo.html",
   "https://vgtimes.ru/gaming-news/178217-raft-poluchit-dopolnenie-the-deep-igroki-smogut-pogruzhatsya-na-dno-v-vodolaznom-kolokole.html",
   "https://vgtimes.ru/gaming-news/178202-v-demoversii-ace-combat-8-stali-dostupny-pervye-chetyre-missii-a-progress-perenositsya-v-polnuyu-igru.html",
@@ -892,7 +891,8 @@
   "https://vgtimes.ru/gaming-news/179002-gta-6-neoficialno-perenesli-s-linux-na-windows-poyavilis-novye-sposoby-zapuska-igry-na-pk.html",
   "https://vgtimes.ru/gaming-news/179004-pokazan-treyler-vedmaka-4-s-russkoy-ozvuchkoy-ot-gamesvoice.html",
   "https://vgtimes.ru/quizzes/912-kak-horosho-vy-znaete-need-for-speed-undergrond.html",
-  "https://vgtimes.ru/gaming-news/179005-v-gta-6-perenesli-betmena-i-betmobil-na-video-pokazali-novye-supergeroyskie-mody-dlya-neoficialnogo-pk-porta.html"
+  "https://vgtimes.ru/gaming-news/179005-v-gta-6-perenesli-betmena-i-betmobil-na-video-pokazali-novye-supergeroyskie-mody-dlya-neoficialnogo-pk-porta.html",
+  "https://vgtimes.ru/gaming-news/179007-v-digital-foundry-nazvali-vpechatlyayuschim-dostizheniem-zapusk-fanatskih-portov-gta-6-na-pk.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "6538aa5a9e2489f03b1fd7810b500fe8",
@@ -1397,11 +1397,6 @@
   "63a00f69abb254e01f5164b859a26aee"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902731",
-  "post-1902734",
-  "post-1902735",
-  "post-1902736",
-  "post-1902737",
   "post-1902740",
   "post-1902743",
   "post-1902744",
@@ -1896,7 +1891,12 @@
   "post-1904337",
   "post-1904342",
   "post-1904345",
-  "post-1904348"
+  "post-1904348",
+  "post-1904350",
+  "post-1904357",
+  "post-1904358",
+  "post-1904360",
+  "post-1904362"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "APBHi86dLJw3Nfart7BuuC",
