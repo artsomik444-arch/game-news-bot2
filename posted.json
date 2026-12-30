@@ -390,10 +390,11 @@
   "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go",
   "https://stopgame.ru/newsdata/74026/gang_of_dragon_uspeli_dovesti_do_alfa_versii_pered_zakrytiem_nagoshi_studio",
   "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
-  "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
+  "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh",
+  "https://stopgame.ru/newsdata/74029/luchshie_mody_2026_go_vybor_redakcii_moddb_i_polzovateley",
+  "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178234-fanaty-vypustili-neoficialnyy-pk-port-the-getaway-s-trassirovkoy-luchey-i-vyrezannym-dozhdem.html",
   "https://vgtimes.ru/gaming-news/178236-lusiya-iz-gta-6-stala-ikonoy-stilya-v-instagram-fanaty-kopiruyut-ee-pricheski-makiyazh-i-naryady.html",
   "https://vgtimes.ru/gaming-news/178237-remaster-alundry-poluchit-ii-masshtabirovanie-i-vyydet-v-steam.html",
   "https://vgtimes.ru/movies-and-tv-series/178239-film-po-halo-i-serial-po-warcraft-ot-avtorov-follauta-xbox-obyavila-sdelku-so-skydance.html",
@@ -892,11 +893,10 @@
   "https://vgtimes.ru/gaming-news/179021-mod-dlya-gta-vi-pozvolyaet-perematyvat-vremya-nazad-na-15-sekund.html",
   "https://vgtimes.ru/gaming-news/179023-v-egs-nachalas-chetyrnadcataya-prazdnichnaya-razdacha-daryat-pesochnicu-s-elementami-vyzhivaniya.html",
   "https://vgtimes.ru/gaming-news/179018-v-gta-vi-nashli-nastoyaschuyu-nakleyku-trimet-s-realnym-nomerom-sluzhby-nahodok.html",
-  "https://vgtimes.ru/gaming-news/179026-modder-pokazal-besshovnyy-polet-iz-vays-siti-v-kosmos-v-gta-6-bez-zagruzok-i-s-nevesomostyu.html"
+  "https://vgtimes.ru/gaming-news/179026-modder-pokazal-besshovnyy-polet-iz-vays-siti-v-kosmos-v-gta-6-bez-zagruzok-i-s-nevesomostyu.html",
+  "https://vgtimes.ru/gaming-news/179025-v-gta-6-nashli-sboy-sport-hood-lights-zaschischayut-thrax-ot-lobovyh-stolknoveniy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9f1153d1f5c86bdc40065734c0f0c284",
-  "0e5f80984b4402d2df6f04de67907d8e",
   "cef8ac4b7b4dfa40d0ee4e2aacd0a0c4",
   "756daf07b0f90cc73771abef3b87bc96",
   "b46272a22b83a8e8271b16e47950ccc0",
@@ -1394,11 +1394,11 @@
   "d83be86db630985d507294e4710bdd54",
   "52ca56bb1db9f15fa41acb05bec8c2f8",
   "58a86fb2627b871eb39b88c68fdf9230",
-  "95e31a536d0373fc1453dfb265e1838d"
+  "95e31a536d0373fc1453dfb265e1838d",
+  "6321a7f112364daa296430a073307007",
+  "7a184e11c7a51cc1c8b83de94f461ddb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902809",
-  "post-1902812",
   "post-1902813",
   "post-1902814",
   "post-1902815",
@@ -1896,7 +1896,9 @@
   "post-1904450",
   "post-1904453",
   "post-1904455",
-  "post-1904457"
+  "post-1904457",
+  "post-1904458",
+  "post-1904460"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "rEqf5joAbep7MqiFmCbSLQ",
