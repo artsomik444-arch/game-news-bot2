@@ -396,7 +396,6 @@
   "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178250-v-gray-zone-warfare-startoval-rozhdestvenskiy-ivent-jingle-shells-s-feyerverkami-i-nashivkami.html",
   "https://vgtimes.ru/gaming-news/178252-sozdateli-voyny-mirov-sibir-otkazalis-ot-denuvo-v-epohu-neyrosetey-zaschitu-ot-kopirovaniya-schitayut-bespoleznoy.html",
   "https://vgtimes.ru/gaming-news/178255-parasite-eve-ii-poluchila-fanatskiy-hd-remaster-dlya-pc-bez-emulyatora.html",
   "https://vgtimes.ru/gaming-news/178256-v-gta-6-chast-transporta-ultimate-edition-stala-dostupna-v-standartnoy-versii-bez-doplaty.html",
@@ -895,10 +894,10 @@
   "https://vgtimes.ru/gaming-news/179041-rockstar-zaplatila-50-tys.-piarschiku-chtoby-tot-razduval-skandal-vokrug-pervoy-gta-i-eto-pomoglo-igre-privlech-vnimanie.html",
   "https://vgtimes.ru/tech-and-hardware/179040-playstation-razreshila-ispolzovat-dannye-igrokov-dlya-obucheniya-ii.html",
   "https://vgtimes.ru/gaming-news/179045-soglasno-modeli-zarazhennye-gribkom-muravi-mogut-ostavatsya-na-listyah-do-413-dney-posle-smerti.html",
-  "https://vgtimes.ru/tech-and-hardware/179046-moore-threads-predstavila-mtt-s180-s-96-gb-pamyati-no-ne-pokazala-ee-v-igrah.html"
+  "https://vgtimes.ru/tech-and-hardware/179046-moore-threads-predstavila-mtt-s180-s-96-gb-pamyati-no-ne-pokazala-ee-v-igrah.html",
+  "https://vgtimes.ru/gaming-news/179047-svinye-ushi-hvost-i-migalka-v-gta-6-nashli-sposob-zabrat-sebe-samuyu-neobychnuyu-policeyskuyu-mashinu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "151e4f4aea314d0530eabd010205e9b7",
   "ad6f4c9c532e8b55ffb6c6aed3b6efb2",
   "9ff91d1ec7424484a29651a16352bd5f",
   "fd59f8fdefea0b565d0c9a279e499e1f",
@@ -1397,16 +1396,10 @@
   "1dd9d608cf7d24de502b31f5314ebc8e",
   "d3eddc8223fc4e463ed7e91c2a8ada82",
   "b5bf005d66ee68445390d79dadb57501",
-  "94ed48657b5e866f6fce30b58725e65c"
+  "94ed48657b5e866f6fce30b58725e65c",
+  "5a1911a0c3bf1d655bdc7f931d1d4ac6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902930",
-  "post-1902933",
-  "post-1902944",
-  "post-1902946",
-  "post-1902947",
-  "post-1902967",
-  "post-1902970",
   "post-1902971",
   "post-1902980",
   "post-1902982",
@@ -1899,7 +1892,14 @@
   "post-1904540",
   "post-1904544",
   "post-1904545",
-  "post-1904546"
+  "post-1904546",
+  "post-1904548",
+  "post-1904549",
+  "post-1904552",
+  "post-1904553",
+  "post-1904554",
+  "post-1904556",
+  "post-1904557"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "swPuUefnp8ekbDYtweJjTo",
