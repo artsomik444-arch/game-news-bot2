@@ -395,7 +395,6 @@
   "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178240-neoficialnyy-pk-port-gta-6-vodka-obnovilsya-do-0-8-0-profil-grafiki-ps5-pro.html",
   "https://vgtimes.ru/gaming-news/178242-celyy-multserial-narkotiki-i-intimnye-sceny-datamayner-perechislil-chto-vyrezali-iz-yaponskoy-i-avstraliyskoy-versii-gta-6.html",
   "https://vgtimes.ru/gaming-news/178244-halyava-v-steam-navsegda-besplatnymi-stali-tri-igry-futbol-na-desyateryh-voleybol-ot-pervogo-lica-i-golovolomka.html",
   "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html",
@@ -894,7 +893,8 @@
   "https://vgtimes.ru/gaming-news/179025-v-gta-6-nashli-sboy-sport-hood-lights-zaschischayut-thrax-ot-lobovyh-stolknoveniy.html",
   "https://vgtimes.ru/gaming-news/179028-gta-6-prevratili-v-hogwarts-legacy-dlya-neoficialnogo-pk-porta-sozdali-mod-v-duhe-garri-pottera.html",
   "https://vgtimes.ru/gaming-news/179030-v-carx-rally-mozhno-budet-sozdavat-specuchastki-i-delitsya-imi-s-pomoschyu-vstroennogo-redaktora.html",
-  "https://vgtimes.ru/gaming-news/179034-datamayner-patch-uslozhnil-podderzhanie-otnosheniy-dzheysona-i-lyusii-v-gta-6.html"
+  "https://vgtimes.ru/gaming-news/179034-datamayner-patch-uslozhnil-podderzhanie-otnosheniy-dzheysona-i-lyusii-v-gta-6.html",
+  "https://vgtimes.ru/gaming-news/179035-82-letnyaya-zhitelnica-francii-poluchila-ot-microsoft-konsol-xbox-s-gta-6-na-rozhdestvo.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3277eb03cbd04e4b046887b527b2e374",
@@ -1399,16 +1399,6 @@
   "9276d96aabfd10bfb492affa88085834"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902825",
-  "post-1902837",
-  "post-1902838",
-  "post-1902840",
-  "post-1902841",
-  "post-1902861",
-  "post-1902865",
-  "post-1902868",
-  "post-1902870",
-  "post-1902871",
   "post-1902872",
   "post-1902882",
   "post-1902889",
@@ -1898,10 +1888,19 @@
   "post-1904482",
   "post-1904483",
   "post-1904485",
-  "post-1904487"
+  "post-1904487",
+  "post-1904488",
+  "post-1904489",
+  "post-1904496",
+  "post-1904500",
+  "post-1904501",
+  "post-1904503",
+  "post-1904504",
+  "post-1904506",
+  "post-1904508",
+  "post-1904509"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "m9sfhcxD8hfJHUfs2cAiTZ",
   "xgmWB9Mvwjw9dxTeRNuWsG",
   "swPuUefnp8ekbDYtweJjTo",
   "5VNfLuqkg2EVNfhGzkWPWW",
@@ -2400,7 +2399,8 @@
   "AsU9382UDRyjz4mkFtL2FF",
   "WeEEZZyZjXfky4yueZVFoY",
   "QTE3LsiB5gTUAWDHQYPYkA",
-  "CjSriPBfK5ZWxGNi9GAAK"
+  "CjSriPBfK5ZWxGNi9GAAK",
+  "2TThPxyTej9wov2348NioW"
  ],
  "_meta": {
   "day": "2026-12-30",
