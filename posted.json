@@ -397,9 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178267-super-mario-galaxy-2-vyshla-na-pc-bez-emulyacii-trassirovka-puti-i-dlss-ray-reconstruction-vnutri.html",
-  "https://vgtimes.ru/gaming-news/178268-igra-raz-v-pokolenie-sozdatel-fable-poigral-v-gta-6-i-priznalsya-chto-postoyanno-gadaet-kak-rockstar-eto-sdelala.html",
-  "https://vgtimes.ru/video/178272-chetvertyy-sezon-magicheskoy-bitvy-poluchil-treyler-premera-v-oktyabre-2027-goda.html",
   "https://vgtimes.ru/gaming-news/178274-razrabotchik-megabonk-razreshil-piratit-igru-tem-kto-ne-mozhet-pozvolit-sebe-pokupku.html",
   "https://vgtimes.ru/gaming-news/178271-v-egs-nachalas-chetvertaya-prazdnichnaya-razdacha-daryat-syuzhetnoe-priklyuchenie-s-reytingom-94-v-steam.html",
   "https://vgtimes.ru/gaming-news/178276-take-two-potrebovala-prekratit-razrabotku-neoficialnyh-pc-portov-gta-vi.html",
@@ -896,10 +893,12 @@
   "https://vgtimes.ru/gaming-news/179059-resident-evil-requiem-subnautica-2-i-crimson-desert-voshli-v-top-samyh-pribylnyh-novinok-steam-za-2026-god.html",
   "https://vgtimes.ru/tech-and-hardware/179062-za-sutki-intel-cip-zapisal-v-fayly-115-gb-dannyh-na-windows-11.html",
   "https://vgtimes.ru/tech-and-hardware/179060-glava-ii-podrazdeleniya-meta-nazval-lyudey-glupymi-i-zayavil-chto-ii-budet-luchshe-sozdavat-biznesy.-pozzhe-on-izvinilsya.html",
-  "https://vgtimes.ru/gaming-news/179064-uorren-spektor-vzyal-na-sebya-70-viny-za-system-shock-3-komanda-sdelala-23-versii-syuzheta.html"
+  "https://vgtimes.ru/gaming-news/179064-uorren-spektor-vzyal-na-sebya-70-viny-za-system-shock-3-komanda-sdelala-23-versii-syuzheta.html",
+  "https://vgtimes.ru/tech-and-hardware/179068-uyazvimost-bunkerbuster-pozvolyaet-obhodit-ipv6-fayrvoly-v-linux-s-versii-3.13.html",
+  "https://vgtimes.ru/gaming-news/179073-kosmicheskaya-igra-v-kolcah-yupitera-v-duhe-fallout-i-outer-wilds-besplatna-outfly-mozhno-skachat-u-nas.html",
+  "https://vgtimes.ru/gaming-news/179074-neoficialnyy-pk-port-gta-6-enginehook-31-vydaet-60-fps-bez-generacii-kadrov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "aa60d246e2cee74328c5ffc84198d4d8",
   "bda1d035a75ec2ed0e6c1a68606b2c93",
   "31b898b604f71e6f05b04450881eb8e9",
   "4f488ea660268a85a0a689762ff2406d",
@@ -1398,15 +1397,10 @@
   "00e404c21f8ec835c52dc0135ef14c03",
   "fc3ea0addc3c925955e1a24e9b785f4d",
   "98365a9dc5df5dbbd72249426f736b07",
-  "c8df6b85017a71e4a85880d804b450f7"
+  "c8df6b85017a71e4a85880d804b450f7",
+  "eebeeba59545ce00b035ea85bb4d2652"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903087",
-  "post-1903091",
-  "post-1903092",
-  "post-1903094",
-  "post-1903095",
-  "post-1903101",
   "post-1903112",
   "post-1903115",
   "post-1903116",
@@ -1900,7 +1894,13 @@
   "post-1904638",
   "post-1904640",
   "post-1904641",
-  "post-1904648"
+  "post-1904648",
+  "post-1904649",
+  "post-1904657",
+  "post-1904659",
+  "post-1904662",
+  "post-1904665",
+  "post-1904667"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5VNfLuqkg2EVNfhGzkWPWW",
