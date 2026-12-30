@@ -397,8 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178256-v-gta-6-chast-transporta-ultimate-edition-stala-dostupna-v-standartnoy-versii-bez-doplaty.html",
-  "https://vgtimes.ru/articles/178257-pochemu-ya-reshil-zanyatsya-razrabotkoy-brauzernoy-mmorpg-na-primere-r2.html",
   "https://vgtimes.ru/gaming-news/178259-shipyat-derutsya-i-dayut-sebya-pogladit-v-gta-6-pokazali-kak-zhivut-ulichnye-koshki.html",
   "https://vgtimes.ru/top-and-the-best/95465-top-igr-pohozhih-na-hogwarts-legacy.html",
   "https://vgtimes.ru/tech-and-hardware/178260-modder-dobavil-podderzhku-frame-warp-v-dlss-igry-s-generaciey-kadrov-do-6x.html",
@@ -896,7 +894,9 @@
   "https://vgtimes.ru/tech-and-hardware/179046-moore-threads-predstavila-mtt-s180-s-96-gb-pamyati-no-ne-pokazala-ee-v-igrah.html",
   "https://vgtimes.ru/gaming-news/179047-svinye-ushi-hvost-i-migalka-v-gta-6-nashli-sposob-zabrat-sebe-samuyu-neobychnuyu-policeyskuyu-mashinu.html",
   "https://vgtimes.ru/gaming-news/179048-sdelay-google-maps-s-temu-bloger-doveril-ii-prilozhenie-dlya-rolika-o-gta-6-i-rasstroil-fanatov.html",
-  "https://vgtimes.ru/gaming-news/179049-v-gta-online-dostavki-piccy-prinosyat-v-pyat-raz-bolshe-gta-i-rp.html"
+  "https://vgtimes.ru/gaming-news/179049-v-gta-online-dostavki-piccy-prinosyat-v-pyat-raz-bolshe-gta-i-rp.html",
+  "https://vgtimes.ru/guides/179053-tinsli-v-silver-palace-gayd-bild-motiv-implanty-i-otryad.html",
+  "https://vgtimes.ru/tech-and-hardware/179052-studenty-vzlomali-terminal-starlink-bez-vskrytiya-i-poluchili-100-000-ot-spacex.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "33be62c2587cb3e73d764d5f82e1708a",
@@ -1401,7 +1401,6 @@
   "ab8b1c998e789e3a4994eaa8e067372e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903002",
   "post-1903003",
   "post-1903004",
   "post-1903005",
@@ -1900,7 +1899,8 @@
   "post-1904575",
   "post-1904580",
   "post-1904581",
-  "post-1904587"
+  "post-1904587",
+  "post-1904592"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5VNfLuqkg2EVNfhGzkWPWW",
