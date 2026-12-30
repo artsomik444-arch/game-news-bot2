@@ -392,10 +392,10 @@
   "https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh",
   "https://stopgame.ru/newsdata/74029/luchshie_mody_2026_go_vybor_redakcii_moddb_i_polzovateley",
-  "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam"
+  "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
+  "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178244-halyava-v-steam-navsegda-besplatnymi-stali-tri-igry-futbol-na-desyateryh-voleybol-ot-pervogo-lica-i-golovolomka.html",
   "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html",
   "https://vgtimes.ru/movies-and-tv-series/178246-mstiteli-doktor-dum-sobral-75-mln-na-predpokazah-rekord-pered-startom-uik-enda.html",
   "https://vgtimes.ru/articles/178032-vozvraschenie-bioshock-chto-raduet-a-chto-net.html",
@@ -894,10 +894,10 @@
   "https://vgtimes.ru/gaming-news/179030-v-carx-rally-mozhno-budet-sozdavat-specuchastki-i-delitsya-imi-s-pomoschyu-vstroennogo-redaktora.html",
   "https://vgtimes.ru/gaming-news/179034-datamayner-patch-uslozhnil-podderzhanie-otnosheniy-dzheysona-i-lyusii-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/179035-82-letnyaya-zhitelnica-francii-poluchila-ot-microsoft-konsol-xbox-s-gta-6-na-rozhdestvo.html",
-  "https://vgtimes.ru/gaming-news/179029-warhammer-40000-dark-heresy-vyydet-25-fevralya-2027-goda-owlcat-games-perenesla-reliz-s-yanvarya.html"
+  "https://vgtimes.ru/gaming-news/179029-warhammer-40000-dark-heresy-vyydet-25-fevralya-2027-goda-owlcat-games-perenesla-reliz-s-yanvarya.html",
+  "https://vgtimes.ru/gaming-news/179039-grand-theft-auto-vi-sobrala-352-nagrady-igra-goda-i-zanyala-trete-mesto-v-istorii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "b06c5cda24b8b9612f7de836f1216dec",
   "95439cfe8c8cc26c31b0f9603fb33c38",
   "433a693416189f3269333592844791e6",
   "24312ca9965b3ba0c9d3647fa08deadc",
@@ -1396,15 +1396,10 @@
   "58b59a50faf25b11290915b26622b318",
   "27f0fc884c864ffa90a759655f3da50f",
   "9276d96aabfd10bfb492affa88085834",
-  "368f6a64d28c92a1f0f3b5c2f807c141"
+  "368f6a64d28c92a1f0f3b5c2f807c141",
+  "1dd9d608cf7d24de502b31f5314ebc8e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902889",
-  "post-1902890",
-  "post-1902892",
-  "post-1902897",
-  "post-1902898",
-  "post-1902900",
   "post-1902906",
   "post-1902911",
   "post-1902919",
@@ -1898,7 +1893,13 @@
   "post-1904508",
   "post-1904509",
   "post-1904512",
-  "post-1904521"
+  "post-1904521",
+  "post-1904523",
+  "post-1904525",
+  "post-1904526",
+  "post-1904528",
+  "post-1904529",
+  "post-1904531"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "swPuUefnp8ekbDYtweJjTo",
