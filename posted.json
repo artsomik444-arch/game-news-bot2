@@ -397,7 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/top-and-the-best/95465-top-igr-pohozhih-na-hogwarts-legacy.html",
   "https://vgtimes.ru/tech-and-hardware/178260-modder-dobavil-podderzhku-frame-warp-v-dlss-igry-s-generaciey-kadrov-do-6x.html",
   "https://vgtimes.ru/gaming-news/178261-v-gta-6-nashli-skrytuyu-papku-kela-s-kompromatom-na-brayana-otkryt-ee-nelzya.html",
   "https://vgtimes.ru/gaming-news/178263-kopy-gta-6-bolshe-ne-strelyayut-naugad-igrok-vzorval-mashinu-ryadom-s-policiey-i-ego-prinyali-za-zevaku.html",
@@ -896,11 +895,10 @@
   "https://vgtimes.ru/gaming-news/179049-v-gta-online-dostavki-piccy-prinosyat-v-pyat-raz-bolshe-gta-i-rp.html",
   "https://vgtimes.ru/guides/179053-tinsli-v-silver-palace-gayd-bild-motiv-implanty-i-otryad.html",
   "https://vgtimes.ru/tech-and-hardware/179052-studenty-vzlomali-terminal-starlink-bez-vskrytiya-i-poluchili-100-000-ot-spacex.html",
-  "https://vgtimes.ru/gaming-news/179055-another-crabs-treasure-mozhet-stat-besplatnoy-igroy-epic-30-dekabrya.html"
+  "https://vgtimes.ru/gaming-news/179055-another-crabs-treasure-mozhet-stat-besplatnoy-igroy-epic-30-dekabrya.html",
+  "https://vgtimes.ru/gaming-news/179057-call-of-duty-online-snova-stala-dostupna-besplatno-priglasheniya-bolshe-ne-nuzhny.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "614b3c5e300455f1e0bbcb74b17dd1d9",
-  "c405a7064ebbe81013f37d05a1939178",
   "98066118b08c7b342167dcb7b4a57c6e",
   "dc910f9c3b5bc1f91cf0431b35a128b5",
   "849bc91bc511df4230033a14e1856c8e",
@@ -1398,15 +1396,11 @@
   "4dacaa6889924c8257ad7d19ea981819",
   "1ece63e9e0e202a8f2d123b589c41c6a",
   "ab8b1c998e789e3a4994eaa8e067372e",
-  "1f73a5867584fcbc9961b071007d9cac"
+  "1f73a5867584fcbc9961b071007d9cac",
+  "94a129960cd94d27c1c10a7faf48b61d",
+  "36510a05bb53b868c3745c53598071f2"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903003",
-  "post-1903004",
-  "post-1903005",
-  "post-1903006",
-  "post-1903008",
-  "post-1903009",
   "post-1903010",
   "post-1903011",
   "post-1903012",
@@ -1900,7 +1894,13 @@
   "post-1904580",
   "post-1904581",
   "post-1904587",
-  "post-1904592"
+  "post-1904592",
+  "post-1904597",
+  "post-1904600",
+  "post-1904602",
+  "post-1904605",
+  "post-1904609",
+  "post-1904610"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5VNfLuqkg2EVNfhGzkWPWW",
