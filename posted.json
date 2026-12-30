@@ -396,8 +396,6 @@
   "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/178245-kody-seyfov-v-silver-palace-gde-nayti-vse-seyfy-i-kak-ih-otkryt.html",
-  "https://vgtimes.ru/movies-and-tv-series/178246-mstiteli-doktor-dum-sobral-75-mln-na-predpokazah-rekord-pered-startom-uik-enda.html",
   "https://vgtimes.ru/articles/178032-vozvraschenie-bioshock-chto-raduet-a-chto-net.html",
   "https://vgtimes.ru/gaming-news/178248-v-fallout-76-testiruyut-ubezhischa-s-boyami-protiv-the-drifter-i-broney-m35-secret-service-v-nagradah.html",
   "https://vgtimes.ru/top-and-the-best/88741-igry-pohozhie-na-skyrim.html",
@@ -895,7 +893,9 @@
   "https://vgtimes.ru/gaming-news/179034-datamayner-patch-uslozhnil-podderzhanie-otnosheniy-dzheysona-i-lyusii-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/179035-82-letnyaya-zhitelnica-francii-poluchila-ot-microsoft-konsol-xbox-s-gta-6-na-rozhdestvo.html",
   "https://vgtimes.ru/gaming-news/179029-warhammer-40000-dark-heresy-vyydet-25-fevralya-2027-goda-owlcat-games-perenesla-reliz-s-yanvarya.html",
-  "https://vgtimes.ru/gaming-news/179039-grand-theft-auto-vi-sobrala-352-nagrady-igra-goda-i-zanyala-trete-mesto-v-istorii.html"
+  "https://vgtimes.ru/gaming-news/179039-grand-theft-auto-vi-sobrala-352-nagrady-igra-goda-i-zanyala-trete-mesto-v-istorii.html",
+  "https://vgtimes.ru/gaming-news/179038-v-halo-mcc-na-pk-soobschili-ob-atake-s-udalennym-vypolneniem-koda-postradali-tri-igroka.html",
+  "https://vgtimes.ru/gaming-news/179041-rockstar-zaplatila-50-tys.-piarschiku-chtoby-tot-razduval-skandal-vokrug-pervoy-gta-i-eto-pomoglo-igre-privlech-vnimanie.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "95439cfe8c8cc26c31b0f9603fb33c38",
@@ -1400,10 +1400,6 @@
   "1dd9d608cf7d24de502b31f5314ebc8e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902906",
-  "post-1902911",
-  "post-1902919",
-  "post-1902922",
   "post-1902923",
   "post-1902924",
   "post-1902925",
@@ -1899,7 +1895,11 @@
   "post-1904526",
   "post-1904528",
   "post-1904529",
-  "post-1904531"
+  "post-1904531",
+  "post-1904536",
+  "post-1904538",
+  "post-1904539",
+  "post-1904540"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "swPuUefnp8ekbDYtweJjTo",
