@@ -393,7 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178214-pk-versiyu-ace-combat-8-wings-of-theve-vzlomali-i-slili-v-set-igra-byla-zaschischena-denuvo.html",
   "https://vgtimes.ru/gaming-news/178217-raft-poluchit-dopolnenie-the-deep-igroki-smogut-pogruzhatsya-na-dno-v-vodolaznom-kolokole.html",
   "https://vgtimes.ru/gaming-news/178202-v-demoversii-ace-combat-8-stali-dostupny-pervye-chetyre-missii-a-progress-perenositsya-v-polnuyu-igru.html",
   "https://vgtimes.ru/gaming-news/178223-v-gta-6-kriminalnyy-profil-dzheysona-i-lyusii-vliyaet-na-koncovku.html",
@@ -892,11 +891,10 @@
   "https://vgtimes.ru/gaming-news/179004-pokazan-treyler-vedmaka-4-s-russkoy-ozvuchkoy-ot-gamesvoice.html",
   "https://vgtimes.ru/quizzes/912-kak-horosho-vy-znaete-need-for-speed-undergrond.html",
   "https://vgtimes.ru/gaming-news/179005-v-gta-6-perenesli-betmena-i-betmobil-na-video-pokazali-novye-supergeroyskie-mody-dlya-neoficialnogo-pk-porta.html",
-  "https://vgtimes.ru/gaming-news/179007-v-digital-foundry-nazvali-vpechatlyayuschim-dostizheniem-zapusk-fanatskih-portov-gta-6-na-pk.html"
+  "https://vgtimes.ru/gaming-news/179007-v-digital-foundry-nazvali-vpechatlyayuschim-dostizheniem-zapusk-fanatskih-portov-gta-6-na-pk.html",
+  "https://vgtimes.ru/gaming-news/179009-v-pvp-teste-heroes-of-might-and-magic-iii-remake-budut-tolko-tri-karty-i-shest-frakciy.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "6538aa5a9e2489f03b1fd7810b500fe8",
-  "c67c3b5ea58358a3b8f96a623e4fb8b4",
   "0b3f641966da0c793135279544ec9379",
   "0b1cb2b83d94bf8922d370b9a5d72a3d",
   "32d851c3d015464278e6790ade892701",
@@ -1394,7 +1392,9 @@
   "681c8c9892487bfc31c1ce2902e0b95f",
   "c6e217e99cdb5271c7aa0382c78a29ba",
   "ff33a0e9adf7fa6b6cd8888793838a9f",
-  "63a00f69abb254e01f5164b859a26aee"
+  "63a00f69abb254e01f5164b859a26aee",
+  "78656700438058fc981afc24567b5738",
+  "8f8a63e54fc72d6f9172c78eddbf9033"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902740",
@@ -1899,8 +1899,6 @@
   "post-1904362"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "APBHi86dLJw3Nfart7BuuC",
-  "UEwjtfBcySuYWXezzE9pGF",
   "zjni2MporzEUSD4MEA6wxD",
   "EMC6QJj7Sx4HKqJYb3oXh3",
   "rEqf5joAbep7MqiFmCbSLQ",
@@ -2398,7 +2396,9 @@
   "DiSddaGcrB9FPgbP6LuiaU",
   "wb8kEAKD5CMttUAXB2AeFW",
   "A3NyJFYfciFePZPdTmd3Da",
-  "stRcVFyqAfhorKqg3QqpQX"
+  "stRcVFyqAfhorKqg3QqpQX",
+  "qR7RfvRFudKr9u9HsgboR6",
+  "AsU9382UDRyjz4mkFtL2FF"
  ],
  "_meta": {
   "day": "2026-12-30",
