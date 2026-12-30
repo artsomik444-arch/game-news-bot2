@@ -393,8 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/cosplay/178225-kospley-na-lusiyu-iz-gta-6-ot-lada-lyumos-8-foto.html",
-  "https://vgtimes.ru/gaming-news/178228-ozhidanie-dlinoy-v-shest-let-zakonchilos-vyshel-zhestokiy-multserial-astartes-2-po-warhammer-40000.html",
   "https://vgtimes.ru/gaming-news/178230-gta-6-razrabotali-v-velikobritanii-ee-vyhod-nazvali-perelomnym-dlya-igrovoy-industrii-strany.html",
   "https://vgtimes.ru/news/178232-posle-patcha-2.51-v-cyberpunk-2077-vragi-pogibayut-ot-odnogo-vystrela-v-golovu-dazhe-na-very-hard.html",
   "https://vgtimes.ru/gaming-news/178234-fanaty-vypustili-neoficialnyy-pk-port-the-getaway-s-trassirovkoy-luchey-i-vyrezannym-dozhdem.html",
@@ -892,11 +890,11 @@
   "https://vgtimes.ru/gaming-news/179012-red-dead-redemption-2-poluchila-neoficialnoe-obnovlenie-dlya-ps5-s-60-fps-razresheniem-4k-i-nastroykami-grafiki.html",
   "https://vgtimes.ru/gaming-news/179013-dlya-gta-6-vyshel-mod-epilogue-vi-kotoryy-ubiraet-finalnye-zadaniya-i-pozvolyaet-vybrat-dom-posle-prohozhdeniya-syuzheta.html",
   "https://vgtimes.ru/movies-and-tv-series/179015-genshin-impact-poluchila-anime-klip-padaet-sneg-s-pesney-na-russkom-ot-polnalyubvi.html",
-  "https://vgtimes.ru/gaming-news/179016-v-steam-navsegda-besplatnymi-stali-srazu-5-igr-sredi-nih-ekshen-rpg-pro-ohotu-na-monstrov-i-pesochnica-na-64-igroka.html"
+  "https://vgtimes.ru/gaming-news/179016-v-steam-navsegda-besplatnymi-stali-srazu-5-igr-sredi-nih-ekshen-rpg-pro-ohotu-na-monstrov-i-pesochnica-na-64-igroka.html",
+  "https://vgtimes.ru/gaming-news/179021-mod-dlya-gta-vi-pozvolyaet-perematyvat-vremya-nazad-na-15-sekund.html",
+  "https://vgtimes.ru/gaming-news/179023-v-egs-nachalas-chetyrnadcataya-prazdnichnaya-razdacha-daryat-pesochnicu-s-elementami-vyzhivaniya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "60076ab608b5b450de64778c1b6334dd",
-  "1285f4df81d9c08d6718464abc15e6bc",
   "a8edb34b9224599efaebf6eebcb5eca9",
   "9f1153d1f5c86bdc40065734c0f0c284",
   "0e5f80984b4402d2df6f04de67907d8e",
@@ -1394,7 +1392,9 @@
   "9c5d68e581a74ee1e029d8ce21ce038b",
   "214c47c928f57b086290c456717d8af3",
   "9a3d4f426a865aea8934a8283255e4cf",
-  "d83be86db630985d507294e4710bdd54"
+  "d83be86db630985d507294e4710bdd54",
+  "52ca56bb1db9f15fa41acb05bec8c2f8",
+  "58a86fb2627b871eb39b88c68fdf9230"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1902762",
@@ -1899,7 +1899,6 @@
   "post-1904416"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "EMC6QJj7Sx4HKqJYb3oXh3",
   "rEqf5joAbep7MqiFmCbSLQ",
   "m9sfhcxD8hfJHUfs2cAiTZ",
   "xgmWB9Mvwjw9dxTeRNuWsG",
@@ -2398,7 +2397,8 @@
   "stRcVFyqAfhorKqg3QqpQX",
   "qR7RfvRFudKr9u9HsgboR6",
   "AsU9382UDRyjz4mkFtL2FF",
-  "WeEEZZyZjXfky4yueZVFoY"
+  "WeEEZZyZjXfky4yueZVFoY",
+  "QTE3LsiB5gTUAWDHQYPYkA"
  ],
  "_meta": {
   "day": "2026-12-30",
