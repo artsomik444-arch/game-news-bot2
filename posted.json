@@ -895,8 +895,6 @@
   "https://vgtimes.ru/quizzes/912-kak-horosho-vy-znaete-need-for-speed-undergrond.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "821372df637678adbd89232e66b1a01c",
-  "c4965799b07ec736c0c4723e0e481b8f",
   "f809093098bae685ead69750b30c529a",
   "6538aa5a9e2489f03b1fd7810b500fe8",
   "c67c3b5ea58358a3b8f96a623e4fb8b4",
@@ -1394,12 +1392,11 @@
   "7312b25349abbbe02bf7f0a1d37e9d5e",
   "0a8f6b78dc24e0ad9ac692b33655a267",
   "cc3826f18fa0c71ff721a54720ad7582",
-  "681c8c9892487bfc31c1ce2902e0b95f"
+  "681c8c9892487bfc31c1ce2902e0b95f",
+  "c6e217e99cdb5271c7aa0382c78a29ba",
+  "ff33a0e9adf7fa6b6cd8888793838a9f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902727",
-  "post-1902729",
-  "post-1902730",
   "post-1902731",
   "post-1902734",
   "post-1902735",
@@ -1896,7 +1893,10 @@
   "post-1904329",
   "post-1904331",
   "post-1904334",
-  "post-1904337"
+  "post-1904337",
+  "post-1904342",
+  "post-1904345",
+  "post-1904348"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "GdN4Fqnk8mjoxhkCEMmLod",
