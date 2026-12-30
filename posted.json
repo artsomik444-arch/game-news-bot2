@@ -899,8 +899,6 @@
   "https://vgtimes.ru/gaming-news/179048-sdelay-google-maps-s-temu-bloger-doveril-ii-prilozhenie-dlya-rolika-o-gta-6-i-rasstroil-fanatov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "f123b58c7e5777c4104b405405bffd28",
-  "b6568eedc733541d074cad79893fd3e0",
   "3541ee2f2e1c5e6353218974aa717161",
   "550b5687c92fdd3bfe0bee65064b891d",
   "2d79f114541daee7b9f058020ffd52a9",
@@ -1398,11 +1396,11 @@
   "5a1911a0c3bf1d655bdc7f931d1d4ac6",
   "db52009aecd14dd7e54730fa670a48ed",
   "35ddb500ac023e8b4721137cefceaed7",
-  "28525e5afd6ed940d0cbbfa7ffd31e62"
+  "28525e5afd6ed940d0cbbfa7ffd31e62",
+  "9a6504a39673ffca32250a5a96aa42ad",
+  "9a65d3243b32e1b01b8fc6dd43799d81"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902985",
-  "post-1902999",
   "post-1903000",
   "post-1903002",
   "post-1903003",
@@ -1900,7 +1898,9 @@
   "post-1904566",
   "post-1904567",
   "post-1904568",
-  "post-1904575"
+  "post-1904575",
+  "post-1904580",
+  "post-1904581"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5VNfLuqkg2EVNfhGzkWPWW",
