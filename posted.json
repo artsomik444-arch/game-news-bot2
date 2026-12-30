@@ -393,8 +393,6 @@
   "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178208-v-steam-razdayut-vampire-party-igroki-mogut-brosat-drug-druga-kak-oruzhie.html",
-  "https://vgtimes.ru/gaming-news/178209-geroi-bashni-v-remeyke-heroes-of-might-and-magic-iii-nachinayut-igru-s-bolshim-zapasom-many.html",
   "https://vgtimes.ru/gaming-news/178212-call-of-duty-modern-warfare-4-poluchivshuyu-luchshie-otzyvy-za-poslednee-desyatiletie-mozhno-besplatno-oprobovat-s-18-dekabrya.html",
   "https://vgtimes.ru/gaming-news/178213-fallout-3-prevratili-v-poshagovuyu-izometricheskuyu-rpg-v-duhe-pervoy-chasti.html",
   "https://vgtimes.ru/gaming-news/178214-pk-versiyu-ace-combat-8-wings-of-theve-vzlomali-i-slili-v-set-igra-byla-zaschischena-denuvo.html",
@@ -892,11 +890,11 @@
   "https://vgtimes.ru/gaming-news/178999-resistance-fall-of-man-vyshla-na-pc-so-240-fps-dlss-i-hdr-port-ot-moddera-simon3sarkis.html",
   "https://vgtimes.ru/gaming-news/179001-dlya-max-payne-vyshla-versiya-rtx-remix-0.6-s-trassirovkoy-puti-i-urovnem-let-the-gun-do-the-talking.html",
   "https://vgtimes.ru/quizzes/948-test-god-kogda-novosti-obognali-smelye-fantazii.-chto-sluchilos-v-igrovom-2026-m.html",
-  "https://vgtimes.ru/gaming-news/179002-gta-6-neoficialno-perenesli-s-linux-na-windows-poyavilis-novye-sposoby-zapuska-igry-na-pk.html"
+  "https://vgtimes.ru/gaming-news/179002-gta-6-neoficialno-perenesli-s-linux-na-windows-poyavilis-novye-sposoby-zapuska-igry-na-pk.html",
+  "https://vgtimes.ru/gaming-news/179004-pokazan-treyler-vedmaka-4-s-russkoy-ozvuchkoy-ot-gamesvoice.html",
+  "https://vgtimes.ru/quizzes/912-kak-horosho-vy-znaete-need-for-speed-undergrond.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "762ca54676b2f2d7b7e89fc3b260d62c",
-  "ba13e1284d9fa627833b562a3be8f67a",
   "821372df637678adbd89232e66b1a01c",
   "c4965799b07ec736c0c4723e0e481b8f",
   "f809093098bae685ead69750b30c529a",
@@ -1394,10 +1392,11 @@
   "baee0b43a90ac2e796bec9910e940bb5",
   "9c9d978b5234061dc142ebe8582fbeda",
   "7312b25349abbbe02bf7f0a1d37e9d5e",
-  "0a8f6b78dc24e0ad9ac692b33655a267"
+  "0a8f6b78dc24e0ad9ac692b33655a267",
+  "cc3826f18fa0c71ff721a54720ad7582",
+  "681c8c9892487bfc31c1ce2902e0b95f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902725",
   "post-1902727",
   "post-1902729",
   "post-1902730",
@@ -1896,10 +1895,10 @@
   "post-1904327",
   "post-1904329",
   "post-1904331",
-  "post-1904334"
+  "post-1904334",
+  "post-1904337"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "gCuHdZmEvgERptKFVoooXS",
   "GdN4Fqnk8mjoxhkCEMmLod",
   "APBHi86dLJw3Nfart7BuuC",
   "UEwjtfBcySuYWXezzE9pGF",
@@ -2398,7 +2397,8 @@
   "jf46J2rnFjPUrQAmy2EZmj",
   "p6wf3zHLJcMG4WUF8wmsXc",
   "DiSddaGcrB9FPgbP6LuiaU",
-  "wb8kEAKD5CMttUAXB2AeFW"
+  "wb8kEAKD5CMttUAXB2AeFW",
+  "A3NyJFYfciFePZPdTmd3Da"
  ],
  "_meta": {
   "day": "2026-12-30",
