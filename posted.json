@@ -397,8 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/video/178279-v-mange-shadow-rising-naruto-dobetsya-priznaniya-cheloveka-kotoryy-do-sih-por-ego-ne-priznaval.html",
-  "https://vgtimes.ru/movies-and-tv-series/178278-v-novom-filme-moya-geroyskaya-akademiya-pokazhut-moment-kotorogo-ne-bylo-v-mange.html",
   "https://vgtimes.ru/gaming-news/178282-sindzi-mikami-zapisal-gta-3-na-vhs-i-poshel-s-prosboy-k-prezidentu-capcom.html",
   "https://vgtimes.ru/gaming-news/178287-igroki-gta-6-nashli-sposob-uhodit-ot-policii-s-pomoschyu-poceluev-dzheysona-i-lusii.html",
   "https://vgtimes.ru/gaming-news/178289-valve-zapretila-storonnie-festivali-demoversiy-v-steam-posle-otmeny-igram-byt.html",
@@ -896,14 +894,11 @@
   "https://vgtimes.ru/movies-and-tv-series/179069-s-1-yanvarya-v-kinoteatrah-pokazhut-mstiteley-sudnyy-den-s-besplatnymi-kommentariyami-russo.html",
   "https://vgtimes.ru/gaming-news/179070-byvshiy-drug-kupil-za-20-igru-v-steam-chtoby-poslat-adresata-i-srazu-ego-zablokiroval.html",
   "https://vgtimes.ru/gaming-news/179076-v-gta-vi-na-pk-mod-speedforce-razgonyaet-dzheysona-i-lyusiyu-do-500-kmch-i-nadelyaet-ih-sposobnostyami-flesha.html",
-  "https://vgtimes.ru/tech-and-hardware/179078-mtt-s180-v-3dmark-pokazala-rezultat-urovnya-rtx-4060-ti-no-kotoroy-pripisyvayut-preimuschestvo-nad-rtx-5080-v-zadachah-ii.html"
+  "https://vgtimes.ru/tech-and-hardware/179078-mtt-s180-v-3dmark-pokazala-rezultat-urovnya-rtx-4060-ti-no-kotoroy-pripisyvayut-preimuschestvo-nad-rtx-5080-v-zadachah-ii.html",
+  "https://vgtimes.ru/gaming-news/179081-na-3ds-vyshel-port-twilight-princess-so-stereoskopicheskim-3d-i-chastotoy-do-60-kadrov-v-sekundu.html",
+  "https://vgtimes.ru/gaming-news/179080-gta-6-stanet-pohozha-na-bodycam-entuziast-pokazal-neobychnuyu-modifikaciyu.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d9103cc5c4f07e273456170ce0706bd9",
-  "c4426905b04586e9585ee7bad6678490",
-  "612673efc97f75b35df7aec58bbad013",
-  "0d98a31771b0f449a81138e4033ab409",
-  "8039c73ed492cac0b8dd982f0071a14a",
   "1fdb13ac96d7b3bcd9487e08c0fa5765",
   "0733f460bd875262eb0a0c696f822e1c",
   "039ed4f57b30b1cd0b507e756ccef7ff",
@@ -1398,7 +1393,12 @@
   "5f3bc8bda69d095ec8bb60a042a6d31d",
   "c02a5d6d5716b36eebbc26ee89e13a51",
   "6f5567463ab16ec7edb07d6f854901e2",
-  "91a2ac840fbf6fd54ba04317af0d483f"
+  "91a2ac840fbf6fd54ba04317af0d483f",
+  "77d6efaea47487fe87443dbafdfc77ac",
+  "43b5d2fde34ba1fb9cb3656be520386b",
+  "c39da4b2fe08a82536597c9b2e594715",
+  "a974660cdcf5a72ef435545cc7c4058f",
+  "625ee1e819657cf62d9f56eafaf664dd"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1903119",
