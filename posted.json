@@ -395,7 +395,6 @@
   "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178237-remaster-alundry-poluchit-ii-masshtabirovanie-i-vyydet-v-steam.html",
   "https://vgtimes.ru/movies-and-tv-series/178239-film-po-halo-i-serial-po-warcraft-ot-avtorov-follauta-xbox-obyavila-sdelku-so-skydance.html",
   "https://vgtimes.ru/gaming-news/178240-neoficialnyy-pk-port-gta-6-vodka-obnovilsya-do-0-8-0-profil-grafiki-ps5-pro.html",
   "https://vgtimes.ru/gaming-news/178242-celyy-multserial-narkotiki-i-intimnye-sceny-datamayner-perechislil-chto-vyrezali-iz-yaponskoy-i-avstraliyskoy-versii-gta-6.html",
@@ -894,14 +893,10 @@
   "https://vgtimes.ru/gaming-news/179018-v-gta-vi-nashli-nastoyaschuyu-nakleyku-trimet-s-realnym-nomerom-sluzhby-nahodok.html",
   "https://vgtimes.ru/gaming-news/179026-modder-pokazal-besshovnyy-polet-iz-vays-siti-v-kosmos-v-gta-6-bez-zagruzok-i-s-nevesomostyu.html",
   "https://vgtimes.ru/gaming-news/179025-v-gta-6-nashli-sboy-sport-hood-lights-zaschischayut-thrax-ot-lobovyh-stolknoveniy.html",
-  "https://vgtimes.ru/gaming-news/179028-gta-6-prevratili-v-hogwarts-legacy-dlya-neoficialnogo-pk-porta-sozdali-mod-v-duhe-garri-pottera.html"
+  "https://vgtimes.ru/gaming-news/179028-gta-6-prevratili-v-hogwarts-legacy-dlya-neoficialnogo-pk-porta-sozdali-mod-v-duhe-garri-pottera.html",
+  "https://vgtimes.ru/gaming-news/179030-v-carx-rally-mozhno-budet-sozdavat-specuchastki-i-delitsya-imi-s-pomoschyu-vstroennogo-redaktora.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "cef8ac4b7b4dfa40d0ee4e2aacd0a0c4",
-  "756daf07b0f90cc73771abef3b87bc96",
-  "b46272a22b83a8e8271b16e47950ccc0",
-  "355074422756036afa2ff93598e4fcc0",
-  "f74551ad321dd75abf168e779275b644",
   "af13dd387e11a1ab10244e7fcf2dc18b",
   "1810168d286b432ba480575f81c92481",
   "1df5365cbbf7c6259b0fc317fd22819a",
@@ -1396,15 +1391,14 @@
   "58a86fb2627b871eb39b88c68fdf9230",
   "95e31a536d0373fc1453dfb265e1838d",
   "6321a7f112364daa296430a073307007",
-  "7a184e11c7a51cc1c8b83de94f461ddb"
+  "7a184e11c7a51cc1c8b83de94f461ddb",
+  "ad7e743f678eb4729e03a6b740121a0a",
+  "4b5106a9c4c5b26e6617e99d142afe96",
+  "5d578f475d483b3f528f078c589a30c6",
+  "e98aab7b8b05bbb03c474fb568ea4749",
+  "2d3677b76c90699eb497a3906a8368f6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1902814",
-  "post-1902815",
-  "post-1902816",
-  "post-1902817",
-  "post-1902819",
-  "post-1902824",
   "post-1902825",
   "post-1902837",
   "post-1902838",
@@ -1898,10 +1892,15 @@
   "post-1904457",
   "post-1904458",
   "post-1904460",
-  "post-1904465"
+  "post-1904465",
+  "post-1904478",
+  "post-1904481",
+  "post-1904482",
+  "post-1904483",
+  "post-1904485",
+  "post-1904487"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "rEqf5joAbep7MqiFmCbSLQ",
   "m9sfhcxD8hfJHUfs2cAiTZ",
   "xgmWB9Mvwjw9dxTeRNuWsG",
   "swPuUefnp8ekbDYtweJjTo",
@@ -2400,7 +2399,8 @@
   "qR7RfvRFudKr9u9HsgboR6",
   "AsU9382UDRyjz4mkFtL2FF",
   "WeEEZZyZjXfky4yueZVFoY",
-  "QTE3LsiB5gTUAWDHQYPYkA"
+  "QTE3LsiB5gTUAWDHQYPYkA",
+  "CjSriPBfK5ZWxGNi9GAAK"
  ],
  "_meta": {
   "day": "2026-12-30",
