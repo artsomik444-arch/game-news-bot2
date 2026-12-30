@@ -397,7 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178266-natsue-udalil-denuvo-iz-project-diva-otklyuchat-zaschitu-windows-ne-pridetsya.html",
   "https://vgtimes.ru/gaming-news/178267-super-mario-galaxy-2-vyshla-na-pc-bez-emulyacii-trassirovka-puti-i-dlss-ray-reconstruction-vnutri.html",
   "https://vgtimes.ru/gaming-news/178268-igra-raz-v-pokolenie-sozdatel-fable-poigral-v-gta-6-i-priznalsya-chto-postoyanno-gadaet-kak-rockstar-eto-sdelala.html",
   "https://vgtimes.ru/video/178272-chetvertyy-sezon-magicheskoy-bitvy-poluchil-treyler-premera-v-oktyabre-2027-goda.html",
@@ -896,11 +895,10 @@
   "https://vgtimes.ru/gaming-news/179057-call-of-duty-online-snova-stala-dostupna-besplatno-priglasheniya-bolshe-ne-nuzhny.html",
   "https://vgtimes.ru/gaming-news/179059-resident-evil-requiem-subnautica-2-i-crimson-desert-voshli-v-top-samyh-pribylnyh-novinok-steam-za-2026-god.html",
   "https://vgtimes.ru/tech-and-hardware/179062-za-sutki-intel-cip-zapisal-v-fayly-115-gb-dannyh-na-windows-11.html",
-  "https://vgtimes.ru/tech-and-hardware/179060-glava-ii-podrazdeleniya-meta-nazval-lyudey-glupymi-i-zayavil-chto-ii-budet-luchshe-sozdavat-biznesy.-pozzhe-on-izvinilsya.html"
+  "https://vgtimes.ru/tech-and-hardware/179060-glava-ii-podrazdeleniya-meta-nazval-lyudey-glupymi-i-zayavil-chto-ii-budet-luchshe-sozdavat-biznesy.-pozzhe-on-izvinilsya.html",
+  "https://vgtimes.ru/gaming-news/179064-uorren-spektor-vzyal-na-sebya-70-viny-za-system-shock-3-komanda-sdelala-23-versii-syuzheta.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "8043b7df2895c06613f6f5e1948d77fb",
-  "ef1982e698a80357856a75c62bd89b3a",
   "aa60d246e2cee74328c5ffc84198d4d8",
   "bda1d035a75ec2ed0e6c1a68606b2c93",
   "31b898b604f71e6f05b04450881eb8e9",
@@ -1398,7 +1396,9 @@
   "36510a05bb53b868c3745c53598071f2",
   "c8c709069539d6681e75d9a46fee7ba7",
   "00e404c21f8ec835c52dc0135ef14c03",
-  "fc3ea0addc3c925955e1a24e9b785f4d"
+  "fc3ea0addc3c925955e1a24e9b785f4d",
+  "98365a9dc5df5dbbd72249426f736b07",
+  "c8df6b85017a71e4a85880d804b450f7"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1903087",
