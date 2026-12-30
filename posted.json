@@ -397,9 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178274-razrabotchik-megabonk-razreshil-piratit-igru-tem-kto-ne-mozhet-pozvolit-sebe-pokupku.html",
-  "https://vgtimes.ru/gaming-news/178271-v-egs-nachalas-chetvertaya-prazdnichnaya-razdacha-daryat-syuzhetnoe-priklyuchenie-s-reytingom-94-v-steam.html",
-  "https://vgtimes.ru/gaming-news/178276-take-two-potrebovala-prekratit-razrabotku-neoficialnyh-pc-portov-gta-vi.html",
   "https://vgtimes.ru/gaming-news/178277-pervuyu-igru-iz-predpolagaemogo-spiska-egs-obeschayut-razdat-22-dekabrya.html",
   "https://vgtimes.ru/video/178279-v-mange-shadow-rising-naruto-dobetsya-priznaniya-cheloveka-kotoryy-do-sih-por-ego-ne-priznaval.html",
   "https://vgtimes.ru/movies-and-tv-series/178278-v-novom-filme-moya-geroyskaya-akademiya-pokazhut-moment-kotorogo-ne-bylo-v-mange.html",
@@ -896,10 +893,12 @@
   "https://vgtimes.ru/gaming-news/179064-uorren-spektor-vzyal-na-sebya-70-viny-za-system-shock-3-komanda-sdelala-23-versii-syuzheta.html",
   "https://vgtimes.ru/tech-and-hardware/179068-uyazvimost-bunkerbuster-pozvolyaet-obhodit-ipv6-fayrvoly-v-linux-s-versii-3.13.html",
   "https://vgtimes.ru/gaming-news/179073-kosmicheskaya-igra-v-kolcah-yupitera-v-duhe-fallout-i-outer-wilds-besplatna-outfly-mozhno-skachat-u-nas.html",
-  "https://vgtimes.ru/gaming-news/179074-neoficialnyy-pk-port-gta-6-enginehook-31-vydaet-60-fps-bez-generacii-kadrov.html"
+  "https://vgtimes.ru/gaming-news/179074-neoficialnyy-pk-port-gta-6-enginehook-31-vydaet-60-fps-bez-generacii-kadrov.html",
+  "https://vgtimes.ru/movies-and-tv-series/179069-s-1-yanvarya-v-kinoteatrah-pokazhut-mstiteley-sudnyy-den-s-besplatnymi-kommentariyami-russo.html",
+  "https://vgtimes.ru/gaming-news/179070-byvshiy-drug-kupil-za-20-igru-v-steam-chtoby-poslat-adresata-i-srazu-ego-zablokiroval.html",
+  "https://vgtimes.ru/gaming-news/179076-v-gta-vi-na-pk-mod-speedforce-razgonyaet-dzheysona-i-lyusiyu-do-500-kmch-i-nadelyaet-ih-sposobnostyami-flesha.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "bda1d035a75ec2ed0e6c1a68606b2c93",
   "31b898b604f71e6f05b04450881eb8e9",
   "4f488ea660268a85a0a689762ff2406d",
   "c0edbb463738dc1542b2efbe4d3e3a98",
@@ -1398,11 +1397,10 @@
   "fc3ea0addc3c925955e1a24e9b785f4d",
   "98365a9dc5df5dbbd72249426f736b07",
   "c8df6b85017a71e4a85880d804b450f7",
-  "eebeeba59545ce00b035ea85bb4d2652"
+  "eebeeba59545ce00b035ea85bb4d2652",
+  "5692678e778a2a739f0690110830b021"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903112",
-  "post-1903115",
   "post-1903116",
   "post-1903119",
   "post-1903120",
@@ -1900,7 +1898,9 @@
   "post-1904659",
   "post-1904662",
   "post-1904665",
-  "post-1904667"
+  "post-1904667",
+  "post-1904670",
+  "post-1904671"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "5VNfLuqkg2EVNfhGzkWPWW",
