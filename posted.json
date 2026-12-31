@@ -400,10 +400,6 @@
   "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178302-dandadan-vpervye-vyydet-v-kino-film-pokazhut-v-2028-godu-a-tretiy-sezon-startuet-v-iyule.html",
-  "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html",
-  "https://vgtimes.ru/gaming-news/178305-patch-ne-pomog-v-gta-6-nashli-dva-novyh-sposoba-ostavit-lusiyu-bez-odezhdy.html",
-  "https://vgtimes.ru/top-and-the-best/178307-igry-pohozhie-na-gta.html",
   "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html",
   "https://vgtimes.ru/gaming-news/178310-gasite-svet-zapuskayte-shuter-doom-zarabotal-na-umnom-vyklyuchatele-kotoryy-ego-sozdateli-edva-ne-prevratili-v-kirpich.html",
   "https://vgtimes.ru/gaming-news/178311-v-gta-6-igroka-ne-poymali-pri-ograblenii-uchastka-on-otvlek-kopov-vzryvom-i-obyskal-zdanie.html",
@@ -899,11 +895,13 @@
   "https://vgtimes.ru/gaming-news/179097-mod-realm-of-thrones-po-igre-prestolov-udalili-iz-za-pretenziy-warner-bros..html",
   "https://vgtimes.ru/movies-and-tv-series/179094-iz-za-konkurencii-s-mstitelyami-dyuna-3-mogla-poteryat-26-millionov-dollarov-za-pervyy-uikend.html",
   "https://vgtimes.ru/gaming-news/179098-startovala-pyatnadcataya-prazdnichnaya-razdacha-v-egs-daryat-soulslayk-ekshen-poluchivshiy-93-polozhitelnyh-otzyvov.html",
-  "https://vgtimes.ru/gaming-news/179102-v-gta-6-nashli-sboy-kotoryy-pozvolyaet-razdet-lyusiyu-v-kvartire-no-za-ee-predelami-effekt-propadaet.html"
+  "https://vgtimes.ru/gaming-news/179102-v-gta-6-nashli-sboy-kotoryy-pozvolyaet-razdet-lyusiyu-v-kvartire-no-za-ee-predelami-effekt-propadaet.html",
+  "https://vgtimes.ru/gaming-news/179095-meccha-chameleon-razoshlas-tirazhom-bolee-22-millionov-kopiy-za-polgoda-posle-reliza.html",
+  "https://vgtimes.ru/gaming-news/179103-capcom-nastoyala-chtoby-greys-iz-resident-evil-requiem-zametno-zaikalas.html",
+  "https://vgtimes.ru/gaming-news/179106-silver-palace-nakazala-317-320-akkauntov-za-chity-i-ekspluataciyu-bagov.html",
+  "https://vgtimes.ru/gaming-news/179107-ot-193-rubley-phantom-blade-zero-onimusha-way-of-the-sword-dead-cells-i-drugie-igry-otdayut-po-snizhennym-cenam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "4cd661c5046e63273a9da9d5a26b57ed",
-  "3a1060e4645defb896d85a0ca3011c0a",
   "9c85266bab3b0959fdd02f8ba369f775",
   "894744022a7b8020d4cb35f3d74d8ef0",
   "0031db5cfac544b8ac67d4a9e06bf960",
@@ -1401,12 +1399,11 @@
   "74bdaa97f2d48f55aa176188ce177cd9",
   "6c78d5c589f99e60d9189bfc58b50579",
   "206ce7f34a64b334a05f14e1853a2166",
-  "51bff5b943fc90445780b9fe75621950"
+  "51bff5b943fc90445780b9fe75621950",
+  "d49da0677ba031d41e022a4d06ce3cb2",
+  "4f9e711d5ebeb7819fd9c9108338f980"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903197",
-  "post-1903203",
-  "post-1903205",
   "post-1903207",
   "post-1903209",
   "post-1903210",
@@ -1903,7 +1900,10 @@
   "post-1904806",
   "post-1904808",
   "post-1904809",
-  "post-1904814"
+  "post-1904814",
+  "post-1904822",
+  "post-1904823",
+  "post-1904824"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "wfr5As9a99wrYH3RxCtHS8",
