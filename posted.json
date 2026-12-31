@@ -399,8 +399,6 @@
   "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/178297-ya-hotel-dozhit-do-utra-a-ponyal-za-chto-lyublyu-horrorynmoy-igrovoy-2026-y-v-roblox.html",
-  "https://vgtimes.ru/guides/178301-kak-nastroit-lossless-scaling-lsfg-4-i-luchshie-nastroyki.html",
   "https://vgtimes.ru/gaming-news/178300-besplatnyy-mesyac-discord-nitro-stal-dostupen-v-egs-posle-nego-podpiska-prodlitsya-za-999-v-mesyac.html",
   "https://vgtimes.ru/top-and-the-best/145367-luchshie-rpg-dlya-slabogo-pk-i-noutbuka.html",
   "https://vgtimes.ru/movies-and-tv-series/178302-dandadan-vpervye-vyydet-v-kino-film-pokazhut-v-2028-godu-a-tretiy-sezon-startuet-v-iyule.html",
@@ -898,10 +896,11 @@
   "https://vgtimes.ru/gaming-news/179091-promokod-withcecilia-v-zenless-zone-zero-300-polihromov-i-resursy-do-1-yanvarya-2027-goda.html",
   "https://vgtimes.ru/quizzes/950-kak-horosho-vy-znaete-need-for-speed-underground-2.html",
   "https://vgtimes.ru/gaming-news/179093-vtoroe-dlc-dlya-stalker-2-gsc-game-world-pokazala-zagadochnyy-tizer-sleduyuschey-glavy.html",
-  "https://vgtimes.ru/gaming-news/179090-v-filosofskiy-kamen-i-taynuyu-komnatu-teper-mozhno-igrat-v-brauzere-bez-skachivaniya-i-emulyatorov.html"
+  "https://vgtimes.ru/gaming-news/179090-v-filosofskiy-kamen-i-taynuyu-komnatu-teper-mozhno-igrat-v-brauzere-bez-skachivaniya-i-emulyatorov.html",
+  "https://vgtimes.ru/gaming-news/179097-mod-realm-of-thrones-po-igre-prestolov-udalili-iz-za-pretenziy-warner-bros..html",
+  "https://vgtimes.ru/movies-and-tv-series/179094-iz-za-konkurencii-s-mstitelyami-dyuna-3-mogla-poteryat-26-millionov-dollarov-za-pervyy-uikend.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "d8b08de77485cfaa8d9aabea793d4316",
   "4cd661c5046e63273a9da9d5a26b57ed",
   "3a1060e4645defb896d85a0ca3011c0a",
   "9c85266bab3b0959fdd02f8ba369f775",
@@ -1400,14 +1399,10 @@
   "682c71d6c0afa978215140ed7929691f",
   "74bdaa97f2d48f55aa176188ce177cd9",
   "6c78d5c589f99e60d9189bfc58b50579",
-  "206ce7f34a64b334a05f14e1853a2166"
+  "206ce7f34a64b334a05f14e1853a2166",
+  "51bff5b943fc90445780b9fe75621950"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903173",
-  "post-1903177",
-  "post-1903182",
-  "post-1903183",
-  "post-1903186",
   "post-1903195",
   "post-1903197",
   "post-1903203",
@@ -1902,10 +1897,14 @@
   "post-1904788",
   "post-1904789",
   "post-1904791",
-  "post-1904799"
+  "post-1904799",
+  "post-1904801",
+  "post-1904803",
+  "post-1904806",
+  "post-1904808",
+  "post-1904809"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "o9Za39t4z7CCofYeNbBsah",
   "ctcxCz5AZyYev2pLUFd2FP",
   "suTh8ZFtg4bsLum5naSqfB",
   "wfr5As9a99wrYH3RxCtHS8",
@@ -2404,7 +2403,8 @@
   "8PkxyamSVdguza8PzkmiQk",
   "wUY7fvCjWHZy2XJSanJEMn",
   "meexc9qHbuJrdAGHxeKfuc",
-  "4Wg2ta9sUDHm6ULeiHfEDZ"
+  "4Wg2ta9sUDHm6ULeiHfEDZ",
+  "AwUoayCJan75V82RYnuqw8"
  ],
  "_meta": {
   "day": "2026-12-31",
