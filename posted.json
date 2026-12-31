@@ -403,7 +403,6 @@
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178360-ecio-auditore-mozhet-vernutsya-v-assassins-creed-hexe.html",
   "https://vgtimes.ru/gaming-news/178361-ledi-gaga-ne-budet-pet-v-the-witcher-4-ona-lish-zapisala-dvizheniya-dlya-svoey-geroini.html",
   "https://vgtimes.ru/gaming-news/178366-ii-agenty-openai-brosili-rabotu-nad-chipom-chtoby-ustroit-svadbu-i-sozdat-svoyu-doch.html",
   "https://vgtimes.ru/gaming-news/178368-utechka-v-eve-online-svyazala-personazhey-s-akkauntami-igroki-boyatsya-raskrytiya-shpionskih-setey.html",
@@ -902,7 +901,8 @@
   "https://vgtimes.ru/gaming-news/179151-rockstar-shest-let-zapreschala-akteram-publikovat-foto-so-semok.html",
   "https://vgtimes.ru/tech-and-hardware/179152-v-rossii-mogut-sozdat-belyy-spisok-zarubezhnyh-saytov-na-sluchay-ogranicheniya-inostrannogo-trafika.html",
   "https://vgtimes.ru/gaming-news/179154-mir-brauzernoy-auranthe-po-zayavleniyu-razrabotchika-v-sotni-raz-bolshe-karty-gta-vi.html",
-  "https://vgtimes.ru/gaming-news/179156-starcraft-ii-fayly-s-wannacry-i-troyanom-popali-v-kesh-igrokov-publikaciya-kart-otklyuchena.html"
+  "https://vgtimes.ru/gaming-news/179156-starcraft-ii-fayly-s-wannacry-i-troyanom-popali-v-kesh-igrokov-publikaciya-kart-otklyuchena.html",
+  "https://vgtimes.ru/gaming-news/179158-moshenniki-rasprostranyayut-vredonosnye-fayly-pod-vidom-neoficialnogo-porta-gta-6-preduprezhdayut-razrabotchiki-vodka-continued.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "cc6006f599313068ed2e2dfb83c5d73c",
@@ -1407,11 +1407,6 @@
   "498c8d44d3a846860951fa9af2e6485e"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903400",
-  "post-1903403",
-  "post-1903407",
-  "post-1903409",
-  "post-1903412",
   "post-1903414",
   "post-1903415",
   "post-1903417",
@@ -1906,7 +1901,12 @@
   "post-1904967",
   "post-1904968",
   "post-1904969",
-  "post-1904972"
+  "post-1904972",
+  "post-1904974",
+  "post-1904981",
+  "post-1904983",
+  "post-1904984",
+  "post-1904985"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qX4JAg6RhH6JaMsgNvTAuN",
