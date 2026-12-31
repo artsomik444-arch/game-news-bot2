@@ -397,7 +397,6 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178282-sindzi-mikami-zapisal-gta-3-na-vhs-i-poshel-s-prosboy-k-prezidentu-capcom.html",
   "https://vgtimes.ru/gaming-news/178287-igroki-gta-6-nashli-sposob-uhodit-ot-policii-s-pomoschyu-poceluev-dzheysona-i-lusii.html",
   "https://vgtimes.ru/gaming-news/178289-valve-zapretila-storonnie-festivali-demoversiy-v-steam-posle-otmeny-igram-byt.html",
   "https://vgtimes.ru/movies-and-tv-series/178291--mstiteli-doktor-dum-oboshli-cheloveka-pauka-i-ustanovili-rekord-startovogo-dnya-v-ssha.html",
@@ -896,10 +895,10 @@
   "https://vgtimes.ru/gaming-news/179076-v-gta-vi-na-pk-mod-speedforce-razgonyaet-dzheysona-i-lyusiyu-do-500-kmch-i-nadelyaet-ih-sposobnostyami-flesha.html",
   "https://vgtimes.ru/tech-and-hardware/179078-mtt-s180-v-3dmark-pokazala-rezultat-urovnya-rtx-4060-ti-no-kotoroy-pripisyvayut-preimuschestvo-nad-rtx-5080-v-zadachah-ii.html",
   "https://vgtimes.ru/gaming-news/179081-na-3ds-vyshel-port-twilight-princess-so-stereoskopicheskim-3d-i-chastotoy-do-60-kadrov-v-sekundu.html",
-  "https://vgtimes.ru/gaming-news/179080-gta-6-stanet-pohozha-na-bodycam-entuziast-pokazal-neobychnuyu-modifikaciyu.html"
+  "https://vgtimes.ru/gaming-news/179080-gta-6-stanet-pohozha-na-bodycam-entuziast-pokazal-neobychnuyu-modifikaciyu.html",
+  "https://vgtimes.ru/gaming-news/179079-iz-steam-propali-11-igr-akelly-vklyuchaya-postal-3-i-korsarov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "1fdb13ac96d7b3bcd9487e08c0fa5765",
   "0733f460bd875262eb0a0c696f822e1c",
   "039ed4f57b30b1cd0b507e756ccef7ff",
   "218ddb87bddd49fabd5bf48fcb477905",
@@ -1398,12 +1397,10 @@
   "43b5d2fde34ba1fb9cb3656be520386b",
   "c39da4b2fe08a82536597c9b2e594715",
   "a974660cdcf5a72ef435545cc7c4058f",
-  "625ee1e819657cf62d9f56eafaf664dd"
+  "625ee1e819657cf62d9f56eafaf664dd",
+  "3bd96d48e9195c8fdd059c8018a37b13"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903119",
-  "post-1903120",
-  "post-1903129",
   "post-1903132",
   "post-1903134",
   "post-1903136",
@@ -1900,10 +1897,12 @@
   "post-1904667",
   "post-1904670",
   "post-1904671",
-  "post-1904682"
+  "post-1904682",
+  "post-1904684",
+  "post-1904688",
+  "post-1904699"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "5VNfLuqkg2EVNfhGzkWPWW",
   "CxRkNfJBWYssaWeHVRbSK9",
   "nktDSPpdCVVaEjs9vpg76j",
   "GZnQ7R7gD9DfuvBRFy9eW9",
@@ -2402,7 +2401,8 @@
   "CjSriPBfK5ZWxGNi9GAAK",
   "2TThPxyTej9wov2348NioW",
   "P3AUu64upwVRAqXUosLqKR",
-  "Fc7wESvEzdj877u4E6qmF4"
+  "Fc7wESvEzdj877u4E6qmF4",
+  "8PkxyamSVdguza8PzkmiQk"
  ],
  "_meta": {
   "day": "2026-12-31",
