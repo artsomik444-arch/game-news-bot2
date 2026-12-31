@@ -905,10 +905,6 @@
   "https://vgtimes.ru/gaming-news/179161-infamous-na-pk-vydala-do-278-fps-na-rtx-2070-super-modder-dobavil-dlss-i-fsr.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "99b68009fc7001dc0e69fb51d4f8765e",
-  "6aa6bd2e829d0a97307eb829f9df9c7b",
-  "3585338be91e9b0405b9ef616f173641",
-  "169356008c70440877d16173aa2f013d",
   "3a2f39511f178d885c9e9d4898ccfdce",
   "5922d46c4a6aa8c571c4934ef91d8d55",
   "8d55ae513aa9be3bddca89f598df679d",
@@ -1404,13 +1400,13 @@
   "252ec13a1b447a91fb140192ed2500c1",
   "b79e22d2dd343552edb45e3db266ca8c",
   "8a4366d3ba39fa4b6879ed0aa031e919",
-  "e2de288e4073b65716d9c65c44fc1a97"
+  "e2de288e4073b65716d9c65c44fc1a97",
+  "b1a5d2f7b4b646220b0063a5b2d1b183",
+  "611730543a109cfc4c54c4bac3188177",
+  "b7e3d51111b1288e7353afbdd1e3ea8f",
+  "969b51ea8f227348723add06147bfc02"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903494",
-  "post-1903498",
-  "post-1903499",
-  "post-1903501",
   "post-1903506",
   "post-1903508",
   "post-1903512",
@@ -1906,7 +1902,11 @@
   "post-1905006",
   "post-1905007",
   "post-1905012",
-  "post-1905015"
+  "post-1905015",
+  "post-1905016",
+  "post-1905017",
+  "post-1905018",
+  "post-1905022"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qX4JAg6RhH6JaMsgNvTAuN",
