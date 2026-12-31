@@ -899,7 +899,6 @@
   "https://vgtimes.ru/gaming-news/179079-iz-steam-propali-11-igr-akelly-vklyuchaya-postal-3-i-korsarov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0733f460bd875262eb0a0c696f822e1c",
   "039ed4f57b30b1cd0b507e756ccef7ff",
   "218ddb87bddd49fabd5bf48fcb477905",
   "095d827d2d2c56bd7246808216d7960f",
@@ -1398,13 +1397,10 @@
   "c39da4b2fe08a82536597c9b2e594715",
   "a974660cdcf5a72ef435545cc7c4058f",
   "625ee1e819657cf62d9f56eafaf664dd",
-  "3bd96d48e9195c8fdd059c8018a37b13"
+  "3bd96d48e9195c8fdd059c8018a37b13",
+  "4552b3ef78c846f5edfe9374582caeb6"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903132",
-  "post-1903134",
-  "post-1903136",
-  "post-1903138",
   "post-1903140",
   "post-1903141",
   "post-1903142",
@@ -1900,7 +1896,11 @@
   "post-1904682",
   "post-1904684",
   "post-1904688",
-  "post-1904699"
+  "post-1904699",
+  "post-1904710",
+  "post-1904728",
+  "post-1904734",
+  "post-1904736"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CxRkNfJBWYssaWeHVRbSK9",
