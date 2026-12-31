@@ -401,8 +401,6 @@
   "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html",
-  "https://vgtimes.ru/gaming-news/178310-gasite-svet-zapuskayte-shuter-doom-zarabotal-na-umnom-vyklyuchatele-kotoryy-ego-sozdateli-edva-ne-prevratili-v-kirpich.html",
   "https://vgtimes.ru/gaming-news/178311-v-gta-6-igroka-ne-poymali-pri-ograblenii-uchastka-on-otvlek-kopov-vzryvom-i-obyskal-zdanie.html",
   "https://vgtimes.ru/gaming-news/178313-kopiyu-spgp-sdelali-s-chatgpt-za-11-i-20-minut-razrabotchik-uhodit-iz-industrii.html",
   "https://vgtimes.ru/gaming-news/178315-na-ps5-pro-gta-6-vydaet-do-114-fps-s-modom-framegen-i-lsfg-4.0.html",
@@ -900,12 +898,11 @@
   "https://vgtimes.ru/gaming-news/179095-meccha-chameleon-razoshlas-tirazhom-bolee-22-millionov-kopiy-za-polgoda-posle-reliza.html",
   "https://vgtimes.ru/gaming-news/179103-capcom-nastoyala-chtoby-greys-iz-resident-evil-requiem-zametno-zaikalas.html",
   "https://vgtimes.ru/gaming-news/179106-silver-palace-nakazala-317-320-akkauntov-za-chity-i-ekspluataciyu-bagov.html",
-  "https://vgtimes.ru/gaming-news/179107-ot-193-rubley-phantom-blade-zero-onimusha-way-of-the-sword-dead-cells-i-drugie-igry-otdayut-po-snizhennym-cenam.html"
+  "https://vgtimes.ru/gaming-news/179107-ot-193-rubley-phantom-blade-zero-onimusha-way-of-the-sword-dead-cells-i-drugie-igry-otdayut-po-snizhennym-cenam.html",
+  "https://vgtimes.ru/gaming-news/179109-v-yanvare-podpischiki-ps-plus-poluchat-ghost-of-ytei-legends-i-esche-tri-igry.html",
+  "https://vgtimes.ru/gaming-news/179110-annas-quest-razdayut-besplatno-v-gog-do-2-yanvarya-2027-goda.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "0031db5cfac544b8ac67d4a9e06bf960",
-  "d18c718fc5688f4d275ff4c27f4653f4",
-  "c65e25354cf3470a8c6e9d2c531b78b0",
   "97666c17926be30c9ce8898a85eb558b",
   "62f5cc8db7ae61168207aca6f6555fad",
   "267e2a22fe09409d5b03b3753d9519c4",
@@ -1402,7 +1399,10 @@
   "d49da0677ba031d41e022a4d06ce3cb2",
   "4f9e711d5ebeb7819fd9c9108338f980",
   "b71e6bbdb2ecc99c0614d7c1d405639c",
-  "adacf617ee0df54cf3876debaa7e971f"
+  "adacf617ee0df54cf3876debaa7e971f",
+  "d279472804132a676a725d75187904ab",
+  "a8405044114799ea295e590ba1417db2",
+  "432d29f5507a104136a50a437f9f2699"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1903217",
