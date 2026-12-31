@@ -398,7 +398,6 @@
   "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178289-valve-zapretila-storonnie-festivali-demoversiy-v-steam-posle-otmeny-igram-byt.html",
   "https://vgtimes.ru/movies-and-tv-series/178291--mstiteli-doktor-dum-oboshli-cheloveka-pauka-i-ustanovili-rekord-startovogo-dnya-v-ssha.html",
   "https://vgtimes.ru/movies-and-tv-series/178294-chernovaya-versiya-gremlinov-utekla-v-set-pochti-tri-chasa-i-dopolnitelnye-zhestokie-sceny.html",
   "https://vgtimes.ru/gaming-news/178295-v-steam-razdayut-prazdnichnye-dlc-dlya-train-simulator-classic-i-tsw-7-bolee-500-dopolneniy-v-serii.html",
@@ -897,10 +896,10 @@
   "https://vgtimes.ru/gaming-news/179081-na-3ds-vyshel-port-twilight-princess-so-stereoskopicheskim-3d-i-chastotoy-do-60-kadrov-v-sekundu.html",
   "https://vgtimes.ru/gaming-news/179080-gta-6-stanet-pohozha-na-bodycam-entuziast-pokazal-neobychnuyu-modifikaciyu.html",
   "https://vgtimes.ru/gaming-news/179079-iz-steam-propali-11-igr-akelly-vklyuchaya-postal-3-i-korsarov.html",
-  "https://vgtimes.ru/gaming-news/179084-ii-pomog-sozdat-fayting-v-duhe-mortal-kombat-s-zhestokimi-dobivaniyami-i-onlayn-boyami-igrat-mozhno-besplatno-v-brauzere.html"
+  "https://vgtimes.ru/gaming-news/179084-ii-pomog-sozdat-fayting-v-duhe-mortal-kombat-s-zhestokimi-dobivaniyami-i-onlayn-boyami-igrat-mozhno-besplatno-v-brauzere.html",
+  "https://vgtimes.ru/gaming-news/179085-v-gta-6-nashli-sposob-ograbit-bank-do-syuzheta-dver-hranilischa-otkryvayut-vystrelami-po-ruchke.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "039ed4f57b30b1cd0b507e756ccef7ff",
   "218ddb87bddd49fabd5bf48fcb477905",
   "095d827d2d2c56bd7246808216d7960f",
   "f79a1dcd17ce9c005a8ec06bdc38a295",
@@ -1399,12 +1398,10 @@
   "a974660cdcf5a72ef435545cc7c4058f",
   "625ee1e819657cf62d9f56eafaf664dd",
   "3bd96d48e9195c8fdd059c8018a37b13",
-  "4552b3ef78c846f5edfe9374582caeb6"
+  "4552b3ef78c846f5edfe9374582caeb6",
+  "682c71d6c0afa978215140ed7929691f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903144",
-  "post-1903146",
-  "post-1903150",
   "post-1903152",
   "post-1903154",
   "post-1903157",
@@ -1901,7 +1898,10 @@
   "post-1904736",
   "post-1904744",
   "post-1904757",
-  "post-1904759"
+  "post-1904759",
+  "post-1904765",
+  "post-1904768",
+  "post-1904769"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "CxRkNfJBWYssaWeHVRbSK9",
