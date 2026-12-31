@@ -403,7 +403,6 @@
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/178338-52-chasa-i-100-dney-na-granice-akaristana-slomannyy-pk-ukradennyy-akkaunt-i-ozhidanie-crimson-fall.html",
   "https://vgtimes.ru/gaming-news/178343-2k-games-udalila-denuvo-iz-marvels-midnight-suns-spustya-chetyre-goda-vzloma-tak-i-ne-bylo.html",
   "https://vgtimes.ru/gaming-news/178341-tolko-rtx-5090-dostigla-60-fps-v-4k-v-demoversii-exodus-ostalnye-ne-spravlyayutsya.html",
   "https://vgtimes.ru/gaming-news/178345-po-gta-6-vypustyat-oficialnye-figurki.html",
@@ -902,11 +901,10 @@
   "https://vgtimes.ru/gaming-news/179134-v-neoficialnyh-portah-gta-6-na-rtx-5060-ti-fps-prosedaet-do-21-hudshiy-rezultat-u-doomsday-0.8.2.html",
   "https://vgtimes.ru/gaming-news/179136-prince-of-persia-unsealed-perenosit-konsolnoe-dopolnenie-epilogue-na-pc-s-novymi-vragami-i-boevymi-mehanikami.html",
   "https://vgtimes.ru/video/179138-v-fallout-4-nashli-kvest-geroy-snova-zasypaet-a-prosypaetsya-v-pustyne-pod-krasnym-nebom.html",
-  "https://vgtimes.ru/gaming-news/179140-akter-gta-6-ne-igral-v-igru-ni-minuty-no-otstoyal-svoe-mnenie-i-predlozhil-kritikam-ot-nego-otpisatsya.html"
+  "https://vgtimes.ru/gaming-news/179140-akter-gta-6-ne-igral-v-igru-ni-minuty-no-otstoyal-svoe-mnenie-i-predlozhil-kritikam-ot-nego-otpisatsya.html",
+  "https://vgtimes.ru/gaming-news/179141-mod-qssr-dlya-gta-6-na-vzlomannoy-ps5-povysil-chastotu-kadrov-na-84-s-369-do-40-fps-v-1440p.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "26d1c759339b0195ee70456843c81361",
-  "219a9c7366cfedc32380cda7d12c5006",
   "e32d9265b4921b30a541eb1e82eb558e",
   "23b92dff500391d08fbd97c6646cfae2",
   "d1fa35f7d6d1ca89c7d07aa7b2a224be",
@@ -1404,7 +1402,9 @@
   "0f170852974be41b9a1bad95d55aad68",
   "e0744a37e6b9e059dbcaf07247bc393c",
   "306ed04311c2b06ad501e4ddf8596a95",
-  "1c5a824837cda3bbba7cbc970eddb1c8"
+  "1c5a824837cda3bbba7cbc970eddb1c8",
+  "5793cbcaddc9142d1d4fbb10e596789d",
+  "8ff1e8f371bedebfeaac437b6c791118"
  ],
  "http://www.playground.ru/rss/news.xml": [
   "post-1903345",
