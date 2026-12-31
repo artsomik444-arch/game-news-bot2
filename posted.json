@@ -398,10 +398,10 @@
   "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
   "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya",
   "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
-  "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god"
+  "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god",
+  "https://stopgame.ru/newsdata/74036/ps_v_yanvare_ghost_of_y_tei_legends_kena_party_animals_i_tails_of_iron_2"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178336-mstiteli-sudnyy-den-sobrali-365-mln-za-pervyy-uikend-rekord-v-ssha-no-reyting-kritikov-sostavil-41.html",
   "https://vgtimes.ru/gaming-news/178339-vyshel-neoficialnyy-remaster-kultovoy-mortal-kombat-s-uluchshennoy-grafikoy-treyler.html",
   "https://vgtimes.ru/articles/178338-52-chasa-i-100-dney-na-granice-akaristana-slomannyy-pk-ukradennyy-akkaunt-i-ozhidanie-crimson-fall.html",
   "https://vgtimes.ru/gaming-news/178343-2k-games-udalila-denuvo-iz-marvels-midnight-suns-spustya-chetyre-goda-vzloma-tak-i-ne-bylo.html",
@@ -900,7 +900,8 @@
   "https://vgtimes.ru/gaming-news/179131-fanat-prinyal-kospley-viki-iz-gta-6-za-skrinshoty-iz-igry.html",
   "https://vgtimes.ru/gaming-news/179132-arest-v-kapri-v-grand-theft-auto-vi-otkryvaet-put-k-unikalnomu-droboviku.html",
   "https://vgtimes.ru/gaming-news/179134-v-neoficialnyh-portah-gta-6-na-rtx-5060-ti-fps-prosedaet-do-21-hudshiy-rezultat-u-doomsday-0.8.2.html",
-  "https://vgtimes.ru/gaming-news/179136-prince-of-persia-unsealed-perenosit-konsolnoe-dopolnenie-epilogue-na-pc-s-novymi-vragami-i-boevymi-mehanikami.html"
+  "https://vgtimes.ru/gaming-news/179136-prince-of-persia-unsealed-perenosit-konsolnoe-dopolnenie-epilogue-na-pc-s-novymi-vragami-i-boevymi-mehanikami.html",
+  "https://vgtimes.ru/video/179138-v-fallout-4-nashli-kvest-geroy-snova-zasypaet-a-prosypaetsya-v-pustyne-pod-krasnym-nebom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "26d1c759339b0195ee70456843c81361",
@@ -1405,8 +1406,6 @@
   "1c5a824837cda3bbba7cbc970eddb1c8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903333",
-  "post-1903334",
   "post-1903335",
   "post-1903345",
   "post-1903347",
@@ -1904,7 +1903,9 @@
   "post-1904923",
   "post-1904924",
   "post-1904925",
-  "post-1904926"
+  "post-1904926",
+  "post-1904929",
+  "post-1904930"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "qX4JAg6RhH6JaMsgNvTAuN",
