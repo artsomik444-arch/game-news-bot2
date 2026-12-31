@@ -396,11 +396,10 @@
   "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam",
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
   "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
-  "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya"
+  "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya",
+  "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178300-besplatnyy-mesyac-discord-nitro-stal-dostupen-v-egs-posle-nego-podpiska-prodlitsya-za-999-v-mesyac.html",
-  "https://vgtimes.ru/top-and-the-best/145367-luchshie-rpg-dlya-slabogo-pk-i-noutbuka.html",
   "https://vgtimes.ru/movies-and-tv-series/178302-dandadan-vpervye-vyydet-v-kino-film-pokazhut-v-2028-godu-a-tretiy-sezon-startuet-v-iyule.html",
   "https://vgtimes.ru/gaming-news/178303-v-testovoy-versii-rust-fps-vyros-vdvoe-no-igra-oschuschaetsya-menee-plavnoy-iz-za-statterov.html",
   "https://vgtimes.ru/gaming-news/178305-patch-ne-pomog-v-gta-6-nashli-dva-novyh-sposoba-ostavit-lusiyu-bez-odezhdy.html",
@@ -898,7 +897,9 @@
   "https://vgtimes.ru/gaming-news/179093-vtoroe-dlc-dlya-stalker-2-gsc-game-world-pokazala-zagadochnyy-tizer-sleduyuschey-glavy.html",
   "https://vgtimes.ru/gaming-news/179090-v-filosofskiy-kamen-i-taynuyu-komnatu-teper-mozhno-igrat-v-brauzere-bez-skachivaniya-i-emulyatorov.html",
   "https://vgtimes.ru/gaming-news/179097-mod-realm-of-thrones-po-igre-prestolov-udalili-iz-za-pretenziy-warner-bros..html",
-  "https://vgtimes.ru/movies-and-tv-series/179094-iz-za-konkurencii-s-mstitelyami-dyuna-3-mogla-poteryat-26-millionov-dollarov-za-pervyy-uikend.html"
+  "https://vgtimes.ru/movies-and-tv-series/179094-iz-za-konkurencii-s-mstitelyami-dyuna-3-mogla-poteryat-26-millionov-dollarov-za-pervyy-uikend.html",
+  "https://vgtimes.ru/gaming-news/179098-startovala-pyatnadcataya-prazdnichnaya-razdacha-v-egs-daryat-soulslayk-ekshen-poluchivshiy-93-polozhitelnyh-otzyvov.html",
+  "https://vgtimes.ru/gaming-news/179102-v-gta-6-nashli-sboy-kotoryy-pozvolyaet-razdet-lyusiyu-v-kvartire-no-za-ee-predelami-effekt-propadaet.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "4cd661c5046e63273a9da9d5a26b57ed",
@@ -1403,7 +1404,6 @@
   "51bff5b943fc90445780b9fe75621950"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903195",
   "post-1903197",
   "post-1903203",
   "post-1903205",
@@ -1902,11 +1902,10 @@
   "post-1904803",
   "post-1904806",
   "post-1904808",
-  "post-1904809"
+  "post-1904809",
+  "post-1904814"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "ctcxCz5AZyYev2pLUFd2FP",
-  "suTh8ZFtg4bsLum5naSqfB",
   "wfr5As9a99wrYH3RxCtHS8",
   "o26xEkqTkauX5cwsJtFHym",
   "qX4JAg6RhH6JaMsgNvTAuN",
@@ -2404,7 +2403,9 @@
   "wUY7fvCjWHZy2XJSanJEMn",
   "meexc9qHbuJrdAGHxeKfuc",
   "4Wg2ta9sUDHm6ULeiHfEDZ",
-  "AwUoayCJan75V82RYnuqw8"
+  "AwUoayCJan75V82RYnuqw8",
+  "xUwkB7YzvsdvQPiyHRCjzb",
+  "3UMWr6b8xcUmHnumzhMc9F"
  ],
  "_meta": {
   "day": "2026-12-31",
