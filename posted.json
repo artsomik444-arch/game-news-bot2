@@ -395,11 +395,10 @@
   "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
   "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam",
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
-  "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go"
+  "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
+  "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178298-anime-voleybol-poluchilo-srazu-dva-novyh-treylera-novyy-film-vyydet-4-iyunya-a-speshl-pro-bokuto-v-2027-godu.html",
-  "https://vgtimes.ru/gaming-news/178299-tame-impala-sza-i-king-gizzard-voshli-v-saundtrek-gta-6-s-trekom-flower-in-a-hurricane.html",
   "https://vgtimes.ru/articles/178297-ya-hotel-dozhit-do-utra-a-ponyal-za-chto-lyublyu-horrorynmoy-igrovoy-2026-y-v-roblox.html",
   "https://vgtimes.ru/guides/178301-kak-nastroit-lossless-scaling-lsfg-4-i-luchshie-nastroyki.html",
   "https://vgtimes.ru/gaming-news/178300-besplatnyy-mesyac-discord-nitro-stal-dostupen-v-egs-posle-nego-podpiska-prodlitsya-za-999-v-mesyac.html",
@@ -897,10 +896,11 @@
   "https://vgtimes.ru/gaming-news/179088-cachalote-zapuskaet-igry-gamecube-i-wii-na-switch-uzhe-cherez-12-sekundy-posle-vybora.html",
   "https://vgtimes.ru/game-reviews/179087-theatre-of-war-rearmed-review.html",
   "https://vgtimes.ru/gaming-news/179091-promokod-withcecilia-v-zenless-zone-zero-300-polihromov-i-resursy-do-1-yanvarya-2027-goda.html",
-  "https://vgtimes.ru/quizzes/950-kak-horosho-vy-znaete-need-for-speed-underground-2.html"
+  "https://vgtimes.ru/quizzes/950-kak-horosho-vy-znaete-need-for-speed-underground-2.html",
+  "https://vgtimes.ru/gaming-news/179093-vtoroe-dlc-dlya-stalker-2-gsc-game-world-pokazala-zagadochnyy-tizer-sleduyuschey-glavy.html",
+  "https://vgtimes.ru/gaming-news/179090-v-filosofskiy-kamen-i-taynuyu-komnatu-teper-mozhno-igrat-v-brauzere-bez-skachivaniya-i-emulyatorov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "095d827d2d2c56bd7246808216d7960f",
   "f79a1dcd17ce9c005a8ec06bdc38a295",
   "d8b08de77485cfaa8d9aabea793d4316",
   "4cd661c5046e63273a9da9d5a26b57ed",
@@ -1399,17 +1399,10 @@
   "3bd96d48e9195c8fdd059c8018a37b13",
   "4552b3ef78c846f5edfe9374582caeb6",
   "682c71d6c0afa978215140ed7929691f",
-  "74bdaa97f2d48f55aa176188ce177cd9"
+  "74bdaa97f2d48f55aa176188ce177cd9",
+  "6c78d5c589f99e60d9189bfc58b50579"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903157",
-  "post-1903159",
-  "post-1903160",
-  "post-1903162",
-  "post-1903163",
-  "post-1903165",
-  "post-1903166",
-  "post-1903168",
   "post-1903170",
   "post-1903172",
   "post-1903173",
@@ -1901,10 +1894,17 @@
   "post-1904768",
   "post-1904769",
   "post-1904771",
-  "post-1904774"
+  "post-1904774",
+  "post-1904780",
+  "post-1904782",
+  "post-1904783",
+  "post-1904784",
+  "post-1904785",
+  "post-1904786",
+  "post-1904788",
+  "post-1904789"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "GZnQ7R7gD9DfuvBRFy9eW9",
   "o9Za39t4z7CCofYeNbBsah",
   "ctcxCz5AZyYev2pLUFd2FP",
   "suTh8ZFtg4bsLum5naSqfB",
@@ -2403,7 +2403,8 @@
   "Fc7wESvEzdj877u4E6qmF4",
   "8PkxyamSVdguza8PzkmiQk",
   "wUY7fvCjWHZy2XJSanJEMn",
-  "meexc9qHbuJrdAGHxeKfuc"
+  "meexc9qHbuJrdAGHxeKfuc",
+  "4Wg2ta9sUDHm6ULeiHfEDZ"
  ],
  "_meta": {
   "day": "2026-12-31",
