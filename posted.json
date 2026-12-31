@@ -401,8 +401,6 @@
   "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178325-operacionnyy-direktor-epic-games-nazval-gta-6-shedevrom-posle-sporov-ob-ii.html",
-  "https://vgtimes.ru/gaming-news/178326-besplatnyy-shuter-firestorm-s-48-igrokami-vyshel-ot-sozdateley-renegade-x.html",
   "https://vgtimes.ru/gaming-news/178327-seriya-halo-razoshlas-tirazhom-svyshe-90-mln-kopiy-i-prinesla-franshize-bolee-75-mlrd.html",
   "https://vgtimes.ru/gaming-news/178330-v-egs-nachalas-pyataya-prazdnichnaya-razdacha-daryat-simulyator-s-reytingom-85-v-steam.html",
   "https://vgtimes.ru/news/178333-vtuber-chacha-pokazala-lico-v-x-chtoby-shantazhist-ne-opublikoval-ee-shkolnye-foto.html",
@@ -900,7 +898,9 @@
   "https://vgtimes.ru/gaming-news/179122-veteran-dzhimmi-i-ego-doch-iz-realnogo-bara-poyavilis-v-gta-6.html",
   "https://vgtimes.ru/gaming-news/179123-cool-games-predstavila-epizodicheskiy-videoproekt-po-gta-6-s-russkoy-akterskoy-ozvuchkoy.html",
   "https://vgtimes.ru/gaming-news/179124-v-gta-6-lyusiya-poluchit-kurtku-dont-trip-tolko-esli-perezvonit-endi-i-doberetsya-do-mashiny-nezametno.html",
-  "https://vgtimes.ru/gaming-news/179125-gta-6-pooschryaet-proveryat-granicy-vozmozhnogo-dazhe-sluchaynaya-replika-npc-mozhet-privesti-k-novym-otkrytiyam.html"
+  "https://vgtimes.ru/gaming-news/179125-gta-6-pooschryaet-proveryat-granicy-vozmozhnogo-dazhe-sluchaynaya-replika-npc-mozhet-privesti-k-novym-otkrytiyam.html",
+  "https://vgtimes.ru/gaming-news/179129-injustice-3-vernet-sistemu-ekipirovki-iz-injustice-2-i-dobavit-novye-superpriemy-dlya-kazhdogo-boyca.html",
+  "https://vgtimes.ru/gaming-news/179130-mdt-vzlomala-denuvo-v-watch-dogs-legion-i-ustranila-problemy-s-zapuskom-spustya-16-chasov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "26d1c759339b0195ee70456843c81361",
@@ -1405,7 +1405,6 @@
   "1c5a824837cda3bbba7cbc970eddb1c8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903317",
   "post-1903319",
   "post-1903320",
   "post-1903321",
@@ -1904,7 +1903,8 @@
   "post-1904891",
   "post-1904895",
   "post-1904903",
-  "post-1904905"
+  "post-1904905",
+  "post-1904910"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "o26xEkqTkauX5cwsJtFHym",
