@@ -401,7 +401,6 @@
   "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178322-neoficialnyy-linux-port-gta-6-vydal-okolo-35-fps-i-poluchil-ocenku-igrabelnosti-972.html",
   "https://vgtimes.ru/gaming-news/178324-iran-zapretil-gta-6-iz-za-nasiliya-nagoty-i-netradicionnyh-otnosheniy.html",
   "https://vgtimes.ru/gaming-news/178325-operacionnyy-direktor-epic-games-nazval-gta-6-shedevrom-posle-sporov-ob-ii.html",
   "https://vgtimes.ru/gaming-news/178326-besplatnyy-shuter-firestorm-s-48-igrokami-vyshel-ot-sozdateley-renegade-x.html",
@@ -900,7 +899,8 @@
   "https://vgtimes.ru/gaming-news/179118-valve-pomogla-the-indie-stone-s-serverami-do-reliza.html",
   "https://vgtimes.ru/gaming-news/179119-v-gta-6-mozhno-ubit-gila-reynoldsa-posle-etogo-nikol-posovetuet-ego-vdove-naslazhdatsya-vdovstvom.html",
   "https://vgtimes.ru/gaming-news/179122-veteran-dzhimmi-i-ego-doch-iz-realnogo-bara-poyavilis-v-gta-6.html",
-  "https://vgtimes.ru/gaming-news/179123-cool-games-predstavila-epizodicheskiy-videoproekt-po-gta-6-s-russkoy-akterskoy-ozvuchkoy.html"
+  "https://vgtimes.ru/gaming-news/179123-cool-games-predstavila-epizodicheskiy-videoproekt-po-gta-6-s-russkoy-akterskoy-ozvuchkoy.html",
+  "https://vgtimes.ru/gaming-news/179124-v-gta-6-lyusiya-poluchit-kurtku-dont-trip-tolko-esli-perezvonit-endi-i-doberetsya-do-mashiny-nezametno.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "26d1c759339b0195ee70456843c81361",
@@ -1405,8 +1405,6 @@
   "1c5a824837cda3bbba7cbc970eddb1c8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903314",
-  "post-1903316",
   "post-1903317",
   "post-1903319",
   "post-1903320",
@@ -1904,7 +1902,9 @@
   "post-1904879",
   "post-1904882",
   "post-1904891",
-  "post-1904895"
+  "post-1904895",
+  "post-1904903",
+  "post-1904905"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "wfr5As9a99wrYH3RxCtHS8",
