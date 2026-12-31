@@ -398,8 +398,6 @@
   "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/movies-and-tv-series/178291--mstiteli-doktor-dum-oboshli-cheloveka-pauka-i-ustanovili-rekord-startovogo-dnya-v-ssha.html",
-  "https://vgtimes.ru/movies-and-tv-series/178294-chernovaya-versiya-gremlinov-utekla-v-set-pochti-tri-chasa-i-dopolnitelnye-zhestokie-sceny.html",
   "https://vgtimes.ru/gaming-news/178295-v-steam-razdayut-prazdnichnye-dlc-dlya-train-simulator-classic-i-tsw-7-bolee-500-dopolneniy-v-serii.html",
   "https://vgtimes.ru/movies-and-tv-series/178296-vo-vtorom-sezone-cheloveka-benzopily-killery-so-vsego-mira-nachnut-ohotitsya-za-serdcem-dendzi.html",
   "https://vgtimes.ru/movies-and-tv-series/178298-anime-voleybol-poluchilo-srazu-dva-novyh-treylera-novyy-film-vyydet-4-iyunya-a-speshl-pro-bokuto-v-2027-godu.html",
@@ -897,7 +895,9 @@
   "https://vgtimes.ru/gaming-news/179080-gta-6-stanet-pohozha-na-bodycam-entuziast-pokazal-neobychnuyu-modifikaciyu.html",
   "https://vgtimes.ru/gaming-news/179079-iz-steam-propali-11-igr-akelly-vklyuchaya-postal-3-i-korsarov.html",
   "https://vgtimes.ru/gaming-news/179084-ii-pomog-sozdat-fayting-v-duhe-mortal-kombat-s-zhestokimi-dobivaniyami-i-onlayn-boyami-igrat-mozhno-besplatno-v-brauzere.html",
-  "https://vgtimes.ru/gaming-news/179085-v-gta-6-nashli-sposob-ograbit-bank-do-syuzheta-dver-hranilischa-otkryvayut-vystrelami-po-ruchke.html"
+  "https://vgtimes.ru/gaming-news/179085-v-gta-6-nashli-sposob-ograbit-bank-do-syuzheta-dver-hranilischa-otkryvayut-vystrelami-po-ruchke.html",
+  "https://vgtimes.ru/gaming-news/179088-cachalote-zapuskaet-igry-gamecube-i-wii-na-switch-uzhe-cherez-12-sekundy-posle-vybora.html",
+  "https://vgtimes.ru/game-reviews/179087-theatre-of-war-rearmed-review.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "218ddb87bddd49fabd5bf48fcb477905",
@@ -1402,8 +1402,6 @@
   "682c71d6c0afa978215140ed7929691f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903152",
-  "post-1903154",
   "post-1903157",
   "post-1903159",
   "post-1903160",
@@ -1901,11 +1899,11 @@
   "post-1904759",
   "post-1904765",
   "post-1904768",
-  "post-1904769"
+  "post-1904769",
+  "post-1904771",
+  "post-1904774"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "CxRkNfJBWYssaWeHVRbSK9",
-  "nktDSPpdCVVaEjs9vpg76j",
   "GZnQ7R7gD9DfuvBRFy9eW9",
   "o9Za39t4z7CCofYeNbBsah",
   "ctcxCz5AZyYev2pLUFd2FP",
@@ -2403,7 +2401,9 @@
   "2TThPxyTej9wov2348NioW",
   "P3AUu64upwVRAqXUosLqKR",
   "Fc7wESvEzdj877u4E6qmF4",
-  "8PkxyamSVdguza8PzkmiQk"
+  "8PkxyamSVdguza8PzkmiQk",
+  "wUY7fvCjWHZy2XJSanJEMn",
+  "meexc9qHbuJrdAGHxeKfuc"
  ],
  "_meta": {
   "day": "2026-12-31",
