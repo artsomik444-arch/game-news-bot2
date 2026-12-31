@@ -397,7 +397,8 @@
   "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
   "https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
   "https://stopgame.ru/newsdata/74034/dopolnenie_afterlife_dlya_guild_wars_reforged_otlozhili_na_nedelyu_do_20_yanvarya",
-  "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y"
+  "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
+  "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/gaming-news/178306-geymer-dva-goda-platil-za-fallout-1st-ne-igraya-i-nakopil-desyatki-tysyach-atomov.html",
@@ -902,8 +903,6 @@
   "https://vgtimes.ru/gaming-news/179107-ot-193-rubley-phantom-blade-zero-onimusha-way-of-the-sword-dead-cells-i-drugie-igry-otdayut-po-snizhennym-cenam.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "9c85266bab3b0959fdd02f8ba369f775",
-  "894744022a7b8020d4cb35f3d74d8ef0",
   "0031db5cfac544b8ac67d4a9e06bf960",
   "d18c718fc5688f4d275ff4c27f4653f4",
   "c65e25354cf3470a8c6e9d2c531b78b0",
@@ -1401,13 +1400,11 @@
   "206ce7f34a64b334a05f14e1853a2166",
   "51bff5b943fc90445780b9fe75621950",
   "d49da0677ba031d41e022a4d06ce3cb2",
-  "4f9e711d5ebeb7819fd9c9108338f980"
+  "4f9e711d5ebeb7819fd9c9108338f980",
+  "b71e6bbdb2ecc99c0614d7c1d405639c",
+  "adacf617ee0df54cf3876debaa7e971f"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903207",
-  "post-1903209",
-  "post-1903210",
-  "post-1903214",
   "post-1903217",
   "post-1903221",
   "post-1903223",
@@ -1903,7 +1900,11 @@
   "post-1904814",
   "post-1904822",
   "post-1904823",
-  "post-1904824"
+  "post-1904824",
+  "post-1904828",
+  "post-1904829",
+  "post-1904830",
+  "post-1904833"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "wfr5As9a99wrYH3RxCtHS8",
