@@ -403,7 +403,6 @@
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178366-ii-agenty-openai-brosili-rabotu-nad-chipom-chtoby-ustroit-svadbu-i-sozdat-svoyu-doch.html",
   "https://vgtimes.ru/gaming-news/178368-utechka-v-eve-online-svyazala-personazhey-s-akkauntami-igroki-boyatsya-raskrytiya-shpionskih-setey.html",
   "https://vgtimes.ru/gaming-news/178367-podpiska-na-kosynku-v-windows-podorozhala-vdvoe-teper-1999-v-god.html",
   "https://vgtimes.ru/tech-and-hardware/178365-drayvery-nvidia-pishut-na-ssd-do-30-gb-v-chas-obnovleniya-ne-u-vseh-pomogli.html",
@@ -902,7 +901,8 @@
   "https://vgtimes.ru/gaming-news/179154-mir-brauzernoy-auranthe-po-zayavleniyu-razrabotchika-v-sotni-raz-bolshe-karty-gta-vi.html",
   "https://vgtimes.ru/gaming-news/179156-starcraft-ii-fayly-s-wannacry-i-troyanom-popali-v-kesh-igrokov-publikaciya-kart-otklyuchena.html",
   "https://vgtimes.ru/gaming-news/179158-moshenniki-rasprostranyayut-vredonosnye-fayly-pod-vidom-neoficialnogo-porta-gta-6-preduprezhdayut-razrabotchiki-vodka-continued.html",
-  "https://vgtimes.ru/gaming-news/179161-infamous-na-pk-vydala-do-278-fps-na-rtx-2070-super-modder-dobavil-dlss-i-fsr.html"
+  "https://vgtimes.ru/gaming-news/179161-infamous-na-pk-vydala-do-278-fps-na-rtx-2070-super-modder-dobavil-dlss-i-fsr.html",
+  "https://vgtimes.ru/gaming-news/179167-valdshnep-idet-po-doroge-v-takt-muzyke-brauzernaya-igra-nabrala-desyatki-millionov-prosmotrov.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3a2f39511f178d885c9e9d4898ccfdce",
@@ -1407,11 +1407,6 @@
   "969b51ea8f227348723add06147bfc02"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903506",
-  "post-1903508",
-  "post-1903512",
-  "post-1903514",
-  "post-1903538",
   "post-1903539",
   "post-1903540",
   "post-1903542",
@@ -1906,10 +1901,14 @@
   "post-1905016",
   "post-1905017",
   "post-1905018",
-  "post-1905022"
+  "post-1905022",
+  "post-1905026",
+  "post-1905029",
+  "post-1905030",
+  "post-1905032",
+  "post-1905033"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "qX4JAg6RhH6JaMsgNvTAuN",
   "yfg5hc7mWtmYF9MRnBBhxM",
   "GfY47HzrgV26tniVvYSPSg",
   "G6NyrH6WK2FDbrkzNCWK7b",
@@ -2408,7 +2407,8 @@
   "xUwkB7YzvsdvQPiyHRCjzb",
   "3UMWr6b8xcUmHnumzhMc9F",
   "PdBv3FXasVpsPBDAp3waAG",
-  "NYHP3KpNs757gobjsa42Vh"
+  "NYHP3KpNs757gobjsa42Vh",
+  "S4yw7nzmANFRjjNUmmnxdB"
  ],
  "_meta": {
   "day": "2027-01-01",
