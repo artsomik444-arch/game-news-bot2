@@ -404,7 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
   "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html",
   "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html",
   "https://vgtimes.ru/gaming-news/178395-dlya-neoficialnoy-pk-versii-gta-6-vyshel-mod-po-zvezdnym-voynam-so-svetovymi-mechami-i-siloy.html",
@@ -903,12 +902,10 @@
   "https://vgtimes.ru/gaming-news/179182-vedmak-3-poluchil-koop-mod-na-chetveryh-mozhno-proyti-vsyu-igru-i-dopolneniya-s-druzyami.html",
   "https://vgtimes.ru/gaming-news/179181-v-egs-nachalas-shestnadcataya-prazdnichnaya-razdacha-daryat-kriminalnyy-shuter.html",
   "https://vgtimes.ru/gaming-news/179186-v-egs-nachalas-besplatnaya-razdacha-mobilnogo-ekshena-mark-of-the-deep.html",
-  "https://vgtimes.ru/gaming-news/179189-kultovaya-red-alert-2-poluchit-neoficialnyy-remaster-s-obnovlennoy-grafikoy-tanki-zdaniya-i-effekty-stali-detalnee.html"
+  "https://vgtimes.ru/gaming-news/179189-kultovaya-red-alert-2-poluchit-neoficialnyy-remaster-s-obnovlennoy-grafikoy-tanki-zdaniya-i-effekty-stali-detalnee.html",
+  "https://vgtimes.ru/movies-and-tv-series/179190-deniel-redkliff-priznal-maklaflin-spravlyaetsya-s-rolyu-luchshe-chem-redkliff-v-nachale-karery.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "43bb258019da0e9233848a225d1d60ff",
-  "a03ab3115e4bf426a9d3275b3b14d7f9",
-  "539fcee7987bbdbb2683c90d433ab2ce",
   "222f0c4045ed302495a1791c92fd248f",
   "90b99ac8e443511e22fa69284e852604",
   "8fd9bf9f9db9efe8153a5bfc28fe3af8",
@@ -1405,14 +1402,12 @@
   "02d2cdaa6331188e6d2efeef5f513bf2",
   "56b9032ae99551637d61511b015508ec",
   "ea7a1a9bb591507b661f64621f7c9464",
-  "2f1407a0b04f60bd7cd496f60a461e50"
+  "2f1407a0b04f60bd7cd496f60a461e50",
+  "743a9222fc8332821a27fac31544ffd8",
+  "ff150eae38b2ab578e6e1b5ccea9b308",
+  "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903614",
-  "post-1903616",
-  "post-1903620",
-  "post-1903626",
-  "post-1903634",
   "post-1903638",
   "post-1903643",
   "post-1903646",
@@ -1907,7 +1902,12 @@
   "post-1905095",
   "post-1905105",
   "post-1905107",
-  "post-1905109"
+  "post-1905109",
+  "post-1905113",
+  "post-1905117",
+  "post-1905118",
+  "post-1905119",
+  "post-1905120"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "G6NyrH6WK2FDbrkzNCWK7b",
