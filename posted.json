@@ -400,10 +400,10 @@
   "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
   "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god",
   "https://stopgame.ru/newsdata/74036/ps_v_yanvare_ghost_of_y_tei_legends_kena_party_animals_i_tails_of_iron_2",
-  "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced"
+  "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
+  "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178369-peeping-office-worker-razoshlas-tirazhom-bolee-50-tysyach-kopiy-za-den-i-voshla-v-top-prodazh-steam.html",
   "https://vgtimes.ru/gaming-news/178373-igrok-6-let-ne-krutil-bannery-v-genshin-impact-potratil-660-molitv-na-anastasiyu-i-sohranil-679-000-primogemov.html",
   "https://vgtimes.ru/gaming-news/178378-marvels-midnight-suns-i-star-wars-squadrons-bez-denuvo.html",
   "https://vgtimes.ru/articles/178376-moy-igrovoy-2026-y-ot-obychnogo-igroka-do-mododela-beamng.drive.html",
@@ -902,7 +902,8 @@
   "https://vgtimes.ru/gaming-news/179167-valdshnep-idet-po-doroge-v-takt-muzyke-brauzernaya-igra-nabrala-desyatki-millionov-prosmotrov.html",
   "https://vgtimes.ru/gaming-news/179168-shadow-of-the-colossus-na-pc-vydaet-275-fps-pri-1440p-na-rtx-4090-bez-emulyatora.html",
   "https://vgtimes.ru/gaming-news/179166-v-brauzere-vyshel-shuter-o-vtoroy-mirovoy-s-boyami-50-na-50-tankami-i-aviaciey.html",
-  "https://vgtimes.ru/movies-and-tv-series/179170-aktery-filma-po-elden-ring-smotreli-kak-igraet-garlend-chtoby-luchshe-uznat-igru.html"
+  "https://vgtimes.ru/movies-and-tv-series/179170-aktery-filma-po-elden-ring-smotreli-kak-igraet-garlend-chtoby-luchshe-uznat-igru.html",
+  "https://vgtimes.ru/news/179162-komanda-vgtimes-pozdravlyaet-chitateley-s-nastupayuschim-novym-godom.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3a2f39511f178d885c9e9d4898ccfdce",
@@ -1407,8 +1408,6 @@
   "969b51ea8f227348723add06147bfc02"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903555",
-  "post-1903559",
   "post-1903571",
   "post-1903577",
   "post-1903580",
@@ -1906,7 +1905,9 @@
   "post-1905036",
   "post-1905038",
   "post-1905043",
-  "post-1905047"
+  "post-1905047",
+  "post-1905050",
+  "post-1905052"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "yfg5hc7mWtmYF9MRnBBhxM",
