@@ -404,8 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178387-destiny-rising-udalili-s-ios-i-android-servery-otklyuchat-21-fevralya-2027-goda.html",
-  "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html",
   "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
   "https://vgtimes.ru/gaming-news/178390-razrabotchik-sozdal-igru-ot-pervogo-lica-v-duhe-matricy-za-4-chasa-s-pomoschyu-ii-v-nee-mozhno-sygrat-besplatno.html",
   "https://vgtimes.ru/gaming-news/178393-v-vedmake-4-vyvody-iz-ulik-povliyayut-na-koncovki-pobochnyh-kvestov.html",
@@ -903,7 +901,9 @@
   "https://vgtimes.ru/gaming-news/179177-dlya-originalnoy-resident-evil-3-delayut-mod-s-kameroy-iz-za-plecha-on-vossozdaet-17-lokaciy-v-3d.html",
   "https://vgtimes.ru/news/179179-itogi-za-2026-goda-v-secret-of-the-order.html",
   "https://vgtimes.ru/gaming-news/179182-vedmak-3-poluchil-koop-mod-na-chetveryh-mozhno-proyti-vsyu-igru-i-dopolneniya-s-druzyami.html",
-  "https://vgtimes.ru/gaming-news/179181-v-egs-nachalas-shestnadcataya-prazdnichnaya-razdacha-daryat-kriminalnyy-shuter.html"
+  "https://vgtimes.ru/gaming-news/179181-v-egs-nachalas-shestnadcataya-prazdnichnaya-razdacha-daryat-kriminalnyy-shuter.html",
+  "https://vgtimes.ru/gaming-news/179186-v-egs-nachalas-besplatnaya-razdacha-mobilnogo-ekshena-mark-of-the-deep.html",
+  "https://vgtimes.ru/gaming-news/179189-kultovaya-red-alert-2-poluchit-neoficialnyy-remaster-s-obnovlennoy-grafikoy-tanki-zdaniya-i-effekty-stali-detalnee.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e8b77a9585ddbe2efad8e6b23477d5c0",
@@ -1408,8 +1408,6 @@
   "f2a1ece2ec737f14d91c93aeca7a79e5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903608",
-  "post-1903611",
   "post-1903613",
   "post-1903614",
   "post-1903616",
@@ -1907,10 +1905,11 @@
   "post-1905085",
   "post-1905092",
   "post-1905093",
-  "post-1905095"
+  "post-1905095",
+  "post-1905105",
+  "post-1905107"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "GfY47HzrgV26tniVvYSPSg",
   "G6NyrH6WK2FDbrkzNCWK7b",
   "YDMMrVHHGSNBngJG8mYkXG",
   "UdaNrNbKPFFD2TbBgaBp6c",
@@ -2409,7 +2408,8 @@
   "PdBv3FXasVpsPBDAp3waAG",
   "NYHP3KpNs757gobjsa42Vh",
   "S4yw7nzmANFRjjNUmmnxdB",
-  "rs65nXE4UqcvQw3Yw8Frf7"
+  "rs65nXE4UqcvQw3Yw8Frf7",
+  "t4fxxysBrvZN7ujaZFeMyf"
  ],
  "_meta": {
   "day": "2027-01-01",
