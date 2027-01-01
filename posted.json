@@ -403,8 +403,6 @@
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178368-utechka-v-eve-online-svyazala-personazhey-s-akkauntami-igroki-boyatsya-raskrytiya-shpionskih-setey.html",
-  "https://vgtimes.ru/gaming-news/178367-podpiska-na-kosynku-v-windows-podorozhala-vdvoe-teper-1999-v-god.html",
   "https://vgtimes.ru/tech-and-hardware/178365-drayvery-nvidia-pishut-na-ssd-do-30-gb-v-chas-obnovleniya-ne-u-vseh-pomogli.html",
   "https://vgtimes.ru/gaming-news/178369-peeping-office-worker-razoshlas-tirazhom-bolee-50-tysyach-kopiy-za-den-i-voshla-v-top-prodazh-steam.html",
   "https://vgtimes.ru/gaming-news/178373-igrok-6-let-ne-krutil-bannery-v-genshin-impact-potratil-660-molitv-na-anastasiyu-i-sohranil-679-000-primogemov.html",
@@ -902,7 +900,9 @@
   "https://vgtimes.ru/gaming-news/179156-starcraft-ii-fayly-s-wannacry-i-troyanom-popali-v-kesh-igrokov-publikaciya-kart-otklyuchena.html",
   "https://vgtimes.ru/gaming-news/179158-moshenniki-rasprostranyayut-vredonosnye-fayly-pod-vidom-neoficialnogo-porta-gta-6-preduprezhdayut-razrabotchiki-vodka-continued.html",
   "https://vgtimes.ru/gaming-news/179161-infamous-na-pk-vydala-do-278-fps-na-rtx-2070-super-modder-dobavil-dlss-i-fsr.html",
-  "https://vgtimes.ru/gaming-news/179167-valdshnep-idet-po-doroge-v-takt-muzyke-brauzernaya-igra-nabrala-desyatki-millionov-prosmotrov.html"
+  "https://vgtimes.ru/gaming-news/179167-valdshnep-idet-po-doroge-v-takt-muzyke-brauzernaya-igra-nabrala-desyatki-millionov-prosmotrov.html",
+  "https://vgtimes.ru/gaming-news/179168-shadow-of-the-colossus-na-pc-vydaet-275-fps-pri-1440p-na-rtx-4090-bez-emulyatora.html",
+  "https://vgtimes.ru/gaming-news/179166-v-brauzere-vyshel-shuter-o-vtoroy-mirovoy-s-boyami-50-na-50-tankami-i-aviaciey.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "3a2f39511f178d885c9e9d4898ccfdce",
@@ -1407,10 +1407,6 @@
   "969b51ea8f227348723add06147bfc02"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903539",
-  "post-1903540",
-  "post-1903542",
-  "post-1903543",
   "post-1903545",
   "post-1903547",
   "post-1903555",
@@ -1906,7 +1902,11 @@
   "post-1905029",
   "post-1905030",
   "post-1905032",
-  "post-1905033"
+  "post-1905033",
+  "post-1905034",
+  "post-1905035",
+  "post-1905036",
+  "post-1905038"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "yfg5hc7mWtmYF9MRnBBhxM",
