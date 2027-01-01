@@ -906,10 +906,6 @@
   "https://vgtimes.ru/gaming-news/179189-kultovaya-red-alert-2-poluchit-neoficialnyy-remaster-s-obnovlennoy-grafikoy-tanki-zdaniya-i-effekty-stali-detalnee.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "e8b77a9585ddbe2efad8e6b23477d5c0",
-  "1400310fce59a962492b660d9ecfe434",
-  "d76401cd15a551fecd3a4fbaa9d49de2",
-  "9ffe0a6c95eb48941d6a2d3257ffab91",
   "43bb258019da0e9233848a225d1d60ff",
   "a03ab3115e4bf426a9d3275b3b14d7f9",
   "539fcee7987bbdbb2683c90d433ab2ce",
@@ -1405,10 +1401,13 @@
   "969b51ea8f227348723add06147bfc02",
   "6fd997681995ca7febd60d41c0c90779",
   "686049108517281ca3ddb4cdc7e87ffd",
-  "f2a1ece2ec737f14d91c93aeca7a79e5"
+  "f2a1ece2ec737f14d91c93aeca7a79e5",
+  "02d2cdaa6331188e6d2efeef5f513bf2",
+  "56b9032ae99551637d61511b015508ec",
+  "ea7a1a9bb591507b661f64621f7c9464",
+  "2f1407a0b04f60bd7cd496f60a461e50"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903613",
   "post-1903614",
   "post-1903616",
   "post-1903620",
@@ -1907,7 +1906,8 @@
   "post-1905093",
   "post-1905095",
   "post-1905105",
-  "post-1905107"
+  "post-1905107",
+  "post-1905109"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "G6NyrH6WK2FDbrkzNCWK7b",
