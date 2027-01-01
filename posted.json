@@ -401,7 +401,8 @@
   "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god",
   "https://stopgame.ru/newsdata/74036/ps_v_yanvare_ghost_of_y_tei_legends_kena_party_animals_i_tails_of_iron_2",
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
-  "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
+  "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami",
+  "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html",
@@ -1408,7 +1409,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903713",
   "post-1903716",
   "post-1903719",
   "post-1903723",
@@ -1907,7 +1907,8 @@
   "post-1905195",
   "post-1905196",
   "post-1905197",
-  "post-1905199"
+  "post-1905199",
+  "post-1905200"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UdaNrNbKPFFD2TbBgaBp6c",
