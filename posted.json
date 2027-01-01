@@ -404,7 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/guides/178398-drayver-nvidia-iznashivaet-ssd-kak-proverit-i-ostanovit-lishnyuyu-zapis.html",
   "https://vgtimes.ru/game-reviews/178392-going-my-way-review.html",
   "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html",
   "https://vgtimes.ru/gaming-news/178402-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-vampirov-s-reytingom-87-i-neobychnyy-rogalik.html",
@@ -903,7 +902,8 @@
   "https://vgtimes.ru/movies-and-tv-series/179190-deniel-redkliff-priznal-maklaflin-spravlyaetsya-s-rolyu-luchshe-chem-redkliff-v-nachale-karery.html",
   "https://vgtimes.ru/gaming-news/179191-konsolnye-voyny-byli-postanovkoy-radi-prodazh-zayavil-byvshiy-glava-playstation-studios-shon-leyden.html",
   "https://vgtimes.ru/gaming-news/179194-anonsirovan-kooperativnyy-horror-scp-insanity-ego-razrabatyvaet-odin-chelovek.html",
-  "https://vgtimes.ru/gaming-news/179197-nazvana-samaya-zhelannaya-pk-igra-yanvarya-v-steam-ee-zhdut-bolshe-chem-ananta.html"
+  "https://vgtimes.ru/gaming-news/179197-nazvana-samaya-zhelannaya-pk-igra-yanvarya-v-steam-ee-zhdut-bolshe-chem-ananta.html",
+  "https://vgtimes.ru/gaming-news/179199-mod-d2up-dobavil-shestoy-akt-v-diablo-ii.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "222f0c4045ed302495a1791c92fd248f",
@@ -1408,10 +1408,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903660",
-  "post-1903661",
-  "post-1903662",
-  "post-1903663",
   "post-1903665",
   "post-1903667",
   "post-1903670",
@@ -1907,7 +1903,11 @@
   "post-1905137",
   "post-1905140",
   "post-1905143",
-  "post-1905148"
+  "post-1905148",
+  "post-1905151",
+  "post-1905153",
+  "post-1905154",
+  "post-1905156"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "G6NyrH6WK2FDbrkzNCWK7b",
