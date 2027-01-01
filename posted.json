@@ -405,7 +405,6 @@
   "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178404-kultovuyu-star-wars-jedi-knight-jedi-academy-perenesli-na-unreal-engine-5-vyshla-pervaya-versiya-neoficialnogo-remastera.html",
   "https://vgtimes.ru/gaming-news/178408-v-gta-6-nashli-sposob-poluchit-grotti-cheetah-bez-ispytaniya-1010-muralov.html",
   "https://vgtimes.ru/gaming-news/178411-stalker-2-heart-of-chornobyl-poluchila-patch-215-razrabotchiki-raskryli-spisok-izmeneniy.html",
   "https://vgtimes.ru/gaming-news/178407-ps5-slim-v-rossii-podorozhala-v-iyule-ona-stoila-65-000-rubley-a-teper-pochti-100-000.html",
@@ -904,7 +903,8 @@
   "https://vgtimes.ru/gaming-news/179199-mod-d2up-dobavil-shestoy-akt-v-diablo-ii.html",
   "https://vgtimes.ru/gaming-news/179200-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html",
   "https://vgtimes.ru/gaming-news/179203-v-gta-6-nashli-paryaschuyu-vintovku-kotoruyu-nelzya-podobrat-oshibka-razrabotchikov.html",
-  "https://vgtimes.ru/tech-and-hardware/179205-3d-printer-snapmaker-u1-zapuskaet-vice-city-s-chastotoy-do-40-kadrov-v-sekundu-bez-pk.html"
+  "https://vgtimes.ru/tech-and-hardware/179205-3d-printer-snapmaker-u1-zapuskaet-vice-city-s-chastotoy-do-40-kadrov-v-sekundu-bez-pk.html",
+  "https://vgtimes.ru/guides/179206-vayp-v-rob-run-kogda-sbros-servera-i-chto-sohranyaetsya.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "222f0c4045ed302495a1791c92fd248f",
@@ -1409,10 +1409,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903716",
-  "post-1903719",
-  "post-1903723",
-  "post-1903729",
   "post-1903735",
   "post-1903738",
   "post-1903744",
@@ -1908,7 +1904,11 @@
   "post-1905196",
   "post-1905197",
   "post-1905199",
-  "post-1905200"
+  "post-1905200",
+  "post-1905210",
+  "post-1905213",
+  "post-1905216",
+  "post-1905217"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "UdaNrNbKPFFD2TbBgaBp6c",
