@@ -404,9 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178381-dlya-fallout-4-vyshel-mod-pozvolyayuschiy-razrushat-bolee-900-obektov-teper-mozhno-valit-derevya-i-fonari.html",
-  "https://vgtimes.ru/gaming-news/178383-vr-mod-dlya-gta-vi-dobavil-pricelivanie-oruzhiem-i-otslezhivanie-dvizheniy-tela-no-mozhet-vyletat.html",
-  "https://vgtimes.ru/gaming-news/178382-v-gta-6-mozhno-igrat-cherez-igromir-v-brauzere-i-na-televizore-sohranyaya-progress-mezhdu-ustroystvami.html",
   "https://vgtimes.ru/gaming-news/178387-destiny-rising-udalili-s-ios-i-android-servery-otklyuchat-21-fevralya-2027-goda.html",
   "https://vgtimes.ru/articles/178216-ya-proshel-star-wars-kotor-bolshe-10-raz.html",
   "https://vgtimes.ru/tech-and-hardware/178388-windows-xp-zapustili-na-emulirovannom-intel-386-ustanovka-zanyala-12-chasov.html",
@@ -903,7 +900,10 @@
   "https://vgtimes.ru/gaming-news/179172-kultovuyu-hitman-2-silent-assassin-neoficialno-obnovili-dlya-sovremennyh-pk-4k-trassirovka-luchey-i-dlss.html",
   "https://vgtimes.ru/game-reviews/179171-obzor-luma-island.html",
   "https://vgtimes.ru/gaming-news/179175-fanat-vossozdaet-bloodborne-dlya-new-nintendo-3ds-proekt-uzhe-rabotaet-pri-30-fps.html",
-  "https://vgtimes.ru/gaming-news/179177-dlya-originalnoy-resident-evil-3-delayut-mod-s-kameroy-iz-za-plecha-on-vossozdaet-17-lokaciy-v-3d.html"
+  "https://vgtimes.ru/gaming-news/179177-dlya-originalnoy-resident-evil-3-delayut-mod-s-kameroy-iz-za-plecha-on-vossozdaet-17-lokaciy-v-3d.html",
+  "https://vgtimes.ru/news/179179-itogi-za-2026-goda-v-secret-of-the-order.html",
+  "https://vgtimes.ru/gaming-news/179182-vedmak-3-poluchil-koop-mod-na-chetveryh-mozhno-proyti-vsyu-igru-i-dopolneniya-s-druzyami.html",
+  "https://vgtimes.ru/gaming-news/179181-v-egs-nachalas-shestnadcataya-prazdnichnaya-razdacha-daryat-kriminalnyy-shuter.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "e8b77a9585ddbe2efad8e6b23477d5c0",
@@ -1408,8 +1408,6 @@
   "f2a1ece2ec737f14d91c93aeca7a79e5"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903603",
-  "post-1903604",
   "post-1903607",
   "post-1903608",
   "post-1903611",
@@ -1907,7 +1905,9 @@
   "post-1905076",
   "post-1905079",
   "post-1905080",
-  "post-1905085"
+  "post-1905085",
+  "post-1905092",
+  "post-1905093"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "GfY47HzrgV26tniVvYSPSg",
