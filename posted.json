@@ -404,7 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/game-reviews/178392-going-my-way-review.html",
   "https://vgtimes.ru/tech-and-hardware/178400-mod-noexcuse-fg-dobavlyaet-na-radeon-generaciyu-kadrov-s-mnozhitelem-do-6x-v-igrah-s-directx-12-bez-optiscaler.html",
   "https://vgtimes.ru/gaming-news/178402-v-steam-navsegda-besplatnymi-stali-srazu-4-igry-sredi-nih-ekshen-pro-vampirov-s-reytingom-87-i-neobychnyy-rogalik.html",
   "https://vgtimes.ru/gaming-news/178404-kultovuyu-star-wars-jedi-knight-jedi-academy-perenesli-na-unreal-engine-5-vyshla-pervaya-versiya-neoficialnogo-remastera.html",
@@ -903,7 +902,8 @@
   "https://vgtimes.ru/gaming-news/179191-konsolnye-voyny-byli-postanovkoy-radi-prodazh-zayavil-byvshiy-glava-playstation-studios-shon-leyden.html",
   "https://vgtimes.ru/gaming-news/179194-anonsirovan-kooperativnyy-horror-scp-insanity-ego-razrabatyvaet-odin-chelovek.html",
   "https://vgtimes.ru/gaming-news/179197-nazvana-samaya-zhelannaya-pk-igra-yanvarya-v-steam-ee-zhdut-bolshe-chem-ananta.html",
-  "https://vgtimes.ru/gaming-news/179199-mod-d2up-dobavil-shestoy-akt-v-diablo-ii.html"
+  "https://vgtimes.ru/gaming-news/179199-mod-d2up-dobavil-shestoy-akt-v-diablo-ii.html",
+  "https://vgtimes.ru/gaming-news/179200-v-steam-mozhno-dobavit-v-svoyu-biblioteku-5-besplatnyh-igr-est.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "222f0c4045ed302495a1791c92fd248f",
@@ -1408,7 +1408,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903687",
   "post-1903690",
   "post-1903691",
   "post-1903694",
@@ -1907,10 +1906,10 @@
   "post-1905157",
   "post-1905158",
   "post-1905160",
-  "post-1905161"
+  "post-1905161",
+  "post-1905163"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "G6NyrH6WK2FDbrkzNCWK7b",
   "YDMMrVHHGSNBngJG8mYkXG",
   "UdaNrNbKPFFD2TbBgaBp6c",
   "x48hMjehfK3vEGkGD6Bi9g",
@@ -2409,7 +2408,8 @@
   "NYHP3KpNs757gobjsa42Vh",
   "S4yw7nzmANFRjjNUmmnxdB",
   "rs65nXE4UqcvQw3Yw8Frf7",
-  "t4fxxysBrvZN7ujaZFeMyf"
+  "t4fxxysBrvZN7ujaZFeMyf",
+  "KqSFcTP9NK3VLq538ZPekJ"
  ],
  "_meta": {
   "day": "2027-01-01",
