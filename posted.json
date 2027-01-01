@@ -404,7 +404,6 @@
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/articles/178376-moy-igrovoy-2026-y-ot-obychnogo-igroka-do-mododela-beamng.drive.html",
   "https://vgtimes.ru/gaming-news/178380-neoficialnaya-sborka-gta-6-na-linux-dostigla-30-fps-testy-na-steam-deck-s-generaciey-kadrov.html",
   "https://vgtimes.ru/gaming-news/178381-dlya-fallout-4-vyshel-mod-pozvolyayuschiy-razrushat-bolee-900-obektov-teper-mozhno-valit-derevya-i-fonari.html",
   "https://vgtimes.ru/gaming-news/178383-vr-mod-dlya-gta-vi-dobavil-pricelivanie-oruzhiem-i-otslezhivanie-dvizheniy-tela-no-mozhet-vyletat.html",
@@ -903,10 +902,10 @@
   "https://vgtimes.ru/movies-and-tv-series/179170-aktery-filma-po-elden-ring-smotreli-kak-igraet-garlend-chtoby-luchshe-uznat-igru.html",
   "https://vgtimes.ru/news/179162-komanda-vgtimes-pozdravlyaet-chitateley-s-nastupayuschim-novym-godom.html",
   "https://vgtimes.ru/gaming-news/179172-kultovuyu-hitman-2-silent-assassin-neoficialno-obnovili-dlya-sovremennyh-pk-4k-trassirovka-luchey-i-dlss.html",
-  "https://vgtimes.ru/game-reviews/179171-obzor-luma-island.html"
+  "https://vgtimes.ru/game-reviews/179171-obzor-luma-island.html",
+  "https://vgtimes.ru/gaming-news/179175-fanat-vossozdaet-bloodborne-dlya-new-nintendo-3ds-proekt-uzhe-rabotaet-pri-30-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "3a2f39511f178d885c9e9d4898ccfdce",
   "5922d46c4a6aa8c571c4934ef91d8d55",
   "8d55ae513aa9be3bddca89f598df679d",
   "e8b77a9585ddbe2efad8e6b23477d5c0",
@@ -1405,12 +1404,10 @@
   "b1a5d2f7b4b646220b0063a5b2d1b183",
   "611730543a109cfc4c54c4bac3188177",
   "b7e3d51111b1288e7353afbdd1e3ea8f",
-  "969b51ea8f227348723add06147bfc02"
+  "969b51ea8f227348723add06147bfc02",
+  "6fd997681995ca7febd60d41c0c90779"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903586",
-  "post-1903587",
-  "post-1903590",
   "post-1903592",
   "post-1903593",
   "post-1903596",
@@ -1907,7 +1904,10 @@
   "post-1905059",
   "post-1905060",
   "post-1905062",
-  "post-1905063"
+  "post-1905063",
+  "post-1905067",
+  "post-1905069",
+  "post-1905071"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "yfg5hc7mWtmYF9MRnBBhxM",
