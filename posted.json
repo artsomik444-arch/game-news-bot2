@@ -405,9 +405,6 @@
   "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik"
  ],
  "https://vgtimes.ru/rss.xml": [
-  "https://vgtimes.ru/gaming-news/178416-srazu-5-izvestnyh-igr-dostupny-deshevle-baldurs-gate-3-stellar-blade-assassins-creed-shadows-i-ne-tolko.html",
-  "https://vgtimes.ru/movies-and-tv-series/178415-lyucius-malfoy-v-seriale-hbo-korotkaya-strizhka-i-ochki-razdelili-fanatov.html",
-  "https://vgtimes.ru/gaming-news/178418-alfa-test-fragmentary-order-ot-sozdatelya-escape-from-tarkov-perenesli-na-neopredelennyy-srok.html",
   "https://vgtimes.ru/gaming-news/178419-onimusha-way-of-the-sword-prodala-bolee-2-mln-kopiy-novyh-proektov-franshizy-poka-net.html",
   "https://vgtimes.ru/articles/178420-moy-2026-god-poznanie-filosofii-igr-bessmyslennyy-grind-i-token-v-fortnayte.html",
   "https://vgtimes.ru/gaming-news/178423-mortal-shell-ii-prodala-million-kopiy-za-chetyre-mesyaca-v-shest-raz-bystree-originala.html",
@@ -904,7 +901,10 @@
   "https://vgtimes.ru/gaming-news/179217-lost-judgment-vzlomali-v-pervyy-den-2027-goda-haker-oboshel-denuvo-i-steam-drm.html",
   "https://vgtimes.ru/quizzes/951-test-kakaya-pokupka-na-zimney-rasprodazhe-steam-ne-osyadet-v-biblioteke.html",
   "https://vgtimes.ru/gaming-news/179219-dlya-heroes-of-might-and-magic-ii-sozdali-3d-renderer-s-vraschaemoy-kameroy-i-trassirovkoy-luchey.html",
-  "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html"
+  "https://vgtimes.ru/top-and-the-best/156563-igry-na-vyhodnye.html",
+  "https://vgtimes.ru/gaming-news/179221-neoficialnyy-port-gta-6-sokratil-kesh-tekstur-so-190-do-32-gb.html",
+  "https://vgtimes.ru/gaming-news/179223-eksperimentalnyy-dvizhok-dlya-porta-bloodborne-vydal-467-fps-v-hunters-dream.html",
+  "https://vgtimes.ru/gaming-news/179225-ghost-of-yotei-na-pk-stala-bystree-v-slozhnyh-scenah-chastota-kadrov-vyrosla-do-4144-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
   "222f0c4045ed302495a1791c92fd248f",
@@ -1409,9 +1409,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903881",
-  "post-1903892",
-  "post-1903895",
   "post-1903896",
   "post-1903897",
   "post-1903898",
@@ -1908,7 +1905,10 @@
   "post-1905298",
   "post-1905299",
   "post-1905300",
-  "post-1905302"
+  "post-1905302",
+  "post-1905303",
+  "post-1905307",
+  "post-1905311"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "jVCSmSCZ6w7ak4fXVtYbBf",
