@@ -908,8 +908,6 @@
   "https://vgtimes.ru/gaming-news/179227-v-nativnom-pk-porte-duke-nukem-time-to-kill-poyavilis-vid-ot-pervogo-lica-i-podderzhka-240-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "78a0973c36d0f7e89188d5967c9e0206",
-  "ba15334818664cedc63c915b14cf2ec7",
   "8716b8b46bd86743014027522379fead",
   "ca783f8a77610fadbf338e02b57e2ec8",
   "5436a3d054b1dfcf71b813d65739d4bc",
@@ -1407,11 +1405,11 @@
   "3af0cde7378f14dbd627a582b29440fd",
   "a6625b0539a7b7f36ee0a36677f2cb3e",
   "ab62dd98ce88b4fae0be70297b103e96",
-  "d2aa60e4aace7c999981b23adc8350d8"
+  "d2aa60e4aace7c999981b23adc8350d8",
+  "fb396d2289d7d1c064b718a8829e1ad5",
+  "22e5a7eb695ff3a98ddbda5e04bda765"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903956",
-  "post-1903976",
   "post-1903978",
   "post-1903981",
   "post-1903983",
@@ -1909,7 +1907,9 @@
   "post-1905426",
   "post-1905427",
   "post-1905428",
-  "post-1905429"
+  "post-1905429",
+  "post-1905433",
+  "post-1905434"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "mJV4xAicmVLKLrUHmZCtCa",
