@@ -402,7 +402,8 @@
   "https://stopgame.ru/newsdata/74036/ps_v_yanvare_ghost_of_y_tei_legends_kena_party_animals_i_tails_of_iron_2",
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
   "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami",
-  "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik"
+  "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik",
+  "https://stopgame.ru/newsdata/74040/komanda_arholosa_rasformirovana_kontentnaya_podderzhka_zavershena"
  ],
  "https://vgtimes.ru/rss.xml": [
   "https://vgtimes.ru/articles/178420-moy-2026-god-poznanie-filosofii-igr-bessmyslennyy-grind-i-token-v-fortnayte.html",
@@ -907,7 +908,6 @@
   "https://vgtimes.ru/gaming-news/179227-v-nativnom-pk-porte-duke-nukem-time-to-kill-poyavilis-vid-ot-pervogo-lica-i-podderzhka-240-fps.html"
  ],
  "https://ixbt.games/export/news/rss.xml": [
-  "083a0b30603df16fb10f86df6d7d9e4b",
   "78a0973c36d0f7e89188d5967c9e0206",
   "ba15334818664cedc63c915b14cf2ec7",
   "8716b8b46bd86743014027522379fead",
@@ -1406,10 +1406,10 @@
   "22cf5f247c5298fb3757ee1ea5ea504c",
   "3af0cde7378f14dbd627a582b29440fd",
   "a6625b0539a7b7f36ee0a36677f2cb3e",
-  "ab62dd98ce88b4fae0be70297b103e96"
+  "ab62dd98ce88b4fae0be70297b103e96",
+  "d2aa60e4aace7c999981b23adc8350d8"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903951",
   "post-1903956",
   "post-1903976",
   "post-1903978",
@@ -1908,7 +1908,8 @@
   "post-1905425",
   "post-1905426",
   "post-1905427",
-  "post-1905428"
+  "post-1905428",
+  "post-1905429"
  ],
  "https://www.pcgamer.com/feeds.xml": [
   "mJV4xAicmVLKLrUHmZCtCa",
