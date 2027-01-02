@@ -1409,9 +1409,6 @@
   "63eb543ee25801e6131959cbc47525eb"
  ],
  "http://www.playground.ru/rss/news.xml": [
-  "post-1903896",
-  "post-1903897",
-  "post-1903898",
   "post-1903899",
   "post-1903901",
   "post-1903903",
@@ -1908,10 +1905,12 @@
   "post-1905302",
   "post-1905303",
   "post-1905307",
-  "post-1905311"
+  "post-1905311",
+  "post-1905317",
+  "post-1905319",
+  "post-1905321"
  ],
  "https://www.pcgamer.com/feeds.xml": [
-  "jVCSmSCZ6w7ak4fXVtYbBf",
   "x36EcNpKBiykRMi3BRmCjP",
   "HWxpWZVKW9vFzmGD5FnHVQ",
   "K5jiMLGWgLtyvvutEqftKH",
@@ -2410,7 +2409,8 @@
   "KqSFcTP9NK3VLq538ZPekJ",
   "dRVa8BEeMFU8jN2ZUTpmrB",
   "FkRXiEA3vjnm5Stjkh45sm",
-  "S4jdw9TPm3rCAiCQ56UjxF"
+  "S4jdw9TPm3rCAiCQ56UjxF",
+  "9XcjrYihBY8fQ7N9mhEqB3"
  ],
  "_meta": {
   "day": "2027-01-02",
